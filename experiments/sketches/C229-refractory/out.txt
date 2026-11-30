@@ -1,0 +1,12 @@
+C229 · refractory · 100 runs per point; temperature 0.1
+
+ refractory (where, sweeps) | 1 completion: X whole at the end | 2 tie: changes of winner per run | 3 mixture: sweeps until resolved · resolved by the end | 4 stickiness: X holds | 5 holding: X still on after 300 sweeps
+ none                       |  92%                            |   0.7                          |   21 · 100%                                    |  96%                |  91%
+ letters, 1                 |  92%                            |   1.0                          |   20 · 100%                                    |  94%                |  82%
+ letters, 3                 |  92%                            |   0.9                          |   18 · 100%                                    |  97%                |  71%
+ letters, 10                |  81%                            |   0.8                          |   21 · 100%                                    |  87%                |  47%
+ assemblies, 1              |  94%                            |   0.6                          |   21 · 100%                                    |  96%                |  89%
+ assemblies, 3              |  90%                            |   0.7                          |   23 · 100%                                    |  95%                |  86%
+ assemblies, 10             |  94%                            |   0.7                          |   19 · 100%                                    |  94%                |  88%
+ both, 3                    |  93%                            |   0.8                          |   21 · 100%                                    |  88%                |  83%
+ both, 10                   |  77%                            |   1.1                          |   18 · 100%                                    |  88%                |  45%

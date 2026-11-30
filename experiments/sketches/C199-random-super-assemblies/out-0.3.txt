@@ -1,0 +1,3 @@
+10 per scene (40 in all), each 40 pixels: from one cued super-assembly, 1.0 of the scene's 10 woke and 0.0 of other scenes' (mean over 5 cues); 40 pixels primed (4%), 0 in conflict; all pixels right after local filling: 76% (cues: 78% 80% 78% 66% 78%)
+40 per scene (160 in all), each 40 pixels: from one cued super-assembly, 1.0 of the scene's 40 woke and 0.0 of other scenes' (mean over 5 cues); 40 pixels primed (4%), 0 in conflict; all pixels right after local filling: 80% (cues: 78% 86% 78% 83% 76%)
+160 per scene (640 in all), each 40 pixels: from one cued super-assembly, 1.0 of the scene's 160 woke and 0.0 of other scenes' (mean over 5 cues); 40 pixels primed (4%), 0 in conflict; all pixels right after local filling: 76% (cues: 66% 74% 80% 78% 84%)

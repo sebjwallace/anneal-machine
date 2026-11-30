@@ -1,0 +1,32 @@
+core 3x3: 99 core-cells (cores seen at least twice); step 3; reach 3 steps (9 pixels); 964 consistent threads
+core 3x3: 99 core-cells (cores seen at least twice); step 3; reach 5 steps (15 pixels); 2188 consistent threads
+core 5x5: 288 core-cells (cores seen at least twice); step 5; reach 2 steps (10 pixels); 1015 consistent threads
+core 5x5: 288 core-cells (cores seen at least twice); step 5; reach 3 steps (15 pixels); 1580 consistent threads
+
+right half hidden:
+  local alone 77%
+  core 3x3, reach 9px: 93% (105 core-cells placed in 3 rounds; set 46% of hidden, 98% of those right)
+  core 3x3, reach 15px: 94% (208 core-cells placed in 3 rounds; set 74% of hidden, 99% of those right)
+  core 5x5, reach 10px: 90% (84 core-cells placed in 3 rounds; set 47% of hidden, 100% of those right)
+  core 5x5, reach 15px: 98% (131 core-cells placed in 3 rounds; set 77% of hidden, 100% of those right)
+
+bottom half hidden:
+  local alone 68%
+  core 3x3, reach 9px: 61% (89 core-cells placed in 2 rounds; set 25% of hidden, 95% of those right)
+  core 3x3, reach 15px: 69% (196 core-cells placed in 2 rounds; set 54% of hidden, 94% of those right)
+  core 5x5, reach 10px: 50% (93 core-cells placed in 2 rounds; set 35% of hidden, 95% of those right)
+  core 5x5, reach 15px: 49% (116 core-cells placed in 2 rounds; set 37% of hidden, 95% of those right)
+
+moved 2 right, right half hidden:
+  local alone 70%
+  core 3x3, reach 9px: 83% (102 core-cells placed in 3 rounds; set 42% of hidden, 95% of those right)
+  core 3x3, reach 15px: 91% (181 core-cells placed in 3 rounds; set 68% of hidden, 97% of those right)
+  core 5x5, reach 10px: 73% (84 core-cells placed in 3 rounds; set 41% of hidden, 96% of those right)
+  core 5x5, reach 15px: 76% (120 core-cells placed in 3 rounds; set 62% of hidden, 96% of those right)
+
+moved 6 right, right half hidden:
+  local alone 79%
+  core 3x3, reach 9px: 79% (80 core-cells placed in 3 rounds; set 36% of hidden, 100% of those right)
+  core 3x3, reach 15px: 75% (161 core-cells placed in 3 rounds; set 57% of hidden, 95% of those right)
+  core 5x5, reach 10px: 81% (59 core-cells placed in 3 rounds; set 47% of hidden, 100% of those right)
+  core 5x5, reach 15px: 80% (100 core-cells placed in 3 rounds; set 70% of hidden, 93% of those right)

@@ -1,0 +1,35 @@
+C220 · leading on · links: cell · "cat" cued for one sweep, then nothing held; 400 sweeps, 100 runs; tiring 0.03, recovery 5%
+
+1 no links (control)
+  no links: spells per run 1.6 · after "cat" comes: cot 33%, dot 1% · steps that follow a link 0% · steps that go back the way they came 25%
+    most common sequences: cat 66% · cat → cot 18% · cat → cot → cat 7% · cat → cot → dot → dog 3%
+
+2 a chain with no overlap: cat → dog → pig
+  link strength 1: spells per run 1.6 · after "cat" comes: cot 34%, dot 1% · steps that follow a link 3% · steps that go back the way they came 8%
+    most common sequences: cat 65% · cat → cot 19% · cat → cot → dot 8% · cat → cot → dot → cot 2%
+  link strength 2: spells per run 1.8 · after "cat" comes: cot 34%, pig 10%, dog 4%, dot 2%, cat 2% · steps that follow a link 10% · steps that go back the way they came 3%
+    most common sequences: cat 48% · cat → cot 17% · cat → pig 10% · cat → cot → dot 6%
+
+3 a chain along the overlap: cat → cot → dot
+  link strength 1: spells per run 1.8 · after "cat" comes: cot 47%, dot 7% · steps that follow a link 73% · steps that go back the way they came 9%
+    most common sequences: cat 46% · cat → cot 35% · cat → dot 5% · cat → cot → dot 4%
+  link strength 2: spells per run 1.7 · after "cat" comes: cot 43%, dot 5% · steps that follow a link 75% · steps that go back the way they came 3%
+    most common sequences: cat 52% · cat → cot 32% · cat → cot → dot 5% · cat → dot → dog 4%
+
+4 a link against overlap: cat → dog (cot overlaps cat)
+  link strength 1: spells per run 1.6 · after "cat" comes: cot 38% · steps that follow a link 0% · steps that go back the way they came 13%
+    most common sequences: cat 62% · cat → cot 21% · cat → cot → dot 5% · cat → cot → dot → dog 3%
+  link strength 2: spells per run 1.7 · after "cat" comes: cot 34%, dog 4% · steps that follow a link 6% · steps that go back the way they came 10%
+    most common sequences: cat 62% · cat → cot 18% · cat → cot → dot 5% · cat → cot → dog 3%
+
+5 a fork: cat → dog and cat → pig
+  link strength 1: spells per run 1.5 · after "cat" comes: cot 32% · steps that follow a link 0% · steps that go back the way they came 2%
+    most common sequences: cat 68% · cat → cot 20% · cat → cot → dot 7% · cat → cot → dog → dot 2%
+  link strength 2: spells per run 1.7 · after "cat" comes: cot 33%, dog 5%, pig 5%, dot 5% · steps that follow a link 14% · steps that go back the way they came 6%
+    most common sequences: cat 52% · cat → cot 22% · cat → pig 5% · cat → dot 5%
+
+6 a loop: cat → dog → pig → cat
+  link strength 1: spells per run 1.6 · after "cat" comes: cot 37% · steps that follow a link 0% · steps that go back the way they came 7%
+    most common sequences: cat 63% · cat → cot 23% · cat → cot → dot 9% · cat → cot → dog → dot → cot 1%
+  link strength 2: spells per run 2.0 · after "cat" comes: cot 42%, pig 5%, cat 3%, dot 3%, dog 2% · steps that follow a link 4% · steps that go back the way they came 11%
+    most common sequences: cat 45% · cat → cot 17% · cat → cot → dot 10% · cat → cot → dot → cot 7%

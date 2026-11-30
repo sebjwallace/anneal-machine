@@ -1,0 +1,19 @@
+C195 · C191's toy world · no spaces · reach 3 · strength tally compared with chance · learnt on 3033 letters, read on the unseen last tenth (348)
+associations held: 449 (letter, letter, distance) with their tallies
+  cores that are a word: 20 (27% of cores, 52% by strength): the(113) near(43) crab(28) and(23) swims(20) hides(20) sand(16) ray(15) fish(13) rocks(11) big(11) old(9) turtle(9) rests(8) in(8) eel(7) by(7) waits(5) blue(4) shark(3)
+  cores that are a run of words: 11 (15% of cores, 6% by strength): afish(6) sharkwaits(5) andthe(5) hidesa(4) eelhidesa(4) eelhides(3) therocks(3) theray(3) aray(3) swimsa(3) sanda(2)
+  cores that are a part or fragment: 44 (59% of cores, 43% by strength): thes(24) turtler(18) there(18) co(16) ral(16) rest(15) thewe(13) mall(11) ef(11) hark(11) ests(10) ee(9) er(9) ea(9) sthe(8) harkwaits(7) edthe(7) sby(7) est(6) blu(6) ther(6) lhides(5) sund(5) el(5) es(4) und(4) ed(4) tsnear(3) dsharkwaits(3) efish(3)
+  [the]: a core, strength 113
+  [fish]: a core, strength 13
+  [shark]: a core, strength 3
+  [rests]: a core, strength 8
+
+unseen last tenth, read by bonds (associations only, no list of pieces):
+  clean 58%  coverage 99%  words whole 48%  cuts at a word boundary 76% (chance 26%)
+  "the" read inside a piece 100%; mean piece length 4.1
+  reads: t[urtle][and][the][fish][swims][aray][rests][near][the][rocks][thes][mall][ee][lhides][near][the][sand][theray][rest][sthe][ee][lhid][es][und][er][the][rocks][the][crab][hides][near][the][sand][near][the][sand][the][crab][hidesa][eelhides][near][thewe][edtheold][turtler][est][sthe][old][shark][ea][tsnear][ther][eefa][sharkwaits][the][blu][efish][waits][by][the][co][ral][near][thewe][edthes][mall][crab][waits][thes][harkwaits][near][the][sand]
+
+unseen last tenth, read by cores (the yardstick reader, as C193 and C194):
+  clean 73%  coverage 100%  words whole 53%  cuts at a word boundary 87% (chance 26%)
+  "the" read inside a piece 100%; mean piece length 4.4
+  reads: [turtle][andthe][fish][swims][aray][rests][near][therocks][thes][mall][eelhides][near][the][sand][theray][rests][the][eelhides][und][er][therocks][the][crab][hides][near][the][sand][near][the][sand][the][crab][hidesa][eelhides][near][thewe][edthe][old][turtler][ests][the][old][shark][ea][tsnear][ther][eefa][sharkwaits][the][blue][fish][waits][by][the][co][ral][near][thewe][edthe]s[mall][crab][waits][the][sharkwaits][near][the][sand]

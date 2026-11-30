@@ -1,0 +1,22 @@
+C205 · carroll-alice.txt · level 1 (C204, both edges): 1206 pieces, 1000 cues, 12 s; the learnt ledger reads as 28400 tokens
+kinds: 105, from 359 of 606 frequent tokens; purity by part of speech 62% (scoring only)
+  K0 (VERB 60%): s p n t l r sh m z d f c g b … 16
+  K1 (CONJ 29%): e u i a o or in it to re and as ing ed
+  K2 (VERB 42%): y is an sure arch atter afraid iddle al mad ofa
+  K3 (PRON 41%): h king k lock tof he at are
+  K4 (VERB 82%): ly ndof beg wont do dly story didnt tellyou
+  K5 (-): er ter ard ers ant
+  K6 (DET 99%): the thefirst
+  K7 (NOUN 100%): x dthequeen ssion llow age les head bythe sin
+  K8 (-): ar ingthe inthe oneofthe buti edthe
+  K9 (-): thequeen themarchhare thedormouse themouse thedodo theking
+  K10 (PREP 77%): on eat
+  K11 (PRON 64%): what how
+
+A · over raw tokens: 161 level-2 pieces held, 16 discarded, 1 s
+  unseen tenth: level 2 cuts 99% of word gaps · inside a noun phrase 99% (244) · at punctuation 100% (446)
+  most used level-2 pieces: i + m (77) · u + n (64) · e + n (62) · b + e (58) · u + p (54) · m + y (54) · i + f (48) · a + d (45) · r + o (45) · b + y (45) · i + d (44) · e + t (43)
+
+B · over kinds: 222 level-2 pieces held, 71 discarded, 1 s
+  unseen tenth: level 2 cuts 89% of word gaps · inside a noun phrase 83% (244) · at punctuation 94% (446)
+  most used level-2 pieces: {e/u/i} + {s/p/n} (670) · {s/p/n} + {e/u/i} (616) · {s/p/n} + {e/u/i} + {s/p/n} (230) · {s/p/n} + {s/p/n} (224) · {s/p/n} + {y/is/an} (160) · {e/u/i} + {e/u/i} (160) · {e/u/i} + {s/p/n} + {e/u/i} (103) · {s/p/n} + {h/king/k} (96) · {y/is/an} + {e/u/i} (82) · {e/u/i} + {h/king/k} (74) · {h/king/k} + {e/u/i} (73) · {e/u/i} + {s/p/n} + {s/p/n} (66)

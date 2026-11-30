@@ -1,0 +1,51 @@
+C191 · arm: oracle · 160 sentences, ledger 3381 letters, no spaces, no boundaries
+ORACLE: level-1 kinds and the token ledger given by hand (ANIMAL, ADJ, VERB, PREP, PLACE; "the", "a", "and" as themselves)
+
+level 2: the same procedure over 901 tokens, from [ANIMAL] (given)
+  77 pieces held, 12 paying (2 tokens or more); 19 categories; 20 cues
+  heat (tokens spelled out): 901 71 60 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67 69
+
+kinds of kinds (level-2 categories), members that take part, classed by what they are made of:
+  [VERB PREP the PLACE] 3: other (verb prep det place) 1, verb (+ prep) 1, other (and) 1
+      [VERB PREP the PLACE] [VERB] [and]
+  [the] 2: determiner 2
+      [the] [a]
+  [ANIMAL VERB the ANIMAL] 2: other (animal verb det animal) 1, animal 1
+      [ANIMAL VERB the ANIMAL] [ANIMAL]
+  [VERB] 2: verb (+ prep) 1, other (and) 1
+      [VERB] [and]
+  [PREP the PLACE the] 3: determiner 2, other (prep det place det) 1
+      [PREP the PLACE the] [the] [a]
+  [the ADJ ANIMAL VERB] 3: other (det adj animal verb) 1, other (det animal verb) 1, other (prep) 1
+      [the ADJ ANIMAL VERB] [a ANIMAL VERB] [PREP]
+  [the ADJ ANIMAL and] 2: other (det animal verb) 1, other (prep) 1
+      [a ANIMAL VERB] [PREP]
+  [and] 2: other (and) 1, verb (+ prep) 1
+      [and] [VERB]
+  [ANIMAL VERB a ANIMAL] 2: other (animal verb det animal) 1, animal 1
+      [ANIMAL VERB a ANIMAL] [ANIMAL]
+  [a] 2: determiner 2
+      [a] [the]
+  [a ANIMAL VERB] 2: other (det animal verb) 1, other (prep) 1
+      [a ANIMAL VERB] [PREP]
+  [the ANIMAL and the] 3: determiner 2, other (det animal and det) 1
+      [the ANIMAL and the] [the] [a]
+  [and the ANIMAL VERB] 3: other (and det animal verb) 1, verb (+ prep) 1, other (and) 1
+      [and the ANIMAL VERB] [VERB] [and]
+  [PLACE the ANIMAL VERB] 2: other (place det animal verb) 1, other (place) 1
+      [PLACE the ANIMAL VERB] [PLACE]
+
+paying level-2 runs, most used first:
+  [VERB PREP the PLACE] ×74   (verb prep det place)
+  [ANIMAL VERB PREP the] ×74   (animal verb prep det)
+  [PREP the PLACE the] ×62   (prep det place det)
+  [the ADJ ANIMAL] ×61   (det adj animal)
+  [the ADJ ANIMAL VERB] ×48   (det adj animal verb)
+  [a ANIMAL VERB] ×40   (det animal verb)
+  [ANIMAL VERB the ANIMAL] ×37   (animal verb det animal)
+  [PLACE the ANIMAL VERB] ×31   (place det animal verb)
+  [ANIMAL VERB a ANIMAL] ×23   (animal verb det animal)
+  [and the ANIMAL VERB] ×20   (and det animal verb)
+  [the ANIMAL and the] ×18   (det animal and det)
+  [ADJ ANIMAL and the] ×13   (adj animal and det)
+  of these 12, 11 are not a phrase on their own (by the shape classes above)

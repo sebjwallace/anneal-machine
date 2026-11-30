@@ -1,0 +1,7 @@
+C207 · burgess-busterbrown.txt · 3000 random assemblies seeded; 1210 settled; at rest: 761 solid pieces → 1365 after 700007 splits in 17 rounds
+  a word: 112 (8%): ago all and any are ate bad bed big bit boy but caw did don eat end eye far fat fit for fox get got had has her him his how isn its jay joe let lot low met mrs mud now off old one out own pad paw ran
+  a run of words: 39 (3%): agr ain ame ami ano asa ash asi ata ati aus ave bea gra gri hea hei ido iif ill ime isa ish iti ive lla lli mea mya ofa ohi ola oli rea shi upi vea wea ai
+  a part or fragment: 1214 (89%): mloc pyja squi yvoi abb abo ace ach ack acr adb ade adh ads adt adv afa afr aid aig ail aim ake akf ali alo alt alw amm anb anc ane ang ant aps ara ard arh ari arl arm arn aro arr art arw asf ask asl asm
+
+unseen last tenth, read with the pieces (all priced alike; nothing counted): clean 11%  coverage 85%  words whole 13%  cuts at a word boundary 32% (chance 26%)
+  reads: [hec][oul]dpe[ero][uta]nd[see][wit][hou][tbe][ing][see]n[ofc]ou[rse][cha][tte][rer][the][red][squi][rre][lan]d[hap][pyja][ckt][heg][ray][squi][rre]l[wer][eth][ere][the][ret]hey[all][sat]in[agr][eat]circ[lea][rou][ndh][ime][ach][whe][reh][efe]lt[saf][ebu]t[whe][reh][eco][uld][see][and][eve][ryo]n[eof][the]m[lau][ghi][nga]nd[mak][ing]fun[ofb][ust][ert]h[ief][thi][eft]h[ief][scr][eam][eds][amm][yun][til][his][thr]o[atw][ass][ore][the][wor][sto][fit][was][bus][ter][kne][wth][ate]

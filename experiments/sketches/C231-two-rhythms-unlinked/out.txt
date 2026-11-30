@@ -1,0 +1,5 @@
+C231 · two rhythms, unlinked · 50 runs × 4000 sweeps; lock 1 = a fixed offset, about 0 = any; drift = change of offset from the first to the last quarter (0 to 0.5 of a cycle)
+  same beat, temperature 0.001                     | lock 0.84 · drift 0.08 of a cycle · offsets across runs by quarter: 16, 7, 11, 16 (of 50)
+  same beat, temperature 0.1                       | lock 0.30 · drift 0.26 of a cycle · offsets across runs by quarter: 16, 12, 12, 10 (of 50)
+  same beat, temperature 0.2                       | lock 0.15 · drift 0.24 of a cycle · offsets across runs by quarter: 14, 14, 12, 10 (of 50)
+  different beats (0.03, 0.035), temperature 0.1   | lock 0.21 · drift 0.24 of a cycle · offsets across runs by quarter: 8, 13, 14, 15 (of 50)

@@ -1,0 +1,56 @@
+C192 · arm: smallest · 160 sentences, ledger 3381 letters, no spaces, no boundaries
+level 1: 124 pieces held, 21 paying; 15 categories; 21 cues
+  heat (letters spelled out): 3381 2400 2368 2368 2368 2368 2368 2368 2368 2368 2368 2368 2368 2368 2368 2368 2368 2368 2368 2368 2368 2368
+  paying word (6): eel ray crab fish shark turtle
+  paying words (13): bigeel redeel bigcrab blueeel oldcrab oldfish redcrab bigshark bluefish oldshark redshark smalleel smallray
+  paying part (0): 
+  paying fragment (2): ndtheeel ndtheray
+  "coral" had no kind: asked about once (a cue), as in C189 and C190
+
+kinds from paying members: 2 (categories grouped by overlap ≥ 0.5)
+  K1~mixed: 15 categories; core 9, 56% adj animal: fish oldfish bluefish crab turtle shark oldcrab redeel redshark
+  K2~mixed: 1 categories; core 16, 31% place: coral rocks weednear eeland sand reef weed craband sharkand eelhides sandnear rayeats eelrests rayand raywaits rayrests
+  "and" in the verbs' kind: no verbs kind
+
+re-read in kinds: 2109 tokens, 270 kinds (13%), 1835 spelled letters
+  first sentences: a K1~mixed w a i t s t h e K2~mixed u n d e r t h e K2~mixed
+  for comparison:  a shark waits / the eel hides under the rocks / the shark waits near the weed / near the coral the turtle rests
+
+level 2: the same procedure over 2109 tokens, from [K1~mixed] (given)
+  347 pieces held, 27 paying (2 tokens or more); 17 categories; 20 cues
+  heat (tokens spelled out): 2109 1990 718 705 557 489 489 466 461 464 464 464 460 460 460 460 356 356 356 356 356
+
+kinds of kinds (level-2 categories), members that take part, classed by what they are made of:
+  [K1~mixed] 7: noun phrase 2, other (letter) 2, other (mixed) 1, other (letter letter mixed) 1, other (mixed det mixed) 1
+      [K1~mixed] [l l K1~mixed] [bigshark] [K2~mixed a K1~mixed] [redcrab] [l] [y]
+  [e] 17: other (letter) 6, other (letter letter letter) 4, other (letter mixed) 2, other (mixed letter letter) 2, other (mixed) 1, other (letter letter det) 1, other (mixed det mixed) 1
+      [e] [t h e] [K1~mixed] [e K2~mixed] [K1~mixed r e] [e K1~mixed] [w] [b]
+  [a] 4: determiner 1, other (letter letter letter) 1, other (letter) 1, other (mixed letter det) 1
+      [a] [t h e] [s] [K1~mixed e a]
+  [s] 11: other (letter) 2, other (letter letter letter) 2, other (mixed) 2, other (letter letter mixed) 1, other (letter det mixed) 1, other (mixed letter det) 1, determiner 1, other (mixed letter) 1
+      [s] [s b y] [h e K2~mixed] [s a K2~mixed] [r] [K2~mixed] [s t s] [K1~mixed e a]
+  [t] 6: other (letter letter letter) 4, other (letter) 1, other (det mixed) 1
+      [t] [i n t] [b y t] [w i m] [a K1~mixed] [t h e]
+  [t h e] 4: other (letter letter letter) 1, determiner 1, other (letter letter det) 1, other (det mixed) 1
+      [t h e] [a] [n e a] [a K1~mixed]
+  [d] 2: other (letter) 1, other (letter letter letter) 1
+      [d] [d e r]
+  [K2~mixed] 13: other (letter letter letter) 3, other (mixed) 2, other (letter) 2, other (letter letter) 2, other (letter letter mixed) 2, other (letter det mixed) 1, other (mixed letter) 1
+      [K2~mixed] [s] [s t s] [r] [s b y] [e s] [i t s] [l l K2~mixed]
+  [w i m] 4: other (letter letter letter) 2, other (letter) 1, other (det mixed) 1
+      [w i m] [t] [a K1~mixed] [t h e]
+
+paying level-2 runs, most used first:
+  [t h e] ×240   (letter letter letter)
+  [e K2~mixed] ×121   (letter mixed)
+  [h e K2~mixed] ×119   (letter letter mixed)
+  [K2~mixed t h] ×106   (mixed letter letter)
+  [e K1~mixed] ×77   (letter mixed)
+  [e s] ×70   (letter letter)
+  [r t h] ×58   (letter letter letter)
+  [n e a] ×48   (letter letter det)
+  [i t s] ×30   (letter letter letter)
+  [K1~mixed w] ×28   (mixed letter)
+  [s t s] ×27   (letter letter letter)
+  [K1~mixed r e] ×27   (mixed letter letter)
+  of these 12, 12 are not a phrase on their own (by the shape classes above)

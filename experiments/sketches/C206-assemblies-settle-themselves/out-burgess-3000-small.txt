@@ -1,0 +1,11 @@
+  sizes after settling: median 3 members (quarter 2 to 4, max 7); median span 9 cells
+C206 · burgess-busterbrown.txt · 3000 random assemblies seeded on the learnt ledger (57501 letters, no spaces)
+  1 melted away entirely; 2999 settled into 2613 different assemblies (386 were the same as another); 375 members melted, 942 bonds formed; 2457 settled with a hole (a slot where their places differ)
+  solid assemblies that are a word: 27: us hi he in is to believe of um or as ha joe on it be favor an vi his ol re very gr oh all go
+  solid assemblies that are a run of words: 9: ato rean upthen brownsh andnear myskunk totryto vegiven llhe
+  solid assemblies that are a part or fragment: 120: terribl th bo mostlon bu gree la te hat oy il ef ry cr lu possibl eu onl uzz tr av df uch ad wth ster ri di ey ustasmu et inga oes ed tar egantoc ac ar ise tle
+  with holes: t······e r···········er b···········i in········u d·······a·g fat·········r r····n·····oub e·a·····e e···tot t···b erbrow··b a··a··w g···········f o···h······t d·····ho y·····t t····e···t l····l·····a v····w t····a a····a l···e··l f·h····e nd····w····ll a·······t c···o w······n···a a·······i ve··o·······i th·····e
+  nesting: 64 of 156 solid assemblies contain another; e.g. terribl ⊃ te/ri/ter/er · mostlon ⊃ on/st/lo/tl · gree ⊃ ee/re/gr · hat ⊃ ha · believe ⊃ be · ato ⊃ to · onl ⊃ on · wth ⊃ th · ster ⊃ te/st/ter/er · ustasmu ⊃ us/as/st/mu · inga ⊃ in/ing/ng · oes ⊃ oe/es
+
+unseen last tenth, read with the solid assemblies: clean 14%  coverage 67%  words whole 20%  cuts at a word boundary 34% (chance 26%)
+  reads: [he]couldp[ee][ro]ut[an][dsee]wi[th]out[be][ing]s[ee]n[of]cour[se]c[hat][ter][er][th][er][ed]squir[re]l[an]d[ha]ppyj[ac]kt[he][gr][ay]squir[re]lw[er][et][he][re][th][er][et][he]y[all]sat[in]ag[re][atc]ircle[ar]ound[hi]me[ac]hw[he][re][he]fel[ts]afe[bu][tw][he][re][he]coul[dsee]a[ndevery][on]e[of]t[he]m[la]u[gh][ing][an]dmak[ing]fun[of][bus][ter][th]i[ef][th]i[ef][th]i[ef]sc[re]am[ed]sammyun[ti]l[his][th]

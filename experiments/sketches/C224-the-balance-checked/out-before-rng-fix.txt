@@ -1,0 +1,26 @@
+C224 · the balance checked · 6 places × 12 symbols; pool 100; codes of 4; 300 trials per point
+
+1 · how much a refused symbol counts (w): share of the 4 code cells two experiences sharing s places end up sharing
+   w     |   s=0   s=1   s=2   s=3   s=4   s=5
+  wiring |    3%    6%   19%   24%   26%   32%   (no learning: the chance level)
+  0      |   0%   21%>  62%>  87%> 100%> 100%>
+  0.25   |   0%    3%   32%>  86%> 100%> 100%>
+  0.5    |   0%    0%<  19%   52%>  98%> 100%>
+  1      |   0%    0%<   0%<  23%   92%> 100%>
+  1.5    |   0%    0%<   0%<   1%<  50%> 100%>
+  2      |   0%    0%<   0%<   0%<  26%  100%>
+  3      |   0%    0%<   0%<   0%<   4%<  91%>
+  ("<" below chance: separation; ">" above chance: pulled together)
+
+2 · real dynamics (codes of any size): shared cells over all cells in either code, w = 1 and w = 0
+  w 0: s=0   2% · s=1  19% · s=2  44% · s=3  76% · s=4  86% · s=5  88% · code size 3.3, 3.4, 3.4, 3.5, 3.6, 3.6
+  w 1: s=0   0% · s=1   0% · s=2   0% · s=3  12% · s=4  70% · s=5  86% · code size 3.3, 3.2, 3.2, 3.2, 3.5, 3.5
+
+3 · a gap is not a contradiction: one experience stored; a cue shares s places, the rest blank or written differently; share of the stored code that comes on (w = 1)
+  rest blank    : s=1  63% · s=2  92% · s=3 100% · s=4 100% · s=5 100%
+  rest different: s=1   0% · s=2   0% · s=3  25% · s=4  87% · s=5 100%
+
+4 · a family stored first (F experiences sharing the same 3 places with the first of the pair); share of a new experience's code already in the family (w = 1)
+  family of 0: s=0   0% · s=1   0% · s=2   0% · s=3  31% · s=4  89% · s=5 100%
+  family of 3: s=0   0% · s=1   1% · s=2   0% · s=3  15% · s=4  74% · s=5  95%
+  family of 8: s=0   0% · s=1   0% · s=2   3% · s=3  20% · s=4  74% · s=5  95%

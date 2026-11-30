@@ -1,0 +1,406 @@
+C188 · start cue "coral", field reach 8; ledger 1602 entries (80 sentences, no spaces, no boundaries)
+ledger begins: therayswimsbythecoraltherayandthesharkswimsaeelwaitstheredsharkswimsinthereeftheoldrayandt…
+
+#1
+cue "coral": 10 occurrences
+  context before: the(10) nearthe(7) snearthe(6) stsinthe(2)
+  context after:  the(6) aeel(2) theeel(2) nearthe(2)
+  alternatives (16): rocks(6) reef(4) weed(4) sand(3) rayand(2) eelswims(2) rayswims(2) fisheats(1) reefnear(1) eeland(1) weednear(1) craband(1)
+  formed 23: the snearthe nearthe stsinthe theeel aeel rayand reef fisheats reefnear sand eeland eelswims weed …
+  heat: 733 of 1602 letters unexplained (45.8%)
+  next: "the" (97 unexplained letters at its edges)
+
+#2
+cue "the": 114 occurrences
+  context before: near(22) and(21) snear(18) ts(13) swims(12) tsnear(9) sby(8) thereef(7)
+  context after:  re(16) eel(12) reef(10) coral(10) rocks(10) turtle(9) ray(8) big(8)
+  alternatives (10): a(18) thebig(13) thered(8) thesmall(6) theblue(6) nearthe(3) inthe(3) aray(2) theshark(1) thefish(1)
+  formed 95: sby swimsby thecoral and herayand waits ts sin thereef ldrayand swims tleswims arkswims idesnear …
+  heat: 66 of 1602 letters unexplained (4.1%)
+  next: "ts" (10 unexplained letters at its edges)
+
+#3
+cue "ts": 39 occurrences
+  context before: ea(15) wai(14) res(10) eelwai(6) eelea(4) urtlewai(4) crabea(3) fishres(3)
+  context after:  the(13) nearthe(9) inthe(5) theb(4) underthe(4) ther(3) inther(3) thebig(3)
+  alternatives (9): tsin(12) tsnear(9) tsunder(9) rthereef(4) rthesand(3) rtheweed(3) tsby(2) r(2) nd(2)
+  formed 48: wai eelwai aeelwai ea fishea res sharkres urtlewai eelea saeelea heeelwai eelres theeelea sharkea …
+  heat: 81 of 1602 letters unexplained (5.1%)
+  next: "ther" (12 unexplained letters at its edges)
+
+#4
+cue "ther": 34 occurrences
+  context before: snear(8) sin(4) and(4) sby(4) tsunder(4) ts(3) tsin(3) tsnear(3)
+  context after:  eef(10) ocks(10) ay(8) eefthe(7) ed(6) ocksthe(5) ocksa(4) ayswims(4)
+  alternatives (2): thebluer(3) bythewe(2)
+  formed 20: ay ayswims ayandthe ed edshark eefthe edturtle eeftheb ocks ocksa ocksthe eefa ayswimsa bythewe …
+  heat: 58 of 1602 letters unexplained (3.6%)
+  next: "theturtl" (5 unexplained letters at its edges)
+
+#5
+cue "theturtl": 9 occurrences
+  context before: swims(4) and(2) eats(2) eelswims(2)
+  context after:  eeats(3) ewaits(3) eeatsthe(2)
+  alternatives (1): aturtl(1)
+  formed 4: eeats ewaits eeatsthe aturtl
+  heat: 51 of 1602 letters unexplained (3.2%)
+  next: "swims" (4 unexplained letters at its edges)
+
+#6
+cue "swims": 25 occurrences
+  context before: eel(7) turtle(6) eray(4) aeel(4) shark(4) fish(3) saeel(3) theeel(3)
+  context after:  the(12) aeel(4) bythe(4) theturtl(4) thes(2) theold(2) theeel(2) thebig(2)
+  alternatives (12): hides(15) eats(10) waits(8) and(7) rests(6) eatsnear(5) swimsby(3) restsin(2) waitsin(2) hidesby(2) waitsby(1) swimsin(1)
+  formed 22: eray saeel wimsaeel efish ndtheray dtheray stheeel bythe theold thes aeelswim bytheroc swimsin waitsin …
+  heat: 48 of 1602 letters unexplained (3.0%)
+  next: "swim" (6 unexplained letters at its edges)
+
+#7
+cue "swim": 25 occurrences
+  context before: eel(7) turtle(6) eray(4) aeel(4) shark(4) fish(3) saeel(3) theeel(3)
+  context after:  sthe(12) sa(6) saeel(4) sbythe(4) stheturt(4) sthes(2) stheold(2) stheeel(2)
+  alternatives (4): hide(17) eat(13) rest(11) wait(10)
+  formed 10: sbythe sa sthe stheold sthes stheturt saeelswi sbythero sthebig st
+  heat: 49 of 1602 letters unexplained (3.1%)
+  next: "sharkswi" (5 unexplained letters at its edges)
+
+#8
+cue "sharkswi": 4 occurrences
+  context before: the(3) andthe(2)
+  context after:  ms(4) msthe(2)
+  alternatives (3): rayswi(4) fishswi(2) eelswi(2)
+  formed 7: andthe ms msthe rayswi fishswi eelswi swi
+  heat: 45 of 1602 letters unexplained (2.8%)
+  next: "sharkhid" (5 unexplained letters at its edges)
+
+#9
+cue "sharkhid": 5 occurrences
+  context before: the(3)
+  context after:  es(5) esthe(2) esnearth(2)
+  alternatives (16): crabhid(2) eelhid(2) rayandth(1) bigturtl(1) sharkr(1) redturtl(1) eelandth(1) rocksth(1) bigfishr(1) fishr(1) coralth(1) sandth(1)
+  formed 26: es esnearth esthe bigturtl crabhid sharkr rocksth bigfishr fishr coralth sandth bigeelr turtler turtl …
+  heat: 52 of 1602 letters unexplained (3.2%)
+  next: "es" (12 unexplained letters at its edges)
+
+#10
+cue "es": 48 occurrences
+  context before: th(16) hid(16) andth(6) turtl(6) sharkhid(5) sth(4) nearth(4) crabhid(4)
+  context after:  ts(10) hark(8) wims(6) nearthe(6) the(5) wimsthe(5) mall(4) andthe(4)
+  alternatives (12): ereds(4) esby(3) eweedas(2) esnear(2) eray(1) eoldray(1) eredeel(1) eeel(1) ebigeel(1) eturtle(1) ecrab(1) ebigray(1)
+  formed 46: sth swimsth ecrabhid nearth rayhid thefishr rabandth heeelhid harkswim hark wimsthe wims mall malleel …
+  heat: 30 of 1602 letters unexplained (1.9%)
+  next: "th" (4 unexplained letters at its edges)
+
+#11
+cue "th": 114 occurrences
+  context before: near(22) and(21) snear(18) ts(13) swims(12) tsnear(9) sby(8) thereef(7)
+  context after:  er(34) es(16) ere(16) ec(15) eb(14) eeel(12) ereef(10) ecoral(10)
+  alternatives (15): nearth(13) theblu(10) inth(8) und(4) underth(4) acrabhid(2) aeelhid(2) thefishr(2) theturtl(2) arayr(2) aeelr(1) acrabr(1)
+  formed 58: erayswim ec ecoral ecoralth erayandt esharksw eshark ere eredshar ereefthe ereef eoldraya eb esmall …
+  heat: 33 of 1602 letters unexplained (2.1%)
+  next: "ms" (3 unexplained letters at its edges)
+
+#12
+cue "ms": 25 occurrences
+  context before: swi(25) eelswi(7) urtleswi(6) erayswi(5) aeelswi(4) herayswi(4) sharkswi(4) fishswi(3)
+  context after:  the(12) aeel(4) bythe(4) theturtl(4) thes(2) theold(2) theeel(2) thebig(2)
+  alternatives (3): msby(5) msnear(4) msin(2)
+  formed 11: erayswi herayswi urtleswi heeelswi aeelswi efishswi msby msin msnear msn msne
+  heat: 32 of 1602 letters unexplained (2.0%)
+  next: "tsthe" (3 unexplained letters at its edges)
+
+#13
+cue "tsthe": 13 occurrences
+  context before: ea(6) wai(5) res(2) eelwai(2) crabea(2) urtlewai(2) turtleea(2)
+  context after:  big(3) red(2) eel(2) turtle(2) bigeelan(2)
+  alternatives (4): tsthebig(2) tsthered(1) ndthe(1) tsa(1)
+  formed 8: tsthered tsthebig ndthe tsth tsther hered ig hebig
+  heat: 20 of 1602 letters unexplained (1.2%)
+  next: "esharksw" (3 unexplained letters at its edges)
+
+#14
+cue "esharksw": 3 occurrences
+  context before: th(3) andth(2)
+  context after:  ims(3) imsthe(2)
+  alternatives (3): eraysw(4) efishsw(2) eeelsw(2)
+  formed 8: ims imsthe eraysw efishsw eeelsw sw aysw ishsw
+  heat: 17 of 1602 letters unexplained (1.1%)
+  next: "tsth" (3 unexplained letters at its edges)
+
+#15
+cue "tsth": 13 occurrences
+  context before: ea(6) wai(5) res(2) eelwai(2) crabea(2) urtlewai(2) turtleea(2)
+  context after:  eb(4) er(3) ebig(3) ered(2) eeel(2) eturtle(2) ebigeela(2)
+  alternatives (5): tsinth(4) tsnearth(3) tsund(3) ndth(1) rth(1)
+  formed 5: tsund tsinth earth tsnea tsne
+  heat: 17 of 1602 letters unexplained (1.1%)
+  next: "hides" (2 unexplained letters at its edges)
+
+#16
+cue "hides": 16 occurrences
+  context before: shark(5) crab(4) eel(3) theshark(3) ray(2) theeel(2) thecrab(2)
+  context after:  nearthe(6) the(5) nearther(3) nearthec(3) theeel(2) byther(2)
+  alternatives (11): swims(5) eats(4) eatsnear(3) and(3) waits(2) restsin(2) rests(2) swimsby(2) waitsin(2) hidesby(2) swimsin(1)
+  formed 5: thecrab imsin eatsn eatsne imsby
+  heat: 15 of 1602 letters unexplained (0.9%)
+  next: "turtlewa" (2 unexplained letters at its edges)
+
+#17
+cue "turtlewa": 4 occurrences
+  context before: the(3) sthe(2)
+  context after:  its(4) itsthe(2)
+  alternatives (2): fishwa(2) eelwa(2)
+  formed 5: its itsthe fishwa eelwa wa
+  heat: 16 of 1602 letters unexplained (1.0%)
+  next: "bythewee" (2 unexplained letters at its edges)
+
+#18
+cue "bythewee": 3 occurrences
+  context before: waits(2)
+  context after:  -
+  alternatives: none
+  formed 0: 
+  heat: 16 of 1602 letters unexplained (1.0%)
+  next: "stheturt" (2 unexplained letters at its edges)
+
+#19
+cue "stheturt": 6 occurrences
+  context before: swim(4) eat(2) eelswim(2)
+  context after:  le(6) lewaits(2)
+  alternatives (2): saturt(2) sthesmal(1)
+  formed 10: eelswim le lewaits sthesmal saturt smal mal hesmal esmal turt
+  heat: 18 of 1602 letters unexplained (1.1%)
+  next: "theeel" (2 unexplained letters at its edges)
+
+#20
+cue "theeel": 12 occurrences
+  context before: and(3) ts(2) hides(2) rayand(2) thecoral(2) eelswims(2)
+  context after:  swims(3) waits(3) eats(2) hides(2) andthe(2)
+  alternatives (6): aeel(3) theshark(2) thecrab(2) nearthes(1) theray(1) afish(1)
+  formed 6: nearthes theray afish ne thesh rab
+  heat: 17 of 1602 letters unexplained (1.1%)
+  next: "nearthec" (2 unexplained letters at its edges)
+
+#21
+cue "nearthec": 7 occurrences
+  context before: hides(3) eats(2) arkhides(2)
+  context after:  oral(7) oralthe(5) oralnear(2) oralthee(2)
+  alternatives: none
+  formed 3: oral oralthee oralthe
+  heat: 11 of 1602 letters unexplained (0.7%)
+  next: "nearthe" (1 unexplained letters at its edges)
+
+#22
+cue "nearthe": 22 occurrences
+  context before: ts(9) hides(6) eats(4) waits(3) rabhides(3) rests(2) swims(2) arkhides(2)
+  context after:  coral(7) reef(6) reefthe(5) coralthe(5) sandthe(4) weedthe(3) coralnea(2) reeftheb(2)
+  alternatives (3): bythe(9) inthe(5) underthe(1)
+  formed 3: rabhides rabwaits erthe
+  heat: 11 of 1602 letters unexplained (0.7%)
+  next: "near" (1 unexplained letters at its edges)
+
+#23
+cue "near": 22 occurrences
+  context before: ts(9) hides(6) eats(4) waits(3) rabhides(3) rests(2) swims(2) arkhides(2)
+  context after:  the(22) ther(8) thecoral(7) thereef(6) thereeft(5) thesandt(4) theweedt(3) therocks(2)
+  alternatives (3): by(18) in(16) under(10)
+  formed 3: thereeft thesandt theweedt
+  heat: 14 of 1602 letters unexplained (0.9%)
+  next: "and" (1 unexplained letters at its edges)
+
+#24
+cue "and": 21 occurrences
+  context before: ray(6) eel(6) nearthes(4) ecrab(3) theray(3) stheeel(2) stheray(2) thecrab(2)
+  context after:  the(21) thes(6) ther(4) theb(3) theeel(3) theshark(3) thesmall(3) thered(2)
+  alternatives (9): swims(6) hidesby(6) swimsby(4) eatsnear(4) waitsin(4) waits(3) hides(2) eatsin(2) eats(1)
+  formed 6: heoldray stheray hebigeel theraysw eatsin itsin
+  heat: 12 of 1602 letters unexplained (0.7%)
+  next: "waits" (1 unexplained letters at its edges)
+
+#25
+cue "waits": 14 occurrences
+  context before: eel(6) turtle(4) crab(3) theeel(3) heturtle(3) aeel(2) dcrab(2) stheeel(2)
+  context after:  the(5) nearthe(3) thered(2) bythewee(2) thebigee(2) underthe(2) nearthew(2)
+  alternatives (10): swims(6) and(4) hides(4) eats(4) eatsnear(3) rests(3) waitsby(2) swimsby(1) waitsin(1) hidesby(1)
+  formed 3: heturtle dcrab itsby
+  heat: 12 of 1602 letters unexplained (0.7%)
+  next: "oldrayan" (1 unexplained letters at its edges)
+
+#26
+cue "oldrayan": 2 occurrences
+  context before: the(2)
+  context after:  dthe(2)
+  alternatives (9): rayan(1) redeelan(1) san(1) eelan(1) bigeelan(1) wee(1) turtlean(1) craban(1) bigrayan(1)
+  formed 15: dthe rayan redeelan san eelan wee turtlean craban bigrayan an deelan redeel ean lean …
+  heat: 12 of 1602 letters unexplained (0.7%)
+  next: "wee" (2 unexplained letters at its edges)
+
+#27
+cue "wee": 6 occurrences
+  context before: the(6) sbythe(3) snearthe(3) itsbythe(2)
+  context after:  dthe(4) dther(2)
+  alternatives (9): san(3) eelan(2) bigeelan(2) rayan(1) oldrayan(1) redeelan(1) turtlean(1) craban(1) bigrayan(1)
+  formed 5: itsbythe dther oldr oldray ayan
+  heat: 12 of 1602 letters unexplained (0.7%)
+  next: "crab" (1 unexplained letters at its edges)
+
+#28
+cue "crab": 14 occurrences
+  context before: the(5) sa(4) tsa(2) dthe(2) sthe(2) theblue(2)
+  context after:  hides(4) eats(3) waits(3) andthe(3) hidesnea(3) eatsthe(2) waitsnea(2) andthesm(2)
+  alternatives (15): eel(11) bluefish(6) shark(6) turtle(6) redshark(4) ray(4) bluecrab(3) bigray(2) fish(2) s(2) oldray(2) redeel(2)
+  formed 16: hidesnea waitsnea andthesm eatsthe dshark reds redsh ish sh bluec fi bigf bigfi el …
+  heat: 15 of 1602 letters unexplained (0.9%)
+  next: "turtl" (2 unexplained letters at its edges)
+
+#29
+cue "turtl": 16 occurrences
+  context before: the(9) sthe(6) swimsthe(4) sa(2) thered(2) andthe(2) eatsthe(2)
+  context after:  eswims(6) eswimsth(5) ewaits(4) eeats(3) ewaitsth(2) eeatsthe(2)
+  alternatives (2): bigturtl(1) redturtl(1)
+  formed 4: swimsthe eswimsth eswims ewaitsth
+  heat: 19 of 1602 letters unexplained (1.2%)
+  next: "esharkhi" (3 unexplained letters at its edges)
+
+#30
+cue "esharkhi": 3 occurrences
+  context before: th(3)
+  context after:  des(3)
+  alternatives (2): ecrabhi(1) eeelhi(1)
+  formed 6: des ecrabhi eeelhi hi rabhi ee
+  heat: 15 of 1602 letters unexplained (0.9%)
+  next: "ee" (3 unexplained letters at its edges)
+
+#31
+cue "ee": 47 occurrences
+  context before: th(12) ther(10) sa(8) sth(7) thew(6) nearther(6) swimsa(4) andth(3)
+  context after:  el(12) fthe(7) dthe(4) lswims(4) landthe(4) ats(3) lwaits(3) elswims(3)
+  alternatives (5): erede(6) esmalle(6) ebige(6) ecoralae(3) erocksae(2)
+  formed 38: swimsa sinther tsinther thew tsbythew sbythew hecorala lswimsth hidesth lwaitsth lwaits fthe landthe elandthe …
+  heat: 14 of 1602 letters unexplained (0.9%)
+  next: "thesandt" (2 unexplained letters at its edges)
+
+#32
+cue "thesandt": 4 occurrences
+  context before: near(4)
+  context after:  he(4)
+  alternatives (3): t(1) thereeft(1) theweedt(1)
+  formed 12: he reeft eft eeft there ereeft ft weedt edt eweedt dt eedt
+  heat: 11 of 1602 letters unexplained (0.7%)
+  next: "smal" (2 unexplained letters at its edges)
+
+#33
+cue "smal": 4 occurrences
+  context before: the(4) andthe(3) abandthe(2)
+  context after:  leel(2)
+  alternatives: none
+  formed 1: abandthe
+  heat: 11 of 1602 letters unexplained (0.7%)
+  next: "mal" (2 unexplained letters at its edges)
+
+#34
+cue "mal": 4 occurrences
+  context before: thes(4) andthes(3) bandthes(2)
+  context after:  leel(2)
+  alternatives: none
+  formed 2: andthes bandthes
+  heat: 11 of 1602 letters unexplained (0.7%)
+  next: "hesmal" (2 unexplained letters at its edges)
+
+#35
+cue "hesmal": 4 occurrences
+  context before: andt(3) crabandt(2)
+  context after:  leel(2)
+  alternatives: none
+  formed 1: andt
+  heat: 11 of 1602 letters unexplained (0.7%)
+  next: "esmal" (2 unexplained letters at its edges)
+
+#36
+cue "esmal": 4 occurrences
+  context before: th(4) andth(3) rabandth(2)
+  context after:  leel(2)
+  alternatives: none
+  formed 0: 
+  heat: 11 of 1602 letters unexplained (0.7%)
+  next: "andthesm" (2 unexplained letters at its edges)
+
+#37
+cue "andthesm": 3 occurrences
+  context before: thecrab(2)
+  context after:  all(3)
+  alternatives: none
+  formed 1: all
+  heat: 6 of 1602 letters unexplained (0.4%)
+  next: "crabhide" (1 unexplained letters at its edges)
+
+#38
+cue "crabhide": 4 occurrences
+  context before: the(2)
+  context after:  snearthe(3)
+  alternatives (5): eelwait(1) eeleat(1) rayeat(1) rock(1) eelswim(1)
+  formed 10: eelwait eeleat rayeat it lwait at leat raye im lswim
+  heat: 6 of 1602 letters unexplained (0.4%)
+  next: "aturtl" (1 unexplained letters at its edges)
+
+#39
+cue "aturtl": 3 occurrences
+  context before: -
+  context after:  -
+  alternatives: none
+  formed 0: 
+  heat: 6 of 1602 letters unexplained (0.4%)
+  next: "bytheroc" (1 unexplained letters at its edges)
+
+#40
+cue "bytheroc": 3 occurrences
+  context before: ishswims(2)
+  context after:  ks(3) ksa(2)
+  alternatives: none
+  formed 3: ishswims ks ksa
+  heat: 5 of 1602 letters unexplained (0.3%)
+  next: "hide" (1 unexplained letters at its edges)
+
+stopped: limit of 40 cues reached after 40 cues
+heat curve (unexplained letters after each cue): 1552 733 66 81 58 51 48 49 45 52 30 33 32 20 17 17 15 16 16 18 17 11 11 14 12 12 12 12 15 19 15 14 11 11 11 11 11 6 6 6 5
+pieces held: 550
+  word (27): by in and big eel old ray red the blue crab eats fish near reef sand weed coral hides rests rocks shark small swims under waits turtle
+  words (65): aeel aray eela raya acrab afish bythe inthe reefa andthe bigeel bigray eatsin eeland oldray rayand redeel rocksa swimsa thebig theeel theold theray thered bigfish craband eatsthe eeleats hidesby nearthe rayeats reefthe restsin sandthe swimsby swimsin theblue thecrab thefish thereef theweed waitsby waitsin weedthe bluecrab bluefish coralthe crabeats eatsnear eelhides eelswims eelwaits fisheats rayswims redshark reefnear rocksthe smalleel swimsthe thecoral therocks theshark thesmall underthe weednear
+  part (68): an ar at ay de ea ed ee ef el er es fi he hi ig im it ks le lu ms nd ne re sa sh st sw th ts wa we all ats blu des ear eat eef hid ims ish its mal nea rab res san sts swi und wai wee hark hide mall ocks oral rest rock smal swim turt unde wait wims turtl
+  fragment (390): ae as ds dt eb ec fa ft ayr ean ede eds edt eft ere esn ewe ige ksa msn rth sae sby sin sth tsa tsn tsu andt ayan aysw bige bigf bigr byth deel dthe ebig eblu edas eedt eeel eefa eeft eelr efth eold eray ered erth esby fthe inth ishr lean leat leel luer msby msin msne ndth oldr raye reds rthe sthe theb ther thes thew tsby tsin tsne tsth aeelr andth arayr bigfi bluec bluer dcrab dther earth eatsn ebige ebigr eblue ecrab edeel eeats eelan eelea eelwa efish eoldr erede ereds ereef erock erthe esand esmal esthe eweed fishr ftheb hebig hered imsby imsin ishsw itsby itsin lswim lwait malle msthe ndthe ocksa rabhi rayan redsh reeft rthes saeel snear sthes stsin there thesh thewe tsnea tsthe tsund weedt acrabr atsthe aturtl byther craban crabea deelan dshark dturtl eatsne ecoral eeelhi eeelsw eefthe eeleat eelhid eelres eelswi eelwai efishr eleats eraysw ereefa ereeft erocks eshark esmall esnear eswims eturtl ewaits eweedt fishea fishwa hesmal imsthe inther itsthe leatsa lrests lswims lwaits msnear nearth ocksae oralae rayeat rayhid rayswi reefth rthesa sandth saturt sbythe sharkr theblu tsinth tsnear tsther aeelhid aeelswi aeelwai andthes arayhid ayswims bigeelr bythewe coralth crabhid crabwai dtheray ebigeel ebigray ecrabea ecrabhi edshark eeftheb eelswim eelwait efishsw elhides elswims elwaits eoldray erayswi eredeel erocksa esmalle eturtle eweedas fishres fishswi hidesth landthe lewaits malleel ocksthe oralthe rocksth saeelea sbythew sharkea sinther sthebig stheeel stheold stheray swimsth tsinthe tsunder turtler underth wimsthe abandthe acrabhid aeelswim aitsnear andthesm arkhides arkswims ayandthe ayswimsa bandthes bigeelan bigfishr bigrayan bigturtl bytheroc bythewee coralaee coralnea crabandt crabhide dcrabwai ebigeela ebigfish ebluecra ebluefis ecoralae ecoralne ecoralth ecraband ecrabhid edturtle eeatsthe eeelandt eeeleats eeelhide eeelswim eeelwait eelandth efishres efishswi elandthe eoldraya erayandt erayswim eredshar eredturt ereefthe erocksae erocksth esandthe esharkhi esharksw esmallee esnearth estsnear eswimsth eturtlee eturtlew ewaitsth eweedthe fishrest harkhide harkswim hebigeel hecorala heeeland heeelhid heeelswi heeelwai heoldray herayand herayswi heturtle hidesnea hrestsin hswimsby idesnear igeeland inthecor intheree ishswims itsbythe itsunder ldrayand lswimsth lwaitsth ndtheray nearthec nearther nearthes nearthew oldrayan oralnear oralthee rabandth rabhides rabwaits rayandth redeelan redturtl reeftheb rthereef rthesand rtheweed rtleeats saeelswi sbythero sharkhid sharkres sharkswi snearthe sthesmal stheturt stsinthe thebigee thebluer theeelea thefishr theraysw thereeft thesandt theturtl theweedt tleswims tlewaits tsbythew tsinthec tsinther tsnearth tsthebig tsthered turtlean turtleea turtlewa urtleswi urtlewai waitsnea weedther wimsaeel wimsnear wimstheb
+grammar words held as pieces: 27 of 28: the ray swims by coral and shark eel waits red in reef old big turtle fish small crab hides near eats rests sand blue weed rocks under
+grammar words not held: a
+categories (cue: members):
+  coral: 17 members, 5 of them places; coral rayand reef fisheats reefnear sand eeland eelswims weed rayswims rocks weednear craband eelhides eelwaits eeleats …
+  the: 11 members, 0 of them animals; the thebig nearthe inthe theshark thefish thered thesmall theblue a aray
+  ts: 10 members, 0 of them animals; ts tsnear tsby tsunder tsin r rthereef rthesand rtheweed nd
+  ther: 3 members, 0 of them animals; ther bythewe thebluer
+  theturtl: 2 members, 0 of them animals; theturtl aturtl
+  swims: 13 members, 5 of them verbs; swims hides waits eatsnear waitsby eats and swimsin restsin rests swimsby waitsin hidesby
+  swim: 5 members, 0 of them animals; swim hide wait eat rest
+  sharkswi: 4 members, 0 of them animals; sharkswi rayswi fishswi eelswi
+  sharkhid: 17 members, 0 of them animals; sharkhid rayandth bigturtl crabhid sharkr redturtl eelandth rocksth bigfishr fishr coralth sandth bigeelr turtler turtl eelhid …
+  es: 13 members, 0 of them animals; es ereds eweedas eray eoldray eredeel eeel ebigeel eturtle ecrab ebigray esnear esby
+  th: 16 members, 0 of them animals; th nearth und underth inth aeelr acrabr theblu acrabhid aeelhid thefishr theturtl byth arayhid arayr aturtl
+  ms: 4 members, 0 of them animals; ms msby msin msnear
+  tsthe: 5 members, 0 of them animals; tsthe tsthered tsthebig ndthe tsa
+  esharksw: 4 members, 0 of them animals; esharksw eraysw efishsw eeelsw
+  tsth: 6 members, 0 of them animals; tsth tsnearth tsund tsinth ndth rth
+  hides: 12 members, 5 of them verbs; hides waits eats swimsin swims restsin eatsnear rests and swimsby waitsin hidesby
+  turtlewa: 3 members, 0 of them animals; turtlewa fishwa eelwa
+  stheturt: 3 members, 0 of them animals; stheturt sthesmal saturt
+  theeel: 7 members, 0 of them animals; theeel nearthes theray aeel theshark afish thecrab
+  nearthe: 4 members, 0 of them animals; nearthe bythe inthe underthe
+  near: 4 members, 4 of them preps; near by in under
+  and: 10 members, 4 of them verbs; and swimsby swims eatsnear waits hides waitsin hidesby eatsin eats
+  waits: 11 members, 5 of them verbs; waits and swims eatsnear hides swimsby waitsin hidesby waitsby eats rests
+  oldrayan: 10 members, 0 of them animals; oldrayan rayan redeelan san eelan bigeelan wee turtlean craban bigrayan
+  wee: 10 members, 0 of them animals; wee rayan oldrayan redeelan san eelan bigeelan turtlean craban bigrayan
+  crab: 16 members, 6 of them animals; crab redshark bluefish shark eel bigray turtle ray bluecrab fish bigfish s oldray redeel smalleel bigeel
+  turtl: 3 members, 0 of them animals; turtl bigturtl redturtl
+  esharkhi: 3 members, 0 of them animals; esharkhi ecrabhi eeelhi
+  ee: 6 members, 0 of them animals; ee erede esmalle ebige ecoralae erocksae
+  thesandt: 4 members, 0 of them animals; thesandt t thereeft theweedt
+  crabhide: 6 members, 0 of them animals; crabhide eelwait eeleat rayeat rock eelswim
+reading of the first sentences: [theraysw][imsby][thecoral][theray][andthes][harkswim][saeel][waits][thered][sharkswi][msin][thereeft][heoldray][andthe][bigturtl][eswimsth][eoldraya][ndthe][fishwa][itsthe][redeelan]
+first sentences, for comparison: the ray swims by the coral / the ray and the shark swims / a eel waits / the red shark swims in the reef / the old ray and the big turtle swims / the old ray and the fish waits

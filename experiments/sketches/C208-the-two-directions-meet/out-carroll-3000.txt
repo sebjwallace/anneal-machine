@@ -1,0 +1,7 @@
+C208 · carroll-alice.txt · 3000 large and 3000 small random assemblies; 537 phrases (top down), 508 pieces (bottom up); 5414 of 5435 pieces-in-phrases met a closed stretch; 402 different stretches where the two directions met
+  a word: 76 (19%): he the in an ou it to at re on as sh and her or ll ve she of is no do me so be you us said alice was ma we go them his not am one up very use but our ill if
+  a run of words: 21 (5%): ai rea eha ave saida ion oni thequeen mea themockturtle ia youknow theduchess theking wasno thatit avery hethought itwould shefound usedto
+  a part or fragment: 305 (76%): th er nd ha ea ed es ng al nt en sa et ing li st tt ti se dt hi te ar le id ce ta wa ic ho ot ut el ew ow ts yo ne ee da wh oo rs ur ice
+
+unseen last tenth, read with the stretches (all priced alike; nothing counted): clean 20%  coverage 91%  words whole 26%  cuts at a word boundary 41% (chance 25%)
+  reads: [one]k[ne][ei][ma]p[oo][rm][an][your][ma]j[es][ty][he][beg][an][your]e[avery]p[oo][rs][pe][ak][er][said][theking][her]e[one]o[fthe]g[ui][ne][ap][ig][sc][he][ere][dand][was][im][me][di][at][el][ys][up][pr][es][se]db[yth][eo]ff[ice][rs]o[fthe][cou][rt][ast][ha][ti]s[rat][her][ah][ard][wo][rd]i[will]j[us][te]xp[la][in][to][you]h[owi]t[was]d[one][they][ha][da][large][ca]nv[as]b[ag][whi][ch][ti][ed][up][at][them]o[uth]w[ith][st]r[ing][si][nt][ot][his][they][sl]i[pp][ed][the]g[ui][ne][ap][ig][he][ad][fi][rs]t[and][the]

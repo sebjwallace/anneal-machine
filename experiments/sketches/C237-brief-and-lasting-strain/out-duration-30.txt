@@ -1,0 +1,9 @@
+C237 · brief and lasting strain · rule: duration (D 30) · 50 runs; phases of 1000 sweeps; forming: on together 10 sweeps in a row → a support link; then C234's test, both shown, 2000 sweeps, forming off
+
+  schedule                               | correct links (of 2) | wrong links (of 2) | test: object 1 · object 2 · swapped · all on | both objects get 10%+
+  1 separately (object 1, then object 2) |       2.00           |      0.00          |  51% ·  48% ·   0% ·   0%       | 50 of 50
+  2 together only                        |       1.04           |      1.14          |  23% ·  23% ·  53% ·   0%       | 24 of 50
+  3 separately first, then together      |       2.00           |      0.18          |  47% ·  48% ·   4% ·   0%       | 49 of 50
+  4 together first, then separately      |       2.00           |      1.02          |  43% ·  40% ·  14% ·   2%       | 47 of 50
+
+strain episodes (sweeps in a row a part is strained): handovers (schedule 3, together phase): 479 episodes; median 1, middle half 1 to 22, longest tenth from 92 sweeps · behind a wrong link (schedule 4, separate phase): 694 episodes; median 111, middle half 100 to 119, longest tenth from 124 sweeps

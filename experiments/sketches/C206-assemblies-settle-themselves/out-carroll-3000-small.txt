@@ -1,0 +1,11 @@
+  sizes after settling: median 3 members (quarter 2 to 4, max 7); median span 10 cells
+C206 · carroll-alice.txt · 3000 random assemblies seeded on the learnt ledger (96743 letters, no spaces)
+  0 melted away entirely; 3000 settled into 2615 different assemblies (385 were the same as another); 274 members melted, 713 bonds formed; 2461 settled with a hole (a slot where their places differ)
+  solid assemblies that are a word: 28: ve am it as me if do wasn no ou ll thing to of re go an or so her be ran little judge most up fell on
+  solid assemblies that are a run of words: 8: onbe hiseyes makeyou therose emor ithink ai goodman
+  solid assemblies that are a part or fragment: 118: puzzl tr comp pu ac ngag se tt ju mar es itpuzzl id com wh ims co notm ag th ngt andmak dt vo rh ur tohdear du thi da ht tsw lo de ev el uri nk ofh ti
+  with holes: h······f v············d s···········i he········s e·····d···a nr··········a e····i·····was t·e·····e e···the b···h ing··t··t o··t··i o···········b l···s······o h·····rp l·····t p····i···u h····a··ly·a e····t n····i v····c to·eo y···h··i b·t····e ck·········lie t·······u e···y e······c···o n·······o e··th·······h
+  nesting: 55 of 154 solid assemblies contain another; e.g. puzzl ⊃ pu · comp ⊃ com/co/om · ngag ⊃ ag/ga · itpuzzl ⊃ puzzl/pu/it · com ⊃ co/om · notm ⊃ no/ot/tm · andmak ⊃ an/nd · tohdear ⊃ de/to · thi ⊃ th · onbe ⊃ be/on · hiseyes ⊃ se/es · uri ⊃ ur
+
+unseen last tenth, read with the solid assemblies: clean 10%  coverage 64%  words whole 13%  cuts at a word boundary 30% (chance 25%)
+  reads: [on]ekne[ei]m[ap]o[or]m[an][yo][ur]maj[es]tyhe[be]g[an]y[ou][re]av[er]ypo[or]speak[er]s[aid][th]eking[her]e[on]e[of][th]eg[ui]ne[ap]igsc[hee][re][da][nd]w[as]imm[ed]ia[te][ly]s[up]p[re]ss[ed]by[th]e[of]f[ic][er]s[of][th]e[co][ur]t[as][th]a[ti]sra[th][er]ahardw[or]diwi[ll][ju]s[te]xpl[ai]n[to]y[ou][ho]w[it]w[as]d[on]e[th]eyhad[al]ar[ge]c[an]v[as]b[ag][wh][ic]h[ti][ed][up]at[th]em[ou][th]wi[th]s[tr]ingsin[to][thi]

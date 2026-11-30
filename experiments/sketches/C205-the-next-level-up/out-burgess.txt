@@ -1,0 +1,22 @@
+C205 · burgess-busterbrown.txt · level 1 (C204, both edges): 711 pieces, 731 cues, 4 s; the learnt ledger reads as 17000 tokens
+kinds: 75, from 231 of 376 frequent tokens; purity by part of speech 78% (scoring only)
+  K0 (NOUN 47%): d g c w t l hurr m b r
+  K1 (DET 38%): s ands re i a ashe u ar as
+  K2 (VERB 75%): e o er ed le ran
+  K3 (-): p n ngry z ick
+  K4 (CONJ 65%): and that
+  K5 (NOUN 50%): h k an tion billy hes
+  K6 (PRON 78%): it at me your
+  K7 (ADV 71%): y ying most ared ose
+  K8 (VERB 96%): f v ther will want
+  K9 (PREP 99%): to for
+  K10 (PREP 100%): in thats ound ight andhe
+  K11 (NOUN 66%): buster sammy little make theother outof
+
+A · over raw tokens: 114 level-2 pieces held, 14 discarded, 0 s
+  unseen tenth: level 2 cuts 99% of word gaps · inside a noun phrase 97% (97) · at punctuation 99% (197)
+  most used level-2 pieces: l + y (73) · u + p (49) · u + n (43) · i + f (41) · g + o (33) · i + m (32) · a + l (32) · c + h (31) · i + d (29) · d + o (28) · n + o (28) · a + w (26)
+
+B · over kinds: 163 level-2 pieces held, 28 discarded, 0 s
+  unseen tenth: level 2 cuts 91% of word gaps · inside a noun phrase 84% (97) · at punctuation 93% (197)
+  most used level-2 pieces: {d/g/c} + {e/o/er} (178) · {s/ands/re} + {d/g/c} (161) · {s/ands/re} + {p/n/ngry} (144) · {d/g/c} + {y/ying/most} (130) · {d/g/c} + {s/ands/re} (100) · {d/g/c} + {d/g/c} (94) · {e/o/er} + {d/g/c} (93) · {p/n/ngry} + {e/o/er} (76) · {s/ands/re} + {f/v/ther} (71) · {d/g/c} + {h/k/an} (70) · {s/ands/re} + {s/ands/re} (68) · {s/ands/re} + {h/k/an} (56)

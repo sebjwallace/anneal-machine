@@ -18,6 +18,8 @@ The Anneal engine was built in steps. Each step has a checkpoint note: what was 
 | 12 | [(name to agree)](12-flow.md) | flow and heat: binding, sinking, priming (C82–C91; experiments, with a heat meter in the core) |
 | 13 | [(name to agree)](13-anneal.md) | reading a buffer whole, annealing what doesn't fit (C106–C136; experiments, distilled in D-03 apart from forgetting and one change to support; the engine unchanged) |
 | 14 | [(name to agree)](14-learned-computation.md) | learned computation: procedures run by the memory, then learned from experience (C137–C187; sketches, the engine unchanged) |
+| 15 | (to write) | the continuous ledger: boundaries by comparison, assemblies that settle themselves, heat that loosens (C188–C215; sketches) |
+| 16 | [(name to agree)](16-assembly-dynamics.md) | assembly dynamics from first principles: a first table of elements, compounds and conditions (C216–C237; lab sketches, the engine unchanged) |
 
 Every note has the same sections:
 1. **In one paragraph**

@@ -1,0 +1,17 @@
+C193 · carroll-alice.txt · learnt on the first nine tenths as one continuous ledger of 96743 letters (no buffers, no spaces); read on the last tenth, 10942 letters, nothing learnt
+first cue: [he], the most frequent letter pair (counted, declared)
+learning: 1007 s; 40 cues; 127570 pieces held, 1071 paying; 40 categories
+  heat (letters spelled out) cue by cue: 90081 18171 23219 26856 28791 28607 30072 30579 31014 31040 31101 31827 31668 32116 32510 33256 32621 32608 32676 32522 32551
+
+unseen last tenth (the yardstick):
+  clean 60%  coverage 58%  words whole 23%  cuts at a word boundary 37% (chance 25%)
+  letters loose 42%; "the" read inside a piece 97%; mean piece length 4.7 letters; describing costs 2.922 bits per letter
+  most read units: er(73) it(66) in(60) the(56) an(55) and(52) ing(47) said(34) theking(30) her(29) he(28) you(26) all(23) she(23) that(20) this(15) ofthe(15) alice(14) thequeen(14) th(12) with(12) inthe(12) them(12) was(11) erabbit(11) sand(10) shehad(10) saidalic(10) what(9) thewhit(9)
+  reads: onekneeim[apoorman][you][rmajesty][he]beg[an][your]ea[very]poorspeak[er][said][theking][here][oneofthe]gu[in]eapigsc[he][er]ed[and][was][immediat]elysuppressedby[the]offic[er]sof[thecourt]as[thati]s[rather]ahardwordiwilljus[texplain]to[you]how[itwas]done[theyhad][alarge]c[an]vasbag[which]tiedupat[themo]u[th][with]str[ing]s[in]to[this][the]yslippe[dthe]gu[in]eapig[he]adfirs[tandthen]satupon[it]imgladiveseen[that]don[ethought][alice]ivesooftenread[inthe]newspap[er]sat[theendof]trials[therewas]som
+
+the learnt nine tenths, for comparison:
+  clean 61%  coverage 66%  words whole 22%  cuts at a word boundary 42% (chance 25%)
+  letters loose 34%; "the" read inside a piece 89%; mean piece length 5.3 letters; describing costs 2.625 bits per letter
+  most read units: in(539) it(535) and(441) er(335) an(316) ing(310) the(287) th(224) he(209) all(171) you(166) alice(156) she(147) her(135) was(135) that(126) said(111) with(99) what(88) saidalic(79) this(74) thought(68) very(66) here(66) them(64) sand(63) thequeen(58) eand(56) again(53) your(53)
+
+held: 1071 different pieces used in the learnt reading (memory about 37477 bits spelled out)

@@ -1,0 +1,32 @@
+C209 · burgess-busterbrown.txt · learnt ledger 57501 letters, no spaces · 600 new random assemblies per phase
+    of those that pay: words 17, runs 1, fragments 59
+phase 1, at most 2 members: 77 solid assemblies pay, of 77 solid; 398 assemblies (median 2 members; 321 with holes); 77 solid: words 17, runs 1, fragments 59; 0 contain another · unseen: words whole 16%, cuts at a gap 33%, coverage 67%
+    longest solid: th ro gh wh fa ye le ve ed da se ep ad ew
+    words: ve as is to hi an ha in do he on of am if ll re at
+    of those that pay: words 22, runs 2, fragments 67
+phase 2, at most 3 members: 91 solid assemblies pay, of 91 solid; 804 assemblies (median 2 members; 713 with holes); 91 solid: words 22, runs 2, fragments 67; 13 contain another · unseen: words whole 22%, cuts at a gap 37%, coverage 71%
+    longest solid: and ste the cit now ryb ink lau awc isa tre but een ith
+    words: and the now but own ve as is to hi an ha in he on of am if ll re at me
+    of those that pay: words 26, runs 1, fragments 85
+phase 3, at most 4 members: 112 solid assemblies pay, of 112 solid; 1283 assemblies (median 2 members; 1171 with holes); 112 solid: words 26, runs 1, fragments 85; 29 contain another · unseen: words whole 23%, cuts at a gap 37%, coverage 73%
+    longest solid: very xcit foun laug cawc nyon boyw nheh rown ywer when wnsb dtha augh
+    words: very when and the now but own ve as is to hi an ha in he on of am if ll re at me
+    of those that pay: words 34, runs 2, fragments 88
+phase 4, at most 5 members: 124 solid assemblies pay, of 124 solid; 1794 assemblies (median 3 members; 1670 with holes); 124 solid: words 34, runs 2, fragments 88; 45 contain another · unseen: words whole 25%, cuts at a gap 38%, coverage 74%
+    longest solid: excit henex voice found laugh nyone myjay sboyw nning ywere ownsb youwi mustb every
+    words: voice found laugh every very when and the now but own get joe had ve as is to hi an ha in he on
+    of those that pay: words 38, runs 7, fragments 99
+phase 5, at most 6 members: 144 solid assemblies pay, of 144 solid; 2336 assemblies (median 3 members; 2192 with holes); 144 solid: words 38, runs 7, fragments 99; 63 contain another · unseen: words whole 26%, cuts at a gap 40%, coverage 77%
+    longest solid: henext anyone brooka mmyjay nsboyw youwil billym mustbe rhadnt soneof rmerbr lackyd rinned nlyheh
+    words: behind voice found laugh every very when must and the now but own get joe had ve as is to hi an ha in
+    of those that pay: words 42, runs 15, fragments 113
+phase 6, at most 7 members: 170 solid assemblies pay, of 170 solid; 2878 assemblies (median 3 members; 2708 with holes); 170 solid: words 42, runs 15, fragments 113; 89 contain another · unseen: words whole 27%, cuts at a gap 40%, coverage 77%
+    longest solid: thenext laredac ammyjay brookan wnsboyw aughing blackys looking blackyt dlittle hofberr youwill billymi rmerbro
+    words: looking grinned stopped behind voice found laugh every thief very when must and the now but own get had ve as is to hi
+
+with the derived assemblies (166 contiguous ones joined the competition): 243 pay (93 of them derived; before 170); words 58, runs 32, fragments 153 · unseen: words whole 28%, cuts at a gap 42%, coverage 75%
+    derived ones that pay: buster bear hing little farmerbro twas just there hewa ever eenfor idnt hehad ling have othe erri ouldnt tall atch andthe thel hattere into abou ried thin pail tobe ofhi were lack ting want most andhe believ andth atis andfatherfr
+
+assemblies from assemblies: 3000 seeded from 170 fixed assemblies; 159 melted away; 2304 different derived assemblies; 404 with no gap between members; 303 made only of members that are words
+  largest: is | an | dstrong | on … as | he | is   ·   own | th | at | bu | st … ou … li   ·   pa | il | ha | ng … fr | om | hi   ·   bu | st | er | be | ar … be … martfor   ·   and | st | ro | ng … he … st | er   ·   te | st | ca | re … ee … ou | to   ·   bu … ea … ng | aw | ay | to   ·   bu | st | er | be | art | ar   ·   bu | st | er | be | ea … ttle   ·   ea | te | st | ca … ou … ig   ·   fr | om | be | hi … do | ne   ·   bu | st | er | be … er | bro   ·   an … get … ee | nfor | est | be   ·   is | hi | ng … la | ugh | in   ·   hi | ng | ha … ed … me   ·   the … re … me | ad | ow   ·   re | en | me | ad … wh   ·   and | fa | th | er | fr   ·   am | in … te | or | tw   ·   ad | be | en | to … martfor
+  made of words: is | ve … an … as   ·   in | to | the … an   ·   own | the | laugh | in   ·   re … he … he   ·   now | no … in   ·   of … re … as   ·   to … he … in   ·   ha | at … me   ·   the | he … an   ·   hi | in … an   ·   the | he … or   ·   the | he … ll   ·   he … the … as   ·   is … he | is   ·   ha | at … he   ·   to … the | he   ·   at | the | he   ·   had | ha … re   ·   ha | at … ha   ·   the | he … of

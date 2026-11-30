@@ -1,0 +1,21 @@
+C194 · weaving · C191's toy world · no spaces · learnt on 3033 letters as one ledger, read on the unseen last tenth (348)
+weaving: 0.1 s; 5802 compounds recur at least twice; 114 cores (closed on both sides); 467 compounds reached the 14-letter limit
+  cores that are a word: 12 (11% of cores, 37% by strength): the(215) and(48) hides(43) rests(42) shark(35) crab(32) turtle(29) waits(27) fish(26) ray(23) swims(23) eats(9)
+  cores that are a run of words: 78 (68% of cores, 51% by strength): nearthe(46) andthe(43) sharkwaits(20) thesand(19) theshark(19) hidesthe(18) fishswims(18) crabhides(18) turtlerests(18) thereef(16) thecrab(16) eelhides(16) thecoral(16) theturtle(15) therocks(14) thesandthe(14) thebig(13) theweed(13) reststhe(13) theray(12) thesmall(12) rayrests(12) therocksthe(12) hidesa(11) thered(11) thereefthe(11) theeel(10) theold(10) theblue(10) waitsthe(10)
+  cores that are a part or fragment: 24 (21% of cores, 13% by strength): snearthe(36) sbythe(15) rthereef(14) snearthereef(11) rthereefthe(10) sunderthe(9) sinthe(8) sthecrab(8) snearthecoral(8) stheshark(7) sthered(6) sthebig(6) sneartheweed(6) stheold(5) sashark(5) sbythecoral(5) saturtlerests(5) saray(4) tsintheweed(4) tsafishswims(4) sarayrests(3) sbytherocks(3) sasharkwaits(3) sunderthesand(3)
+  [the] strength 215 · a CORE · spread after 2.86 (one shorter 0.00) · before 2.39 (one shorter 0.04) · fringe left s65 r55 d51 y15 f11 l10 n8 · right r53 s50 c32 b23 t15 w13 e10 o10
+  [fish] strength 26 · a CORE · spread after 1.58 (one shorter 0.00) · before 1.53 (one shorter 0.00) · fringe left e12 a8 d6 · right s18 r2 h2 a2
+  [shark] strength 35 · a CORE · spread after 1.79 (one shorter 0.00) · before 1.66 (one shorter 0.00) · fringe left e21 a6 d5 g2 · right w20 a6 r4 h3 e2
+  [rests] strength 42 · a CORE · spread after 2.34 (one shorter 0.00) · before 2.07 (one shorter 0.00) · fringe left e18 y12 l5 k4 h2 · right t13 n9 a8 b7 i4
+  [he] strength 216 · not a core · spread after 2.89 (one shorter 1.48) · before 0.04 (one shorter 2.65) · fringe left t215 · right r53 s50 c32 b23 t15 w13 e10 o10
+
+unseen last tenth (the yardstick):
+  clean 83%  coverage 92%  words whole 10%  cuts at a word boundary 70% (chance 26%)
+  "the" read inside a piece 100%; mean piece length 7.6; describing costs 1.120 bits per letter
+  most read: nearthe(6) waits(3) rayrests(2) thesmall(2) eelhides(2) and(2) theold(2) turtleandthe(1) fishswims(1) therocks(1) andthe(1) theeelhides(1) therocksthe(1) crabhides(1) andthecrab(1) hidesa(1) turtlerests(1) shark(1) snearthereef(1) sharkwaits(1) theblue(1) fish(1) thecoral(1) crab(1) thesharkwaits(1) nearthecoral(1) thefish(1) reststhe(1) sharkandthe(1) ray(1)
+  reads: [turtleandthe][fishswims]a[rayrests]near[therocks][thesmall][eelhides][nearthe]s[andthe][rayrests][theeelhides]under[therocksthe][crabhides][nearthe]s[and][nearthe]s[andthecrab][hidesa][eelhides][nearthe]weed[theold][turtlerests][theold][shark]eat[snearthereef]a[sharkwaits][theblue][fish][waits]by[thecoral][nearthe]weed[thesmall][crab][waits][thesharkwaits][nearthe]s[and][nearthecoral][thefish][reststhe][sharkandthe][ray][waits]
+
+the learnt nine tenths:
+  clean 90%  coverage 93%  words whole 10%  cuts at a word boundary 74% (chance 27%)
+  "the" read inside a piece 100%; mean piece length 8.2; describing costs 1.060 bits per letter
+  most read: nearthe(17) and(17) turtlerests(16) fishswims(13) sharkwaits(12) crabhides(12) nearthecoral(10) theblue(10) andthe(9) eelhides(8) therocks(8) thered(8) eats(7) rayrests(7) rthereef(7) eelhidesa(7) sharkwaitsthe(6) thesmall(6) thecrab(5) fish(5) rests(5) theold(5) theweed(5) therocksthe(4) ray(4) waits(4) hides(4) andthecrab(4) theturtle(4) rthereefthe(4)

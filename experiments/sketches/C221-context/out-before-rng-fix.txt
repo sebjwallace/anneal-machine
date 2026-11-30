@@ -1,0 +1,36 @@
+C221 · context · 100 runs; measures over the last half of each run
+
+1 "c _ t", no context
+  member    settles to: "cat" 54%, "cot" 45%, nothing whole 1%   · strain 1.98 · written letters explained 99%
+  push      settles to: "cat" 52%, "cot" 48%                     · strain 1.98 · written letters explained 100%
+  threshold settles to: nothing whole 53%, "cat" 24%, "cot" 23%  · strain 0.01 · written letters explained 47%
+
+2 "c _ t", farm on
+  member    settles to: "cot" 55%, "cat" 45%                     · strain 1.99 · written letters explained 100%
+  push      settles to: "cat" 99%, nothing whole 1%              · strain 0.00 · written letters explained 99%
+  threshold settles to: "cat" 99%, nothing whole 1%              · strain 0.01 · written letters explained 99%
+
+3 "c _ t", sea on
+  member    settles to: "cot" 51%, "cat" 49%                     · strain 1.99 · written letters explained 100%
+  push      settles to: "cot" 99%, nothing whole 1%              · strain 0.00 · written letters explained 99%
+  threshold settles to: "cot" 100%                               · strain 0.01 · written letters explained 100%
+
+4 "c a t", farm on (agrees)
+  member    settles to: "cat" 100%                               · strain 1.99 · written letters explained 100%
+  push      settles to: "cat" 100%                               · strain 0.00 · written letters explained 100%
+  threshold settles to: "cat" 100%                               · strain 0.01 · written letters explained 100%
+
+5 "c o t", farm on (disagrees with the page)
+  member    settles to: "cot" 100%                               · strain 2.00 · written letters explained 100%
+  push      settles to: nothing whole 100%                       · strain 1.99 · written letters explained 0%
+  threshold settles to: "cot" 100%                               · strain 1.99 · written letters explained 100%
+
+6 "c _ _", farm on (little evidence)
+  member    settles to: "cat" 55%, "cot" 45%                     · strain 1.99 · written letters explained 100%
+  push      settles to: "cat" 74%, nothing whole 26%             · strain 0.00 · written letters explained 74%
+  threshold settles to: "cat" 68%, nothing whole 31%, "cot" 1%   · strain 0.03 · written letters explained 69%
+
+7 "c _ t", farm on for 200 sweeps, then sea instead (another 200)
+  member    "cat" before the switch 51% · "cot" at the end 48% · followed the switch in 76% of runs, after 27.3 sweeps on average · strain after the switch 1.99
+  push      "cat" before the switch 100% · "cot" at the end 99% · followed the switch in 100% of runs, after 1.2 sweeps on average · strain after the switch 0.00
+  threshold "cat" before the switch 100% · "cot" at the end 89% · followed the switch in 89% of runs, after 73.2 sweeps on average · strain after the switch 0.43

@@ -1,0 +1,79 @@
+C192 · arm: substitution · 160 sentences, ledger 3381 letters, no spaces, no boundaries
+level 1: 969 pieces held, 56 paying; 36 categories; 40 cues
+  heat (letters spelled out): 3381 2400 1290 1274 984 984 984 782 732 578 578 579 585 570 570 570 570 570 570 570 570 570 570 570 570 573 488 488 488 388 388 340 340 340 330 330 330 330 340 241 241
+  paying word (2): shark turtle
+  paying words (9): thebig theold nearthe theblue thecrab bluefish smallray theshark thesmall
+  paying part (12): es he nd sa eat nea hide rest rock swim unde wait
+  paying fragment (33): sint sthe efish ndthe eblues reefth sbythe weedth coralth eelhide eelrest eturtle rayrest rocksth stheold stheray sthered sundert aeelhide crabhide crabwait eoldfish fishswim harkwait ndtheold ndtheray ndthered rthereef rthesand rtheweed saturtle sharkeat snearthe
+  "coral" had no kind: asked about once (a cue), as in C189 and C190
+
+kinds from paying members: 9 (categories grouped by overlap ≥ 0.5)
+  K1~animal: 6 categories; core 3, 67% animal: bluefish turtle shark
+  K2~det+animal: 5 categories; core 2, 100% det animal: ashark thecrab
+  K3~fragment: 4 categories; core 4, 100% fragment: hide rest wait swim
+  K4~mixed: 1 categories; core 13, 38% place: coral rocks eeland sand reef weed craband sharkand eelhides eelrests rayand raywaits rayrests
+  K5~fragment: 1 categories; core 8, 100% fragment: he sthe sthered sa stheold snearthe sbythe saturtle
+  K6~fragment: 1 categories; core 4, 100% fragment: thes thebigs thereds theblues
+  K7~fragment: 1 categories; core 4, 100% fragment: fishswim crabhide sharkeat crabwait
+  K8~fragment: 1 categories; core 2, 100% fragment: sundert sint
+  K9~fragment: 1 categories; core 2, 100% fragment: harkwait arayrest
+  "and" in the verbs' kind: no verbs kind
+
+re-read in kinds: 712 tokens, 451 kinds (63%), 136 spelled letters
+  first sentences: a s K9~fragment K5~fragment K4~mixed underthe K4~mixed K6~fragment K9~fragment K5~fragment K4~mixed nearthe K4~mixed the K1~animal K3~fragment K5~fragment K4~mixed theblue K4~mixed
+  for comparison:  a shark waits / the eel hides under the rocks / the shark waits near the weed / near the coral the turtle rests
+
+level 2: the same procedure over 712 tokens, from [K1~animal] (given)
+  345 pieces held, 32 paying (2 tokens or more); 18 categories; 20 cues
+  heat (tokens spelled out): 712 529 397 311 313 184 158 150 131 126 115 114 114 114 99 99 99 99 88 89 88
+
+kinds of kinds (level-2 categories), members that take part, classed by what they are made of:
+  [K1~animal] 7: animal 1, other (letter det letter) 1, other (letter letter letter) 1, other (letter) 1, other (mixed) 1, other (mixed det mixed) 1, other (fragment fragment mixed) 1
+      [K1~animal] [r a y] [e e l] [r] [K4~mixed] [K4~mixed the K4~mixed] [K7~fragment K5~fragment K4~mixed]
+  [K4~mixed] 9: other (mixed prep det mixed) 2, other (fragment fragment mixed) 2, other (letter) 2, other (mixed) 1, other (mixed det mixed) 1, animal 1
+      [K4~mixed] [K4~mixed bythe K4~mixed] [K4~mixed the K4~mixed] [K7~fragment K5~fragment K4~mixed] [K4~mixed nearthe K4~mixed] [r] [K1~animal] [s]
+  [K5~fragment] 4: other (fragment mixed det) 2, other (fragment) 1, other (letter fragment fragment) 1
+      [K5~fragment] [K5~fragment K4~mixed the] [K5~fragment K4~mixed a] [s K9~fragment K5~fragment]
+  [K5~fragment K4~mixed] 3: other (fragment mixed) 1, other (fragment fragment mixed) 1, other (letter) 1
+      [K5~fragment K4~mixed] [K8~fragment K5~fragment K4~mixed] [s]
+  [K3~fragment] 7: other (fragment) 2, other (mixed det fragment) 1, other (mixed fragment fragment) 1, other (animal fragment fragment) 1, other (letter letter letter) 1, other (letter det letter) 1
+      [K3~fragment] [K4~mixed the K7~fragment] [K4~mixed K6~fragment K9~fragment] [K7~fragment] [K1~animal K3~fragment K8~fragment] [f i s] [e a t]
+  [a] 14: determiner 7, other (prep det) 3, other (fragment fragment fragment) 1, other (det fragment fragment) 1, other (prep det mixed det) 1, other (det adj fragment fragment) 1
+      [a] [underthe] [K6~fragment K9~fragment K5~fragment] [nearthe] [theblue] [theold] [thesmall] [the K7~fragment K5~fragment]
+  [K1~animal K3~fragment] 7: other (fragment) 2, other (mixed fragment fragment) 1, other (mixed det fragment) 1, other (animal fragment fragment) 1, other (letter letter letter) 1, other (mixed det adj) 1
+      [K7~fragment] [K4~mixed K6~fragment K9~fragment] [K4~mixed the K7~fragment] [K1~animal K3~fragment K8~fragment] [K3~fragment] [f i s] [K4~mixed thesmall]
+  [K7~fragment] 11: other (fragment) 2, other (fragment fragment) 2, other (mixed fragment fragment) 1, other (mixed det fragment) 1, other (animal fragment fragment) 1, other (letter letter letter) 1, other (mixed det) 1, other (mixed det adj) 1, other (letter fragment fragment) 1
+      [K7~fragment] [K4~mixed K6~fragment K9~fragment] [K3~fragment] [K4~mixed the K7~fragment] [K1~animal K3~fragment K8~fragment] [f i s] [K7~fragment K5~fragment] [K4~mixed a]
+  [s] 4: other (letter) 1, other (fragment mixed) 1, other (mixed) 1, other (fragment fragment mixed) 1
+      [s] [K5~fragment K4~mixed] [K4~mixed] [K8~fragment K5~fragment K4~mixed]
+  [K4~mixed the] 9: other (mixed det) 2, other (fragment fragment) 2, other (mixed det adj) 1, other (animal det fragment) 1, other (animal fragment fragment) 1, other (fragment fragment fragment) 1, other (letter fragment fragment) 1
+      [K4~mixed the] [K4~mixed a] [K4~mixed thesmall] [K7~fragment K5~fragment] [K1~animal a ndthe] [K1~animal K3~fragment K5~fragment] [K7~fragment K8~fragment K5~fragment] [K3~fragment K5~fragment]
+  [K3~fragment K5~fragment] 9: other (fragment fragment) 2, other (mixed det) 2, other (mixed det adj) 1, other (animal fragment fragment) 1, other (fragment fragment fragment) 1, other (animal det fragment) 1, other (letter fragment fragment) 1
+      [K3~fragment K5~fragment] [K4~mixed thesmall] [K1~animal K3~fragment K5~fragment] [K7~fragment K8~fragment K5~fragment] [K4~mixed a] [K4~mixed the] [K7~fragment K5~fragment] [K1~animal a ndthe]
+  [K4~mixed nearthe K4~mixed] 5: other (mixed prep det mixed) 2, other (mixed) 1, other (fragment fragment mixed) 1, other (mixed det mixed) 1
+      [K4~mixed nearthe K4~mixed] [K4~mixed] [K4~mixed bythe K4~mixed] [K7~fragment K5~fragment K4~mixed] [K4~mixed the K4~mixed]
+  [thebig] 13: determiner 6, other (prep det) 3, other (prep det mixed det) 1, other (fragment fragment fragment) 1, other (det fragment fragment) 1, other (det adj fragment fragment) 1
+      [thebig] [nearthe K4~mixed the] [the] [K6~fragment K9~fragment K5~fragment] [theblue] [a] [the K7~fragment K5~fragment] [thesmall]
+  [K3~fragment K5~fragment K4~mixed] 2: other (fragment fragment mixed) 1, other (det letter letter) 1
+      [K3~fragment K5~fragment K4~mixed] [a n d]
+  [K7~fragment K5~fragment K4~mixed] 7: other (mixed prep det mixed) 2, other (fragment fragment mixed) 1, other (mixed) 1, other (letter) 1, animal 1, other (mixed det mixed) 1
+      [K7~fragment K5~fragment K4~mixed] [K4~mixed] [K4~mixed nearthe K4~mixed] [r] [K4~mixed bythe K4~mixed] [K1~animal] [K4~mixed the K4~mixed]
+  [K1~animal K3~fragment K5~fragment] 10: other (fragment fragment) 2, other (mixed det) 2, other (animal fragment fragment) 1, other (fragment fragment fragment) 1, other (mixed det adj) 1, other (letter fragment fragment) 1, other (animal det fragment) 1, other (fragment letter det adj) 1
+      [K1~animal K3~fragment K5~fragment] [K7~fragment K5~fragment] [K4~mixed a] [K7~fragment K8~fragment K5~fragment] [K4~mixed thesmall] [K4~mixed the] [K3~fragment K5~fragment] [s K9~fragment K5~fragment]
+  [K5~fragment K4~mixed nearthe K4~mixed] 3: other (fragment mixed prep det mixed) 1, other (fragment mixed) 1, other (fragment fragment mixed) 1
+      [K5~fragment K4~mixed nearthe K4~mixed] [K5~fragment K4~mixed] [K8~fragment K5~fragment K4~mixed]
+
+paying level-2 runs, most used first:
+  [K5~fragment K4~mixed] ×81   (fragment mixed)
+  [K4~mixed the] ×50   (mixed det)
+  [K3~fragment K5~fragment] ×35   (fragment fragment)
+  [K7~fragment K5~fragment] ×33   (fragment fragment)
+  [K7~fragment K5~fragment K4~mixed] ×22   (fragment fragment mixed)
+  [K1~animal K3~fragment K5~fragment] ×22   (animal fragment fragment)
+  [K5~fragment K4~mixed the] ×21   (fragment mixed det)
+  [K3~fragment K5~fragment K4~mixed] ×20   (fragment fragment mixed)
+  [K4~mixed nearthe K4~mixed] ×19   (mixed prep det mixed)
+  [K4~mixed a] ×17   (mixed det)
+  [K4~mixed the K7~fragment] ×17   (mixed det fragment)
+  [K8~fragment K5~fragment K4~mixed] ×16   (fragment fragment mixed)
+  of these 12, 12 are not a phrase on their own (by the shape classes above)

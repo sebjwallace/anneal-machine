@@ -1,0 +1,10 @@
+C212 · burgess-busterbrown.txt · level 1 (C211, growth up to 6 letters): 629 pieces; the learnt ledger reads as 19886 tokens, 33% of them loose letters
+kinds: 71; the largest: {the inthe eofthe forthe tothe ofthe} {that hesaw of led now yousee} {and then} {blacky rough oneof outof from again …} {fish smil itt com look feel …} {was is hewas}
+
+A · over pieces exactly: phases 2:6 3:14 4:17 5:23 6:25 7:26 (largest : pieces that pay); 0 s
+  unseen tenth: level 2 cuts 98% of word gaps · inside a noun phrase 98% (114) · at punctuation 100% (186)
+  most used level-2 pieces: buster + bear (115) · berr + ies (37) · billy + min (28) · right + ened (24) · little + pool (22) · chat + ter + er (22) · fish + ing (21) · some + thing (18) · him + self (18) · be + fore (17) · ever + ybody (16) · some + one (16) · afraid + of (16) · fat + trout (15) · had + been (14) · green + me + adow (13) · beg + anto (12) · didnt + know (11)
+
+B · over kinds: phases 2:16 3:36 4:42 5:50 6:56 7:57 (largest : pieces that pay); 0 s
+  unseen tenth: level 2 cuts 94% of word gaps · inside a noun phrase 82% (114) · at punctuation 99% (186)
+  most used level-2 pieces: {the/inthe/eofthe} + {greenf/old/great} (111) · buster + {bear/could} (107) · {fish/smil/itt} + ing (81) · {some/every/any} + {thing/one/ofthem} (65) · {blacky/rough/oneof} + {the/inthe/eofthe} (58) · {that/hesaw/of} + {far/way/made} (40) · berr + ies (37) · right + {away/ened/under} (36) · {his/nhis} + {head/eyes/mind} (34) · {st/andst} + {arted/irre/opped} (33) · little + {pool/people} (33) · {afraid/rint/kind} + {that/hesaw/of} (33) · {you/didnt} + {know/want} (30) · to + {come/think/take} (30) · {him/tohim/your} + self (29) · billy + min (28) · {and/then} + {looked/sammy/get} (27) · {that/hesaw/of} + buster + {bear/could} (25)

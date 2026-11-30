@@ -1,0 +1,23 @@
+C209 · carroll-alice.txt · learnt ledger 96743 letters, no spaces · 600 new random assemblies per phase
+phase 1, at most 2 members: 420 assemblies (median 2 members; 307 with holes); 113 solid: words 23, runs 1, fragments 89; 0 contain another · unseen: words whole 10%, cuts at a gap 29%, coverage 75%
+    longest solid: hi gh on id el in al th ai ti ce or he of
+    words: on in or he of is so to it ll at ou an no re us em if do by as me sh
+phase 2, at most 3 members: 877 assemblies (median 2 members; 700 with holes); 177 solid: words 32, runs 4, fragments 141; 31 contain another · unseen: words whole 12%, cuts at a gap 30%, coverage 81%
+    longest solid: dqu nan asa tta geo ump ght wor mso bea oda eha dry rth
+    words: dry was run and on in or he of is so to it ll at ou an no re us em if do by
+phase 3, at most 4 members: 1389 assemblies (median 2 members; 1174 with holes); 215 solid: words 36, runs 6, fragments 173; 55 contain another · unseen: words whole 13%, cuts at a gap 31%, coverage 83%
+    longest solid: redh xcla zzle ttoh allf ieve omei syto theh omet reac reye took dqu
+    words: took dry was run and way lie but on in or he of is so to it ll at ou an no re us
+phase 4, at most 5 members: 1923 assemblies (median 3 members; 1666 with holes); 257 solid: words 39, runs 6, fragments 212; 90 contain another · unseen: words whole 13%, cuts at a gap 31%, coverage 84%
+    longest solid: excla wnand uzzle ythef ycroq asyto rtain anang apsan ghalf egotu speak uwere fthew
+    words: speak sleep took dry was run and way lie but her on in or he of is so to it ll at ou an
+phase 5, at most 6 members: 2480 assemblies (median 3 members; 2186 with holes); 294 solid: words 46, runs 13, fragments 235; 122 contain another · unseen: words whole 15%, cuts at a gap 32%, coverage 84%
+    longest solid: ownand puzzle oyoukn ycroqu ganxio easyto stingo anangr apsand nghalf hegotu pportu ingoff ouwere
+    words: puzzle coming offend chorus speak sleep moved might took said dry was run and way lie but her on in or he of is
+phase 6, at most 7 members: 3044 assemblies (median 3 members; 2719 with holes); 325 solid: words 51, runs 20, fragments 254; 149 contain another · unseen: words whole 16%, cuts at a gap 33%, coverage 85%
+    longest solid: downand oyoukno ycroque ganxiou stingou butshed anangry inghalf pportun nthesam dbeganb youwere latitud ometime
+    words: venture unhappy puzzle coming offend chorus speak sleep moved might pause took said tail dry was run and way lie but her all on
+
+assemblies from assemblies: 3000 seeded from 325 fixed assemblies; 188 melted away; 2554 different derived assemblies; 450 with no gap between members; 206 made only of members that are words
+  largest: wi | na | nd | mo … ar | th | ee | ar   ·   ce | we | nt … ne … er | ly | th   ·   he | ca | te | rp | il | la … rh   ·   an … re … and | bu | tt | er | an   ·   ou | ou | gh | tt | to … rs | el   ·   ou | to | ft | he | way | th | in   ·   nd | sh … ng … is | he | ad | or   ·   th | in … ad | ha | pp | en | ed   ·   ed | an | ce … dn … ld | no | tw   ·   th | ree | eg | ar | de | ne | rs   ·   se | co | nd | ly | yb … ca | us   ·   he | ad | im | pa | ti … ly | and   ·   al | ic | ew | en | to … ag … th   ·   ab | ri | ght | id | ea | ca | me   ·   ri | ll | ha | ve | yo … ut | ed   ·   to | ok | theh … ok … of | it   ·   ata | an … an | is | he | da   ·   th | et | ri | al | sb | eg   ·   st | as | we | ll … ad … th   ·   nd | sh | ess … ch … al | on
+  made of words: might … we | ll   ·   he | was | as   ·   ou … so | on   ·   on … ou … on   ·   her … he … of   ·   ma … an | and   ·   an … in … to   ·   is … and | an   ·   re … an | and   ·   at … at … he   ·   he … an | no   ·   as … in … ve   ·   in … he … me   ·   her | re … re   ·   as | sh … an   ·   an … as   ·   ma … re   ·   it … in   ·   he … no   ·   us … he

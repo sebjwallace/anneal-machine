@@ -1,0 +1,23 @@
+C204 · carroll-alice.txt · learnt on 96743 letters as one continuous ledger; read on the unseen last tenth (10942)
+  100 cues: 5949 candidates proposed so far, 1207 held (paying), 4742 discarded · 13 s
+  200 cues: 5949 candidates proposed so far, 1207 held (paying), 4742 discarded · 14 s
+  300 cues: 5949 candidates proposed so far, 1207 held (paying), 4742 discarded · 15 s
+  400 cues: 5949 candidates proposed so far, 1207 held (paying), 4742 discarded · 16 s
+  500 cues: 5949 candidates proposed so far, 1207 held (paying), 4742 discarded · 17 s
+  600 cues: 5949 candidates proposed so far, 1207 held (paying), 4742 discarded · 17 s
+  700 cues: 5949 candidates proposed so far, 1207 held (paying), 4742 discarded · 18 s
+  800 cues: 5949 candidates proposed so far, 1207 held (paying), 4742 discarded · 19 s
+  900 cues: 5950 candidates proposed so far, 1206 held (paying), 4744 discarded · 20 s
+  1000 cues: 5950 candidates proposed so far, 1206 held (paying), 4744 discarded · 20 s
+learning: 1000 cues, 20 s; 1206 pieces held, 4744 discarded
+
+unseen last tenth (the yardstick):
+  clean 62%  coverage 87%  words whole 37%  cuts at a word boundary 57% (chance 25%)
+  "the" read inside a piece 100%; mean piece length 4.4
+  most read: and(37) said(34) the(34) ed(31) it(31) theking(29) to(28) of(27) she(21) re(21) in(20) all(20) ing(20) her(19) that(18) or(18) as(17) you(17) er(16) thejur(16) he(15) on(15) at(14) thequeen(14) him(14) an(13) this(13) his(13) ant(13) inthe(12)
+  reads: [one]kneeima[poor]m[an][yourmajesty]h[ebegan][youre][avery][poor][speak][er][said][theking][here][oneofthe]gu[in]eapigsc[he][ered][andwas]imm[ed]ia[tely]sup[press][ed][bythe][off][ice]r[sof][thecourt][as][thatis][rather]ah[ard][word]i[will][just][expla][into][you][how][itwas][done][theyha]d[alarge][can]v[as]bag[which]ti[edup][atthe][mouth][with]st[ring]s[into][this][they]s[li]pp[edthe]gu[in]eapig[head][first][andthen]
+
+the learnt nine tenths:
+  clean 67%  coverage 90%  words whole 37%  cuts at a word boundary 63% (chance 25%)
+  "the" read inside a piece 100%; mean piece length 4.6
+  most read: and(398) to(257) in(238) it(235) the(186) ing(161) ed(153) you(149) for(142) that(140) of(138) as(132) on(124) so(123) ly(123) alice(116) er(110) her(106) ar(103) or(103) but(103) is(100) very(100) all(100) she(98) at(96) said(94) what(92) saidalice(92) an(91)

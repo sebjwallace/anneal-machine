@@ -1,0 +1,7 @@
+C207 · carroll-alice.txt · 3000 random assemblies seeded; 1224 settled; at rest: 786 solid pieces → 1360 after 446103 splits in 16 rounds
+  a word: 122 (9%): ada all and any are ate beg bit but cat cur cut did die dig don ear eat eel egg end est eye fan fit for ful get got had has hat her him his hit ill ink its key kid led let lit low man met not now odd
+  a run of words: 53 (4%): ado ain ame ami ana ani ano ash ata ati ave avi awe bea bei eha ema emi goa goi hea hei iam ifi igo ime ina ini ion iou ire isa ish ita iti ito ive lla lli mea ofa ofi ora ori rea rei sha shi toa toi
+  a part or fragment: 1185 (87%): puzzl puzz tmak abb abo abu aca ack acl add adf adi adn adr adv afr aga aho aid ail aim ake alf ali alk alo amt anc ant anw anx api aps arc ard ark arl arn arp arw ase asf asl asn ass ast asu atc atd ath
+
+unseen last tenth, read with the pieces (all priced alike; nothing counted): clean 12%  coverage 82%  words whole 14%  cuts at a word boundary 31% (chance 25%)
+  reads: [one]k[nee]ima[poo]r[man][you][rma][jes]ty[heb][ega]n[you][rea][ver][ypo][ors][pea]k[ers][aid][the][kin]g[her]e[one][oft][heg]u[ine][api]g[sch]e[ere][dan][dwa]sim[med]i[ate]lysup[pre][sse]db[yth][eof][fic][ers][oft][hec][our][tas][tha][tis][rat][her]a[har]d[wor]di[wil]ljustexpl[ain]to[you]h[owi][twa]s[don][eth][eyh][ada][lar]g[eca]nvasbag[whi]ch[tie]d[upa][tth][emo][uth][wit]hst[rin]g[sin][tot][his][the]ysli[ppe][dth]egu[ine][api]g[hea]d[fir][sta][ndt][hen]

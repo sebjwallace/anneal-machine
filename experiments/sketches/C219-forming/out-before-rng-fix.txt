@@ -1,0 +1,33 @@
+C219 · forming · 20 spare cells; each word held 40 sweeps, then one forming step; recall from two letters, 20 tries each
+
+The set order: "cat", "cot", "cat", "dog", "cog", "dot", "cot", "cat"
+
+plain, θ 1.5
+  each experience: "cat" formed new · "cot" recognised (1 bound) · "cat" recognised (1 bound) · "dog" formed new · "cog" recognised (2 bound) · "dot" recognised (2 bound) · "cot" recognised (2 bound) · "cat" recognised (2 bound)
+  assemblies formed (2): [d/c o/a g/t] [c/d a/o t/g]
+  recall: _at→c 70%, d 30% · c_t→o 55%, a 45% · ca_→g 55%, t 45% · _ot→d 55%, c 45% · c_t→a 50%, o 50% · co_→g 70%, t 30% · _og→d 70%, c 30% · d_g→a 60%, o 40% · do_→t 65%, g 35% · _og→d 55%, c 45% · c_g→a 60%, o 40% · co_→t 60%, g 40% · _ot→d 50%, c 50% · d_t→o 55%, a 45% · do_→t 60%, g 40%
+  recall summary: its own letter 48%, another word shown 35%, two letters at once 0%, nothing 0%, a word never shown 17%
+
+plain, θ 2.5
+  each experience: "cat" formed new · "cot" formed new · "cat" recognised (1 bound) · "dog" formed new · "cog" formed new · "dot" formed new · "cot" recognised (1 bound) · "cat" recognised (1 bound)
+  assemblies formed (5): [d o g] [c o t] [c a t] [d o t] [c o g]
+  recall: _at→· 90%, c 10% · c_t→· 45%, o 30%, a 25% · ca_→· 85%, t 15% · _ot→· 50%, d 30%, c 20% · c_t→· 85%, a 15% · co_→· 75%, t 20%, g 5% · _og→· 75%, d 15%, c 10% · d_g→· 90%, o 10% · do_→· 45%, g 40%, t 15% · _og→· 45%, d 40%, c 15% · c_g→· 85%, o 15% · co_→· 55%, t 25%, g 20% · _ot→· 70%, c 30% · d_t→· 85%, o 15% · do_→· 80%, g 10%, t 10%
+  recall summary: its own letter 15%, another word shown 14%, two letters at once 0%, nothing 71%, a word never shown 0%
+
+strain gate, θ 1.5
+  each experience: "cat" formed new · "cot" formed new, 1 strained · "cat" recognised (1 bound), 1 strained · "dog" formed new · "cog" formed new, 2 strained · "dot" formed new, 2 strained · "cot" recognised (1 bound), 3 strained · "cat" recognised (1 bound), 1 strained
+  assemblies formed (5): [d o t] [d o g] [c o g] [c a t] [c o t]
+  recall: _at→c · c_t→o 55%, a 45% · ca_→t · _ot→c 55%, d 45% · c_t→o 70%, a 30% · co_→t 55%, g 45% · _og→d 55%, c 45% · d_g→o · do_→g 85%, t 15% · _og→c 60%, d 40% · c_g→o · co_→g 55%, t 45% · _ot→c 70%, d 30% · d_t→o · do_→t 60%, g 40%
+  recall summary: its own letter 71%, another word shown 29%, two letters at once 0%, nothing 0%, a word never shown 0%
+
+strain gate, θ 2.5
+  each experience: "cat" formed new · "cot" formed new · "cat" recognised (1 bound) · "dog" formed new · "cog" formed new · "dot" formed new · "cot" recognised (1 bound) · "cat" recognised (1 bound)
+  assemblies formed (5): [d o t] [c o g] [d o g] [c o t] [c a t]
+  recall: _at→· 70%, c 30% · c_t→· 70%, o 15%, a 15% · ca_→· 70%, t 30% · _ot→· 70%, c 25%, d 5% · c_t→· 60%, o 20%, a 20% · co_→· 55%, g 30%, t 15% · _og→· 70%, d 25%, c 5% · d_g→· 75%, o 25% · do_→· 80%, g 10%, t 10% · _og→· 65%, c 25%, d 10% · c_g→· 80%, o 20% · co_→· 90%, g 10% · _ot→· 65%, d 25%, c 10% · d_t→· 90%, o 10% · do_→· 50%, g 30%, t 20%
+  recall summary: its own letter 20%, another word shown 9%, two letters at once 0%, nothing 71%, a word never shown 0%
+
+100 shuffled orders of the same eight experiences (averages)
+  plain, θ 1.5: assemblies 1.7 (counts: 1×43, 2×48, 3×9), of them merged 100% · recall: own 52%, another shown 33%, two at once 0%, nothing 0%, never shown 15%
+  plain, θ 2.5: assemblies 5.0 (counts: 5×97, 6×3), of them merged 1% · recall: own 18%, another shown 11%, two at once 0%, nothing 70%, never shown 0%
+  strain gate, θ 1.5: assemblies 5.0 (counts: 5×100), of them merged 0% · recall: own 66%, another shown 34%, two at once 0%, nothing 0%, never shown 0%
+  strain gate, θ 2.5: assemblies 5.0 (counts: 5×100), of them merged 0% · recall: own 19%, another shown 11%, two at once 0%, nothing 70%, never shown 0%

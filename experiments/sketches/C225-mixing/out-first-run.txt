@@ -1,0 +1,47 @@
+C225 · mixing · 6 places × 12 symbols; 20 stored items; 200 runs × 200 sweeps; the cue is on for the first sweep only unless held
+(X, Y: the pair under test; "mixture": more than one assembly's cell on and none whole; "partial": one cell on, not whole)
+
+1a · split 3 + 3 (X and Y share no places), let go
+  settles to: X 43%, Y 34%, mixture 19%, other 3%, partial 2%
+  began as a mixture in 100% of runs; it lasted 44 sweeps on average, the whole run in 8% of them
+  strain while mixed 11.8; while X or Y is whole 0.4
+
+1b · split 4 + 2, let go
+  settles to: X 77%, mixture 20%, other 3%, partial 1%
+  began as a mixture in 17% of runs; it lasted 94 sweeps on average, the whole run in 26% of them
+  strain while mixed 8.4; while X or Y is whole 0.4
+
+1c · split 5 + 1, let go
+  settles to: X 80%, mixture 17%, partial 2%, other 2%
+  began as a mixture in 16% of runs; it lasted 85 sweeps on average, the whole run in 25% of them
+  strain while mixed 7.2; while X or Y is whole 0.5
+
+2 · split 3 + 3, held
+  settles to: mixture 100%
+  began as a mixture in 100% of runs; it lasted 106 sweeps on average, the whole run in 29% of them
+  strain while mixed 13.5; while X or Y is whole –
+
+3 · X and Y share 2 places; cue: the shared 2, 2 of X's own, 2 of Y's own; let go
+  settles to: mixture 65%, X 20%, Y 16%
+  began as a mixture in 100% of runs; it lasted 156 sweeps on average, the whole run in 57% of them
+  strain while mixed 9.7; while X or Y is whole 0.8
+
+4 · three-way 2 + 2 + 2 (X, Y and a third item), let go
+  settles to: nothing 41%, other 26%, mixture 13%, X 10%, Y 10%, partial 2%
+  began as a mixture in 21% of runs; it lasted 116 sweeps on average, the whole run in 38% of them
+  strain while mixed 9.5; while X or Y is whole 0.5
+
+5 · split 3 + 3, let go, temperature 0.05
+  settles to: mixture 92%, X 5%, Y 3%
+  began as a mixture in 100% of runs; it lasted 188 sweeps on average, the whole run in 91% of them
+  strain while mixed 12.9; while X or Y is whole 1.4
+
+5 · split 3 + 3, let go, temperature 0.2
+  settles to: mixture 35%, partial 19%, other 16%, nothing 14%, X 10%, Y 7%
+  began as a mixture in 86% of runs; it lasted 11 sweeps on average, the whole run in 2% of them
+  strain while mixed 10.0; while X or Y is whole 1.3
+
+5 · split 3 + 3, let go, temperature 0.3
+  settles to: mixture 52%, nothing 23%, other 13%, partial 10%, X 2%, Y 1%
+  began as a mixture in 77% of runs; it lasted 7 sweeps on average, the whole run in 1% of them
+  strain while mixed 10.7; while X or Y is whole 3.3

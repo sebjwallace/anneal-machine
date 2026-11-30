@@ -1,0 +1,7 @@
+C208 · burgess-busterbrown.txt · 3000 large and 3000 small random assemblies; 531 phrases (top down), 569 pieces (bottom up); 6618 of 6663 pieces-in-phrases met a closed stretch; 424 different stretches where the two directions met
+  a word: 86 (20%): he the ha in re an at to hi it as is and be us me ve of on or ll sh that was so no do gr his buster little had for out em own here yo all am she very one go we
+  a run of words: 29 (7%): ai rea busterbear littlejoe ati ave tothe itwas thegreenforest hathe littlejoeotter ido tobe thelaughingbrook billymink littlepool theoldpasture blackythecrow grandfatherfrog ofthegreen ofbusterbear thenext hishead fattrout itwasa surethat onthebank thiefthief allthefish
+  a part or fragment: 309 (73%): th er st ea nd te ed ou tt en es nt ng ar wa et ing ow li le ro ee hat ter tha se ne el sa ad ti ew bu ot ta wh tl ust oo gh ri ut eh dt al
+
+unseen last tenth, read with the stretches (all priced alike; nothing counted): clean 25%  coverage 91%  words whole 30%  cuts at a word boundary 45% (chance 26%)
+  reads: [he][co][ul][dp][ee][rou][tan][dsee][wi][th][out][be][ing][see][no]f[co][ur][se][chatterer]t[here][ds][qui][rr][el][andh][ap]pyj[ac]k[the][gr][ay][squ][ir][re]l[were]t[here]t[here][they][all]s[ati][na][gre][atc][ir]cl[ear]o[und][hi][me][ac]hw[here][he][fe][lt][sa][fe][bu][tw][here][he][co][ul][dsee][and][every][one][of][them][laugh][ing][and]m[aking]f[un]o[fbuster][thiefthief][th][ie]f[scr][ea][me]d[sammy][un][ti]l[his][th][ro][at][was][so][re][the]w[or][sto]f[itwas][buster][kn][ew][that]

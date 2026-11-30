@@ -1,0 +1,7 @@
+C236 · learning held back by strain · rule: gate · 50 runs; phases of 1000 sweeps; forming: on together 10 sweeps in a row → a support link; then C234's test, both shown, 2000 sweeps, forming off
+
+  schedule                               | correct links (of 2) | wrong links (of 2) | test: object 1 · object 2 · swapped · all on | both objects get 10%+
+  1 separately (object 1, then object 2) |       2.00           |      0.00          |  51% ·  48% ·   0% ·   0%       | 50 of 50
+  2 together only                        |       0.96           |      1.04          |  24% ·  24% ·  52% ·   0%       | 24 of 50
+  3 separately first, then together      |       2.00           |      0.00          |  48% ·  50% ·   1% ·   0%       | 50 of 50
+  4 together first, then separately      |       1.00           |      1.00          |  27% ·  25% ·  47% ·   0%       | 25 of 50

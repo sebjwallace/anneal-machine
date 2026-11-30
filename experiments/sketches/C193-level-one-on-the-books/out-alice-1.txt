@@ -1,0 +1,17 @@
+C193 · carroll-alice.txt · learnt on the first nine tenths as one continuous ledger of 96743 letters (no buffers, no spaces); read on the last tenth, 10942 letters, nothing learnt
+first cue: [he], the most frequent letter pair (counted, declared)
+learning: 9 s; rounds of re-pricing up to 6; 1 cues; 32116 pieces held, 1326 paying; 1 categories
+  heat (letters spelled out) cue by cue: 90081 15472
+
+unseen last tenth (the yardstick):
+  clean 57%  coverage 79%  words whole 31%  cuts at a word boundary 49% (chance 25%)
+  letters loose 21%; "the" read inside a piece 94%; mean piece length 4.3 letters; describing costs 2.610 bits per letter
+  most read units: ed(50) the(45) an(40) to(39) and(38) it(31) st(30) in(29) er(28) es(27) en(27) she(24) at(21) as(21) said(21) you(20) ing(20) her(19) rea(18) theking(17) all(16) re(16) he(15) that(15) saidthe(14) this(14) alice(14) on(14) thequeen(14) et(13)
+  reads: [one]kneeimapoorm[an][your]maj[est]y[he][began][youre][avery]poor[speak][er][saidthe][king][here][oneofthe]gu[in]eapigsc[he][er][ed][andwas]imm[ed]i[at]elysupp[res]s[ed][bythe][off][ice]rsof[thecourt][ast][hatis][rather]ah[ard]wordi[will][just][explai]n[to][you][how][itwas][done][the]y[had][alarge]c[an]v[as]bag[which]ti[ed]up[atthe]m[out]h[with][st][ring]s[into][this][the]yslipp[edthe]gu[in]eapig[head][first][andthen]s[at][upon][it]imgladiv[es]e[en][that][done][thought][alice]iv[es]o[oft][en][rea]d[inthe]newspap[er]s[at]t[heendof]trials[therewas][some]
+
+the learnt nine tenths, for comparison:
+  clean 59%  coverage 84%  words whole 30%  cuts at a word boundary 54% (chance 25%)
+  letters loose 16%; "the" read inside a piece 86%; mean piece length 4.7 letters; describing costs 2.382 bits per letter
+  most read units: and(382) the(377) to(364) ed(294) in(259) it(257) an(230) alice(184) as(182) en(164) he(159) on(154) re(146) es(144) you(140) saidthe(140) er(134) st(133) ing(128) at(127) she(110) for(100) that(100) but(98) her(97) all(94) one(92) et(88) very(84) was(84)
+
+held: 1327 different pieces used in the learnt reading (memory about 39648 bits spelled out)

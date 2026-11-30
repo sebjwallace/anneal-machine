@@ -1,0 +1,11 @@
+C230 · one rhythm · 50 runs × 3000 sweeps; period = sweeps from one switch-on to the next; spread = standard deviation / average (0 a clock, about 1 at random)
+  baseline (tiring 0.03, recovery 5%, temperature 0.1)                 | period  102.9 sweeps · spread 0.32 · cycles counted 1308
+  temperature 0.001 (nearly no noise)                                  | period  124.7 sweeps · spread 0.30 · cycles counted 1067
+  temperature 0.05                                                     | period  118.1 sweeps · spread 0.31 · cycles counted 1129
+  temperature 0.2                                                      | period   54.1 sweeps · spread 0.46 · cycles counted 2516
+  temperature 0.3                                                      | period   25.5 sweeps · spread 0.64 · cycles counted 5406
+  tiring 0.01                                                          | period  224.8 sweeps · spread 0.34 · cycles counted 568
+  tiring 0.1                                                           | period   54.9 sweeps · spread 0.27 · cycles counted 2483
+  recovery 2%                                                          | period  140.5 sweeps · spread 0.29 · cycles counted 929
+  recovery 20%                                                         | period   87.9 sweeps · spread 0.30 · cycles counted 1544
+  control: no tiring, strained, temperature 0.3 (switching by chance)  | period    7.5 sweeps · spread 0.78 · cycles counted 18519

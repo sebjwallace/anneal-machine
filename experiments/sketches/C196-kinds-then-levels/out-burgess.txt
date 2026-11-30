@@ -1,0 +1,59 @@
+C196 · burgess-busterbrown.txt · level 1 as C195; kinds by fringe overlap (average linkage, similarity at least 0.3); level 2 reach 2
+level 1: 1423 cores; 360 units occur at least 10 times; 69 kinds formed from 239 of them
+kinds' purity by part of speech (scoring only), over occurrences that are whole words: 80%
+  K4 (629 uses; mostly NOUN 42%): y time tree great pail next same rewas first very smi hai oldp more bo
+  K9 (597 uses; mostly PREP 81%): of for with all onto eof oneof ched into from down edfor pof
+  K0 (583 uses; mostly DET 100%): the inthe
+  K5 (544 uses; mostly DET 56%): a i
+  K15 (532 uses; mostly VERB 100%): d n bes l g fin thos
+  K8 (466 uses; mostly NOUN 34%): m r bod happ an
+  K17 (427 uses; mostly NOUN 100%): p c w
+  K7 (424 uses; mostly PREP 58%): that yousee now where did about as
+  K6 (421 uses; mostly PREP 71%): s ands in
+  K1 (399 uses; mostly PRON 88%): he never ever
+  K2 (392 uses; mostly CONJ 86%): and so
+  K18 (368 uses; mostly VERB 99%): had couldnt ard knew kept has felt wasso came took looked sand sto
+  K3 (312 uses; mostly NOUN 100%): e ar
+  K25 (260 uses; mostly VERB 100%): gre hadbe list se oft be
+  K29 (258 uses; mostly ADV 76%): when then until once asif because how before andso
+  K12 (240 uses; mostly VERB 100%): f dont will ent
+  K37 (240 uses; mostly VERB 46%): fish laugh look morn com watch excit hid go
+  K13 (227 uses; mostly PRON 100%): it fraid ught
+
+arm A, plain recursion over units:
+  unseen tenth: cuts 30% of all word gaps · inside a noun phrase 22% (120 gaps) · at punctuation 49% (183 gaps)
+  level-2 cores (stretches of at least two recurring at least twice): 248; mean length 3.0
+    buster + bear  (62)
+    far + merb + rown + sboy  (43)
+    the + gre + en + forest  (21)
+    littlejoe + otter  (16)
+    the + y  (16)
+    i + f  (15)
+    c + a + ught  (12)
+    he + had  (11)
+    him + self  (10)
+    the + laugh + ing + b + rook  (10)
+    inthe + gre + en + forest  (10)
+    gre + en + forest  (9)
+    b + ad  (9)
+    v + o + ice  (8)
+  reads: hecould | pe er | out and see | with out | be ing | se en | of cou rse | cha tterer ther edsqui rrel | and happ y j ack thegr aysqui rrel | w er ethere | there the y all sat in agreat | c i r c lear ound him e ach | where he felt | saf e but | where hecould see | and every | oneof them | laugh ing and m aking | f unof buster thi efthi efthi e f | s c rea m | e dsammy | until his | th
+
+arm B, over kinds:
+  unseen tenth: cuts 33% of all word gaps · inside a noun phrase 28% (120 gaps) · at punctuation 47% (183 gaps)
+  level-2 cores (stretches of at least two recurring at least twice): 275; mean length 3.0
+    K1{he/never/ever} + K18{had/couldnt/ard}  (65)
+    K0{the/inthe} + K4{y/time/tree}  (58)
+    K10{buster/edbuster} + K19{bear/could}  (43)
+    K37{fish/laugh/look} + ing  (31)
+    K25{gre/hadbe/list} + en  (30)
+    K15{d/n/bes} + K3{e/ar}  (29)
+    K8{m/r/bod} + K4{y/time/tree}  (25)
+    K5{a/i} + K12{f/dont/will}  (24)
+    K29{when/then/until} + K1{he/never/ever}  (20)
+    far + merb + rown + sboy  (18)
+    K0{the/inthe} + K25{gre/hadbe/list} + en + K35{forest/ough/mea}  (18)
+    K43{v/j} + K14{o/aking/lo} + K27{st/ice/lly}  (15)
+    K29{when/then/until} + K1{he/never/ever} + K18{had/couldnt/ard}  (15)
+    K9{of/for/with} + K0{the/inthe}  (15)
+  reads: hecould | pe er out and see | with out | be ing | se en | of cou rse | cha tterer ther edsqui rrel | and happ y j ack thegr aysqui rrel | w er ethere | there the y all | sat in agreat | c i r | c lear | ound him | e ach | where he felt | saf e but | where hecould see | and every | oneof them | laugh ing and | m aking | f unof buster | thi efthi efthi e f | s c rea m | e dsammy | until his | th

@@ -1,0 +1,17 @@
+C211 · burgess-busterbrown.txt · 600 random seeds per phase, each grown across the whole page (C204's reach), kept by the one currency
+growth up to 2 letters: 110 candidates, 77 pay (words 17, runs 1, fragments 59) · unseen: words whole 16%, cuts at a gap 33%, coverage 67%
+    most used: he th er in st an re at ou to ed en ha as tt ow hi ea le ll is of ar on gh se oo nt
+growth up to 3 letters: 1230 candidates, 278 pay (words 65, runs 14, fragments 199) · unseen: words whole 36%, cuts at a gap 47%, coverage 80%
+    most used: the and ing he ter hat it to was ed in of ear bus lit his ver had for at nt as en out re own gre er
+growth up to 4 letters: 2088 candidates, 468 pay (words 164, runs 41, fragments 263) · unseen: words whole 47%, cuts at a gap 54%, coverage 85%
+    most used: the and ter to that ing he in bus lit of ther it had his ould as bear ed at th him tle er very tl out ight
+growth up to 5 letters: 2508 candidates, 568 pay (words 214, runs 68, fragments 286) · unseen: words whole 47%, cuts at a gap 56%, coverage 86%
+    most used: and ter the he that ing bus lit to it ed bear in as of tl tle ejo for far his bo rown er there was erb st
+growth up to 6 letters: 2638 candidates, 629 pay (words 241, runs 102, fragments 286) · unseen: words whole 48%, cuts at a gap 58%, coverage 86%
+    most used: and the ing buster little that to it ed bear of in he as far bo rown er was erb had there him is his an at ly
+growth up to 7 letters: 2852 candidates, 671 pay (words 253, runs 140, fragments 278) · unseen: words whole 47%, cuts at a gap 58%, coverage 86%
+    most used: and buster the it to little ing ed that he bear as of in far rown er erb at was there but is had for so his all
+growth up to 10 letters: 2924 candidates, 718 pay (words 267, runs 185, fragments 266) · unseen: words whole 45%, cuts at a gap 59%, coverage 87%
+    most used: and to it the ing he that busterbear ed in as far bo of rown littlejoe at erb st but ly was for fore him er his is
+growth up to 16 letters: 3003 candidates, 717 pay (words 264, runs 202, fragments 251) · unseen: words whole 45%, cuts at a gap 60%, coverage 87%
+    most used: and it to in that he ed the ing at of as but for farmerbrownsboy is ly his him er or was all le buster on had what

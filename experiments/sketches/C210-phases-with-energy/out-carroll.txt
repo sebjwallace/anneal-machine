@@ -1,0 +1,32 @@
+C209 · carroll-alice.txt · learnt ledger 96743 letters, no spaces · 600 new random assemblies per phase
+    of those that pay: words 22, runs 0, fragments 53
+phase 1, at most 2 members: 75 solid assemblies pay, of 75 solid; 382 assemblies (median 2 members; 307 with holes); 75 solid: words 22, runs 0, fragments 53; 0 contain another · unseen: words whole 14%, cuts at a gap 32%, coverage 70%
+    longest solid: hi gh on id el in al th ti ce or he of et
+    words: on in or he of is so to it ll at ou an no re us em if do as me sh
+    of those that pay: words 29, runs 2, fragments 65
+phase 2, at most 3 members: 96 solid assemblies pay, of 96 solid; 796 assemblies (median 2 members; 700 with holes); 96 solid: words 29, runs 2, fragments 65; 9 contain another · unseen: words whole 18%, cuts at a gap 34%, coverage 74%
+    longest solid: ump ght wor bea eha eca nee was agr lic run ngl que and
+    words: was run and on in or he of is so to it ll at ou an no re us em if do as me
+    of those that pay: words 32, runs 3, fragments 73
+phase 3, at most 4 members: 108 solid assemblies pay, of 108 solid; 1282 assemblies (median 2 members; 1174 with holes); 108 solid: words 32, runs 3, fragments 73; 18 contain another · unseen: words whole 19%, cuts at a gap 35%, coverage 76%
+    longest solid: xcla allf theh omet reac took ump ght wor bea eha eca nee was
+    words: took was run and way but on in or he of is so to it ll at ou an no re us em if
+    of those that pay: words 35, runs 3, fragments 88
+phase 4, at most 5 members: 126 solid assemblies pay, of 126 solid; 1792 assemblies (median 3 members; 1666 with holes); 126 solid: words 35, runs 3, fragments 88; 38 contain another · unseen: words whole 20%, cuts at a gap 36%, coverage 75%
+    longest solid: excla wnand ythef ycroq rtain egotu speak fthew elfup comin tanyr ffend dwith itmig
+    words: speak sleep took was run and way but her on in or he of is so to it ll at ou an no re
+    of those that pay: words 41, runs 4, fragments 95
+phase 5, at most 6 members: 140 solid assemblies pay, of 140 solid; 2326 assemblies (median 3 members; 2186 with holes); 140 solid: words 41, runs 4, fragments 95; 52 contain another · unseen: words whole 23%, cuts at a gap 36%, coverage 75%
+    longest solid: ownand oyoukn ycroqu ganxio hegotu pportu ingoff selfup ometim coming tanyra offend eevery ooopof
+    words: coming offend chorus speak sleep moved might took said was run and way but her on in or he of is so to it
+    of those that pay: words 45, runs 8, fragments 116
+phase 6, at most 7 members: 169 solid assemblies pay, of 169 solid; 2888 assemblies (median 3 members; 2719 with holes); 169 solid: words 45, runs 8, fragments 116; 75 contain another · unseen: words whole 23%, cuts at a gap 37%, coverage 77%
+    longest solid: downand oyoukno ycroque ganxiou butshed pportun nthesam dbeganb ometime tanyrat ooopoft beforeh ellyoum venture
+    words: venture coming offend chorus speak sleep moved might pause took said tail was run and way but her all on in or he of
+
+with the derived assemblies (178 contiguous ones joined the competition): 264 pay (109 of them derived; before 169); words 63, runs 27, fragments 174 · unseen: words whole 24%, cuts at a gap 38%, coverage 76%
+    derived ones that pay: lice ther them thin very ould what thed nthe ound thes abou gain tion have edto itwas herse atthe when hats thep queen thet ling edth well into egan thel outo read withth erab ered arge tell toth ster edin
+
+assemblies from assemblies: 3000 seeded from 169 fixed assemblies; 87 melted away; 2461 different derived assemblies; 399 with no gap between members; 289 made only of members that are words
+  largest: ow | ar … ge | et | ti | ng | on   ·   li | ce | we | nt … ne … ly | th   ·   ou | te | ll … da | lic | ea | li   ·   and … ea … and | but | te | ra | nd   ·   eg | ar | de | ne | rs … an | nt   ·   he | sa | id | th | is … loo | ke   ·   th … er … sa | id | th | ed | or   ·   nd | sh … ng … sh | ea | do | ro   ·   th | ed | an … ld … ld | no | tw   ·   no | th | er | mo | me | en … sh   ·   ab | ri | ght | id | ea | ca | me   ·   th … nt … th | eg | ar | de   ·   in | th | ed | an … ll … nt   ·   is | th | eca … it | al | of   ·   th | ou | ght | to … se   ·   al | ic | ce … wi | th   ·   th … it … ld | en | ke   ·   th … ly … was | th | at   ·   eg … we | nt | to | th   ·   st | as | we … sa … he
+  made of words: he | re … as … an   ·   and | an … as   ·   he … he … an   ·   might … we | ll   ·   he … ve … and   ·   an … he … us   ·   ma … he … he   ·   ou … sh | he   ·   no … as … he   ·   he … re … as   ·   all | ll … it   ·   an … he … it   ·   on … ou … on   ·   ma | an | and   ·   at | in … ou   ·   re … said … he   ·   he … he … and   ·   ou … he … re   ·   and … ll … he   ·   in … in … it

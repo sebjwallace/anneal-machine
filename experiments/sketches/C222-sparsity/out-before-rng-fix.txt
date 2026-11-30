@@ -1,0 +1,15 @@
+C222 · sparsity · six places; A symbols per place (sparsity 1 in A); M stored items; 4 random sets of items × 50 trials per measure; 60 sweeps per trial
+
+  A   M  | shared places | completion: clean · whole but blurred · other · none · blurred places | false recall | misfit: recognised · strain at the changed place · blurred places | forming: assemblies per item · merged
+   3   5  |     1.97      |  71% ·   0% ·   3% ·  27% · 0.0  |   0%  | 100% ·  49% (of 200 with strain) · 0.0 | 1.00 · 0.0
+   3  20  |     2.08      |  20% ·  29% ·  32% ·  19% · 2.8  |  39%  | 100% ·  17% (of 200 with strain) · 3.5 | 0.82 · 5.3
+   3  80  |     2.00      |   0% · 100% ·   0% ·   0% · 6.0  | 100%  | 100% ·   –  (of 0 with strain) · 6.0 | 0.21 · 16.8
+   6   5  |     1.10      |  90% ·   0% ·   0% ·  11% · 0.0  |   0%  | 100% ·  85% (of 200 with strain) · 0.0 | 1.00 · 0.0
+   6  20  |     1.05      |  81% ·   0% ·   2% ·  18% · 0.0  |   0%  | 100% ·  49% (of 200 with strain) · 0.0 | 1.00 · 0.0
+   6  80  |     1.00      |  49% ·   7% ·   9% ·  36% · 0.3  |   5%  | 100% ·  23% (of 200 with strain) · 0.6 | 0.98 · 8.5
+  12   5  |     0.45      |  97% ·   0% ·   0% ·   3% · 0.0  |   0%  | 100% ·  98% (of 200 with strain) · 0.0 | 1.00 · 0.0
+  12  20  |     0.50      |  93% ·   0% ·   0% ·   7% · 0.0  |   0%  | 100% ·  90% (of 200 with strain) · 0.0 | 1.00 · 0.0
+  12  80  |     0.51      |  80% ·   0% ·   1% ·  20% · 0.0  |   0%  | 100% ·  61% (of 200 with strain) · 0.0 | 1.00 · 0.0
+  24   5  |     0.35      | 100% ·   0% ·   0% ·   1% · 0.0  |   0%  | 100% · 100% (of 200 with strain) · 0.0 | 1.00 · 0.0
+  24  20  |     0.25      |  95% ·   0% ·   0% ·   5% · 0.0  |   0%  | 100% ·  98% (of 200 with strain) · 0.0 | 1.00 · 0.0
+  24  80  |     0.24      |  95% ·   0% ·   0% ·   6% · 0.0  |   0%  | 100% ·  91% (of 200 with strain) · 0.0 | 1.00 · 0.0

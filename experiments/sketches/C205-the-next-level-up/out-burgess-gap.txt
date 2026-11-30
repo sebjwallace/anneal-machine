@@ -1,0 +1,23 @@
+  loose letters: 35% of level-1 tokens in the learnt ledger, 14% of unseen letters
+C205 · burgess-busterbrown.txt · level 1 (C204, both edges): 711 pieces, 731 cues, 4 s; the learnt ledger reads as 17000 tokens
+kinds: 25, from 320 of 350 frequent tokens; purity by part of speech 29% (scoring only)
+  K0 (PREP 19%): and it er ret ove appe read in an ar ou or en as … 251
+  K1 (NOUN 52%): billymink blackythecrow sammyjay thegreenmeadows peterrabbit anything along theoldpasture
+  K2 (PREP 40%): down hishead going owas
+  K3 (VERB 83%): catch hear keep listen help
+  K4 (VERB 100%): went felt kept started
+  K5 (ADV 80%): away under then
+  K6 (PREP 29%): fish near long
+  K7 (VERB 55%): watch turn wait surpris
+  K8 (PREP 100%): from thelaughingbrook
+  K9 (VERB 92%): see didntknow thatis
+  K10 (PRON 97%): who whi
+  K11 (PREP 77%): about stand
+
+A · over raw tokens: 0 level-2 pieces held, 0 discarded, 0 s
+  unseen tenth: level 2 cuts 100% of word gaps · inside a noun phrase 100% (85) · at punctuation 100% (186)
+  most used level-2 pieces: 
+
+B · over kinds: 111 level-2 pieces held, 61 discarded, 0 s
+  unseen tenth: level 2 cuts 65% of word gaps · inside a noun phrase 74% (85) · at punctuation 67% (186)
+  most used level-2 pieces: {and/it/er} + {and/it/er} (1740) · {and/it/er} + {and/it/er} + {and/it/er} (328) · {billymink/blackythecrow/sammyjay} + {and/it/er} (48) · {and/it/er} + {billymink/blackythecrow/sammyjay} (31) · {and/it/er} + {down/hishead/going} (26) · {and/it/er} + {away/under/then} (26) · {catch/hear/keep} + {and/it/er} (26) · {and/it/er} + {went/felt/kept} (24) · {and/it/er} + {catch/hear/keep} (21) · {and/it/er} + {who/whi} (18) · {and/it/er} + {billymink/blackythecrow/sammyjay} + {and/it/er} (18) · {down/hishead/going} + {and/it/er} (18)

@@ -1,0 +1,23 @@
+C204 · carroll-alice.txt · learnt on 96743 letters as one continuous ledger; read on the unseen last tenth (10942)
+  100 cues: 86234 candidates proposed so far, 2273 held (paying), 65145 discarded · 16 s
+  200 cues: 90957 candidates proposed so far, 2313 held (paying), 65344 discarded · 21 s
+  300 cues: 93193 candidates proposed so far, 2349 held (paying), 65407 discarded · 24 s
+  400 cues: 94351 candidates proposed so far, 2361 held (paying), 65452 discarded · 27 s
+  500 cues: 95280 candidates proposed so far, 2354 held (paying), 65503 discarded · 30 s
+  600 cues: 95802 candidates proposed so far, 2346 held (paying), 65532 discarded · 33 s
+  700 cues: 96158 candidates proposed so far, 2345 held (paying), 65548 discarded · 35 s
+  800 cues: 96376 candidates proposed so far, 2337 held (paying), 65564 discarded · 37 s
+  900 cues: 96476 candidates proposed so far, 2337 held (paying), 65571 discarded · 40 s
+  1000 cues: 96649 candidates proposed so far, 2325 held (paying), 65585 discarded · 42 s
+learning: 1000 cues, 42 s; 2325 pieces held, 65585 discarded
+
+unseen last tenth (the yardstick):
+  clean 81%  coverage 69%  words whole 30%  cuts at a word boundary 44% (chance 25%)
+  "the" read inside a piece 100%; mean piece length 5.3
+  most read: the(97) and(68) to(55) it(46) ing(40) she(26) her(23) you(22) that(20) said(20) saidtheking(17) all(17) thejury(16) this(14) with(13) theking(13) his(13) inthe(11) but(11) thewhiterabbit(11) was(10) alice(10) for(10) would(10) important(10) one(9) had(9) now(9) thequeen(9) voice(9)
+  reads: [one]knee[imapoorman][yourmajesty]he[began][youre][avery]poor[speak]er[saidtheking][here][one]of[the]guineapigscheered[and][was][immediate]lysuppressed[bythe]officersof[thecourt]as[thatis][rather]ahardwordiw[ill][just][explain][to][you][how][itwas][done][the]y[had][alarge]canvasbag[which]tiedup[atthe]mouth[with]str[ing]s[into][this][the]y[slipped][the]guineapig[head][first][andthen]
+
+the learnt nine tenths:
+  clean 85%  coverage 82%  words whole 22%  cuts at a word boundary 53% (chance 25%)
+  "the" read inside a piece 99%; mean piece length 7.0
+  most read: and(418) to(297) the(293) it(206) ing(168) you(133) that(116) but(108) for(107) she(97) was(84) her(84) with(80) alice(78) this(60) its(59) one(58) saidalice(57) all(54) not(52) said(51) again(50) down(47) his(47) very(46) now(46) what(45) how(41) ill(39) about(36)

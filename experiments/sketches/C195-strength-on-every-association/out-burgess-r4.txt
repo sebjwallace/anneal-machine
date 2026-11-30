@@ -1,0 +1,24 @@
+C195 · burgess-busterbrown.txt · no spaces · reach 4 · strength tally compared with chance · learnt on 57501 letters, read on the unseen last tenth (6319)
+associations held: 2270 (letter, letter, distance) with their tallies
+  cores that are a word: 272 (19% of cores, 41% by strength): the(486) he(278) and(264) of(173) in(142) that(135) to(116) was(108) it(101) had(97) is(94) at(80) him(78) his(69) on(66) far(64) re(60) as(59) an(59) for(59) all(57) be(55) then(54) you(53) some(51) when(50) thing(50) ll(48) out(47) buster(45)
+  cores that are a run of words: 585 (40% of cores, 29% by strength): er(150) erbear(109) gre(106) st(105) th(95) ed(95) es(64) rownsboy(62) ri(55) littlejoe(54) se(46) tha(45) ther(43) itwas(38) ar(31) ear(30) edto(28) wh(28) sto(27) tter(26) tt(26) hed(26) thes(24) ad(24) wa(23) sa(23) ter(22) mi(22) rout(22) tre(21)
+  cores that are a part or fragment: 593 (41% of cores, 30% by strength): en(176) ing(117) bust(107) nt(81) merb(79) ow(58) ly(46) li(46) tle(41) la(38) fr(38) il(37) nd(34) lit(34) ke(33) ling(32) al(32) ough(31) un(30) ughing(30) ight(29) pe(27) bout(27) fis(26) row(25) el(23) ott(23) ou(22) ef(22) ch(22)
+  [the]: a core, strength 486
+  [of]: a core, strength 173
+  [ofthe]: read as a stretch 1 time(s), not held
+  [and]: a core, strength 264
+  [said]: a core, strength 17
+  [ing]: a core, strength 117
+  [there]: a core, strength 40
+  [he]: a core, strength 278
+  "ofthe" in the learnt ledger, as cut: of|the(77) ofthe(6)
+
+unseen last tenth, read by bonds (associations only, no list of pieces):
+  clean 30%  coverage 100%  words whole 28%  cuts at a word boundary 56% (chance 26%)
+  "the" read inside a piece 100%; mean piece length 3.6
+  reads: [he][couldpe][erout][and][se][ewith][outbe][ing][se][en][of][cou][rse][cha][tter][er][ther][edsqui][rre][land][happ][yj][ack][thegr][aysqui][rrelw][ere][there][there][theya][ll][sat][in][agre][atc][ircl][earou][nd][hime][ach][where][hef][el][tsaf][ebut][where][hecould][se][eand][everyon][eof][them][laughing][and][makingfun][of][buster][thi][ef][thi][ef][thi][ef][sc][rea][medsammy][unt][il][his][th][ro][at][was][sore][thewo][rstof][itwas][buster][knew][that]
+
+unseen last tenth, read by cores (the yardstick reader, as C193 and C194):
+  clean 47%  coverage 92%  words whole 44%  cuts at a word boundary 60% (chance 26%)
+  "the" read inside a piece 100%; mean piece length 3.5
+  reads: [hecould][pe]e[rout][and][see][with][out][be][ing][se][en][of][cou][rse][chatter][er][ther][edsqui][rrel][and][happ]yj[ack][thegr][aysqui][rrel]w[ere][there][there][the]y[all][sat][in][agreat]circl[ear][ound][him][each][where][he][felt][saf]e[but][where][hecould][see][and][every][oneof][them][la][ughing][and]m[aking][fun][of][buster][thi][ef][thi][ef][thi][ef]sc[ream]e[dsammy][unt][il][his][th]ro[at][wasso][re][the][wor][st][of][itwas][buster][knew][that]

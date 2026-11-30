@@ -1,0 +1,77 @@
+C192 · arm: smallest · 160 sentences, ledger 3381 letters, no spaces, no boundaries
+level 1: 1051 pieces held, 56 paying; 35 categories; 40 cues
+  heat (letters spelled out): 3381 2400 1287 1271 981 981 981 777 734 576 576 576 568 550 550 550 550 550 550 550 550 554 557 564 486 486 388 303 259 278 278 278 278 294 294 205 205 205 230 230 230
+  paying word (8): eel ray the crab fish near shark turtle
+  paying words (11): afish bigeel thebig bigcrab oldcrab oldfish theblue oldshark redshark smallray thesmall
+  paying part (13): ea es he nd sa ts est res und hide rock swim wait
+  paying fragment (24): eeel sbyt sint arayr ecrab efish reefth sneart weedth aeelhid coralth eturtle malleel rocksth sthefis sundert therayr acrabhid aturtler eoldfish eredcrab rthereef rthesand rtheweed
+  "coral" had no kind: asked about once (a cue), as in C189 and C190
+
+kinds from paying members: 9 (categories grouped by overlap ≥ 0.5)
+  K1~mixed: 5 categories; core 10, 50% animal: fish oldfish crab bigeel ray turtle shark oldcrab smallray redshark
+  K2~fragment: 2 categories; core 3, 100% fragment: hide wait swim
+  K3~fragment: 2 categories; core 2, 100% fragment: res ea
+  K4~mixed: 1 categories; core 11, 45% animal and: coral rocks eeland reef weed craband sharkand eelhides rayand rayhides fishand
+  K5~det+adj: 1 categories; core 6, 83% det adj: the thered thebig theblue theold thesmall
+  K6~fragment: 1 categories; core 5, 100% fragment: therayr arayr acrabhid thefishr aturtler
+  K7~fragment: 1 categories; core 4, 100% fragment: sneart sundert sint sbyt
+  K8~fragment: 1 categories; core 2, 100% fragment: he sa
+  K9~prep: 1 categories; core 2, 100% prep: near under
+  "and" in the verbs' kind: no verbs kind
+
+re-read in kinds: 879 tokens, 686 kinds (78%), 103 spelled letters
+  first sentences: a K1~mixed K2~fragment s K5~det+adj K4~mixed K9~prep K5~det+adj K4~mixed K5~det+adj K1~mixed K2~fragment K7~fragment K8~fragment K4~mixed K9~prep K5~det+adj K4~mixed K5~det+adj K1~mixed
+  for comparison:  a shark waits / the eel hides under the rocks / the shark waits near the weed / near the coral the turtle rests
+
+level 2: the same procedure over 879 tokens, from [K1~mixed] (given)
+  249 pieces held, 20 paying (2 tokens or more); 19 categories; 20 cues
+  heat (tokens spelled out): 879 632 506 341 304 304 279 279 272 239 239 229 229 229 238 164 101 105 105 105 107
+
+kinds of kinds (level-2 categories), members that take part, classed by what they are made of:
+  [K1~mixed] 3: other (mixed) 1, other (mixed det mixed) 1, other (letter letter letter) 1
+      [K1~mixed] [K4~mixed a K1~mixed] [e e l]
+  [K4~mixed] 6: other (mixed) 2, other (mixed fragment letter) 1, other (mixed det fragment) 1, other (mixed fragment fragment) 1, other (fragment) 1
+      [K4~mixed] [K1~mixed K2~fragment s] [K1~mixed a nd] [K1~mixed K3~fragment ts] [nd] [K1~mixed]
+  [K8~fragment] 2: other (fragment) 1, other (letter det adj) 1
+      [K8~fragment] [s K5~det+adj]
+  [K5~det+adj K1~mixed] 2: noun phrase 1, other (letter) 1
+      [afish] [n]
+  [K7~fragment K8~fragment] 2: other (letter det adj) 1, other (fragment) 1
+      [s K5~det+adj] [K8~fragment]
+  [K7~fragment] 3: other (fragment) 1, other (letter fragment fragment) 1, other (fragment mixed fragment) 1
+      [K7~fragment] [s K6~fragment est] [K8~fragment K1~mixed K2~fragment]
+  [K4~mixed K5~det+adj K1~mixed] 3: other (mixed) 1, other (mixed det mixed) 1, other (letter letter letter) 1
+      [K1~mixed] [K4~mixed a K1~mixed] [e e l]
+  [K7~fragment K8~fragment K4~mixed] 3: other (fragment fragment mixed) 1, other (letter) 1, other (fragment mixed prep) 1
+      [K7~fragment K8~fragment K4~mixed] [s] [K8~fragment K4~mixed K9~prep]
+  [K5~det+adj] 4: determiner 2, other (det adj mixed det adj) 1, other (fragment fragment fragment) 1
+      [K5~det+adj] [K5~det+adj K4~mixed K5~det+adj] [a] [K6~fragment est K8~fragment]
+  [K8~fragment K4~mixed] 4: other (fragment fragment fragment) 1, other (fragment mixed prep) 1, other (letter) 1, other (fragment fragment mixed) 1
+      [K8~fragment K8~fragment nd] [K8~fragment K4~mixed K9~prep] [s] [K7~fragment K8~fragment K4~mixed]
+  [K7~fragment K8~fragment K4~mixed K5~det+adj] 3: other (fragment fragment mixed det adj) 1, other (letter det adj) 1, other (fragment) 1
+      [K7~fragment K8~fragment K4~mixed K5~det+adj] [s K5~det+adj] [K8~fragment]
+  [est] 2: other (fragment) 1, other (letter) 1
+      [est] [e]
+  [K5~det+adj K4~mixed] 3: other (fragment fragment letter) 1, other (letter fragment fragment) 1, other (prep) 1
+      [K6~fragment est s] [n K3~fragment rthesand] [K9~prep]
+  [K1~mixed K2~fragment] 3: other (mixed fragment) 1, other (mixed letter fragment) 1, other (mixed fragment fragment) 1
+      [K1~mixed K2~fragment] [K1~mixed r est] [K1~mixed K2~fragment K7~fragment]
+  [ts] 2: other (fragment) 2
+      [ts] [rthesand]
+  [K1~mixed K3~fragment ts] 4: other (mixed fragment fragment) 1, other (mixed) 1, other (mixed fragment letter) 1, other (mixed det fragment) 1
+      [K1~mixed K3~fragment ts] [K4~mixed] [K1~mixed K2~fragment s] [K1~mixed a nd]
+
+paying level-2 runs, most used first:
+  [K1~mixed K2~fragment] ×75   (mixed fragment)
+  [K7~fragment K8~fragment K4~mixed] ×52   (fragment fragment mixed)
+  [K1~mixed K2~fragment K7~fragment] ×38   (mixed fragment fragment)
+  [K5~det+adj K4~mixed K5~det+adj] ×37   (det adj mixed det adj)
+  [K7~fragment K8~fragment K4~mixed K5~det+adj] ×33   (fragment fragment mixed det adj)
+  [s K5~det+adj] ×32   (letter det adj)
+  [K1~mixed K2~fragment s] ×30   (mixed fragment letter)
+  [K3~fragment ts] ×24   (fragment fragment)
+  [K1~mixed K3~fragment ts] ×19   (mixed fragment fragment)
+  [K1~mixed r est] ×12   (mixed letter fragment)
+  [K8~fragment K8~fragment nd] ×12   (fragment fragment fragment)
+  [n K3~fragment rthesand] ×11   (letter fragment fragment)
+  of these 12, 12 are not a phrase on their own (by the shape classes above)

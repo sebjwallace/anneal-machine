@@ -1,0 +1,20 @@
+C204 · burgess-busterbrown.txt · learnt on 57501 letters as one continuous ledger; read on the unseen last tenth (6319)
+  100 cues: 3414 candidates proposed so far, 710 held (paying), 2704 discarded · 4 s
+  200 cues: 3417 candidates proposed so far, 711 held (paying), 2706 discarded · 5 s
+  300 cues: 3417 candidates proposed so far, 711 held (paying), 2706 discarded · 5 s
+  400 cues: 3417 candidates proposed so far, 711 held (paying), 2706 discarded · 6 s
+  500 cues: 3417 candidates proposed so far, 711 held (paying), 2706 discarded · 6 s
+  600 cues: 3417 candidates proposed so far, 711 held (paying), 2706 discarded · 6 s
+  700 cues: 3417 candidates proposed so far, 711 held (paying), 2706 discarded · 7 s
+learning: 731 cues, 7 s; 711 pieces held, 2706 discarded
+
+unseen last tenth (the yardstick):
+  clean 65%  coverage 86%  words whole 44%  cuts at a word boundary 59% (chance 26%)
+  "the" read inside a piece 96%; mean piece length 4.1
+  most read: to(34) it(33) and(32) he(22) in(21) le(19) ed(19) that(18) er(17) or(17) at(16) his(15) ing(14) you(13) who(12) is(12) had(12) of(11) st(11) there(10) buster(10) ar(10) those(10) hes(10) all(9) thought(9) as(9) away(9) the(9) hehad(9)
+  reads: [hecould]pe[er][out][and][see][without][being][seen][ofcourse][chatterer][there]d[squirrel][and][happ]yj[ack][thegr]ay[squirrel][were][there][there][they][all]s[at][in][agreat]circ[le][around][him][each][wherehe][felt]safe[but][wherehe][couldsee][and][every][oneofthe]m[laugh][ingand][making]fun[of][buster][thiefthief][thief][scream][ed][sammy][until][his]thro[at][wasso][re][thewo]r[sto]f[itwas][buster]k[new][that]
+
+the learnt nine tenths:
+  clean 67%  coverage 90%  words whole 38%  cuts at a word boundary 63% (chance 26%)
+  "the" read inside a piece 99%; mean piece length 4.7
+  most read: and(264) to(209) it(200) ed(140) in(140) that(138) he(136) ing(114) the(106) as(99) at(98) er(92) of(91) but(85) for(79) le(77) is(77) his(75) him(73) was(69) or(68) all(68) on(64) buster(64) busterbear(63) what(63) farmerbrownsboy(62) had(60) an(57) there(56)

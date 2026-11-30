@@ -1,0 +1,24 @@
+level 1: a cell spans 3x3 pixels, steps 3, threads reach 9 pixels; 99 cells (cores seen at least twice), 94 of them in more than one scene; 964 consistent threads
+level 2: a cell spans 9x9 pixels, steps 9, threads reach 27 pixels; 197 cells (cores seen at least twice), 123 of them in more than one scene; 114 consistent threads
+level 3: a cell spans 27x27 pixels, steps 27, threads reach 81 pixels; 0 cells (cores seen at least twice), 0 of them in more than one scene; 0 consistent threads
+  → no consistent threads: recursion stops here; level 3 is not used
+
+right half hidden:
+  local alone 77%
+  levels 1-1: 93% (cells placed by level 1:107; set 46% of hidden, 98% of those right)
+  levels 1-2: 99% (cells placed by level 1:102 2:10; set 88% of hidden, 100% of those right)
+
+bottom half hidden:
+  local alone 68%
+  levels 1-1: 61% (cells placed by level 1:89; set 25% of hidden, 95% of those right)
+  levels 1-2: 57% (cells placed by level 1:83 2:1; set 30% of hidden, 96% of those right)
+
+moved 2 right, right half hidden:
+  local alone 70%
+  levels 1-1: 83% (cells placed by level 1:104; set 42% of hidden, 95% of those right)
+  levels 1-2: 93% (cells placed by level 1:105 2:10; set 84% of hidden, 97% of those right)
+
+moved 6 right, right half hidden:
+  local alone 79%
+  levels 1-1: 79% (cells placed by level 1:82; set 36% of hidden, 100% of those right)
+  levels 1-2: 96% (cells placed by level 1:85 2:4; set 72% of hidden, 100% of those right)

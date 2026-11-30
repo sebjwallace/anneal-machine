@@ -1,0 +1,59 @@
+C196 · carroll-alice.txt · level 1 as C195; kinds by fringe overlap (average linkage, similarity at least 0.3); level 2 reach 2
+level 1: 2161 cores; 544 units occur at least 10 times; 107 kinds formed from 417 of them
+kinds' purity by part of speech (scoring only), over occurrences that are whole words: 82%
+  K12 (1598 uses; mostly NOUN 100%): t p f c b g w
+  K1 (1307 uses; mostly CONJ 56%): and for that but when till before so asif why
+  K46 (879 uses; mostly NOUN 62%): ha mouse queen gryphon king whole other same first door others fan next house court endof … 26 members
+  K8 (874 uses; mostly PRON 44%): it them again aboutit here hand now down over about off
+  K0 (870 uses; mostly DET 99%): the edthe
+  K5 (687 uses; mostly PREP 88%): in like into upon took among tha backto thats give edon from
+  K10 (562 uses; mostly PREP 83%): on near ent hasti hard sharp deep ant ous cho id
+  K31 (508 uses; mostly VERB 99%): had wenton felt began couldnot looked kept went knew saidto came could spoke asked remarked
+  K2 (492 uses; mostly DET 98%): a unt uck
+  K4 (489 uses; mostly VERB 76%): s is
+  K7 (475 uses; mostly PRON 100%): she they
+  K3 (459 uses; mostly PRON 100%): i thedo
+  K6 (404 uses; mostly NOUN 100%): e li
+  K22 (393 uses; mostly NOUN 100%): l hea wor thewor ou goo brea con sa ide
+  K9 (381 uses; mostly NOUN 97%): alice thecat five
+  K11 (367 uses; mostly - 0%): ing ingto ingon
+  K16 (364 uses; mostly ADV 93%): r never mustbe rec
+  K15 (349 uses; mostly VERB 99%): said esaid itsaid edsaid ningto
+
+arm A, plain recursion over units:
+  unseen tenth: cuts 31% of all word gaps · inside a noun phrase 25% (324 gaps) · at punctuation 48% (437 gaps)
+  level-2 cores (stretches of at least two recurring at least twice): 410; mean length 2.9
+    said + alice  (35)
+    i + r  (22)
+    thedo + r + mouse  (21)
+    you + know  (20)
+    th + ought + alice  (19)
+    v + o + ice  (19)
+    on + ly  (17)
+    the + ha + tter  (17)
+    the + queen  (16)
+    themo + ckt + urtle  (16)
+    her + self  (14)
+    m + y  (14)
+    th + ought  (13)
+    she + had  (13)
+  reads: one | k n | e e | ima poor man | your ma jest y he began youre avery poor speak er said the king here | one ofthe | g u in e api g s | che er edand was | i m medi at ely | s up pres s | edby the | o ffic ers ofthe court | as that is | r a ther a hard | wor d i w ill just expla into you how itwas done they had a large can v as b a g | which ti ed up atthe mouth with | st r ing s into
+
+arm B, over kinds:
+  unseen tenth: cuts 34% of all word gaps · inside a noun phrase 29% (324 gaps) · at punctuation 48% (437 gaps)
+  level-2 cores (stretches of at least two recurring at least twice): 497; mean length 2.9
+    K0{the/edthe} + K46{ha/mouse/queen}  (140)
+    K70{und/int/larg} + er  (62)
+    K7{she/they} + K31{had/wenton/felt}  (53)
+    K10{on/near/ent} + K13{ly/lya}  (48)
+    K22{l/hea/wor} + d  (41)
+    K15{said/esaid/itsaid} + K9{alice/thecat/five}  (41)
+    K54{go/speak/think} + K11{ing/ingto/ingon}  (36)
+    K21{m/fanc/part} + K14{y/aking/mad}  (33)
+    K3{i/thedo} + K16{r/never/mustbe}  (31)
+    K1{and/for/that} + K7{she/they}  (28)
+    K1{and/for/that} + K7{she/they} + K31{had/wenton/felt}  (28)
+    K8{it/them/again} + K1{and/for/that}  (26)
+    K5{in/like/into} + K0{the/edthe}  (26)
+    th + K44{ought/re/rough}  (23)
+  reads: one | k n | e e | ima poor man | your ma jest y he began youre avery | poor speak er said the king | here one ofthe | g u | in e api g s | che er edand was | i m medi at ely s up pres s | edby the | o ffic ers ofthe court as that is | r a ther a | hard wor d i w ill just | expla into | you how itwas | done they had a large | can v as | b a g which ti | ed up atthe mouth with | st r ing | s into

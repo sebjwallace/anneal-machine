@@ -1,0 +1,23 @@
+  loose letters: 35% of level-1 tokens in the learnt ledger, 14% of unseen letters
+C205 · burgess-busterbrown.txt · level 1 (C204, both edges): 711 pieces, 731 cues, 4 s; the learnt ledger reads as 17000 tokens
+kinds: 59, from 157 of 350 frequent tokens; purity by part of speech 84% (scoring only)
+  K0 (-): ed ing
+  K1 (VERB 91%): come cha eat hear catch take believe keep listen help
+  K2 (VERB 100%): was had
+  K3 (NOUN 95%): buster farmerbrownsboy
+  K4 (NOUN 100%): billymink sammyjay blackythecrow thegreenmeadows peterrabbit squirrel anything
+  K5 (PRON 100%): him them
+  K6 (CONJ 100%): but atall
+  K7 (VERB 56%): watch turn com itt wait surpris feel
+  K8 (VERB 100%): be have
+  K9 (VERB 50%): way busterbearhad never made make
+  K10 (PRON 97%): his theother
+  K11 (NOUN 90%): littlejoeotter blacky grandfatherfrog
+
+A · over raw tokens: 0 level-2 pieces held, 0 discarded, 0 s
+  unseen tenth: level 2 cuts 100% of word gaps · inside a noun phrase 100% (85) · at punctuation 100% (186)
+  most used level-2 pieces: 
+
+B · over kinds: 11 level-2 pieces held, 0 discarded, 0 s
+  unseen tenth: level 2 cuts 99% of word gaps · inside a noun phrase 100% (85) · at punctuation 100% (186)
+  most used level-2 pieces: to + {come/cha/eat} (42) · {watch/turn/com} + {ed/ing} (41) · {billymink/sammyjay/blackythecrow} + and (29) · and + {get/looked/hiseyes} (19) · it + {didnt/came/isnt} (16) · {him/them} + and (12) · the + {more/better/trout} (11) · it + {but/atall} (10) · and + {billymink/sammyjay/blackythecrow} (9) · {going/good/face} + to (8) · slipp + {ed/ing} (6)

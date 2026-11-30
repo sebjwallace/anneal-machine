@@ -1,0 +1,51 @@
+C192 · arm: oracle · 160 sentences, ledger 3381 letters, no spaces, no boundaries
+ORACLE: level-1 kinds and the token ledger given by hand (ANIMAL, ADJ, VERB, PREP, PLACE; "the", "a", "and" as themselves)
+
+level 2: the same procedure over 901 tokens, from [ANIMAL] (given)
+  76 pieces held, 10 paying (2 tokens or more); 16 categories; 19 cues
+  heat (tokens spelled out): 901 644 644 496 496 496 466 466 147 147 147 147 147 147 147 147 147 147 147 147
+
+kinds of kinds (level-2 categories), members that take part, classed by what they are made of:
+  [ANIMAL] 3: animal 1, other (place det animal) 1, noun phrase 1
+      [ANIMAL] [PLACE the ANIMAL] [ADJ ANIMAL]
+  [the] 2: determiner 2
+      [the] [a]
+  [VERB] 3: verb (+ prep) 2, other (and) 1
+      [VERB] [and] [VERB PREP]
+  [the ADJ] 2: determiner 2
+      [the] [a]
+  [PLACE] 2: other (place) 1, other (place prep) 1
+      [PLACE] [PLACE PREP]
+  [ADJ] 7: other (place det) 2, other (animal verb det) 2, other (adj) 1, other (place det adj) 1, other (animal and det) 1
+      [ADJ] [PLACE the] [ANIMAL VERB the] [ANIMAL VERB a] [PLACE the ADJ] [PLACE a] [ANIMAL and the]
+  [PLACE the] 3: other (place det) 2, other (place det adj) 1
+      [PLACE the] [PLACE the ADJ] [PLACE a]
+  [ANIMAL VERB the] 7: other (animal verb det) 2, other (place det) 2, other (adj) 1, other (place det adj) 1, other (animal and det) 1
+      [ANIMAL VERB the] [ANIMAL VERB a] [PLACE the] [ADJ] [PLACE the ADJ] [PLACE a] [ANIMAL and the]
+  [PLACE the ADJ] 3: other (place det) 2, other (place det adj) 1
+      [PLACE the ADJ] [PLACE the] [PLACE a]
+  [ANIMAL and the] 7: other (place det) 2, other (animal verb det) 2, other (animal and det) 1, other (adj) 1, other (place det adj) 1
+      [ANIMAL and the] [PLACE the] [ANIMAL VERB the] [ANIMAL VERB a] [ADJ] [PLACE the ADJ] [PLACE a]
+  [ANIMAL VERB a] 7: other (animal verb det) 2, other (place det) 2, other (adj) 1, other (place det adj) 1, other (animal and det) 1
+      [ANIMAL VERB a] [PLACE the] [ADJ] [PLACE the ADJ] [PLACE a] [ANIMAL and the] [ANIMAL VERB the]
+  [PLACE a] 3: other (place det) 2, other (place det adj) 1
+      [PLACE a] [PLACE the] [PLACE the ADJ]
+  [a] 2: determiner 2
+      [a] [the]
+  [ADJ ANIMAL] 3: noun phrase 1, animal 1, other (place det animal) 1
+      [ADJ ANIMAL] [ANIMAL] [PLACE the ANIMAL]
+  [and] 3: verb (+ prep) 2, other (and) 1
+      [and] [VERB] [VERB PREP]
+
+paying level-2 runs, most used first:
+  [VERB PREP] ×74   (verb prep)
+  [PLACE the] ×62   (place det)
+  [ADJ ANIMAL] ×61   (adj animal)
+  [ANIMAL VERB the] ×58   (animal verb det)
+  [PLACE the ANIMAL] ×33   (place det animal)
+  [ANIMAL and the] ×31   (animal and det)
+  [PLACE the ADJ] ×29   (place det adj)
+  [ANIMAL VERB a] ×27   (animal verb det)
+  [PLACE PREP] ×15   (place prep)
+  [PLACE a] ×12   (place det)
+  of these 12, 8 are not a phrase on their own (by the shape classes above)

@@ -1,0 +1,12 @@
+C232 · two rhythms, linked · 50 runs × 4000 sweeps; lock 1 = a fixed offset, about 0 = any; offsets by quarter of a cycle (the first and last quarters are near in step)
+  both ways, w 0, temperature 0.1          | lock 0.28 · drift 0.23 · offsets 9, 10, 14, 17 (of 50) · period 116 · both on 53%
+  both ways, w 0.25, temperature 0.1       | lock 0.68 · drift 0.11 · offsets 29, 0, 0, 21 (of 50) · period 117 · both on 67%
+  both ways, w 0.5, temperature 0.1        | lock 0.83 · drift 0.04 · offsets 21, 0, 0, 29 (of 50) · period 123 · both on 72%
+  both ways, w 1, temperature 0.1          | lock 0.95 · drift 0.02 · offsets 24, 0, 0, 26 (of 50) · period 142 · both on 76%
+  both ways, w 2, temperature 0.1          | lock 0.96 · drift 0.01 · offsets 19, 0, 0, 31 (of 50) · period 181 · both on 79%
+  both ways, w 0, temperature 0.001        | lock 0.83 · drift 0.08 · offsets 13, 10, 15, 12 (of 50) · period 140 · both on 51%
+  both ways, w 0.25, temperature 0.001     | lock 0.94 · drift 0.04 · offsets 30, 8, 6, 6 (of 50) · period 144 · both on 67%
+  both ways, w 0.5, temperature 0.001      | lock 0.94 · drift 0.05 · offsets 32, 5, 3, 10 (of 50) · period 153 · both on 71%
+  both ways, w 1, temperature 0.001        | lock 0.96 · drift 0.04 · offsets 39, 2, 1, 8 (of 50) · period 174 · both on 75%
+  both ways, w 2, temperature 0.001        | lock 1.00 · drift 0.01 · offsets 33, 0, 0, 17 (of 50) · period 213 · both on 78%
+  one-way X to Y, w 1, temperature 0.1     | lock 0.78 · drift 0.07 · offsets 19, 0, 0, 31 (of 50) · period 116 · both on 70%

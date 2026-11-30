@@ -1,0 +1,51 @@
+01 · completion, competition and heat · 200 runs each, 200 sweeps, θ 0.5, T 0.1; measures averaged over the last 100 sweeps
+
+1 completion: page "ca." held
+   β  | energy | restless (flips/sweep) | pulled both ways | evidence explained | what it settled to (share of runs)
+  0.5 | -3.50  |  0.00                  |  2.00            |   100%             | "cd | ao | tg" 100%
+    1 | -2.00  |  0.03                  |  3.53            |   100%             | "cd | ao | tg" 58%, "c | ao | t" 42%, "c | a | t" 1%
+  1.5 | -1.50  |  0.50                  |  2.53            |   100%             | "c | ao | t" 52%, "c | a | t" 49%
+    2 | -1.50  |  0.01                  |  2.01            |   100%             | "c | a | t" 99%, "c | ao | t" 1%
+  2.5 | -1.50  |  0.00                  |  2.00            |   100%             | "c | a | t" 100%
+    3 | -1.50  |  0.00                  |  2.00            |   100%             | "c | a | t" 100%
+    4 | -1.50  |  0.00                  |  2.00            |   100%             | "c | a | t" 100%
+
+2 competition: page "c.t" held
+   β  | energy | restless (flips/sweep) | pulled both ways | evidence explained | what it settled to (share of runs)
+  0.5 | -3.50  |  0.00                  |  2.00            |   100%             | "cd | ao | tg" 100%
+    1 | -1.99  |  0.04                  |  3.99            |   100%             | "c | ao | t" 51%, "cd | ao | tg" 46%, "cd | o | tg" 1%
+  1.5 | -1.50  |  0.67                  |  3.35            |   100%             | "c | o | t" 35%, "c | ao | t" 34%, "c | a | t" 31%
+    2 | -1.50  |  0.01                  |  2.94            |   100%             | "c | a | t" 52%, "c | o | t" 48%, "c | ao | t" 1%
+  2.5 | -1.50  |  0.00                  |  3.16            |   100%             | "c | o | t" 58%, "c | a | t" 42%
+    3 | -1.50  |  0.00                  |  2.99            |   100%             | "c | a | t" 51%, "c | o | t" 50%
+    4 | -1.50  |  0.00                  |  3.15            |   100%             | "c | o | t" 58%, "c | a | t" 43%
+
+3 misfit, held: page "cog" held
+   β  | energy | restless (flips/sweep) | pulled both ways | evidence explained | what it settled to (share of runs)
+  0.5 | -3.50  |  0.00                  |  1.50            |   100%             | "cd | ao | tg" 100%
+    1 | -1.99  |  0.02                  |  3.00            |   100%             | "cd | ao | tg" 100%
+  1.5 | -0.50  |  1.17                  |  4.34            |    68%             | "cd | o | tg" 20%, "c | o | tg" 19%, "cd | ao | tg" 17%
+    2 | -0.49  |  0.03                  |  5.01            |     1%             | "c | o | g" 99%, "c | o | tg" 1%
+  2.5 | -0.50  |  0.00                  |  5.00            |     0%             | "c | o | g" 100%
+    3 | -0.50  |  0.00                  |  5.00            |     0%             | "c | o | g" 100%
+    4 | -0.50  |  0.00                  |  5.00            |     0%             | "c | o | g" 100%
+
+4 misfit, let go: page "cog" given as a brief cue, then let go
+   β  | energy | restless (flips/sweep) | pulled both ways | evidence explained | what it settled to (share of runs)
+  0.5 | -3.50  |  0.00                  |  3.00            |   –               | "cd | ao | tg" 100%
+    1 | -1.99  |  0.04                  |  5.21            |   –               | "cd | ao | tg" 58%, "c | ao | t" 41%, "c | o | t" 1%
+  1.5 | -1.50  |  0.36                  |  2.72            |   –               | "d | o | g" 46%, "c | o | t" 21%, "c | a | t" 19%
+    2 | -1.43  |  0.01                  |  2.90            |   –               | "d | o | g" 48%, "c | o | t" 30%, "c | a | t" 20%
+  2.5 | -1.24  |  0.01                  |  3.54            |   –               | "c | o | t" 42%, "d | o | g" 40%, "c | o | g" 18%
+    3 | -1.24  |  0.01                  |  3.40            |   –               | "d | o | g" 46%, "c | o | t" 40%, "c | o | g" 15%
+    4 | -1.25  |  0.01                  |  3.63            |   –               | "c | o | t" 53%, "d | o | g" 35%, "c | o | g" 13%
+
+5 gap: page "xyz" held
+   β  | energy | restless (flips/sweep) | pulled both ways | evidence explained | what it settled to (share of runs)
+  0.5 |  1.48  |  0.01                  |  0.25            |     0%             | "x | y | z" 94%, "cx | aoy | tz" 3%, "cdx | aoy | tgz" 2%
+    1 |  1.50  |  0.00                  |  0.00            |     0%             | "x | y | z" 100%
+  1.5 |  1.50  |  0.00                  |  0.00            |     0%             | "x | y | z" 100%
+    2 |  1.50  |  0.00                  |  0.00            |     0%             | "x | y | z" 100%
+  2.5 |  1.50  |  0.00                  |  0.00            |     0%             | "x | y | z" 100%
+    3 |  1.50  |  0.00                  |  0.00            |     0%             | "x | y | z" 100%
+    4 |  1.50  |  0.00                  |  0.00            |     0%             | "x | y | z" 100%

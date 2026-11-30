@@ -1,0 +1,11 @@
+Test 1 · only the scene super-assembly of "shark, reef, sand" is cued; no pixel of the image is given
+  a · the scene's own cells only (51 cells, 5% of the image), then local filling: 71% of all pixels right; shark 36%, reef 66%, sand 67%, water 77%
+  object super-assemblies activated (at least 20% of their cells active): shark, reef, sand / shark (38%), shark, reef, sand / reef (24%), shark, reef, sand / sand (43%), shark, reef, sand / water (29%)
+  strongest of the rest: fish, ledge / water (5%), ball, box, sand / sand (4%), bar, triangle, pebble / water (4%)
+  b · trickled down to the objects (163 cells primed), then local filling: 94% of all pixels right; shark 92%, reef 95%, sand 94%, water 93%
+
+Test 2 · right half hidden
+  local alone: 77% of hidden pixels right
+  objects woken by what is visible (at least 3 visible cells, 90% agree): shark, reef, sand / shark, shark, reef, sand / sand, shark, reef, sand / water, ball, box, sand / water
+  scenes woken by their objects: shark, reef, sand 75%, ball, box, sand 25%, fish, ledge 0%, bar, triangle, pebble 0% → "shark, reef, sand"
+  up to the scene, then down to all its objects, then local filling: 94% of hidden pixels right; shark 96%, reef 96%, sand 99%, water 97%

@@ -1,0 +1,97 @@
+C190 · arm: honest
+level 1 (C189's structure): 988 pieces, 33 categories, 40 cues
+
+Intercomparing the kinds: 33 categories compared in pairs, grouped into 26 kinds (overlap ≥ 0.5)
+  K1: from 4 categories (cues waits, hides, and, swims); all members 19, 68% run or fragment; core 16, 63% run or fragment: waits hides eats rests and waitsin restsin eatsnear swims restsby hidesby hidesin swimsin swimsby eatsby waitsby
+  K2: from 3 categories (cues hid, hidesund, andth); all members 14, 100% run or fragment; core 9, 100% run or fragment: hid reststh hidesth andth eatsth waitsth swimsth hidesund waitsund
+  K3: from 3 categories (cues hide, swim, wait); all members 5, 100% run or fragment; core 5, 100% run or fragment: hide rest wait eat swim
+  K4: from 1 categories (cues fish); all members 23, 74% run or fragment; core 23, 74% run or fragment: fish oldfish bluefish crab bigeel redfish ray eel ndtheray ndtheeel turtle ndaeel shark ndacrab oldcrab bigray bigcrab smallray oldshark redeel blueeel sandaray redshark
+  K26: from 1 categories (cues coral); all members 20, 75% run or fragment; core 20, 75% run or fragment: coral rocks weednear eeland sand reef weed craband sharkand eelhides reefnear sandnear rayeats eelrests rayand rayswims rayhides fishand raywaits rayrests
+  "and" in the verbs' core: yes; in all its members: yes
+
+Re-read in kinds: 567 tokens, 564 of them kinds (99%), 3 loose letters
+  the first sentences: K5~runs K19~runs K26~runs K5~runs K26~runs K5~runs K1~runs K5~runs K26~runs K5~runs K7~runs K9~runs K1~runs K5~runs K19~runs K4~runs K2~runs K9~runs K2~runs K9~runs K19~runs K26~runs
+  for comparison:      a shark waits / the eel hides under the rocks / the shark waits near the weed / near the coral the turtle rests
+
+Level 2: the same procedure over the tokens, from [K4~runs] (given), reach 4 tokens, at most 20 cues
+#1
+  cue [K4~runs]: 47 occurrences
+  stands where it stands: [K26~runs K5~runs](160) [K26~runs K5~runs K4~runs](50) [K4~runs K19~runs K4~runs](45) [K7~runs K9~runs](33) [K2~runs K9~runs](30) [K4~runs K2~runs K9~runs](27) [K15~runs K4~runs](27) [K19~runs K4~runs](25) [K3~runs K15~runs K4~runs](23) [K19~runs K26~runs K5~runs](22)
+  heat: 17 of 567 tokens not in a level-2 run (3%)
+#2
+  cue [K5~runs]: 174 occurrences
+  stands where it stands: [K5~runs K26~runs K5~runs](530) [K5~runs K1~runs K5~runs](284) [K5~runs K19~runs](142) [K5~runs K4~runs](119) [K5~runs K4~runs K19~runs](67) [K5~runs K7~runs K9~runs](59) [K10~runs K9~runs](51) [K5~runs K19~runs K4~runs](48) [K5~runs K3~runs K15~runs](44) [K5~runs K15~runs K4~runs](40)
+  heat: 12 of 567 tokens not in a level-2 run (2%)
+#3
+  cue [K26~runs]: 112 occurrences
+  stands where it stands: [K1~runs](312) [K26~runs K5~runs K26~runs](265) [K26~runs K5~runs K1~runs](223) [K1~runs K5~runs K26~runs](203) [K4~runs K1~runs](156) [K19~runs K26~runs](88) [K7~runs K9~runs K1~runs](84) [K2~runs K9~runs K1~runs](56) [K19~runs K4~runs K1~runs](51) [K26~runs K10~runs K9~runs](40)
+  heat: 8 of 567 tokens not in a level-2 run (1%)
+#4
+  cue [K26~runs K5~runs]: 99 occurrences
+  stands where it stands: [K1~runs K5~runs](233) [K4~runs](166) [K19~runs](135) [K4~runs K1~runs K5~runs](108) [K26~runs K5~runs K19~runs](99) [K26~runs K5~runs K4~runs](85) [K7~runs K9~runs](61) [K4~runs K19~runs](60) [K19~runs K26~runs K5~runs](52) [K19~runs K4~runs](48)
+  heat: 3 of 567 tokens not in a level-2 run (1%)
+#5
+  cue [K3~runs]: 10 occurrences
+  stands where it stands: [K26~runs K5~runs K3~runs](17) [K19~runs K26~runs K5~runs](12) [K26~runs K5~runs](10) [K19~runs K4~runs K3~runs](9) [K4~runs K3~runs](4) [K1~runs K5~runs](2) [K1~runs K5~runs K3~runs](2) [K2~runs K9~runs K3~runs](1)
+  heat: 2 of 567 tokens not in a level-2 run (0%)
+#6
+  cue [K26~runs K5~runs K26~runs K5~runs]: 23 occurrences
+  stands where it stands: [K26~runs K5~runs](168) [K4~runs](40) [K1~runs K5~runs](35) [K26~runs K5~runs K4~runs](28) [K26~runs K5~runs K19~runs](27) [K19~runs](25) [K4~runs K1~runs K5~runs](21) [K26~runs K10~runs K9~runs](18) [K7~runs K9~runs](15) [K4~runs K19~runs](11)
+  heat: 2 of 567 tokens not in a level-2 run (0%)
+#7
+  cue [K2~runs K9~runs]: 18 occurrences
+  stands where it stands: [K26~runs K5~runs](103) [K4~runs](55) [K26~runs K5~runs K4~runs](36) [K1~runs K5~runs](35) [K7~runs K9~runs](35) [K19~runs K4~runs](27) [K19~runs K26~runs K5~runs](24) [K4~runs K19~runs K4~runs](24) [K3~runs K15~runs K4~runs](16) [K15~runs K4~runs](15)
+  heat: 1 of 567 tokens not in a level-2 run (0%)
+#8
+  cue [K21~runs K13~runs K9~runs]: 2 occurrences
+  stands where it stands: -
+  heat: 1 of 567 tokens not in a level-2 run (0%)
+  … 20 cues processed; heat curve (tokens not in a level-2 run): 17 12 8 3 2 2 1 1 1 1 1 1 1 1 1 1 1 1 1 2
+
+Kinds of kinds (level-2 categories): each member classed by what it is made of
+  [K4~runs] (21 members): other: run or fragment run or fragment run or fragment 12, other: run or fragment run or fragment 7, other: run or fragment 1, other: run or fragment det run or fragment 1
+      e.g. [K4~runs] [K4~runs K2~runs K9~runs] [K26~runs K5~runs] [K26~runs K5~runs K4~runs] [K3~runs K15~runs K4~runs] [K15~runs K4~runs] [K2~runs K9~runs] [K19~runs K26~runs K5~runs]
+  [K5~runs] (26 members): other: run or fragment run or fragment run or fragment 14, other: run or fragment run or fragment 6, other: run or fragment 2, other: det run or fragment run or fragment 1, other: det run or fragment 1, other: det 1, other: run or fragment run or fragment det 1
+      e.g. [K5~runs] [K5~runs K1~runs K5~runs] [K5~runs K26~runs K5~runs] [K10~runs K9~runs K5~runs] [K5~runs K19~runs] [K5~runs K4~runs K19~runs] [K10~runs K9~runs K19~runs] [a K4~runs K19~runs]
+  [K26~runs] (16 members): other: run or fragment run or fragment run or fragment 12, other: run or fragment 2, other: run or fragment run or fragment 2
+      e.g. [K26~runs] [K26~runs K5~runs K26~runs] [K4~runs K1~runs] [K26~runs K5~runs K1~runs] [K19~runs K26~runs] [K1~runs] [K1~runs K5~runs K26~runs] [K7~runs K9~runs K1~runs]
+  [K26~runs K5~runs] (40 members): other: run or fragment run or fragment run or fragment 22, other: run or fragment run or fragment 12, other: run or fragment 4, other: run or fragment det run or fragment 1, other: run or fragment det 1
+      e.g. [K26~runs K5~runs] [K4~runs K1~runs K5~runs] [K26~runs K5~runs K19~runs] [K4~runs K3~runs K15~runs] [K26~runs K10~runs K9~runs] [K4~runs K19~runs K4~runs] [K26~runs K5~runs K4~runs] [K4~runs]
+  [K3~runs] (9 members): other: run or fragment run or fragment run or fragment 5, other: run or fragment run or fragment 3, other: run or fragment 1
+      e.g. [K3~runs] [K2~runs K9~runs K3~runs] [K26~runs K5~runs K3~runs] [K4~runs K3~runs] [K19~runs K26~runs K5~runs] [K26~runs K5~runs] [K1~runs K5~runs] [K19~runs K4~runs K3~runs]
+  [K26~runs K5~runs K26~runs K5~runs] (34 members): other: run or fragment run or fragment run or fragment 18, other: run or fragment run or fragment 10, other: run or fragment 3, other: run or fragment run or fragment run or fragment run or fragment 1, other: run or fragment det run or fragment 1, other: run or fragment det 1
+      e.g. [K26~runs K5~runs K26~runs K5~runs] [K4~runs] [K26~runs K5~runs K4~runs] [K26~runs K5~runs] [K4~runs K2~runs K9~runs] [K4~runs K1~runs K5~runs] [K26~runs K5~runs K19~runs] [K4~runs K3~runs K15~runs]
+  [K2~runs K9~runs] (19 members): other: run or fragment run or fragment run or fragment 11, other: run or fragment run or fragment 6, other: run or fragment 1, other: run or fragment det run or fragment 1
+      e.g. [K2~runs K9~runs] [K1~runs K5~runs] [K19~runs K4~runs] [K5~runs K26~runs K5~runs] [K19~runs K26~runs K5~runs] [K3~runs K16~runs K9~runs] [K4~runs] [K15~runs K4~runs]
+  [K19~runs] (23 members): other: run or fragment run or fragment run or fragment 13, other: run or fragment run or fragment 6, other: run or fragment 3, other: run or fragment det 1
+      e.g. [K19~runs] [K1~runs K5~runs] [K26~runs K5~runs] [K4~runs K19~runs] [K26~runs K5~runs K19~runs] [K19~runs K26~runs K5~runs] [K3~runs K15~runs] [K15~runs K4~runs K19~runs]
+  [K5~runs K19~runs] (14 members): other: run or fragment run or fragment run or fragment 8, other: run or fragment run or fragment 2, other: run or fragment run or fragment det 1, other: run or fragment 1, other: det run or fragment run or fragment 1, other: det 1
+      e.g. [K5~runs K19~runs] [K5~runs K26~runs K5~runs] [K5~runs K15~runs] [K5~runs K26~runs a] [K5~runs] [K5~runs K4~runs K19~runs] [K5~runs K15~runs K11~runs] [K5~runs K1~runs K5~runs]
+  [K1~runs K5~runs K26~runs K5~runs] (35 members): other: run or fragment run or fragment run or fragment 19, other: run or fragment run or fragment 9, other: run or fragment 4, other: run or fragment run or fragment run or fragment run or fragment 1, other: run or fragment det run or fragment 1, other: run or fragment det 1
+      e.g. [K1~runs K5~runs K26~runs K5~runs] [K1~runs K5~runs] [K26~runs K5~runs] [K19~runs K26~runs K5~runs] [K1~runs K5~runs K19~runs] [K19~runs] [K19~runs K4~runs K19~runs] [K1~runs K5~runs K15~runs]
+  [K5~runs K26~runs K5~runs] (20 members): other: run or fragment run or fragment run or fragment 11, other: run or fragment run or fragment 4, other: run or fragment 1, other: det run or fragment 1, other: det run or fragment run or fragment 1, other: run or fragment run or fragment det 1, other: det 1
+      e.g. [K5~runs K26~runs K5~runs] [K5~runs K1~runs K5~runs] [K5~runs K7~runs K9~runs] [K5~runs] [K5~runs K2~runs K9~runs] [K5~runs K19~runs K4~runs] [K5~runs K15~runs K4~runs] [K5~runs K4~runs]
+  [K4~runs K19~runs] (19 members): other: run or fragment run or fragment run or fragment 9, other: run or fragment run or fragment 6, other: run or fragment 3, other: run or fragment det 1
+      e.g. [K4~runs K19~runs] [K15~runs] [K26~runs K5~runs] [K3~runs K15~runs] [K19~runs] [K2~runs K9~runs K19~runs] [K7~runs K9~runs K19~runs] [K15~runs K4~runs K19~runs]
+  [K26~runs K5~runs K4~runs K19~runs] (18 members): other: run or fragment run or fragment run or fragment 9, other: run or fragment run or fragment 5, other: run or fragment 2, other: run or fragment run or fragment run or fragment run or fragment 1, other: run or fragment det 1
+      e.g. [K26~runs K5~runs K4~runs K19~runs] [K26~runs K5~runs] [K19~runs] [K4~runs K19~runs] [K2~runs K9~runs K19~runs] [K26~runs K5~runs K15~runs] [K15~runs] [K26~runs a]
+  [K5~runs K4~runs K19~runs] (11 members): other: run or fragment run or fragment run or fragment 6, other: run or fragment run or fragment 2, other: run or fragment 1, other: det 1, other: det run or fragment run or fragment 1
+      e.g. [K5~runs K4~runs K19~runs] [K5~runs] [K5~runs K26~runs K5~runs] [K5~runs K15~runs] [a] [K5~runs K1~runs K5~runs] [K5~runs K3~runs K15~runs] [K5~runs K19~runs]
+  [K9~runs K19~runs] (4 members): other: run or fragment run or fragment 2, other: run or fragment run or fragment run or fragment 2
+      e.g. [K9~runs K19~runs] [K9~runs K1~runs K5~runs] [K9~runs K3~runs K15~runs] [K9~runs K5~runs]
+  [K5~runs K15~runs] (10 members): other: run or fragment run or fragment run or fragment 5, other: run or fragment run or fragment 2, other: run or fragment 1, other: det 1, other: run or fragment run or fragment det 1
+      e.g. [K5~runs K15~runs] [K5~runs] [K5~runs K26~runs K5~runs] [K5~runs K1~runs K5~runs] [K5~runs K3~runs K15~runs] [a] [K5~runs K4~runs K19~runs] [K5~runs K19~runs]
+  [K15~runs] (15 members): other: run or fragment run or fragment run or fragment 7, other: run or fragment run or fragment 5, other: run or fragment 2, other: run or fragment det 1
+      e.g. [K15~runs] [K26~runs K5~runs] [K2~runs K9~runs K19~runs] [K26~runs K5~runs K15~runs] [K1~runs K5~runs] [K3~runs K15~runs] [K26~runs a] [K19~runs]
+
+Longest recurring level-2 runs (by occurrences):
+  [K5~runs K26~runs K5~runs] ×54   (run or fragment run or fragment run or fragment)
+  [K1~runs K5~runs K26~runs] ×48   (run or fragment run or fragment run or fragment)
+  [K1~runs K5~runs K26~runs K5~runs] ×40   (run or fragment run or fragment run or fragment run or fragment)
+  [K5~runs K1~runs K5~runs] ×26   (run or fragment run or fragment run or fragment)
+  [K26~runs K5~runs K26~runs] ×25   (run or fragment run or fragment run or fragment)
+  [K26~runs K5~runs K26~runs K5~runs] ×23   (run or fragment run or fragment run or fragment run or fragment)
+  [K19~runs K26~runs K5~runs] ×23   (run or fragment run or fragment run or fragment)
+  [K4~runs K1~runs K5~runs] ×22   (run or fragment run or fragment run or fragment)
+  [K26~runs K5~runs K1~runs] ×21   (run or fragment run or fragment run or fragment)
+  [K5~runs K1~runs K5~runs K26~runs] ×21   (run or fragment run or fragment run or fragment run or fragment)

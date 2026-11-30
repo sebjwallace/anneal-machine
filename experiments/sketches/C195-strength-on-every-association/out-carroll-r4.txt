@@ -1,0 +1,24 @@
+C195 · carroll-alice.txt · no spaces · reach 4 · strength tally compared with chance · learnt on 96743 letters, read on the unseen last tenth (10942)
+associations held: 2334 (letter, letter, distance) with their tallies
+  cores that are a word: 387 (18% of cores, 43% by strength): the(733) and(436) in(405) on(289) she(281) it(278) of(266) said(252) alice(226) you(215) to(213) her(189) was(159) be(159) ll(143) an(141) he(133) at(131) no(115) all(113) as(111) re(106) that(106) with(100) out(98) but(96) for(95) or(87) not(84) do(83)
+  cores that are a run of words: 946 (43% of cores, 27% by strength): ther(154) ed(148) es(118) st(96) ow(94) se(91) mo(81) thed(68) id(63) ce(60) ice(58) tt(58) edto(56) ous(54) ati(52) sa(52) thes(48) ti(44) ewas(42) alit(41) ea(41) ew(40) dont(38) edthe(36) wi(34) ish(33) esaid(32) int(31) sto(31) ton(30)
+  cores that are a part or fragment: 861 (39% of cores, 30% by strength): th(361) er(315) ing(281) ly(218) en(146) ha(124) al(118) nd(90) wh(84) ch(80) ur(75) tle(74) le(72) nt(72) ar(64) ri(64) li(60) self(58) ckt(53) ga(51) tha(50) qu(47) ent(47) ry(47) bout(44) rou(40) ke(39) gr(39) ge(38) ut(38)
+  [the]: a core, strength 733
+  [of]: a core, strength 266
+  [ofthe]: a core, strength 10
+  [and]: a core, strength 436
+  [said]: a core, strength 252
+  [ing]: a core, strength 281
+  [there]: a core, strength 17
+  [he]: a core, strength 133
+  "ofthe" in the learnt ledger, as cut: of|the(95) ofthe(33)
+
+unseen last tenth, read by bonds (associations only, no list of pieces):
+  clean 31%  coverage 100%  words whole 31%  cuts at a word boundary 56% (chance 25%)
+  "the" read inside a piece 100%; mean piece length 3.5
+  reads: [one][kn][eeima][po][or][man][your][ma][jesty][he][began][youre][averypo][ors][peake][rsaid][the][king][here][one][of][the][gu][in][ea][pigs][che][er][ed][and][wasim][medi][at][elysu][pp][re][ss][edby][the][of][fic][ers][ofthe][court][asth][atis][ra][thera][har][dwor][di][wi][ll][just][expla][into][you][how][itwas][done][they][had][al][arg][ecanv][as][bag][wh][ich][ti][ed][up][at][them][outh][with][st][rings][into][th][is][theys][li][pp][edthe][gu][in][eapi][ghe][adfirst][and][then]
+
+unseen last tenth, read by cores (the yardstick reader, as C193 and C194):
+  clean 50%  coverage 92%  words whole 49%  cuts at a word boundary 60% (chance 25%)
+  "the" read inside a piece 100%; mean piece length 3.5
+  reads: [one][kn]ee[ima][poor][man][your][ma][jesty][he][began][youre][avery][poor][speak][er][said][the][king][here][one][ofthe]gu[in]e[api]gs[che][er][edand][was]im[medi][at][ely]s[up][pres]s[edby][the]o[ffic][ers][ofthe][court][as][thati]sra[thera][hard][wor]di[will][just][expla][into][you][how][itwas][done][they][had]a[large][can]v[as]bag[which][ti][ed][up][atthe][mouth][with][st]r[ings][into][this][they]s[li]pp[edthe]gu[in]e[api]g[head][first][and][then]

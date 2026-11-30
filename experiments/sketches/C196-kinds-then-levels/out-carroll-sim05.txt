@@ -1,0 +1,59 @@
+C196 · carroll-alice.txt · level 1 as C195; kinds by fringe overlap (average linkage, similarity at least 0.5); level 2 reach 2
+level 1: 2161 cores; 544 units occur at least 10 times; 66 kinds formed from 202 of them
+kinds' purity by part of speech (scoring only), over occurrences that are whole words: 88%
+  K0 (747 uses; mostly CONJ 84%): and for
+  K6 (684 uses; mostly NOUN 100%): p f c
+  K1 (459 uses; mostly PRON 100%): i thedo
+  K24 (450 uses; mostly NOUN 67%): mouse queen gryphon king whole other same first door others fan next house court endof
+  K2 (371 uses; mostly NOUN 99%): alice thecat
+  K9 (352 uses; mostly NOUN 100%): l hea wor thewor ou goo brea con
+  K3 (340 uses; mostly PREP 99%): on near
+  K11 (334 uses; mostly VERB 100%): had wenton felt began couldnot looked kept went
+  K5 (320 uses; mostly VERB 99%): said esaid itsaid
+  K4 (311 uses; mostly - 0%): y aking
+  K7 (260 uses; mostly PRON 100%): her edher
+  K10 (260 uses; mostly NOUN 100%): h v j
+  K8 (250 uses; mostly VERB 87%): m fanc part
+  K34 (214 uses; mostly - 0%): und int larg aft rememb wond ft que butt answ umb
+  K14 (212 uses; mostly CONJ 50%): but when till before
+  K13 (208 uses; mostly DET 96%): no some every
+  K18 (186 uses; mostly PREP 77%): down over about
+  K12 (175 uses; mostly VERB 83%): be sudd gard list fall
+
+arm A, plain recursion over units:
+  unseen tenth: cuts 31% of all word gaps · inside a noun phrase 25% (324 gaps) · at punctuation 48% (437 gaps)
+  level-2 cores (stretches of at least two recurring at least twice): 410; mean length 2.9
+    said + alice  (35)
+    i + r  (22)
+    thedo + r + mouse  (21)
+    you + know  (20)
+    th + ought + alice  (19)
+    v + o + ice  (19)
+    on + ly  (17)
+    the + ha + tter  (17)
+    the + queen  (16)
+    themo + ckt + urtle  (16)
+    her + self  (14)
+    m + y  (14)
+    th + ought  (13)
+    she + had  (13)
+  reads: one | k n | e e | ima poor man | your ma jest y he began youre avery poor speak er said the king here | one ofthe | g u in e api g s | che er edand was | i m medi at ely | s up pres s | edby the | o ffic ers ofthe court | as that is | r a ther a hard | wor d i w ill just expla into you how itwas done they had a large can v as b a g | which ti ed up atthe mouth with | st r ing s into
+
+arm B, over kinds:
+  unseen tenth: cuts 31% of all word gaps · inside a noun phrase 24% (324 gaps) · at punctuation 45% (437 gaps)
+  level-2 cores (stretches of at least two recurring at least twice): 433; mean length 2.9
+    the + K24{mouse/queen/gryphon}  (98)
+    K34{und/int/larg} + er  (70)
+    K9{l/hea/wor} + d  (49)
+    K5{said/esaid/itsaid} + K2{alice/thecat}  (46)
+    she + K11{had/wenton/felt}  (33)
+    K8{m/fanc/part} + K4{y/aking}  (29)
+    th + K16{ought/re/rough}  (28)
+    K5{said/esaid/itsaid} + the + K24{mouse/queen/gryphon}  (25)
+    K33{think/talk/anyth} + ing  (24)
+    you + K22{know/are}  (24)
+    ther + K39{ewas/abbit/ewere}  (23)
+    K30{quit/youse/ke} + e  (22)
+    K1{i/thedo} + r  (22)
+    th + K16{ought/re/rough} + K2{alice/thecat}  (21)
+  reads: one | k n | e e | ima poor man | your ma jest y he began youre avery poor speak er said the king here | one ofthe | g u in e api g s | che er edand was | i m medi at ely | s up pres s | edby the | o ffic ers ofthe court as that is | r a ther a hard | wor d i w ill just expla into you how itwas done they had a large can v as b a g which ti | ed up atthe mouth with | st r ing s | into

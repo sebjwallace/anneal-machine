@@ -1,0 +1,24 @@
+C194 · weaving · burgess-busterbrown.txt · no spaces · learnt on 57501 letters as one ledger, read on the unseen last tenth (6319)
+weaving: 0.6 s; 61836 compounds recur at least twice; 1506 cores (closed on both sides); 2110 compounds reached the 14-letter limit
+  cores that are a word: 316 (21% of cores, 39% by strength): the(1109) and(508) that(278) his(211) buster(208) little(203) had(198) for(190) out(165) all(144) him(138) she(120) very(117) one(113) you(113) ever(103) there(94) but(92) thing(85) way(82) fish(77) just(77) could(75) some(74) when(72) what(69) with(66) look(65) right(65) any(57)
+  cores that are a run of words: 909 (60% of cores, 43% by strength): est(166) eve(147) erbear(134) busterbear(132) ehe(115) littlejoe(111) ill(103) hewa(103) thegr(95) farmerbrown(90) heha(89) thegre(89) sboy(84) ofthe(83) inthe(82) thegreen(74) hewas(72) andth(71) hehad(68) ead(64) tothe(63) itwas(62) egreenforest(62) ind(61) ers(58) didnt(56) ell(55) edth(55) atthe(51) ashe(50)
+  cores that are a part or fragment: 281 (19% of cores, 18% by strength): ing(436) ch(197) ght(182) ould(141) ook(112) ight(109) erbro(91) henhe(70) ough(68) ink(67) eenfor(63) ong(62) tho(61) ngth(54) ove(47) atch(46) ingth(46) ound(45) ngto(39) ouldnt(39) appe(33) ick(32) ouse(32) ingto(31) body(30) happ(29) pped(29) chattere(28) ighten(27) righten(26)
+  [the] strength 1109 · a CORE · spread after 4.05 (one shorter 1.77) · before 3.92 (one shorter 2.41) · fringe left n152 o120 t104 d103 f97 a84 e71 s65 · right r184 g96 n84 y76 m75 l70 b67 s67
+  [of] strength 367 · not a core · spread after 3.49 (one shorter 4.06) · before 3.23 (one shorter 3.57) · fringe left t92 e75 d55 s38 l16 p15 g14 o12 · right t110 b40 f34 a31 h31 i25 c19 s17
+  [ofthe] strength 83 · a CORE · spread after 3.17 (one shorter 0.68) · before 2.32 (one shorter 0.83) · fringe left e43 t17 p5 k4 d4 w2 s2 l2 · right l18 g18 m14 s7 t6 b6 p4 i2
+  [he] strength 1875 · not a core · spread after 4.17 (one shorter 2.32) · before 2.41 (one shorter 3.78) · fringe left t1109 w132 s120 e115 n89 d76 r35 l30 · right r261 n164 w158 s129 h112 g105 l101 d96
+  [there] strength 94 · a CORE · spread after 3.31 (one shorter 2.73) · before 3.64 (one shorter 1.53) · fringe left d17 t13 e12 r8 s8 n7 h5 f5 · right w22 i16 t11 a10 d8 h8 b6 o4
+  [and] strength 508 · a CORE · spread after 3.96 (one shorter 2.09) · before 3.72 (one shorter 1.22) · fringe left r74 t66 s57 e49 d44 y39 k34 g33 · right t79 s77 h56 f37 b31 a30 w26 i23
+  [said] strength 44 · a CORE · spread after 2.67 (one shorter 0.15) · before 3.14 (one shorter 1.08) · fringe left e13 g5 d5 r4 h4 y4 m3 f2 · right h17 b9 l4 a4 t3 g2 w2
+  [ing] strength 436 · a CORE · spread after 3.73 (one shorter 2.60) · before 3.31 (one shorter 0.98) · fringe left h149 l50 k41 n37 t31 o21 m20 y18 · right t79 a61 b55 s36 h32 i28 f26 o25
+
+unseen last tenth (the yardstick):
+  clean 71%  coverage 74%  words whole 28%  cuts at a word boundary 49% (chance 26%)
+  "the" read inside a piece 91%; mean piece length 5.1; describing costs 2.570 bits per letter
+  most read: and(40) the(32) his(20) ing(15) that(14) you(12) ch(12) who(11) itwas(10) farmerbrown(10) sboy(10) might(9) ill(9) there(8) buster(8) berries(8) ick(8) hehad(8) have(8) but(7) thepail(7) with(7) those(7) been(7) thing(6) when(6) way(6) for(6) one(6) more(6)
+  reads: [hecould]peer[outand]see[without][being]seen[ofcourse][chatterer][the]r[edsquirrel][and][happ][yja]ck[thegr]ay[squirrel][were][there][there][the]y[all]sat[ina][great]circle[around][him][each][where][hefelt]safe[but][wherehe][couldsee][and][every][oneofthe]m[laughing][and][making]fun[ofbuster][thiefthief][thief][scream]ed[sammy][until][his]throat[wasso]re[the]worstof[itwas][buster]knew[that][everybody]knew[that][itwas][truethat]aw[ful][pail]wasproof[ofit]iwishi[neverhad][thoughtof][berries][growled][buster][tohimself]
+
+the learnt nine tenths:
+  clean 75%  coverage 83%  words whole 26%  cuts at a word boundary 57% (chance 26%)
+  "the" read inside a piece 90%; mean piece length 5.8; describing costs 2.189 bits per letter
+  most read: and(246) the(220) that(129) busterbear(90) for(90) farmerbrown(88) ing(86) little(83) his(82) sboy(81) you(59) very(58) had(57) but(52) egreenforest(50) itwas(47) joeotter(44) littlejoe(44) him(43) there(42) est(42) all(41) out(40) ill(40) one(40) hewas(39) with(38) buster(38) when(37) hehad(37)

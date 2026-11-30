@@ -1,0 +1,9 @@
+C223 · separation · 6 places × 12 symbols; pool 100, codes of 4 cells, wiring 20% of symbols; 500 pairs per similarity
+
+ shared places (input overlap) | wiring only (baseline) | plain | strain felt by the cell | strain gate by the code   (share of the 4 code cells the two assemblies share)
+   0 of 6 (  0%)            |   4% (merged   0%) |   3% (merged   0%) |   0% (merged   0%) |   0% (merged   0%)
+   1 of 6 ( 17%)            |   8% (merged   0%) |  24% (merged   0%) |   0% (merged   0%) |   0% (merged   0%)
+   2 of 6 ( 33%)            |  12% (merged   0%) |  62% (merged   9%) |   0% (merged   0%) |   0% (merged   0%)
+   3 of 6 ( 50%)            |  21% (merged   0%) |  91% (merged  65%) |  21% (merged   0%) |   0% (merged   0%)
+   4 of 6 ( 67%)            |  30% (merged   0%) | 100% (merged  99%) |  85% (merged  47%) |   0% (merged   0%)
+   5 of 6 ( 83%)            |  42% (merged   1%) | 100% (merged 100%) | 100% (merged 100%) |   0% (merged   0%)

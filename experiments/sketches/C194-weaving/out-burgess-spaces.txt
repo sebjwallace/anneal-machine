@@ -1,0 +1,13 @@
+C194 · weaving · burgess-busterbrown.txt · SPACES KEPT as "_" (comparison arm: a crutch in the data) · learnt on 72217 letters as one ledger, read on the unseen last tenth (7954)
+weaving: 0.5 s; 88752 compounds recur at least twice; 2020 cores (closed on both sides); 4659 compounds reached the 14-letter limit
+  cores that are a word: 591 (29% of cores, 50% by strength): _the(884) _he_(615) _the_(606) _and_(466) _be(410) _to_(391) _ha(361) _of_(298) _that_(278) _a_(259) _it_(258) _was_(248) _buster_(208) _little_(203) _had_(183) _for(170) _his_(161) _as_(152) own_(151) _in_(144) out_(143) _is_(140) _bear_(139) _no(132) here_(131) _i_(128) _do(125) _you(112) _joe_(112) _so_(109)
+  cores that are a run of words: 1054 (52% of cores, 34% by strength): er_(684) ed_(504) ear_(173) es_(156) er_bear_(134) _buster_bear_(132) _thi(128) _tr(122) _little_joe_(111) est_(105) _the_gr(95) _of_th(94) _the_gre(89) ther_(86) s_boy_(84) _of_the(83) _in_the_(78) _eve(75) _the_green_(74) ast(73) _and_th(71) _of_the_(65) _he_was_(65) _he_had_(63) _it_was(61) _it_was_(60) _min(58) _hea(58) ish_(58) to_the_(57)
+  cores that are a part or fragment: 375 (19% of cores, 16% by strength): ing_(415) ow_(185) n_t_(163) ould(141) ugh(138) ght_(125) _lo(124) _ca(117) ight(109) ould_(102) er_bro(91) _ne(89) ight_(79) hen_he_(70) ough(68) _ho(64) een_for(63) ook_(57) ink_(54) ng_th(54) ong_(51) ugh_(48) ught_(46) ing_th(46) _un(45) ake_(44) atch(42) _trou(41) ough_(40) ound_(40)
+  [the] strength 975 · not a core · spread after 1.70 (one shorter 1.71) · before 0.61 (one shorter 1.48) · fringe left _884 o48 a25 e10 i5 r2 · right _607 r175 y72 n61 m49 i8 s3
+  [of] strength 331 · not a core · spread after 0.52 (one shorter 3.86) · before 0.21 (one shorter 2.13) · fringe left _322 s6 o3 · right _301 f19 t11
+  [ofthe]: never recurred
+  [he] strength 1870 · not a core · spread after 1.84 (one shorter 2.24) · before 1.48 (one shorter 3.83) · fringe left t975 _721 w114 c24 s22 g12 r2 · right _1224 r241 n133 y72 a60 m56 d36 l23
+  [there] strength 86 · not a core · spread after 0.18 (one shorter 1.12) · before 0.09 (one shorter 1.20) · fringe left _85 · right _84
+  [and] strength 506 · not a core · spread after 0.38 (one shorter 1.78) · before 0.53 (one shorter 1.17) · fringe left _466 r22 t10 h5 w2 · right _477 f22 e3 l3
+  [said] strength 44 · not a core · spread after 0.00 (one shorter 0.15) · before 0.00 (one shorter 1.08) · fringe left _44 · right _44
+  [ing] strength 436 · not a core · spread after 0.34 (one shorter 2.27) · before 3.31 (one shorter 0.93) · fringe left h149 l50 k41 n37 t31 o21 m20 y18 · right _415 s16 l2

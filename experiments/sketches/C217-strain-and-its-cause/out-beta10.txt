@@ -1,0 +1,70 @@
+C217 · strain and its cause (each assembly a whole) · β 10, call 2, θ 1.5, T 0.1; 200 runs × 200 sweeps; measures over the last half
+pages: first second middle third end ("_" blank, in play; "·" not in play)
+
+Part A: where strain shows (no learning)
+
+a fault nothing contradicts: "2+3=?"  [page 2 3 _ · ·]
+  total strain 4.40 · middle settles to: 4 98%, 8 1%, 9 1%
+  strained cells: second 2 (1.95) · first 1 (1.95)
+  assemblies called but refused (share of time): "2+2=4" 97% · "1+3=4" 97% · "4+3=7" 2%
+
+the fault meets the truth: "2+3=5"  [page 2 3 5 · ·]
+  total strain 2.47 · middle settles to: 5 100%
+  strained cells: middle 4 (2.01)
+  assemblies called but refused (share of time): "2+3=4" 99%
+
+fault upstream, contradiction downstream: "2+3, then +1 = 6"  [page 2 3 _ 1 6]
+  total strain 8.73 · middle settles to: 4 67%, 5 23%, 6 3%
+  strained cells: middle 5 (1.46) · first 1 (1.27) · second 2 (1.27) · end 5 (1.27) · third 2 (1.26) · middle 4 (0.75) · first 3 (0.08) · second 4 (0.08) · third 0 (0.07) · end 7 (0.07) · first 0 (0.07) · second 1 (0.07) · third 3 (0.07) · second 0 (0.06) · end 4 (0.06) · third 4 (0.06) · middle 3 (0.05) · middle 6 (0.05)
+  assemblies called but refused (share of time): "5+1=6 (second step)" 73% · "1+3=4" 63% · "2+2=4" 63% · "4+1=5 (second step)" 63% · "4+2=6 (second step)" 63% · "2+3=4" 36% · "3+3=6" 4% · "2+4=6" 4% · "6+1=7 (second step)" 4% · "6+0=6 (second step)" 4% · "3+3=6 (second step)" 3% · "3+1=4 (second step)" 3% · "0+3=3" 3% · "2+1=3" 3% · "2+0=2" 3% · "2+1=3 (second step)" 3% · "2+4=6 (second step)" 3% · "2+7=9" 3% · "6+3=9" 3% · "2+6=8" 2% · "4+3=7" 2% · "5+3=8" 2% · "8+1=9 (second step)" 2% · "7+1=8 (second step)" 2% · "2+5=7" 2%
+
+control (correct substrate), same page  [page 2 3 _ 1 6]
+  total strain 2.04 · middle settles to: 5 90%, 3 2%, 6 2%
+  strained cells: middle 5 (0.42) · first 0 (0.07) · end 7 (0.07) · first 3 (0.07) · third 3 (0.07) · second 1 (0.07) · third 0 (0.06) · second 4 (0.06) · second 2 (0.06) · end 9 (0.06) · third 2 (0.06) · first 1 (0.06) · end 5 (0.05) · first 5 (0.05) · middle 4 (0.05) · end 4 (0.05) · middle 3 (0.05)
+  assemblies called but refused (share of time): "2+3=5" 10% · "5+1=6 (second step)" 10% · "3+3=6 (second step)" 3% · "6+1=7 (second step)" 3% · "0+3=3" 3% · "3+1=4 (second step)" 3% · "2+1=3" 3% · "6+0=6 (second step)" 3% · "3+3=6" 3% · "2+4=6" 3% · "2+2=4" 3% · "4+2=6 (second step)" 3% · "8+1=9 (second step)" 3% · "1+3=4" 3% · "4+1=5 (second step)" 3% · "2+6=8" 3% · "5+3=8" 3% · "2+1=3 (second step)" 2% · "2+0=2" 2% · "7+1=8 (second step)" 2% · "1+1=2 (second step)" 2% · "2+4=6 (second step)" 2% · "2+5=7" 2% · "4+3=7" 2% · "1+5=6 (second step)" 2%
+
+correct substrate, a mistake on the page: "2+4, then +1 = 6"  [page 2 4 _ 1 6]
+  total strain 6.97 · middle settles to: 5 56%, 6 40%, 2 2%
+  strained cells: middle 6 (1.21) · first 1 (1.11) · second 3 (1.11) · middle 5 (0.89) · end 7 (0.81) · third 0 (0.81) · second 0 (0.07) · third 4 (0.06) · end 3 (0.05) · middle 4 (0.05)
+  assemblies called but refused (share of time): "2+4=6" 60% · "1+4=5" 56% · "2+3=5" 56% · "5+1=6 (second step)" 44% · "6+1=7 (second step)" 41% · "6+0=6 (second step)" 40% · "2+0=2" 3% · "2+4=6 (second step)" 3% · "2+1=3 (second step)" 3% · "3+4=7" 3% · "2+5=7" 2% · "7+1=8 (second step)" 2%
+
+never uses the fault: "4+1=5" (second step)  [page · · 4 1 5]
+  total strain 0.45 · middle settles to: 4 100%
+  strained cells: none
+  assemblies called but refused (share of time): none
+
+never uses the fault: "5+1=6" (second step)  [page · · 5 1 6]
+  total strain 0.48 · middle settles to: 5 100%
+  strained cells: none
+  assemblies called but refused (share of time): none
+
+never uses the fault: "1+3, then +1 = 5"  [page 1 3 _ 1 5]
+  total strain 3.54 · middle settles to: 4 92%, 8 2%, 6 2%
+  strained cells: first 2 (1.83) · middle 4 (0.34) · end 9 (0.06) · end 7 (0.06) · first 3 (0.06) · middle 3 (0.05) · second 7 (0.05) · first 5 (0.05)
+  assemblies called but refused (share of time): "2+3=4" 91% · "1+3=4" 8% · "4+1=5 (second step)" 8% · "1+7=8" 3% · "5+3=8" 3% · "8+1=9 (second step)" 3% · "6+1=7 (second step)" 3% · "1+5=6" 3% · "3+3=6" 3% · "3+1=4 (second step)" 2% · "6+3=9" 2% · "7+1=8 (second step)" 2% · "1+2=3" 2% · "4+3=7" 2% · "1+8=9" 2% · "0+3=3" 2% · "1+6=7" 2% · "3+2=5 (second step)" 2% · "5+0=5 (second step)" 2% · "1+4=5" 2%
+
+uses the fault, consistent with it: "2+3, then +1 = 5"  [page 2 3 _ 1 5]
+  total strain 5.16 · middle settles to: 4 94%, 3 2%, 6 2%
+  strained cells: second 2 (1.87) · first 1 (1.87) · middle 4 (0.24) · second 4 (0.06) · first 0 (0.06) · end 7 (0.06) · first 3 (0.06) · end 4 (0.06) · second 1 (0.06) · third 2 (0.06) · middle 3 (0.05)
+  assemblies called but refused (share of time): "2+2=4" 94% · "1+3=4" 93% · "4+1=5 (second step)" 6% · "2+3=4" 6% · "6+1=7 (second step)" 3% · "2+4=6" 3% · "3+3=6" 3% · "3+2=5 (second step)" 3% · "0+3=3" 3% · "3+1=4 (second step)" 3% · "2+1=3" 3% · "0+1=1 (second step)" 2% · "0+5=5 (second step)" 2% · "7+1=8 (second step)" 2%
+
+across every page for the miscalibrated substrate, assemblies called but refused (summed share of time): "1+3=4" 2.64 · "2+2=4" 2.57 · "2+3=4" 2.35 · "4+1=5 (second step)" 0.79 · "5+1=6 (second step)" 0.78 · "4+2=6 (second step)" 0.68 · "3+3=6" 0.13 · "6+1=7 (second step)" 0.12
+who blocks whom, across every page for the miscalibrated substrate (distinct partners, not how often):
+  "4+1=5 (second step)" in conflict with 32: the page, "4+2=6 (second step)", "5+1=6 (second step)", "1+7=8", "5+3=8", "8+1=9 (second step)", "1+6=7", "4+3=7", "7+1=8 (second step)", "3+1=4 (second step)", "3+2=5 (second step)", "0+3=3", "1+2=3", "0+5=5 (second step)", "0+1=1 (second step)", "1+5=6", "3+3=6", "6+1=7 (second step)", "1+8=9", "6+3=9", "1+4=5", "5+0=5 (second step)", "1+1=2 (second step)", "1+4=5 (second step)", "1+0=1", "2+1=3 (second step)", "1+1=2", "2+1=3", "2+4=6", "2+0=2", "2+5=7", "2+7=9"
+  "1+3=4" in conflict with 28: the page, "2+2=4", "2+3=4", "5+1=6 (second step)", "1+7=8", "5+3=8", "8+1=9 (second step)", "1+6=7", "4+3=7", "7+1=8 (second step)", "0+3=3", "1+2=3", "3+1=4 (second step)", "3+2=5 (second step)", "0+5=5 (second step)", "0+1=1 (second step)", "1+5=6", "3+3=6", "6+1=7 (second step)", "1+8=9", "6+3=9", "1+4=5", "5+0=5 (second step)", "1+0=1", "1+1=2 (second step)", "1+4=5 (second step)", "1+1=2", "2+1=3 (second step)"
+  "2+3=4" in conflict with 28: "1+3=4", "2+2=4", "2+6=8", "5+3=8", "2+7=9", "6+3=9", "2+4=6", "3+3=6", "2+5=7", "4+3=7", the page, "5+1=6 (second step)", "0+3=3", "2+1=3", "3+1=4 (second step)", "3+3=6 (second step)", "2+0=2", "2+1=3 (second step)", "2+4=6 (second step)", "6+0=6 (second step)", "6+1=7 (second step)", "8+1=9 (second step)", "7+1=8 (second step)", "0+1=1 (second step)", "0+6=6 (second step)", "3+2=5 (second step)", "5+0=5 (second step)", "0+5=5 (second step)"
+  "5+1=6 (second step)" in conflict with 28: "4+1=5 (second step)", "4+2=6 (second step)", "1+3=4", "2+2=4", "2+3=4", "3+1=4 (second step)", "3+3=6 (second step)", "0+3=3", "2+1=3", "2+1=3 (second step)", "2+0=2", "2+4=6 (second step)", "2+7=9", "6+3=9", "2+4=6", "3+3=6", "6+0=6 (second step)", "6+1=7 (second step)", "2+6=8", "5+3=8", "8+1=9 (second step)", "2+5=7", "4+3=7", "7+1=8 (second step)", "0+1=1 (second step)", "0+6=6 (second step)", "5+0=5 (second step)", the page
+  "5+3=8" in conflict with 7: "2+3=4", "2+6=8", the page, "5+1=6 (second step)", "1+3=4", "1+7=8", "4+1=5 (second step)"
+  "6+3=9" in conflict with 7: "2+3=4", "2+7=9", the page, "5+1=6 (second step)", "1+3=4", "1+8=9", "4+1=5 (second step)"
+  "3+3=6" in conflict with 7: "2+3=4", "2+4=6", the page, "5+1=6 (second step)", "1+3=4", "1+5=6", "4+1=5 (second step)"
+  "4+3=7" in conflict with 7: "2+3=4", "2+5=7", the page, "5+1=6 (second step)", "1+3=4", "1+6=7", "4+1=5 (second step)"
+
+Part B: strain builds into heat; at 20 it is released by binding, for each assembly calling the refused cell, its members that are on with the cell that refused it (a new assembly; nothing removed). Held 400 sweeps; 200 fresh substrates each
+
+"2+3=5" held: total strain on the held page before 2.45, after 2.47
+  new assemblies formed (share of runs): "2+3=5" 100% · "?+3=5" 56% · "2+?=5" 54% · "2+3=?" 24%
+  afterwards (50 substrates × 20 probes): "2+3=?" middle → 4 53%, 5 44%, 6 1% · "4+1=?" end → 5 93%, 7 2%, 4 1% · "2+3, then +1 = ?" end → 6 45%, 5 45%, 7 3%
+
+"2+3, then +1 = 6" held: total strain on the held page before 9.12, after 9.11
+  new assemblies formed (share of runs): "2+3=5" 49% · "4+1=6 (second step)" 46% · "2+?=5" 36% · "?+3=5" 35% · "5+1=? (second step)" 35% · "5+?=6 (second step)" 28% · "4+1=? (second step)" 24% · "2+?=4" 24% · "?+3=4" 22% · "4+?=6 (second step)" 22% · "2+3=?" 18% · "?+1=6 (second step)" 14% · "2+3=7" 2% · "7+1=6 (second step)" 2% · "7+?=6 (second step)" 2% · "2+?=7" 2% · "2+3=9" 2% · "9+1=6 (second step)" 2% · "2+3=1" 1% · "1+1=6 (second step)" 1% · "?+3=1" 1% · "1+1=? (second step)" 1% · "2+?=1" 1% · "?+3=9" 1% · "9+1=? (second step)" 1% · "2+3=2" 1% · "2+1=6 (second step)" 1% · "2+?=2" 1% · "2+?=6 (second step)" 1% · "?+3=7" 1% · "9+?=6 (second step)" 1% · "7+1=? (second step)" 1% · "0+1=6 (second step)" 1% · "2+3=0" 1% · "?+3=0" 1% · "0+?=6 (second step)" 1% · "1+?=6 (second step)" 1% · "2+?=9" 1% · "2+1=? (second step)" 1% · "2+3=8" 1% · "8+1=6 (second step)" 1% · "8+1=? (second step)" 1% · "2+?=8" 1% · "8+?=6 (second step)" 1% · "?+3=8" 1%
+  afterwards (50 substrates × 20 probes): "2+3=?" middle → 4 74%, 5 24%, 6 1% · "4+1=?" end → 5 66%, 6 29%, 7 1% · "2+3, then +1 = ?" end → 6 53%, 5 38%, 9 2%

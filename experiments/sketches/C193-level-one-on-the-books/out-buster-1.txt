@@ -1,0 +1,17 @@
+C193 · burgess-busterbrown.txt · learnt on the first nine tenths as one continuous ledger of 57501 letters (no buffers, no spaces); read on the last tenth, 6319 letters, nothing learnt
+first cue: [he], the most frequent letter pair (counted, declared)
+learning: 8 s; rounds of re-pricing up to 6; 1 cues; 17407 pieces held, 855 paying; 1 categories
+  heat (letters spelled out) cue by cue: 53751 7920
+
+unseen last tenth (the yardstick):
+  clean 63%  coverage 79%  words whole 38%  cuts at a word boundary 51% (chance 26%)
+  letters loose 21%; "the" read inside a piece 91%; mean piece length 4.1 letters; describing costs 2.559 bits per letter
+  most read units: he(41) to(39) and(37) ed(30) it(26) in(23) the(23) er(21) at(21) ar(21) re(20) st(20) that(18) is(17) ing(16) buster(15) an(15) his(14) berries(13) as(12) you(12) had(12) nt(11) there(10) farmerb(10) row(10) was(9) away(9) more(9) might(9)
+  reads: [hecould]pe[er][out][and][see][without][being][seen][ofcourse][chatte][re]r[there][dsquirre]l[and][ha][ppyjackt][he][graysqui]r[re]l[were][there][there][they][all]s[at][in][agreat]circle[around][him]each[wherehe]feltsafe[but][wherehe][couldsee][and][every][oneof][them][laughing][and][making]fun[ofbuster][thief][thief][thief][screamed][sammy][until][his]thro[at][wass]o[re][the]wors[to]f[itwas][buster][knew][that][everybod]y[knew][that][itwast][ruethat]awful[pail][was]proofof[it]iw[ish]i[neverhad]t[houghtof][berries][growled][buster][to][himself]
+
+the learnt nine tenths, for comparison:
+  clean 61%  coverage 86%  words whole 32%  cuts at a word boundary 56% (chance 26%)
+  letters loose 14%; "the" read inside a piece 81%; mean piece length 4.7 letters; describing costs 2.229 bits per letter
+  most read units: to(265) and(253) he(236) ar(217) ed(188) the(168) it(158) in(148) an(139) as(130) is(129) that(126) re(123) busterbe(109) at(106) little(94) ing(91) er(90) farmerb(90) row(85) buster(84) st(81) nt(78) for(76) him(72) his(70) but(67) was(64) enforest(60) there(60)
+
+held: 855 different pieces used in the learnt reading (memory about 25199 bits spelled out)

@@ -1,0 +1,23 @@
+C209 · burgess-busterbrown.txt · learnt ledger 57501 letters, no spaces · 600 new random assemblies per phase
+phase 1, at most 2 members: 434 assemblies (median 2 members; 321 with holes); 113 solid: words 19, runs 1, fragments 93; 0 contain another · unseen: words whole 12%, cuts at a gap 29%, coverage 73%
+    longest solid: th ro gh wh ee fa ye le dt ve ed da se ep
+    words: ve as is to hi an ha oh in do he on of us am if ll re at
+phase 2, at most 3 members: 887 assemblies (median 2 members; 713 with holes); 174 solid: words 25, runs 3, fragments 146; 29 contain another · unseen: words whole 16%, cuts at a gap 31%, coverage 79%
+    longest solid: ext fno zle squ and ste tth the cit now hhe ryb ost ohi
+    words: and the now but own ve as is to hi an ha oh in do he on of us am if ll re at
+phase 3, at most 4 members: 1388 assemblies (median 2 members; 1171 with holes); 217 solid: words 30, runs 3, fragments 184; 61 contain another · unseen: words whole 15%, cuts at a gap 31%, coverage 81%
+    longest solid: next zled very brow xcit ejoe foun laug cawc nyon boyw brou nheh gtot
+    words: next very when and the now but own ve as is to hi an ha oh in do he on of us am if
+phase 4, at most 5 members: 1923 assemblies (median 3 members; 1670 with holes); 253 solid: words 40, runs 6, fragments 207; 90 contain another · unseen: words whole 18%, cuts at a gap 33%, coverage 82%
+    longest solid: zzled brown excit henex voice lejoe found laugh nyone myjay sboyw broug gtoth ktree
+    words: brown voice found laugh every next very when and the now but own get joe had ve as is to hi an ha oh
+phase 5, at most 6 members: 2480 assemblies (median 3 members; 2192 with holes); 288 solid: words 45, runs 11, fragments 232; 118 contain another · unseen: words whole 17%, cuts at a gap 33%, coverage 84%
+    longest solid: uzzled henext tlejoe anyone brooka mmyjay nsboyw brough ngtoth cktree onetob rownsb irstjo youwil
+    words: behind brown voice found laugh every next very when must and the now but own get joe had her ve as is to hi
+phase 6, at most 7 members: 3032 assemblies (median 3 members; 2708 with holes); 324 solid: words 53, runs 19, fragments 252; 152 contain another · unseen: words whole 18%, cuts at a gap 34%, coverage 84%
+    longest solid: puzzled thenext laredac ttlejoe ammyjay brookan wnsboyw brought aughing ocktree blackys looking oonetob brownsb
+    words: puzzled brought looking buzzard grinned stopped behind brown voice found laugh every thief next very when must and the now but own get joe
+
+assemblies from assemblies: 3000 seeded from 324 fixed assemblies; 292 melted away; 2498 different derived assemblies; 501 with no gap between members; 220 made only of members that are words
+  largest: ee | nfor | est … fa … bro | wn | sb   ·   nt | heb … ft | he | la | ugh | in   ·   nd | fa | th | er | fr | og | ga   ·   tt | le | jo | eo | tter | er … ow   ·   ar | me | rb | rown | wn … or | an   ·   in | gt | he … ar … ok | ee | po   ·   tt | le | jo | eo | tter … nu | ed   ·   oo | sm | ar | tf … tl | ej | oe   ·   he | ha | nd … ft … ep | ai | ls   ·   he | ne … bu | st | er | be | ar   ·   ou | rt … ro | ot | te | rs | ai   ·   ad | be | en | to … rt | tf | or   ·   bu | st | er | be | ar | ru | nning   ·   st | er | be | ar | li | ttle … na   ·   wn | th | at | bu | st … ou … li   ·   tg … an | nd | fa | th | er | fr   ·   li | tt | le | jo … co | nt | in   ·   tl | ej | oe … fi | nd | aw | or   ·   ou | ta | ke … littlej | oe | ot | te   ·   ce | li | tt | le | jo | eo | tt
+  made of words: we | re … in   ·   he … the | he   ·   the | he … is   ·   now | we | ll   ·   an … he … be   ·   the | he … re   ·   be … her | an   ·   to … the | he   ·   am | my … re   ·   he … as … he   ·   re … or | re   ·   as … in | the   ·   own | to | the   ·   to … ve | very   ·   the | ha | had   ·   oh | my | no   ·   at | do | own   ·   to … or   ·   re … ha   ·   he … very

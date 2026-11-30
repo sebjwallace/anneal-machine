@@ -1,0 +1,7 @@
+C233 · weak support and timing · "c _ t" held; a context adds w to "cat"'s own cell; 100 runs × 600 sweeps; share of the time either is whole that is "cat" (50% = no bias)
+
+  condition                         |     w 0   w 0.1  w 0.25   w 0.5     w 1
+  no tiring, temperature 0.1        |     52%     48%     54%     52%     51%
+  no tiring, temperature 0.2        |     50%     49%     50%     50%     52%
+  tiring 0.03, temperature 0.1      |     50%     51%     51%     53%     55%
+  tiring 0.03, temperature 0.2      |     51%     52%     53%     56%     60%

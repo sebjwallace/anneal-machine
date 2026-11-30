@@ -1,0 +1,29 @@
+C192 · arm: oracle · 160 sentences, ledger 3381 letters, no spaces, no boundaries
+ORACLE: level-1 kinds and the token ledger given by hand (ANIMAL, ADJ, VERB, PREP, PLACE; "the", "a", "and" as themselves)
+
+level 2: the same procedure over 901 tokens, from [ANIMAL] (given)
+  80 pieces held, 6 paying (2 tokens or more); 17 categories; 20 cues
+  heat (tokens spelled out): 901 644 644 496 247 247 247 247 247 184 184 0 0 26 26 13 13 13 13 13 13
+
+kinds of kinds (level-2 categories), members that take part, classed by what they are made of:
+  [the] 2: determiner 2
+      [the] [a]
+  [VERB] 2: verb (+ prep) 1, other (and) 1
+      [VERB] [and]
+  [the ADJ ANIMAL VERB] 6: other (det animal verb) 2, other (det adj animal verb) 1, prep phrase 1, other (det animal and) 1, other (prep) 1
+      [the ADJ ANIMAL VERB] [the ANIMAL VERB] [a ANIMAL VERB] [PREP the PLACE] [the ANIMAL and] [PREP]
+  [a] 2: determiner 2
+      [a] [the]
+  [the ADJ] 2: determiner 2
+      [the] [a]
+  [the ANIMAL VERB] 5: other (det animal verb) 2, prep phrase 1, other (prep) 1, other (det animal and) 1
+      [the ANIMAL VERB] [PREP the PLACE] [a ANIMAL VERB] [PREP] [the ANIMAL and]
+
+paying level-2 runs, most used first:
+  [PREP the PLACE] ×89   (prep det place)
+  [the ANIMAL VERB] ×72   (det animal verb)
+  [the ADJ ANIMAL] ×61   (det adj animal)
+  [the ADJ ANIMAL VERB] ×48   (det adj animal verb)
+  [a ANIMAL VERB] ×40   (det animal verb)
+  [the ANIMAL and] ×18   (det animal and)
+  of these 12, 4 are not a phrase on their own (by the shape classes above)

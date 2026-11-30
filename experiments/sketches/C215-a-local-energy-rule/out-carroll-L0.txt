@@ -1,0 +1,22 @@
+C215 · carroll-alice.txt · energy rule: local · one run, random seeds · loosening: none
+phase 1 (up to 2): 148 kept (words 32, phrases 2, fragments 114) · learnt page unexplained 28% · unseen: words whole 20%, cuts at a gap 34%, coverage 70%, read in whole phrases 0% · word gaps cut inside a noun phrase 87%, at punctuation 82% · new from loosening so far 0 · 3 s
+phase 2 (up to 3): 1543 kept (words 215, phrases 200, fragments 1128) · learnt page unexplained 8% · unseen: words whole 25%, cuts at a gap 48%, coverage 87%, read in whole phrases 9% · word gaps cut inside a noun phrase 75%, at punctuation 78% · new from loosening so far 0 · 21 s
+phase 3 (up to 4): 1593 kept (words 241, phrases 202, fragments 1150) · learnt page unexplained 5% · unseen: words whole 29%, cuts at a gap 52%, coverage 90%, read in whole phrases 10% · word gaps cut inside a noun phrase 75%, at punctuation 80% · new from loosening so far 0 · 24 s
+phase 4 (up to 5): 1599 kept (words 242, phrases 202, fragments 1155) · learnt page unexplained 5% · unseen: words whole 29%, cuts at a gap 52%, coverage 89%, read in whole phrases 10% · word gaps cut inside a noun phrase 75%, at punctuation 81% · new from loosening so far 0 · 28 s
+phase 5 (up to 6): 1604 kept (words 244, phrases 201, fragments 1159) · learnt page unexplained 4% · unseen: words whole 29%, cuts at a gap 52%, coverage 90%, read in whole phrases 10% · word gaps cut inside a noun phrase 75%, at punctuation 81% · new from loosening so far 0 · 31 s
+phase 6 (up to 7): 1606 kept (words 245, phrases 202, fragments 1159) · learnt page unexplained 4% · unseen: words whole 29%, cuts at a gap 52%, coverage 90%, read in whole phrases 10% · word gaps cut inside a noun phrase 75%, at punctuation 81% · new from loosening so far 0 · 34 s
+phase 7 (up to 7): 1606 kept (words 245, phrases 202, fragments 1159) · learnt page unexplained 4% · unseen: words whole 29%, cuts at a gap 52%, coverage 90%, read in whole phrases 10% · word gaps cut inside a noun phrase 75%, at punctuation 81% · new from loosening so far 0 · 37 s
+phase 8 (up to 7): 1607 kept (words 245, phrases 202, fragments 1160) · learnt page unexplained 4% · unseen: words whole 29%, cuts at a gap 52%, coverage 90%, read in whole phrases 10% · word gaps cut inside a noun phrase 75%, at punctuation 81% · new from loosening so far 0 · 39 s
+phase 9 (up to 7): 1607 kept (words 245, phrases 202, fragments 1160) · learnt page unexplained 4% · unseen: words whole 29%, cuts at a gap 52%, coverage 90%, read in whole phrases 10% · word gaps cut inside a noun phrase 75%, at punctuation 81% · new from loosening so far 0 · 42 s
+phase 10 (up to 7): 1607 kept (words 245, phrases 202, fragments 1160) · learnt page unexplained 4% · unseen: words whole 29%, cuts at a gap 52%, coverage 90%, read in whole phrases 10% · word gaps cut inside a noun phrase 75%, at punctuation 81% · new from loosening so far 0 · 44 s
+most used: and you it to ed was very an what all for of nt with the me but no ing ly on ould one id know like re its alice es
+most used phrases: said the (57) · she was (53) · in a (52) · a little (49) · and the (45) · it was (43) · to be (43) · of the (41) · i sh (40) · to the (39) · i ve (35) · that i (32) · in the (31) · it i (31) · the do (31) · said them (30) · at the (30) · a ve (29) · as she (28) · its a (27) · she said (26) · said the cat (26) · a me (25) · there was (24) · to get (23) · with the (23) · out of (22) · it and (21) · up and (21) · on the (20)
+longest phrases: said the cat (26) · said the do (9) · in a no (7) · a ve of (7) · on the i (6) · in go ve (5) · said the (57) · she was (53) · in a (52) · a little (49) · and the (45) · it was (43)
+unseen, read: king | i | cant | gon | o | low | er | saidthe | hatter | im | onthe | f | loo | ras | iti | s | then | youm | a | y | sit | down | theking | replied | here | theothe | r | g | u | i | nea | p | i | g | che | ered | and | was | s | up | pres | sed | com | ethat | finish | edthe | g | u | i | nea | p | i | g | s | thought | alice | now | w | e | shall
+  "themarchhare" read as "them | archhar | esaid" ×4, "them | archhar | ethe" ×2 (of 29)
+  "dormouse" read as "thedo | rmous | e" ×2, "thedo | rmous | esh" ×2 (of 36)
+  "temper" read as "t | emp | er" ×2, "rt | emp | erh" ×1 (of 7)
+  "floor" read as "f | loo | rin" ×1, "f | loo | rand" ×1 (of 2)
+  "give" read as "g | ive" ×10, "ning | ive" ×1 (of 14)
+  "whole" read as "ewho | lep" ×4, "thewh | ole" ×2 (of 10)
+  "mockturtle" read as "themockturt | le" ×9, "saidthem | ockturt | le" ×7 (of 54)

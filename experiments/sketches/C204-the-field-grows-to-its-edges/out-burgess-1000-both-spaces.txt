@@ -1,0 +1,23 @@
+C204 · burgess-busterbrown.txt · learnt on 72217 letters as one continuous ledger; read on the unseen last tenth (7954)
+  100 cues: 4110 candidates proposed so far, 1087 held (paying), 3023 discarded · 11 s
+  200 cues: 4121 candidates proposed so far, 1089 held (paying), 3032 discarded · 13 s
+  300 cues: 4121 candidates proposed so far, 1089 held (paying), 3032 discarded · 14 s
+  400 cues: 4121 candidates proposed so far, 1089 held (paying), 3032 discarded · 15 s
+  500 cues: 4121 candidates proposed so far, 1089 held (paying), 3032 discarded · 16 s
+  600 cues: 4122 candidates proposed so far, 1089 held (paying), 3033 discarded · 17 s
+  700 cues: 4123 candidates proposed so far, 1089 held (paying), 3034 discarded · 18 s
+  800 cues: 4123 candidates proposed so far, 1089 held (paying), 3034 discarded · 19 s
+  900 cues: 4123 candidates proposed so far, 1089 held (paying), 3034 discarded · 20 s
+  1000 cues: 4123 candidates proposed so far, 1089 held (paying), 3034 discarded · 21 s
+learning: 1000 cues, 21 s; 1089 pieces held, 3034 discarded
+
+unseen last tenth (the yardstick):
+  clean 53%  coverage 84%  words whole 39%  cuts at a word boundary 54% (chance 26%)
+  "the" read inside a piece 100%; mean piece length 3.9
+  most read: and(42) he(39) it(33) to(28) ed(25) the(22) er(19) ing(18) in(18) of(17) his(16) le(15) had(15) is(14) re(13) an(12) you(12) st(12) be(11) at(11) hi(11) ly(11) ight(11) all(10) as(10) or(10) see(9) pail(9) on(9) ess(9)
+  reads: [he][could]pe[er][out][and][see][without][be][ing][seen][of]c[ourse][chatterer][the][red][squirrel][and][happ][yja]ck[thegr]ay[squirrel]w[ere][there]t[herethe]y[all]s[at][in][agreat]circ[le][around][hi]m[each][where][he][felt]safe[but][where][he][couldsee][and][every][oneofthe]m[laugh][ing][and][making]fun[of][buster]t[hi]ef[thiefthief]sc[reame][dsammy]until[his]thro[at][wasso][re][the][wors][tof][it][was][buster]k[new][tha]t
+
+the learnt nine tenths:
+  clean 50%  coverage 87%  words whole 31%  cuts at a word boundary 55% (chance 26%)
+  "the" read inside a piece 98%; mean piece length 4.3
+  most read: and(296) he(229) ed(194) to(193) it(177) the(162) in(158) as(158) ing(155) of(110) be(102) is(100) er(96) re(95) all(93) for(91) his(87) had(80) out(75) on(73) hat(72) at(69) st(64) you(64) an(62) en(60) or(59) very(59) ou(57) le(56)

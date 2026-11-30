@@ -1,0 +1,73 @@
+C191 · arm: honest · 160 sentences, ledger 3381 letters, no spaces, no boundaries
+level 1: 529 pieces held, 83 paying; 38 categories; 40 cues
+  heat (letters spelled out): 3265 571 81 69 68 78 100 126 123 123 133 114 114 145 152 152 151 152 152 152 121 128 128 128 131 131 131 131 131 131 131 129 129 129 129 129 129 129 129 129 129
+  paying word (7): the hides rests shark swims waits turtle
+  paying words (47): bythe andthe ashark hidesa redeel restsa theold thered aturtle bigcrab craband nearthe oldfish rayeats reefthe restsby sandthe swimsby theblue thecrab thefish thesand theweed weedthe bigshark bluefish coralthe eatsnear eelhides eelrests hidesthe oldshark rayrests raywaits redshark reststhe rocksthe sandnear smallray swimsthe …
+  paying part (0): 
+  paying fragment (29): sthe snear safish sbythe sinthe tsnear sthebig aeelhide arayrest coralnea crabhide crabwait ereefthe erestsin fishswim hidesnea restsnea rthereef rthesand saturtle sharkwai snearthe swimsnea therayan theturtl tsnearth tstheray waitsnea waitsund
+  "coral" had no kind: asked about once (a cue), as in C189 and C190
+
+kinds from paying members: 11 (categories grouped by overlap ≥ 0.5)
+  K1~det+adj: 8 categories; core 4, 100% det adj: thered theblue theold thesmall
+  K2~verb+det: 5 categories; core 5, 80% verb det: andthe hidesthe hidesa reststhe restsa
+  K3~det+place: 4 categories; core 4, 100% det place: thesand thecoral therocks theweed
+  K4~adj+animal: 3 categories; core 10, 80% adj animal: oldfish bluefish turtle shark bigcrab smallray oldshark redeel redshark bigshark
+  K5~mixed: 3 categories; core 7, 57% verb: rests waits swims eatsnear restsby hides swimsby
+  K6~animal+verb: 3 categories; core 7, 71% animal verb: rayrests eelhides rayeats craband sandnear eelrests raywaits
+  K7~fragment: 2 categories; core 3, 100% fragment: crabhide fishswim crabwait
+  K8~place+det: 2 categories; core 3, 100% place det: rocksthe sandthe coralthe
+  K9~fragment: 2 categories; core 2, 100% fragment: rthereef rthesand
+  K10~fragment: 1 categories; core 3, 100% fragment: snearthe sinthe sbythe
+  K11~fragment: 1 categories; core 2, 100% fragment: sthe sthebig
+  "and" in the verbs' kind: no
+
+re-read in kinds: 602 tokens, 311 kinds (52%), 145 spelled letters
+  first sentences: ashark waitsthe K6~animal+verb underthe K8~place+det sharkwai tsnear K3~det+place nearthe K8~place+det K4~adj+animal K2~verb+det e e l a n d K1~det+adj K6~animal+verb
+  for comparison:  a shark waits / the eel hides under the rocks / the shark waits near the weed / near the coral the turtle rests
+
+level 2: the same procedure over 602 tokens, from [K1~det+adj] (given)
+  325 pieces held, 41 paying (2 tokens or more); 16 categories; 20 cues
+  heat (tokens spelled out): 602 365 230 231 232 227 211 205 205 205 210 207 231 231 231 233 233 215 203 210 210
+
+kinds of kinds (level-2 categories), members that take part, classed by what they are made of:
+  [K1~det+adj] 5: determiner 2, other (prep det) 1, other (prep det place det) 1, other (det adj fragment fragment) 1
+      [K1~det+adj] [a] [bythe] [nearthe K8~place+det] [K1~det+adj K7~fragment K11~fragment]
+  [K4~adj+animal] 5: other (adj animal verb det adj animal) 2, noun phrase 1, other (letter det letter) 1, other (letter letter letter) 1
+      [K4~adj+animal] [K4~adj+animal K2~verb+det K4~adj+animal] [r a y] [K4~adj+animal waitsthe K4~adj+animal] [e e l]
+  [K5~mixed] 2: other (mixed) 1, other (fragment letter fragment) 1
+      [K5~mixed] [waitsund e K9~fragment]
+  [K6~animal+verb] 7: other (fragment fragment det place) 2, other (animal verb) 1, other (animal verb fragment letter) 1, other (adj animal mixed) 1, other (letter letter letter) 1, other (letter) 1
+      [K6~animal+verb] [sharkwai tsnear K3~det+place] [K6~animal+verb therayan d] [K4~adj+animal K5~mixed] [K7~fragment snear K3~det+place] [e e l] [r]
+  [K3~det+place] 2: place phrase 1, other (letter letter det place) 1
+      [K3~det+place] [b y K3~det+place]
+  [K2~verb+det] 2: other (verb det) 2
+      [K2~verb+det] [waitsthe]
+  [a] 5: determiner 2, other (prep det place det) 1, other (prep det) 1, other (det animal mixed prep det) 1
+      [a] [K1~det+adj] [nearthe K8~place+det] [underthe] [theshark K5~mixed nearthe]
+  [K4~adj+animal K5~mixed] 2: other (adj animal mixed) 1, other (animal verb) 1
+      [K4~adj+animal K5~mixed] [K6~animal+verb]
+  [K7~fragment] 4: other (fragment) 1, other (fragment letter prep det) 1, other (adj animal verb det fragment) 1, other (letter) 1
+      [K7~fragment] [K7~fragment s underthe] [K4~adj+animal K2~verb+det K7~fragment] [t]
+  [K8~place+det] 3: other (place det) 3
+      [K8~place+det] [weedthe] [reefthe]
+  [theshark] 5: noun phrase 4, other (letter) 1
+      [theshark] [thecrab] [aturtle] [ashark] [h]
+  [e] 4: other (letter) 1, other (adj animal verb det) 1, noun phrase 1, other (letter letter letter) 1
+      [e] [K4~adj+animal K2~verb+det] [K4~adj+animal] [e e l]
+  [K4~adj+animal K2~verb+det] 6: other (adj animal verb det) 1, other (animal verb det animal verb det) 1, other (animal verb prep det place det) 1, other (fragment letter det) 1, other (fragment letter prep det) 1, other (letter letter letter) 1
+      [K4~adj+animal K2~verb+det] [K6~animal+verb theshark K2~verb+det] [K6~animal+verb underthe K8~place+det] [K7~fragment s a] [K7~fragment s underthe] [b i g]
+
+paying level-2 runs, most used first:
+  [K4~adj+animal K2~verb+det] ×20   (adj animal verb det)
+  [K4~adj+animal K5~mixed] ×17   (adj animal mixed)
+  [nearthe K8~place+det] ×14   (prep det place det)
+  [K2~verb+det K4~adj+animal] ×14   (verb det adj animal)
+  [K2~verb+det K6~animal+verb] ×11   (verb det animal verb)
+  [K1~det+adj K7~fragment] ×10   (det adj fragment)
+  [K10~fragment K8~place+det] ×9   (fragment place det)
+  [K1~det+adj K6~animal+verb] ×8   (det adj animal verb)
+  [K4~adj+animal K2~verb+det K4~adj+animal] ×7   (adj animal verb det adj animal)
+  [snear K3~det+place K1~det+adj] ×6   (fragment det place det adj)
+  [e a t] ×6   (letter det letter)
+  [K4~adj+animal K2~verb+det K7~fragment] ×6   (adj animal verb det fragment)
+  of these 12, 12 are not a phrase on their own (by the shape classes above)

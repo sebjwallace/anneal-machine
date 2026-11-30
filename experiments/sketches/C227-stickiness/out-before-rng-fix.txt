@@ -1,0 +1,86 @@
+C227 · stickiness · 6 places × 12 symbols; 10 stored items; X and Y differ at every place; 100 runs × 100 sweeps
+(composition = places held with X's symbol, places held with Y's; the rest free)
+
+baseline (temperature 0.1, exclusion 5, no tiring)
+  (4, 0)  from X: X 100%                         | from Y: X 100%                         | from nothing: X 100%                         | history changes the outcome in 0%
+  (3, 1)  from X: X 100%                         | from Y: X 100%                         | from nothing: X 100%                         | history changes the outcome in 0%
+  (2, 2)  from X: X 82%, nothing 18%             | from Y: Y 95%, nothing 5%              | from nothing: nothing 66%, Y 17%, X 17%      | history changes the outcome in 95%
+  (1, 3)  from X: Y 100%                         | from Y: Y 100%                         | from nothing: Y 100%                         | history changes the outcome in 0%
+  (0, 4)  from X: Y 100%                         | from Y: Y 100%                         | from nothing: Y 100%                         | history changes the outcome in 0%
+  (2, 0)  from X: X 100%                         | from Y: Y 100%                         | from nothing: X 50%, nothing 50%             | history changes the outcome in 100%
+  (1, 1)  from X: X 100%                         | from Y: Y 100%                         | from nothing: nothing 100%                   | history changes the outcome in 100%
+  (0, 2)  from X: Y 50%, X 50%                   | from Y: Y 100%                         | from nothing: Y 50%, nothing 50%             | history changes the outcome in 50%
+  (0, 0)  from X: X 100%                         | from Y: Y 100%                         | from nothing: nothing 100%                   | history changes the outcome in 100%
+  → sticky across 4 of 9 compositions (X from X, Y from Y); history changes the outcome in 49% of runs on average
+
+temperature 0.05
+  (4, 0)  from X: X 100%                         | from Y: X 100%                         | from nothing: X 100%                         | history changes the outcome in 0%
+  (3, 1)  from X: X 100%                         | from Y: both 100%                      | from nothing: X 100%                         | history changes the outcome in 100%
+  (2, 2)  from X: X 100%                         | from Y: Y 100%                         | from nothing: nothing 100%                   | history changes the outcome in 100%
+  (1, 3)  from X: both 100%                      | from Y: Y 100%                         | from nothing: Y 100%                         | history changes the outcome in 100%
+  (0, 4)  from X: Y 100%                         | from Y: Y 100%                         | from nothing: Y 100%                         | history changes the outcome in 0%
+  (2, 0)  from X: X 100%                         | from Y: Y 100%                         | from nothing: nothing 100%                   | history changes the outcome in 100%
+  (1, 1)  from X: X 100%                         | from Y: Y 100%                         | from nothing: nothing 100%                   | history changes the outcome in 100%
+  (0, 2)  from X: X 100%                         | from Y: Y 100%                         | from nothing: nothing 100%                   | history changes the outcome in 100%
+  (0, 0)  from X: X 100%                         | from Y: Y 100%                         | from nothing: nothing 100%                   | history changes the outcome in 100%
+  → sticky across 5 of 9 compositions (X from X, Y from Y); history changes the outcome in 78% of runs on average
+
+temperature 0.2
+  (4, 0)  from X: X 100%                         | from Y: X 100%                         | from nothing: X 100%                         | history changes the outcome in 0%
+  (3, 1)  from X: X 94%, nothing 6%              | from Y: X 94%, nothing 6%              | from nothing: X 94%, nothing 6%              | history changes the outcome in 0%
+  (2, 2)  from X: Y 35%, X 29%, nothing 24%, both 12% | from Y: Y 41%, nothing 24%, X 18%, both 17% | from nothing: Y 35%, X 30%, nothing 23%, both 12% | history changes the outcome in 11%
+  (1, 3)  from X: Y 100%                         | from Y: Y 100%                         | from nothing: Y 100%                         | history changes the outcome in 0%
+  (0, 4)  from X: Y 100%                         | from Y: Y 100%                         | from nothing: Y 100%                         | history changes the outcome in 0%
+  (2, 0)  from X: X 52%, other 48%               | from Y: other 50%, X 50%               | from nothing: other 50%, X 50%               | history changes the outcome in 2%
+  (1, 1)  from X: X 100%                         | from Y: Y 50%, nothing 50%             | from nothing: nothing 100%                   | history changes the outcome in 100%
+  (0, 2)  from X: Y 100%                         | from Y: Y 100%                         | from nothing: Y 100%                         | history changes the outcome in 0%
+  (0, 0)  from X: X 73%, nothing 27%             | from Y: Y 60%, other 21%, nothing 19%  | from nothing: nothing 95%, other 5%          | history changes the outcome in 81%
+  → sticky across 2 of 9 compositions (X from X, Y from Y); history changes the outcome in 22% of runs on average
+
+temperature 0.3
+  (4, 0)  from X: X 100%                         | from Y: X 100%                         | from nothing: X 100%                         | history changes the outcome in 0%
+  (3, 1)  from X: X 100%                         | from Y: X 100%                         | from nothing: X 100%                         | history changes the outcome in 0%
+  (2, 2)  from X: Y 42%, X 23%, nothing 17%, other 12%, both 6% | from Y: Y 40%, X 24%, nothing 18%, other 12%, both 6% | from nothing: Y 41%, X 23%, nothing 18%, other 12%, both 6% | history changes the outcome in 2%
+  (1, 3)  from X: Y 100%                         | from Y: Y 100%                         | from nothing: Y 100%                         | history changes the outcome in 0%
+  (0, 4)  from X: Y 100%                         | from Y: Y 100%                         | from nothing: Y 100%                         | history changes the outcome in 0%
+  (2, 0)  from X: X 54%, other 46%               | from Y: other 50%, X 50%               | from nothing: other 50%, X 50%               | history changes the outcome in 4%
+  (1, 1)  from X: nothing 100%                   | from Y: nothing 100%                   | from nothing: nothing 100%                   | history changes the outcome in 0%
+  (0, 2)  from X: Y 100%                         | from Y: Y 100%                         | from nothing: Y 100%                         | history changes the outcome in 0%
+  (0, 0)  from X: nothing 87%, X 13%             | from Y: nothing 85%, Y 10%, other 5%   | from nothing: nothing 100%                   | history changes the outcome in 15%
+  → sticky across 0 of 9 compositions (X from X, Y from Y); history changes the outcome in 2% of runs on average
+
+exclusion 3
+  (4, 0)  from X: X 100%                         | from Y: X 100%                         | from nothing: X 100%                         | history changes the outcome in 0%
+  (3, 1)  from X: X 100%                         | from Y: X 94%, both 6%                 | from nothing: X 100%                         | history changes the outcome in 6%
+  (2, 2)  from X: X 94%, Y 6%                    | from Y: Y 95%, nothing 5%              | from nothing: X 42%, nothing 40%, Y 18%      | history changes the outcome in 94%
+  (1, 3)  from X: Y 100%                         | from Y: Y 100%                         | from nothing: Y 100%                         | history changes the outcome in 0%
+  (0, 4)  from X: Y 100%                         | from Y: Y 100%                         | from nothing: Y 100%                         | history changes the outcome in 0%
+  (2, 0)  from X: X 100%                         | from Y: Y 100%                         | from nothing: nothing 50%, X 50%             | history changes the outcome in 100%
+  (1, 1)  from X: X 100%                         | from Y: Y 100%                         | from nothing: nothing 100%                   | history changes the outcome in 100%
+  (0, 2)  from X: other 50%, X 50%               | from Y: Y 100%                         | from nothing: Y 50%, nothing 50%             | history changes the outcome in 100%
+  (0, 0)  from X: X 100%                         | from Y: Y 100%                         | from nothing: nothing 100%                   | history changes the outcome in 100%
+  → sticky across 4 of 9 compositions (X from X, Y from Y); history changes the outcome in 56% of runs on average
+
+exclusion 10
+  (4, 0)  from X: X 100%                         | from Y: X 100%                         | from nothing: X 100%                         | history changes the outcome in 0%
+  (3, 1)  from X: X 100%                         | from Y: X 94%, both 6%                 | from nothing: X 100%                         | history changes the outcome in 6%
+  (2, 2)  from X: X 94%, Y 6%                    | from Y: Y 95%, nothing 5%              | from nothing: X 42%, nothing 40%, Y 18%      | history changes the outcome in 94%
+  (1, 3)  from X: Y 100%                         | from Y: Y 100%                         | from nothing: Y 100%                         | history changes the outcome in 0%
+  (0, 4)  from X: Y 100%                         | from Y: Y 100%                         | from nothing: Y 100%                         | history changes the outcome in 0%
+  (2, 0)  from X: X 100%                         | from Y: Y 100%                         | from nothing: nothing 50%, X 50%             | history changes the outcome in 100%
+  (1, 1)  from X: X 100%                         | from Y: Y 100%                         | from nothing: nothing 100%                   | history changes the outcome in 100%
+  (0, 2)  from X: other 50%, X 50%               | from Y: Y 100%                         | from nothing: Y 50%, nothing 50%             | history changes the outcome in 100%
+  (0, 0)  from X: X 100%                         | from Y: Y 100%                         | from nothing: nothing 100%                   | history changes the outcome in 100%
+  → sticky across 4 of 9 compositions (X from X, Y from Y); history changes the outcome in 56% of runs on average
+
+tiring 0.03
+  (4, 0)  from X: X 66%, nothing 22%, other 12%  | from Y: X 64%, nothing 24%, other 12%  | from nothing: X 64%, nothing 24%, other 12%  | history changes the outcome in 2%
+  (3, 1)  from X: X 64%, nothing 24%, other 12%  | from Y: X 64%, nothing 24%, other 12%  | from nothing: X 66%, nothing 22%, other 12%  | history changes the outcome in 0%
+  (2, 2)  from X: nothing 71%, Y 17%, X 12%      | from Y: nothing 70%, Y 18%, X 12%      | from nothing: nothing 70%, Y 18%, X 12%      | history changes the outcome in 1%
+  (1, 3)  from X: Y 59%, nothing 35%, other 6%   | from Y: Y 71%, nothing 29%             | from nothing: Y 70%, nothing 30%             | history changes the outcome in 12%
+  (0, 4)  from X: Y 76%, nothing 24%             | from Y: Y 76%, nothing 24%             | from nothing: Y 76%, nothing 24%             | history changes the outcome in 0%
+  (2, 0)  from X: nothing 96%, X 4%              | from Y: nothing 50%, X 50%             | from nothing: nothing 50%, X 50%             | history changes the outcome in 46%
+  (1, 1)  from X: nothing 100%                   | from Y: nothing 100%                   | from nothing: nothing 100%                   | history changes the outcome in 0%
+  (0, 2)  from X: nothing 100%                   | from Y: nothing 100%                   | from nothing: Y 50%, nothing 50%             | history changes the outcome in 0%
+  (0, 0)  from X: nothing 76%, X 24%             | from Y: nothing 96%, Y 4%              | from nothing: nothing 100%                   | history changes the outcome in 24%
+  → sticky across 0 of 9 compositions (X from X, Y from Y); history changes the outcome in 9% of runs on average

@@ -1,0 +1,17 @@
+C211 · carroll-alice.txt · 600 random seeds per phase, each grown across the whole page (C204's reach), kept by the one currency
+growth up to 2 letters: 112 candidates, 75 pay (words 22, runs 0, fragments 53) · unseen: words whole 14%, cuts at a gap 32%, coverage 70%
+    most used: th in er ou an ed to it he as at al on es en id sa re ha or ar is le of ew se sh ll
+growth up to 3 letters: 1718 candidates, 320 pay (words 90, runs 17, fragments 213) · unseen: words whole 35%, cuts at a gap 46%, coverage 80%
+    most used: the and ing to al in it she ed hat you ice her th aid was of ver as at all ent out er ter his ith not
+growth up to 4 letters: 3416 candidates, 620 pay (words 232, runs 61, fragments 327) · unseen: words whole 50%, cuts at a gap 53%, coverage 85%
+    most used: the and ing to in she al said ice you ther it ed as that of her th them an at was ould out with er very on
+growth up to 5 letters: 4372 candidates, 883 pay (words 317, runs 163, fragments 403) · unseen: words whole 47%, cuts at a gap 56%, coverage 87%
+    most used: the and said alice ing to you she it that in ed her thing with of ly was ar as they en re all for th ttle not
+growth up to 6 letters: 4884 candidates, 1032 pay (words 376, runs 234, fragments 422) · unseen: words whole 46%, cuts at a gap 58%, coverage 87%
+    most used: the and said alice to you it in ing she that ed er her ly with of as or was little ar all very andthe is thing no
+growth up to 7 letters: 5153 candidates, 1107 pay (words 407, runs 310, fragments 390) · unseen: words whole 41%, cuts at a gap 58%, coverage 88%
+    most used: and the alice to in it ed said ing you she of that ly as her er an saidthe ar was so for is all this what or
+growth up to 10 letters: 5285 candidates, 1211 pay (words 440, runs 392, fragments 379) · unseen: words whole 37%, cuts at a gap 58%, coverage 87%
+    most used: and to it in the ing alice ed that you er of so as for ly said on ar her very or all but is she saidalice what
+growth up to 16 letters: 5428 candidates, 1223 pay (words 441, runs 406, fragments 376) · unseen: words whole 37%, cuts at a gap 58%, coverage 88%
+    most used: and to it in the ing ed that you of as so said for ly alice er on her or but all very is she what at with

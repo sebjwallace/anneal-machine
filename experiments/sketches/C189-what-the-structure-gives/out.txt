@@ -1,0 +1,48 @@
+C189 · 160 sentences, ledger 3381 letters, no spaces, no boundaries
+structure: 954 pieces, 32 categories, 40 cues (C188's procedure from "fish")
+no kind yet for "coral": asking about it was taken as a cue, and intercomparing ran there once
+kind of "fish" (23: fish oldfish bluefish crab bigeel redfish ray eel ndtheray ndtheeel turtle ndaeel shark ndacrab oldcrab bigray bigcrab smallray …)
+kind of "swims" (19: swims waits hides eats rests and waitsin restsin eatsnear restsby hidesby hidesin swimsin swimsby eatsby waitsby andnear harkand …)
+kind of "coral" (20: coral rocks weednear eeland sand reef weed craband sharkand eelhides reefnear sandnear rayeats eelrests rayand rayswims rayhides fishand …)
+
+1 · Recall across kinds: other episodes like "A V P the L", the animal left free
+  "the eel hides under the rocks": truth 1, literal 1, through kinds 1 (of 1 found)
+  "the shark waits near the weed": truth 0, literal 0, through kinds 0 (of 0 found)
+  "the red shark waits near the reef": truth 4, literal 4, through kinds 4 (of 4 found)
+  "the big turtle rests in the weed": truth 2, literal 2, through kinds 2 (of 2 found)
+  literal: recall 88% (36 of 41), precision 100%
+  episodes with a different animal: 5 in truth; literal finds none by construction; through kinds 5 (100%)
+  through kinds: recall 100% (41 of 41), precision 93%
+
+2 · Habits: what most often follows each animal within 20 letters
+  fish: verbs swims(20) and(6) swimsby(6); places coral(7) reef(4) weed(3)   [habit: swims, coral]
+  shark: verbs waits(27) and(12) rests(9); places reef(8) rayrests(3) rocks(2)   [habit: waits, reef]
+  crab: verbs hides(26) and(17) waits(4); places sand(5) weed(3) reef(3)   [habit: hides, sand]
+  turtle: verbs rests(25) and(14) restsin(4); places weed(4) sand(3) eelrests(3)   [habit: rests, weed]
+  eel: verbs hides(23) and(10) rests(10); places rocks(4) eelhides(4) sand(2)   [habit: hides, rocks]
+  ray: verbs rests(17) and(13) hides(5); places sand(5) rocks(2) eelhides(2)   [habit: rests, sand]
+  preferred verb right: 6 of 6 exactly, 6 of 6 within a run; preferred place: 6 of 6 exactly, 6 of 6 within a run
+
+3 · Chains: turtle → its places → who else is there
+  turtle → weed → turtle(4) crab(3) fish(3)   [truth: turtle(8) fish(2) shark(2)]
+  turtle → sand → ray(5) crab(5) turtle(3)   [truth: crab(11) ray(9) turtle(2)]
+
+4 · Expectation: new stretches, never in the ledger, read with what is held
+  (read with the 259 pieces that belong to some kind)
+  habitual      "the crab hides under the sand" (IN LEDGER): read [thecrabh][i][d][esunder][the][sand]; unseen kind pairs 0 of 5, loose letters 2; habit crab→sand 14%
+  habitual      "the old turtle rests in the weed": read [theold][turtle][restsin][the][weed]; unseen kind pairs 0 of 4, loose letters 0; habit turtle→weed 13%
+  habitual      "the big shark waits near the reef" (IN LEDGER): read [thebig][shark][waits][nearthe][reef]; unseen kind pairs 0 of 4, loose letters 0; habit shark→reef 21%
+  habitual      "the small eel hides under the rocks": read [thesmall][eelhides][underthe][rocks]; unseen kind pairs 0 of 3, loose letters 0; habit eel→rocks 13%
+  against habit "the crab swims near the reef" (IN LEDGER): read [thecrab][swims][nearthe][reef]; unseen kind pairs 0 of 3, loose letters 0; habit crab→reef 9%
+  against habit "the old turtle waits by the coral": read [theold][turtle][waitsbyt][h][ec][o][r][a][l]; unseen kind pairs 0 of 8, loose letters 5; habit turtle→coral 3%
+  against habit "the big shark rests in the weed": read [thebig][shark][restsin][the][weed]; unseen kind pairs 0 of 4, loose letters 0; habit shark→weed 3%
+  against habit "the small eel eats by the sand": read [thesmall][eel][eatsbyt][h][es][and]; unseen kind pairs 1 of 5, loose letters 1; habit eel→sand 6%
+  ill formed    "the coral swims by the crab": read [the][coral][swimsbyt][h][ecrab]; unseen kind pairs 2 of 4, loose letters 1; habit crab→coral 9%
+  ill formed    "the reef hides under the turtle": read [ther][e][e][f][hidesund][er][theturtl][e]; unseen kind pairs 2 of 7, loose letters 4; habit turtle→reef 3%
+  ill formed    "swims the crab by the sand": read [swimsthe][crab][bythe][sand]; unseen kind pairs 1 of 3, loose letters 0; habit crab→sand 14%
+  ill formed    "the under shark reef the waits": read [the][und][er][shark][reefth][e][waits]; unseen kind pairs 3 of 6, loose letters 1; habit shark→reef 21%
+
+5 · Completion: "the shark … near the reef", the verb missing
+  by what follows "shark": waits(22) and(7) rests(4) hides(3)
+  by "shark … near": waits(10) hides(1) eats(1)
+  [habit: waits]

@@ -1,0 +1,23 @@
+C204 · burgess-busterbrown.txt · learnt on 57501 letters as one continuous ledger; read on the unseen last tenth (6319)
+  100 cues: 52368 candidates proposed so far, 1319 held (paying), 40359 discarded · 6 s
+  200 cues: 54443 candidates proposed so far, 1349 held (paying), 40517 discarded · 7 s
+  300 cues: 55394 candidates proposed so far, 1356 held (paying), 40575 discarded · 8 s
+  400 cues: 55907 candidates proposed so far, 1356 held (paying), 40628 discarded · 9 s
+  500 cues: 56288 candidates proposed so far, 1342 held (paying), 40674 discarded · 10 s
+  600 cues: 56480 candidates proposed so far, 1332 held (paying), 40709 discarded · 10 s
+  700 cues: 56599 candidates proposed so far, 1323 held (paying), 40725 discarded · 11 s
+  800 cues: 56625 candidates proposed so far, 1319 held (paying), 40735 discarded · 12 s
+  900 cues: 56629 candidates proposed so far, 1319 held (paying), 40735 discarded · 12 s
+  1000 cues: 56647 candidates proposed so far, 1315 held (paying), 40741 discarded · 13 s
+learning: 1000 cues, 13 s; 1315 pieces held, 40741 discarded
+
+unseen last tenth (the yardstick):
+  clean 81%  coverage 67%  words whole 30%  cuts at a word boundary 44% (chance 26%)
+  "the" read inside a piece 100%; mean piece length 5.2
+  most read: to(49) and(41) he(39) it(28) the(27) ing(22) in(21) his(17) that(16) all(11) you(11) had(11) buster(10) berries(9) was(8) hehad(8) are(8) they(7) where(7) but(7) more(7) thepail(7) this(7) farmerbrownsboy(7) there(6) when(6) with(6) could(6) him(5) very(5)
+  reads: [hecould]peerout[and]see[without][beings]een[ofcourse][chatterertheredsquirrel][and][happyjack][the]graysquirrel[were][there][there][they][all]sat[in]agreatcircle[around][him]each[where][hefelt]safe[but][where][hecouldsee][and]e[very][oneofthem][laughing][and][making]funof[buster][thiefthiefthief]sc[reamed][sammy][until][his]throat[was]sore[theworst]of[itwas][buster][knew][thateverybody]
+
+the learnt nine tenths:
+  clean 85%  coverage 83%  words whole 21%  cuts at a word boundary 54% (chance 26%)
+  "the" read inside a piece 99%; mean piece length 7.2
+  most read: and(232) to(209) he(170) the(162) it(145) in(118) that(81) ing(76) all(69) but(67) him(56) for(52) busterbear(51) was(49) had(48) now(47) his(46) farmerbrownsboy(44) buster(42) one(40) what(39) you(39) they(37) are(35) there(33) just(31) when(31) little(30) very(30) littlejoe(30)

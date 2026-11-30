@@ -1,0 +1,17 @@
+C193 · burgess-busterbrown.txt · learnt on the first nine tenths as one continuous ledger of 57501 letters (no buffers, no spaces); read on the last tenth, 6319 letters, nothing learnt
+first cue: [he], the most frequent letter pair (counted, declared)
+learning: 104 s; rounds of re-pricing up to 6; 10 cues; 56097 pieces held, 732 paying; 10 categories
+  heat (letters spelled out) cue by cue: 53751 7920 8895 10010 10675 13949 14626 15089 15565 15416 15558
+
+unseen last tenth (the yardstick):
+  clean 57%  coverage 63%  words whole 26%  cuts at a word boundary 41% (chance 26%)
+  letters loose 37%; "the" read inside a piece 96%; mean piece length 4.4 letters; describing costs 2.795 bits per letter
+  most read units: to(49) he(42) and(37) re(34) it(33) the(29) er(27) at(27) in(26) st(26) his(24) an(20) had(16) ing(15) th(15) that(15) was(14) berries(13) those(10) farmerb(10) rownsboy(10) itwas(9) thought(9) sterbear(9) with(9) there(8) sand(8) buster(7) hehad(7) thepail(7)
+  reads: [hecould]pe[er]out[and]see[without][being]seen[ofcourse][chatter][erthered][squirrel][and][happyjac]k[the]gray[squirrel]w[ere][there][there][the]yalls[at][in][agreat]circle[around][him]each[where][he]feltsafebut[where][he][couldsee][andevery][oneofthe]m[laughing][and]mak[ing]fun[ofbuster][thiefth][iefthief][screamed][sammy]until[his][th]ro[at][was]so[re][the]wors[to]f[itwas][buster]knew[that][everybod]yknew[that][itwas][truethat]awfulpail[was]proofof[it]iwishi[neverhad][thought]of[berries][growled][buster][to][himself]
+
+the learnt nine tenths, for comparison:
+  clean 57%  coverage 73%  words whole 23%  cuts at a word boundary 45% (chance 26%)
+  letters loose 27%; "the" read inside a piece 92%; mean piece length 5.1 letters; describing costs 2.405 bits per letter
+  most read units: to(421) and(278) he(258) it(221) the(215) in(211) re(204) er(170) st(164) at(158) an(156) that(115) ing(111) his(108) sterbear(104) for(102) was(101) had(93) farmerb(83) rownsboy(83) him(80) little(69) littlejo(65) th(60) enforest(60) buster(58) joeotter(44) itwas(43) with(42) what(42)
+
+held: 732 different pieces used in the learnt reading (memory about 24804 bits spelled out)

@@ -1,0 +1,15 @@
+C228 · only just supported · 100 runs × 200 sweeps; X's cell measured after the first 20 sweeps
+
+Part 1 · completion blocked (the other places hold different symbols)
+  X's places held (margin) | T 0.05: cell on · drop-outs per 100 sweeps | T 0.1: cell on · drop-outs per 100 sweeps | T 0.2: cell on · drop-outs per 100 sweeps | T 0.3: cell on · drop-outs per 100 sweeps
+  3 (0.5)                  | 100% ·  0.0              |  99% ·  0.6              |  92% ·  7.1              |  84% · 13.2
+  4 (1.5)                  | 100% ·  0.0              | 100% ·  0.0              | 100% ·  0.1              |  99% ·  0.6
+  5 (2.5)                  | 100% ·  0.0              | 100% ·  0.0              | 100% ·  0.0              | 100% ·  0.0
+  6 (3.5)                  | 100% ·  0.0              | 100% ·  0.0              | 100% ·  0.0              | 100% ·  0.0
+
+Part 2 · completion free (the other places are blank)
+  X's places held (margin) | T 0.05: cell on · drop-outs per 100 sweeps | T 0.1: cell on · drop-outs per 100 sweeps | T 0.2: cell on · drop-outs per 100 sweeps | T 0.3: cell on · drop-outs per 100 sweeps
+  3 (0.5)                  | 100% ·  0.0              | 100% ·  0.0              | 100% ·  0.1              | 100% ·  0.3
+  4 (1.5)                  | 100% ·  0.0              | 100% ·  0.0              | 100% ·  0.0              | 100% ·  0.1
+  5 (2.5)                  | 100% ·  0.0              | 100% ·  0.0              | 100% ·  0.0              | 100% ·  0.0
+  6 (3.5)                  | 100% ·  0.0              | 100% ·  0.0              | 100% ·  0.0              | 100% ·  0.0

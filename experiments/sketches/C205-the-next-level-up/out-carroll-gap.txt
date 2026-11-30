@@ -1,0 +1,23 @@
+  loose letters: 34% of level-1 tokens in the learnt ledger, 13% of unseen letters
+C205 · carroll-alice.txt · level 1 (C204, both edges): 1206 pieces, 1000 cues, 12 s; the learnt ledger reads as 28400 tokens
+kinds: 33, from 517 of 580 frequent tokens; purity by part of speech 27% (scoring only)
+  K0 (PREP 20%): and as in ar olde re an or li elve on it ingthe me … 416
+  K1 (-): thequeen theking themarchhare thedormouse themouse thedodo therabbit
+  K2 (VERB 83%): wenton asked hadbeen hastily waited looked felt remarked
+  K3 (PREP 63%): over back before shesaid
+  K4 (NOUN 100%): way question reason hedgehog conversation
+  K5 (ADV 98%): just toget expla still
+  K6 (NOUN 57%): walk answer sound sigh pass
+  K7 (ADJ 75%): great herhead large likethe party
+  K8 (VERB 93%): talking trying seem beginning coming
+  K9 (VERB 67%): know turn foot listen
+  K10 (VERB 96%): made found called
+  K11 (-): atlast todo shethought
+
+A · over raw tokens: 0 level-2 pieces held, 0 discarded, 0 s
+  unseen tenth: level 2 cuts 100% of word gaps · inside a noun phrase 100% (230) · at punctuation 100% (437)
+  most used level-2 pieces: 
+
+B · over kinds: 160 level-2 pieces held, 88 discarded, 1 s
+  unseen tenth: level 2 cuts 67% of word gaps · inside a noun phrase 77% (230) · at punctuation 69% (437)
+  most used level-2 pieces: {and/as/in} + {and/as/in} (3007) · {and/as/in} + {and/as/in} + {and/as/in} (644) · {and/as/in} + {thequeen/theking/themarchhare} (64) · {over/back/before} + {and/as/in} (53) · {thequeen/theking/themarchhare} + {and/as/in} (52) · {and/as/in} + {wenton/asked/hadbeen} (38) · {just/toget/expla} + {and/as/in} (32) · {and/as/in} + {way/question/reason} (30) · {way/question/reason} + {and/as/in} (27) · {and/as/in} + {know/turn/foot} (25) · {and/as/in} + {great/herhead/large} (25) · {talking/trying/seem} + {and/as/in} (24)

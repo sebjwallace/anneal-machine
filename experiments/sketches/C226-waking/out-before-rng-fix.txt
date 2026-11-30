@@ -1,0 +1,37 @@
+C226 · waking · six places; A symbols each; M stored items; 100 trials per setting
+
+A 6, M 20 · waking count 1.40 (other items sharing 3+ places with an item, on average)
+  1 · woken while the item is held, by places shared: 0: 0% (of 634) · 1: 0% (of 705) · 2: 1% (of 411) · 3: 99% (of 121) · 4: 100% (of 29) · 5: –
+  2 · let go: different assemblies on for 10+ sweeps 3.0 (15% of memory), of which woken by a chain 0.5 · at the end: a mixture 42%, the first item 31%, the first item, with others on 26%, another item 1%
+
+A 6, M 80 · waking count 4.85 (other items sharing 3+ places with an item, on average)
+  1 · woken while the item is held, by places shared: 0: 0% (of 2456) · 1: 1% (of 3336) · 2: 4% (of 1612) · 3: 99% (of 427) · 4: 100% (of 67) · 5: 100% (of 2)
+  2 · let go: different assemblies on for 10+ sweeps 9.0 (11% of memory), of which woken by a chain 3.0 · at the end: the first item, with others on 70%, a mixture 28%, the first item 1%, another item 1%
+
+A 6, M 320 · waking count 19.51 (other items sharing 3+ places with an item, on average)
+  1 · woken while the item is held, by places shared: 0: 100% (of 10776) · 1: 100% (of 12695) · 2: 100% (of 6492) · 3: 100% (of 1634) · 4: 100% (of 286) · 5: 100% (of 17)
+  2 · let go: different assemblies on for 10+ sweeps 320.0 (100% of memory), of which woken by a chain 299.6 · at the end: the first item, with others on 100%
+
+A 12, M 20 · waking count 0.40 (other items sharing 3+ places with an item, on average)
+  1 · woken while the item is held, by places shared: 0: 0% (of 1132) · 1: 0% (of 556) · 2: 1% (of 168) · 3: 100% (of 44) · 4: – · 5: –
+  2 · let go: different assemblies on for 10+ sweeps 1.6 (8% of memory), of which woken by a chain 0.1 · at the end: the first item 60%, a mixture 27%, the first item, with others on 11%, another item 2%
+
+A 12, M 80 · waking count 0.90 (other items sharing 3+ places with an item, on average)
+  1 · woken while the item is held, by places shared: 0: 0% (of 4634) · 1: 0% (of 2584) · 2: 1% (of 575) · 3: 100% (of 105) · 4: 100% (of 2) · 5: –
+  2 · let go: different assemblies on for 10+ sweeps 2.5 (3% of memory), of which woken by a chain 0.4 · at the end: a mixture 59%, the first item 20%, the first item, with others on 20%, another item 1%
+
+A 12, M 320 · waking count 2.94 (other items sharing 3+ places with an item, on average)
+  1 · woken while the item is held, by places shared: 0: 0% (of 18921) · 1: 0% (of 10321) · 2: 1% (of 2349) · 3: 99% (of 279) · 4: 100% (of 30) · 5: –
+  2 · let go: different assemblies on for 10+ sweeps 4.7 (1% of memory), of which woken by a chain 0.7 · at the end: the first item, with others on 62%, a mixture 36%, the first item 1%, another item 1%
+
+A 24, M 20 · waking count 0.00 (other items sharing 3+ places with an item, on average)
+  1 · woken while the item is held, by places shared: 0: 0% (of 1544) · 1: 0% (of 333) · 2: 0% (of 23) · 3: – · 4: – · 5: –
+  2 · let go: different assemblies on for 10+ sweeps 1.0 (5% of memory), of which woken by a chain 0.0 · at the end: the first item 95%, a mixture 4%, the first item, with others on 1%
+
+A 24, M 80 · waking count 0.07 (other items sharing 3+ places with an item, on average)
+  1 · woken while the item is held, by places shared: 0: 0% (of 6240) · 1: 0% (of 1519) · 2: 1% (of 133) · 3: 100% (of 8) · 4: – · 5: –
+  2 · let go: different assemblies on for 10+ sweeps 1.1 (1% of memory), of which woken by a chain 0.1 · at the end: the first item 85%, a mixture 13%, the first item, with others on 2%
+
+A 24, M 320 · waking count 0.56 (other items sharing 3+ places with an item, on average)
+  1 · woken while the item is held, by places shared: 0: 0% (of 24883) · 1: 0% (of 6247) · 2: 0% (of 726) · 3: 100% (of 41) · 4: 100% (of 3) · 5: –
+  2 · let go: different assemblies on for 10+ sweeps 1.7 (1% of memory), of which woken by a chain 0.3 · at the end: the first item 52%, a mixture 34%, the first item, with others on 11%, another item 3%

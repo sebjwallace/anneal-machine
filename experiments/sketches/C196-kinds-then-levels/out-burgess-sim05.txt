@@ -1,0 +1,59 @@
+C196 · burgess-busterbrown.txt · level 1 as C195; kinds by fringe overlap (average linkage, similarity at least 0.5); level 2 reach 2
+level 1: 1423 cores; 360 units occur at least 10 times; 39 kinds formed from 107 of them
+kinds' purity by part of speech (scoring only), over occurrences that are whole words: 89%
+  K0 (583 uses; mostly DET 100%): the inthe
+  K1 (369 uses; mostly PRON 94%): he never
+  K4 (356 uses; mostly NOUN 48%): m r
+  K7 (296 uses; mostly VERB 99%): had couldnt ard knew kept has felt wasso came took
+  K2 (288 uses; mostly VERB 65%): s ands
+  K3 (239 uses; mostly PREP 68%): that yousee
+  K6 (216 uses; mostly VERB 100%): f dont will
+  K5 (199 uses; mostly NOUN 96%): buster edbuster
+  K16 (194 uses; mostly NOUN 39%): fish laugh look morn com watch excit
+  K9 (169 uses; mostly - 0%): gre hadbe list se
+  K11 (161 uses; mostly ADV 88%): when then until once
+  K10 (144 uses; mostly DET 96%): all onto eof oneof ched
+  K25 (126 uses; mostly ADJ 65%): great pail next same rewas first
+  K22 (111 uses; mostly - 0%): ad rook erri reak
+  K8 (110 uses; mostly NOUN 100%): h ight
+  K14 (105 uses; mostly NOUN 100%): forest ough mea
+  K15 (98 uses; mostly NUM 58%): thing one
+  K13 (94 uses; mostly DET 96%): some no
+
+arm A, plain recursion over units:
+  unseen tenth: cuts 30% of all word gaps · inside a noun phrase 22% (120 gaps) · at punctuation 49% (183 gaps)
+  level-2 cores (stretches of at least two recurring at least twice): 248; mean length 3.0
+    buster + bear  (62)
+    far + merb + rown + sboy  (43)
+    the + gre + en + forest  (21)
+    littlejoe + otter  (16)
+    the + y  (16)
+    i + f  (15)
+    c + a + ught  (12)
+    he + had  (11)
+    him + self  (10)
+    the + laugh + ing + b + rook  (10)
+    inthe + gre + en + forest  (10)
+    gre + en + forest  (9)
+    b + ad  (9)
+    v + o + ice  (8)
+  reads: hecould | pe er | out and see | with out | be ing | se en | of cou rse | cha tterer ther edsqui rrel | and happ y j ack thegr aysqui rrel | w er ethere | there the y all sat in agreat | c i r c lear ound him e ach | where he felt | saf e but | where hecould see | and every | oneof them | laugh ing and m aking | f unof buster thi efthi efthi e f | s c rea m | e dsammy | until his | th
+
+arm B, over kinds:
+  unseen tenth: cuts 31% of all word gaps · inside a noun phrase 23% (120 gaps) · at punctuation 49% (183 gaps)
+  level-2 cores (stretches of at least two recurring at least twice): 231; mean length 3.1
+    K1{he/never} + K7{had/couldnt/ard}  (65)
+    K5{buster/edbuster} + bear  (61)
+    far + merb + rown + sboy  (38)
+    K0{the/inthe} + K9{gre/hadbe/list} + en + K14{forest/ough/mea}  (38)
+    K16{fish/laugh/look} + ing  (33)
+    K9{gre/hadbe/list} + en  (30)
+    K0{the/inthe} + K25{great/pail/next}  (22)
+    K11{when/then/until} + K1{he/never}  (20)
+    i + K6{f/dont/will}  (19)
+    K4{m/r} + y  (15)
+    K11{when/then/until} + K1{he/never} + K7{had/couldnt/ard}  (14)
+    b + K22{ad/rook/erri}  (14)
+    c + a + K23{fraid/ught}  (13)
+    littlejoe + otter  (12)
+  reads: hecould | pe er | out and see | with out | be ing | se en | of cou rse | cha tterer ther edsqui rrel | and happ y j ack thegr aysqui rrel | w er ethere | there the y all sat in agreat | c i r c lear | ound him | e ach | where he felt | saf e but | where hecould see | and every | oneof them | laugh ing and | m aking | f unof buster thi efthi efthi e f | s c rea m | e dsammy | until his | th

@@ -1,0 +1,17 @@
+C193 · burgess-busterbrown.txt · learnt on the first nine tenths as one continuous ledger of 57501 letters (no buffers, no spaces); read on the last tenth, 6319 letters, nothing learnt
+first cue: [he], the most frequent letter pair (counted, declared)
+learning: 353 s; rounds of re-pricing up to 60; 40 cues; 63209 pieces held, 715 paying; 40 categories
+  heat (letters spelled out) cue by cue: 53751 8896 10675 14626 15565 15558 16975 16760 17113 17136 17835 17996 18082 18162 18251 18234 18282 17762 17747 17729 17751
+
+unseen last tenth (the yardstick):
+  clean 61%  coverage 56%  words whole 24%  cuts at a word boundary 39% (chance 26%)
+  letters loose 44%; "the" read inside a piece 98%; mean piece length 4.6 letters; describing costs 2.925 bits per letter
+  most read units: he(51) and(50) it(38) the(36) his(29) er(25) in(24) th(23) ing(21) an(20) that(19) was(14) had(12) berries(11) farmerb(10) rownsboy(10) there(9) thought(9) itwas(8) buster(8) with(8) sterbear(7) hehad(7) thepail(7) for(7) thing(6) thenhe(6) said(6) ere(5) ever(5)
+  reads: [hecould]pe[er]out[and]see[without][being]seen[ofcourse][chatter][erthered][squirrel][and][happyjac]k[the]gray[squirrel]w[ere][there][there][the]yallsat[in][agreat]circle[around]himeach[wherehe]feltsafebut[wherehe][couldsee][andevery][oneofthe]m[laughing][and]mak[ing]fun[ofbuster][thiefth][iefthief]screamed[sammy]until[his][th]roat[was]sore[the]worstof[itwas][buster]knew[that][everybod]yknew[that][itwas][truethat]awfulpail[was]proofof[it]iwishi[neverhad][thought]of[berries]growle[dbuster]to[himself]
+
+the learnt nine tenths, for comparison:
+  clean 60%  coverage 69%  words whole 21%  cuts at a word boundary 43% (chance 26%)
+  letters loose 31%; "the" read inside a piece 93%; mean piece length 5.4 letters; describing costs 2.464 bits per letter
+  most read units: and(340) he(323) it(253) the(247) in(199) an(167) er(157) that(128) his(123) ing(112) th(98) for(96) sterbear(94) farmerb(86) was(83) rownsboy(83) little(82) had(76) littlejo(67) buster(64) enforest(57) there(52) itwas(44) joeotter(42) ere(41) what(40) very(38) hewas(35) blacky(34) just(34)
+
+held: 715 different pieces used in the learnt reading (memory about 24517 bits spelled out)

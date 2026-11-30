@@ -1,0 +1,7 @@
+C234 · binding by timing · four rhythms; 50 runs × 4000 sweeps; temperature 0.1; shares of sweeps after the first 200
+
+  condition                         | object 1 clean | object 2 clean | swapped | all four on | runs where both objects get 10%+
+  1 full (support 1, competition 2) |       49%      |       49%      |    0%   |      0%     | 50 of 50
+  2 no support                      |       25%      |       25%      |   49%   |      0%     | 48 of 50
+  3 no competition                  |       17%      |       17%      |    0%   |     58%     | 49 of 50
+  4 no tiring                       |       51%      |       42%      |    0%   |      7%     | 5 of 50

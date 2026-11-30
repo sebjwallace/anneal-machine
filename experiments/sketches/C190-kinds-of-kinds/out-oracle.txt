@@ -1,0 +1,103 @@
+C190 · arm: oracle
+level 1 (C189's structure): 988 pieces, 33 categories, 40 cues
+
+Intercomparing the kinds: 33 categories compared in pairs, grouped into 26 kinds (overlap ≥ 0.5)
+  K1: from 4 categories (cues waits, hides, and, swims); all members 19, 68% run or fragment; core 16, 63% run or fragment: waits hides eats rests and waitsin restsin eatsnear swims restsby hidesby hidesin swimsin swimsby eatsby waitsby
+  K2: from 3 categories (cues hid, hidesund, andth); all members 14, 100% run or fragment; core 9, 100% run or fragment: hid reststh hidesth andth eatsth waitsth swimsth hidesund waitsund
+  K3: from 3 categories (cues hide, swim, wait); all members 5, 100% run or fragment; core 5, 100% run or fragment: hide rest wait eat swim
+  K4: from 1 categories (cues fish); all members 23, 74% run or fragment; core 23, 74% run or fragment: fish oldfish bluefish crab bigeel redfish ray eel ndtheray ndtheeel turtle ndaeel shark ndacrab oldcrab bigray bigcrab smallray oldshark redeel blueeel sandaray redshark
+  K26: from 1 categories (cues coral); all members 20, 75% run or fragment; core 20, 75% run or fragment: coral rocks weednear eeland sand reef weed craband sharkand eelhides reefnear sandnear rayeats eelrests rayand rayswims rayhides fishand raywaits rayrests
+  "and" in the verbs' core: yes; in all its members: yes
+
+ORACLE: level-1 kinds given by hand from the grammar (animal, adj, verb, prep, place); "the", "a", "and" as themselves
+
+Re-read in kinds: 901 tokens, 590 of them kinds (65%), 40 loose letters
+  the first sentences: a ANIMAL VERB the ANIMAL VERB PREP the PLACE the ANIMAL VERB PREP the PLACE PREP the PLACE the ANIMAL VERB the
+  for comparison:      a shark waits / the eel hides under the rocks / the shark waits near the weed / near the coral the turtle rests
+
+Level 2: the same procedure over the tokens, from [ANIMAL] (given), reach 4 tokens, at most 20 cues
+#1
+  cue [ANIMAL]: 191 occurrences
+  stands where it stands: [ADJ ANIMAL](360) [PLACE the ANIMAL](90) [PLACE a ANIMAL](34)
+  heat: 84 of 901 tokens not in a level-2 run (9%)
+#2
+  cue [VERB PREP the PLACE]: 74 occurrences
+  stands where it stands: [VERB](746) [and](314) [VERB PREP](220)
+  heat: 41 of 901 tokens not in a level-2 run (5%)
+#3
+  cue [VERB PREP]: 74 occurrences
+  stands where it stands: -
+  heat: 21 of 901 tokens not in a level-2 run (2%)
+#4
+  cue [VERB]: 160 occurrences
+  stands where it stands: [VERB PREP](187) [and](174)
+  heat: 19 of 901 tokens not in a level-2 run (2%)
+#5
+  cue [the]: 240 occurrences
+  stands where it stands: [the ADJ](458) [a](250)
+  heat: 1 of 901 tokens not in a level-2 run (0%)
+#6
+  cue [the ANIMAL]: 90 occurrences
+  stands where it stands: [the ADJ ANIMAL](314) [a ANIMAL](162)
+  heat: 1 of 901 tokens not in a level-2 run (0%)
+#7
+  cue [ANIMAL and the ANIMAL]: 20 occurrences
+  stands where it stands: [ANIMAL](279) [ADJ ANIMAL](45)
+  heat: 1 of 901 tokens not in a level-2 run (0%)
+#8
+  cue [a]: 40 occurrences
+  stands where it stands: [the](165) [the ADJ](115)
+  heat: 1 of 901 tokens not in a level-2 run (0%)
+  … 20 cues processed; heat curve (tokens not in a level-2 run): 84 41 21 19 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+
+Kinds of kinds (level-2 categories): each member classed by what it is made of
+  [ANIMAL] (4 members): other: place det animal 2, animal 1, other: adj animal 1
+      e.g. [ANIMAL] [PLACE the ANIMAL] [ADJ ANIMAL] [PLACE a ANIMAL]
+  [VERB PREP the PLACE] (4 members): verb (+ prep) 2, other: verb prep det place 1, other: and 1
+      e.g. [VERB PREP the PLACE] [VERB PREP] [VERB] [and]
+  [VERB] (3 members): verb (+ prep) 2, other: and 1
+      e.g. [VERB] [and] [VERB PREP]
+  [the] (3 members): other: det 2, other: det adj 1
+      e.g. [the] [a] [the ADJ]
+  [the ANIMAL] (3 members): noun phrase 3
+      e.g. [the ANIMAL] [a ANIMAL] [the ADJ ANIMAL]
+  [ANIMAL and the ANIMAL] (3 members): other: animal and det animal 1, animal 1, other: adj animal 1
+      e.g. [ANIMAL and the ANIMAL] [ANIMAL] [ADJ ANIMAL]
+  [a] (3 members): other: det 2, other: det adj 1
+      e.g. [a] [the] [the ADJ]
+  [ANIMAL VERB the] (7 members): other: animal verb det 2, other: place det 2, other: adj 1, other: place det adj 1, other: animal and det 1
+      e.g. [ANIMAL VERB the] [ANIMAL VERB a] [PLACE the] [ADJ] [PLACE the ADJ] [PLACE a] [ANIMAL and the]
+  [a ANIMAL VERB the] (4 members): other: det 2, other: det animal verb det 1, other: det adj 1
+      e.g. [a ANIMAL VERB the] [the] [the ADJ] [a]
+  [PREP the PLACE the] (4 members): other: det 2, other: prep det place det 1, other: det adj 1
+      e.g. [PREP the PLACE the] [the] [a] [the ADJ]
+  [the ANIMAL VERB the] (4 members): other: det 2, other: det animal verb det 1, other: det adj 1
+      e.g. [the ANIMAL VERB the] [the] [the ADJ] [a]
+  [the ADJ] (3 members): other: det 2, other: det adj 1
+      e.g. [the ADJ] [the] [a]
+  [ANIMAL and the ADJ] (8 members): other: place det 2, other: animal verb det 2, other: animal and det adj 1, other: adj 1, other: animal and det 1, other: place det adj 1
+      e.g. [ANIMAL and the ADJ] [ADJ] [ANIMAL and the] [PLACE the] [ANIMAL VERB a] [PLACE the ADJ] [PLACE a] [ANIMAL VERB the]
+  [ANIMAL VERB the ADJ] (8 members): other: animal verb det 2, other: place det 2, other: animal verb det adj 1, other: animal and det 1, other: adj 1, other: place det adj 1
+      e.g. [ANIMAL VERB the ADJ] [ANIMAL and the] [ANIMAL VERB the] [ANIMAL VERB a] [ADJ] [PLACE the] [PLACE the ADJ] [PLACE a]
+  [ADJ ANIMAL and the] (8 members): other: place det 2, other: animal verb det 2, other: adj animal and det 1, other: adj 1, other: place det adj 1, other: animal and det 1
+      e.g. [ADJ ANIMAL and the] [PLACE the] [ADJ] [ANIMAL VERB a] [PLACE the ADJ] [PLACE a] [ANIMAL and the] [ANIMAL VERB the]
+  [ANIMAL and the] (7 members): other: place det 2, other: animal verb det 2, other: animal and det 1, other: adj 1, other: place det adj 1
+      e.g. [ANIMAL and the] [PLACE the] [ANIMAL VERB the] [ANIMAL VERB a] [ADJ] [PLACE the ADJ] [PLACE a]
+  [ANIMAL VERB a] (7 members): other: animal verb det 2, other: place det 2, other: adj 1, other: place det adj 1, other: animal and det 1
+      e.g. [ANIMAL VERB a] [PLACE the] [ADJ] [PLACE the ADJ] [PLACE a] [ANIMAL and the] [ANIMAL VERB the]
+  [the ANIMAL VERB a] (4 members): other: det 2, other: det animal verb det 1, other: det adj 1
+      e.g. [the ANIMAL VERB a] [the ADJ] [the] [a]
+  [the PLACE the ADJ] (3 members): other: det place det 2, other: det place det adj 1
+      e.g. [the PLACE the ADJ] [the PLACE the] [the PLACE a]
+
+Longest recurring level-2 runs (by occurrences):
+  [PREP the PLACE] ×89   (prep det place)
+  [VERB PREP the PLACE] ×74   (verb prep det place)
+  [ANIMAL VERB PREP] ×74   (animal verb prep)
+  [ANIMAL VERB PREP the] ×74   (animal verb prep det)
+  [the ANIMAL VERB] ×72   (det animal verb)
+  [PREP the PLACE the] ×62   (prep det place det)
+  [the PLACE the] ×62   (det place det)
+  [the ADJ ANIMAL] ×61   (det adj animal)
+  [ANIMAL VERB the] ×58   (animal verb det)
+  [the ADJ ANIMAL VERB] ×48   (det adj animal verb)

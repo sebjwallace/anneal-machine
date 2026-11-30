@@ -1,0 +1,23 @@
+  loose letters: 34% of level-1 tokens in the learnt ledger, 13% of unseen letters
+C205 · carroll-alice.txt · level 1 (C204, both edges): 1206 pieces, 1000 cues, 11 s; the learnt ledger reads as 28400 tokens
+kinds: 76, from 227 of 580 frequent tokens; purity by part of speech 81% (scoring only)
+  K0 (-): thequeen themarchhare thedormouse themouse theking thedodo therabbit
+  K1 (-): con alicewas lookedat shout theother thebaby alarge thewords
+  K2 (VERB 80%): wenton looked venture felt hadbeen asked waited hastily remarked
+  K3 (-): er icul
+  K4 (VERB 99%): were might mean wouldnt did
+  K5 (-): saidalice saidthemockturtle
+  K6 (VERB 54%): back trying seem andbegan beginning coming edherself
+  K7 (ADV 96%): not never
+  K8 (ADV 55%): much soon glad queer shor
+  K9 (PRON 100%): his their
+  K10 (-): themockturtle thegryphon thehatter
+  K11 (VERB 98%): make called made found
+
+A · over raw tokens: 0 level-2 pieces held, 0 discarded, 0 s
+  unseen tenth: level 2 cuts 100% of word gaps · inside a noun phrase 100% (230) · at punctuation 100% (437)
+  most used level-2 pieces: 
+
+B · over kinds: 10 level-2 pieces held, 0 discarded, 0 s
+  unseen tenth: level 2 cuts 99% of word gaps · inside a noun phrase 100% (230) · at punctuation 100% (437)
+  most used level-2 pieces: said + {thequeen/themarchhare/thedormouse} (42) · alice + {wenton/looked/venture} (32) · and + {con/alicewas/lookedat} (28) · {back/trying/seem} + to (27) · {diff/execution/hisp} + {er/icul} (27) · you + {were/might/mean} (22) · to + {wor/scho/learn} (20) · {took/whatis/finished} + the (16) · {round/thedoor/thehouse} + and (10) · as + {much/soon/glad} (7)

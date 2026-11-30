@@ -1,0 +1,24 @@
+C194 · weaving · carroll-alice.txt · no spaces · learnt on 96743 letters as one ledger, read on the unseen last tenth (10942)
+weaving: 0.7 s; 97078 compounds recur at least twice; 2523 cores (closed on both sides); 2463 compounds reached the 14-letter limit
+  cores that are a word: 523 (21% of cores, 44% by strength): the(2087) it(1227) and(869) she(578) you(456) said(397) alice(370) that(289) all(275) not(214) for(209) one(194) its(191) with(188) very(174) but(170) had(165) ill(160) thing(158) eat(151) ever(149) what(132) this(126) little(117) how(107) ought(107) look(95) down(94) ink(93) like(93)
+  cores that are a run of words: 1412 (56% of cores, 36% by strength): eve(190) saidthe(181) ina(159) ough(136) ofthe(128) andthe(126) ouse(124) ant(109) edto(105) saidalice(104) sho(97) inthe(93) ind(90) atthe(90) edthe(86) sha(84) tothe(84) tion(81) ive(79) ove(78) ehe(76) itwas(76) toher(72) ins(61) ine(58) tobe(58) thequeen(58) alittle(57) asshe(56) onthe(54)
+  cores that are a part or fragment: 588 (23% of cores, 21% by strength): ing(867) ar(675) ch(416) ould(197) ofth(154) andth(152) und(120) que(112) ight(112) self(110) nce(102) ound(93) ngto(84) ngth(82) ingto(82) ingth(63) per(62) theque(62) ple(60) llth(60) ried(54) ngthe(53) alk(52) erthe(41) allth(41) youkn(41) theduc(41) erhe(40) ingthe(39) appe(38)
+  [the] strength 2087 · a CORE · spread after 4.14 (one shorter 1.83) · before 3.69 (one shorter 2.02) · fringe left d439 n234 t218 e208 o175 f152 s142 r84 · right r354 m235 d141 y138 c118 n109 s109 g91
+  [of] strength 574 · not a core · spread after 3.57 (one shorter 3.90) · before 3.44 (one shorter 3.35) · fringe left e134 t113 d59 s52 r30 y28 g28 l25 · right t173 f84 a45 i41 c33 h30 s23 m21
+  [ofthe] strength 128 · a CORE · spread after 3.82 (one shorter 0.88) · before 2.92 (one shorter 0.91) · fringe left e51 t24 s9 d8 p6 g6 y5 r5 · right m23 w14 s13 t12 c8 h8 e7 l7
+  [he] strength 3331 · not a core · spread after 4.06 (one shorter 2.34) · before 2.02 (one shorter 3.83) · fringe left t2087 s578 w122 c82 o80 e76 d73 r67 · right r684 s270 m251 d217 w209 n196 c177 h157
+  [there] strength 117 · not a core · spread after 2.79 (one shorter 3.48) · before 3.54 (one shorter 2.22) · fringe left s20 e18 t17 d15 y8 u6 o5 l5 · right w41 s33 a12 i6 t5 m4 o3 g3
+  [and] strength 869 · a CORE · spread after 3.90 (one shorter 2.51) · before 3.83 (one shorter 1.35) · fringe left e136 s115 t93 n75 y59 h59 r57 d56 · right t176 s126 w83 a79 b52 i47 h41 l29
+  [said] strength 397 · a CORE · spread after 1.82 (one shorter 0.00) · before 3.43 (one shorter 0.27) · fringe left e117 t56 d40 n29 s23 y23 g20 o18 · right t228 a117 i10 n8 w8 f5 v4 s3
+  [ing] strength 867 · a CORE · spread after 3.79 (one shorter 2.90) · before 3.67 (one shorter 0.86) · fringe left h182 k138 t102 n68 l61 y47 r45 o33 · right t152 a135 s108 o85 i83 h43 b33 w31
+
+unseen last tenth (the yardstick):
+  clean 69%  coverage 78%  words whole 28%  cuts at a word boundary 50% (chance 25%)
+  "the" read inside a piece 100%; mean piece length 5.2; describing costs 2.505 bits per letter
+  most read: the(67) and(49) it(37) ar(33) you(23) she(22) ing(20) that(20) all(18) ant(17) thejury(17) said(16) theking(15) saidtheking(15) one(14) ofthe(14) this(12) whiterabbit(11) him(11) with(10) alice(10) voice(10) had(10) saidalice(10) inthe(9) ever(9) what(9) but(9) shehad(9) its(9)
+  reads: [one]kne[eim]a[poor]man[yourmajesty]he[began][youre]a[very][poor][speak][ersaid][the]k[ingher]e[oneofthe]gu[ine]apigs[ch]eered[andwas]immedi[ately]supp[ressed][bythe]offic[erso]f[thecourt]as[thatis][rather]ah[ar]dwordi[will][just][expla][into][you][how][itwas]d[one][theyhad][alarge]canvasbag[which]ti[edup][atthe]mouth[with]str[ing]s[into][this][the]yslipp[edthe]gu[ine]apig[head][first][andthe]nsat[uponit]imglad[ive]seen[that]d[one][thoughtalice][ive]so[often][read][inthe]newspa[per]sat[theendof][trial]s[therewas][some]
+
+the learnt nine tenths:
+  clean 73%  coverage 85%  words whole 28%  cuts at a word boundary 58% (chance 25%)
+  "the" read inside a piece 98%; mean piece length 5.6; describing costs 2.269 bits per letter
+  most read: and(412) the(374) it(254) ar(220) ing(179) that(132) you(125) alice(119) but(117) she(111) for(102) one(102) all(95) said(94) its(90) with(88) very(84) saidalice(78) how(65) ill(65) ina(62) this(61) thing(60) what(60) ive(57) not(56) themockturtle(51) like(49) itwas(49) ofthe(47)

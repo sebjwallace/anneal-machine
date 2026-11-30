@@ -1,0 +1,10 @@
+C212 · carroll-alice.txt · level 1 (C211, growth up to 6 letters): 1032 pieces; the learnt ledger reads as 31868 tokens, 33% of them loose letters
+kinds: 88; the largest: {the alice themo thegr thepi thecat …} {little mouse queen hatter king best …} {said itsaid cried poor saidto story} {with outof took ndof oneof whatis …} {though began waited wenton didnot looked …} {her toher edher your ingher}
+
+A · over pieces exactly: phases 2:5 3:10 4:17 5:25 6:27 7:31 (largest : pieces that pay); 0 s
+  unseen tenth: level 2 cuts 97% of word gaps · inside a noun phrase 94% (323) · at punctuation 100% (435)
+  most used level-2 pieces: said + alice (86) · said + the (57) · tur + tle (51) · theduc + hess (39) · you + know (37) · toher + self (32) · said + thecat (31) · the + queen (29) · she + said (22) · how + ever (20) · repl + ied (20) · the + hatter (20) · the + rabbit (19) · with + out (19) · the + mouse (18) · reme + mber (18) · that + she (17) · alice + was (14)
+
+B · over kinds: phases 2:15 3:28 4:42 5:59 6:65 7:68 (largest : pieces that pay); 0 s
+  unseen tenth: level 2 cuts 92% of word gaps · inside a noun phrase 84% (323) · at punctuation 98% (435)
+  most used level-2 pieces: {said/itsaid/cried} + {the/alice/themo} (211) · {the/alice/themo} + {little/mouse/queen} (159) · {her/toher/edher} + {self/head/face} (93) · {you/didnt/idont} + {know/did/like} (85) · {no/any/some} + {thing/body/where} (83) · {look/gett/feel} + {ing/ingfor} (82) · {with/outof/took} + {the/alice/themo} (74) · tur + {tle/ningto} (59) · {the/alice/themo} + {though/began/waited} (55) · {with/outof/took} + {one/his/out} (49) · {remark/repeat/appear} + ed (45) · {she/indeed/mine} + {though/began/waited} (41) · to + {have/make/begin} (39) · theduc + hess (39) · {said/itsaid/cried} + {the/alice/themo} + {little/mouse/queen} (37) · {again/read/tdown} + and (36) · er + {hon/ent/tain} (32) · {thedo/eat} + {or/do} (32)

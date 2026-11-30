@@ -1175,6 +1175,328 @@ The story of how the system came to be: each entry is an arc that opens with a g
 - **Contract:** challenged CTR-1 CAP-1; confirmed CTR-2 DEF-5; shaped CTR-2 GOL-2
 - **Lesson:** Open: fuzzier relations, continuous comparing, completion as the substrate's own dynamics, and the learning expressed in the language.
 
+## 10 · The continuous ledger: boundaries by comparison
+
+### HYP-57 · Hypothesis: A cue in the ledger: content-addressing lines up every place a cue occurs, and the fields around those places give structure from a ledger with no boundaries at all.
+
+- **Heat:** Where do the boundaries for comparing come from, on a continuous ledger with no spaces or buffers?
+- **Experiments:** [C188](../../experiments/sketches/C188-a-cue-in-the-ledger/), [C189](../../experiments/sketches/C189-what-the-structure-gives/)
+- **Given by hand:** The toy grammar's ledger; the energy arm (added after C188's first runs, so not a tested prediction); the truth used only to score.
+- **Closed by OUT-71 · Outcome (worked):** From "fish" alone, the frames it stands in brought up every other animal, and the recursion gave the verbs, the prepositions and the places as kinds, with no labels (C188). With heat as "what no piece covers" the recursion sprawled into fragments; reading by the cheapest description fixed it (52 pieces taking part, 4 fragments). From that structure: recall across kinds (41 of 41 episodes), each animal's habits (6 of 6), chains, expectation and completion (C189).
+- **APT-18 · Anti-pattern:** Heat measured as "what no piece covers" falls because fragments cover letters: masking, and heat then picks fragments as the next cues and feeds itself (C188).
+- **CLM-63 · Claim:** One cue and its fields give both kinds of structure: what stands instead of it (kinds) and what stands with it (context).
+- **Contract:** confirmed CTR-1 CAP-1; confirmed CTR-1 CAP-3; confirmed CTR-1 CON-6; confirmed CTR-1 CAP-8
+- **Lesson:** The cue is the catalyst: comparing every place it occurs gives the boundaries.
+
+### QST-19 · Question: How does it go up a level: kinds of kinds, energy at every level, substitution for edges?
+
+- **Heat:** C188's kinds were words; phrases and kinds of kinds didn't come by themselves.
+- **Experiments:** [C190](../../experiments/sketches/C190-kinds-of-kinds/), [C191](../../experiments/sketches/C191-energy-at-every-level/), [C192](../../experiments/sketches/C192-substitution-and-energy/)
+- **Given by hand:** Clean kinds by hand in the oracle arms (declared crutches); scoring by the grammar's word types.
+- **Closed by OUT-72 · Outcome (partly):** Kinds of kinds came out only when the kinds underneath were clean: honest level-1 kinds were polluted and the pollution compounded (C190). Energy at every level, one function for both levels, cleaned level 1 into kinds of phrases (C191). Substitution with energy found the phrases one level up from clean kinds, but at the level of letters it admitted parts and fragments (C192).
+- **CLM-64 · Claim:** Pollution compounds going up: a level is only as clean as the one beneath it.
+- **APT-19 · Anti-pattern:** Substitution at the level of letters: inside words, parts stand where other parts stand ("hide", "rest" before an "s"), so edges fall inside words (C192).
+- **Contract:** challenged CTR-1 CAP-9; confirmed CTR-1 CON-1; confirmed CTR-2 PRN-3
+- **Lesson:** The recursion works on clean ground; getting clean ground is the problem.
+
+### PRB-25 · Problem: On real books with no spaces, the level-one machinery is measured against checkpoint 13.
+
+- **Heat:** The toy grammar was too kind; real text decides.
+- **Experiments:** [C193](../../experiments/sketches/C193-level-one-on-the-books/), [C194](../../experiments/sketches/C194-weaving/), [C195](../../experiments/sketches/C195-strength-on-every-association/), [C196](../../experiments/sketches/C196-kinds-then-levels/)
+- **Given by hand:** The books (Gutenberg); part-of-speech tags from a standard tagger, for scoring only.
+- **Closed by OUT-73 · Outcome (partly):** One cue came near checkpoint 13 (Buster 38% of words whole, 51% of cuts at a word gap), and more cues did worse (C193). Weaving from neighbours: 28%, 49% (C194). A strength on every association, compared with chance, reached parity (Buster 45%, 59%; Alice 47%, 59%) (C195). Kinds were 80 to 89% pure, but level-2 edges were no better with them (C196).
+- **APT-20 · Anti-pattern:** Held junk inflates the pricing: more cues brought more fragments, and each made the next reading worse (C193).
+- **Contract:** challenged CTR-1 CON-9; confirmed CTR-1 CON-1; confirmed CTR-2 PRN-2
+- **Lesson:** Parity with the old checkpoint is reachable; the counting that got there is what the owner objects to.
+
+### QST-20 · Question: Images: can super-assemblies complete a picture from part of it, and how far up do they reach?
+
+- **Heat:** Local completion only reaches neighbours; a picture is a whole.
+- **Experiments:** [C197](../../experiments/sketches/C197-image-completion/), [C198](../../experiments/sketches/C198-trickle-down/), [C199](../../experiments/sketches/C199-random-super-assemblies/), [C200](../../experiments/sketches/C200-long-threads/), [C201](../../experiments/sketches/C201-core-cells/), [C202](../../experiments/sketches/C202-recursing-up/), [C203](../../experiments/sketches/C203-a-small-world/)
+- **Given by hand:** The scenes and objects (black and white, by hand); the size of a core cell's patch; scoring on the hidden half.
+- **Closed by OUT-74 · Outcome (worked):** Local completion alone drifts; position-free super-assemblies failed and place-holding ones worked, 95% (C197). One super-assembly per object and one for the scene trickled down, 94% (C198). Random super-assemblies flooded (C199). Long threads, 87% (C200). Core cells (a patch's centre standing for it) gave 98% on the hidden right half (C201); recursing to level 2, 99%, stopping at level 3 (C202). With 24 learnt scenes, 91% on 4 unseen ones (C203).
+- **INC-16 · Incident:** An edge cell stamped its off-image mark onto real pixels (C202, C203); fixed, both re-run; C203 moved 1 to 3 points; the old output kept.
+- **CLM-65 · Claim:** Completion at a distance needs wholes that hold their places; one level of core cells over core cells helps, the next adds nothing.
+- **Contract:** confirmed CTR-1 CAP-3; confirmed CTR-1 CAP-9; confirmed CTR-1 CAP-2
+- **Lesson:** Wholes that hold place complete pictures; position-free wholes don't.
+
+### HYP-58 · Hypothesis: The field grows to its edges: a cue lines up all its places and grows outward while they agree; an edge is where they split, each side going two ways, each held by two places; energy keeps what pays.
+
+- **Heat:** Boundaries on a continuous ledger, from comparison rather than counting.
+- **Experiments:** [C204](../../experiments/sketches/C204-the-field-grows-to-its-edges/), [C205](../../experiments/sketches/C205-the-next-level-up/)
+- **Given by hand:** The arms (one-sided, return, both edges; with spaces); loose letters collapsed to a barrier for level 2 (C205).
+- **Closed by OUT-75 · Outcome (partly):** With both edges, parity: Buster 44% of words whole, 59% of cuts at a gap; Alice 37%, 57%. With spaces kept, worse (39%, 54%; 33%, 52%): spaces were a crutch (C204). One level up, kinds 81 to 84% pure but few level-2 pieces (C205).
+- **CLM-66 · Claim:** An edge is where the aligned places disagree, and that needs only two places on each side.
+- **Contract:** confirmed CTR-1 CAP-1; confirmed CTR-1 OPZ-1; confirmed CTR-1 CON-11
+- **Lesson:** The cue, the comparison and the split give the edges.
+
+### HYP-59 · Hypothesis: Assemblies settle themselves (the owner's): random assemblies melt against their best partner and bond where partners agree; their size sets the grain; phases from 2 to 7 members as a curriculum; each seed lined up across the whole page.
+
+- **Heat:** Cues chosen one at a time were the code's; the owner wanted assembling, self-organising from random assemblies.
+- **Experiments:** [C206](../../experiments/sketches/C206-assemblies-settle-themselves/), [C207](../../experiments/sketches/C207-wholes-split-into-parts/), [C208](../../experiments/sketches/C208-the-two-directions-meet/), [C209](../../experiments/sketches/C209-growing-in-phases/), [C210](../../experiments/sketches/C210-phases-with-energy/), [C211](../../experiments/sketches/C211-every-seed-sees-the-page/)
+- **Given by hand:** The seed sizes and phase caps; the number of seeds a phase.
+- **Closed by OUT-76 · Outcome (worked):** Large seeds settled onto phrases, small onto pieces (C206). Splitting wholes into parts shredded (C207); the two directions meeting, 30%, 45% (C208). Phases with derived assemblies, 18%, 34% (C209); with energy, 28%, 42% (C210). With each seed lined up across the whole page: Buster 48% of words whole and 58% of cuts at a gap; Alice 50%, 53% at a cap of 4, past checkpoint 13 (43%, 55%; 47%, 54%) on both books (C211).
+- **CLM-67 · Claim:** Reach was the gap: the same seeds, phases and currency, with every place compared, went from 28% to 48%. The best grain is 4 to 6 letters, near the short-term memory span.
+- **APT-21 · Anti-pattern:** Growing past 7 letters makes runs of words and words-whole falls (Alice 37% at 10).
+- **Contract:** confirmed CTR-1 CAP-1; confirmed CTR-1 OPZ-3; confirmed CTR-1 CON-1
+- **Lesson:** Small first, compared everywhere, kept by the currency: the best level one so far.
+
+### QST-21 · Question: The next level and heat in the rules: does the same process climb one level, and can heat steer it (by where seeds land, or by loosening what fits badly), with the energy rule made local?
+
+- **Heat:** C211 stops at level one; heat had no job in the rules that ran.
+- **Experiments:** [C212](../../experiments/sketches/C212-the-next-level-in-phases/), [C213](../../experiments/sketches/C213-heat-steers-the-seeds/), [C214](../../experiments/sketches/C214-heat-loosens/), [C215](../../experiments/sketches/C215-a-local-energy-rule/)
+- **Given by hand:** The heat thresholds and the number of places loosened; the random-place control; tags for scoring only.
+- **Closed by OUT-77 · Outcome (partly):** Level 2 in phases made phrase-shaped pieces ("said alice", "the queen"), but sparse: loose letters were a wall (C212). Heat steering seeds did nothing, at any strength; one run with no levels was as good or better and formed phrases ("in the green forest", "said the mock turtle"), then stalled (C213). Heat loosening the pieces around unexplained letters: Buster 51%, 63%, the best yet, beating loosening at random places by 6 points on both books (C214). A flat price for every piece flooded the page with fragments (C215).
+- **CLM-68 · Claim:** Heat steers only if the hot place stays in the comparison; a seed's place is forgotten once its cue is lined up everywhere (C213, C214).
+- **CLM-69 · Claim:** The energy rule's book-wide part is the same for every piece; what decides is how many places a piece fits, and that is load-bearing (C215, correcting the framing in C214).
+- **INC-17 · Incident:** A display that split letters into words longest-first showed "them | arch | hare" for a piece held whole; corrected in C213's findings, and the display fixed in C215.
+- **Contract:** confirmed CTR-1 CAP-7; shaped CTR-1 GOL-3; confirmed CTR-1 CON-6; challenged CTR-1 CON-9
+- **Lesson:** Heat helps where it loosens at the place it is; making the keep decision local needs more than a flat price.
+
+## 11 · Assembly dynamics from first principles
+
+### HYP-60 · Hypothesis: Assembly dynamics (the owner's): completion, competition and heat from not settling come out of assemblies' own dynamics, and misfit and gap can be told apart.
+
+- **Heat:** The owner: the experiments had drifted into bookkeeping; heat as a misfit that can't settle had never been tested.
+- **Experiments:** [C216](../../experiments/sketches/C216-completion-competition-heat/)
+- **Given by hand:** Assemblies, strengths, threshold and noise by hand; places laid out by hand; the page's letters held (accepted crutches for lab experiments).
+- **Closed by OUT-78 · Outcome (worked):** Completion and competition work. A held misfit doesn't flicker; it freezes in strain: free cells called on by an assembly and refused by a written letter, sitting exactly where the clash is. Let go, it drops what doesn't fit and the heat goes. A gap is cost with no strain. Competition exists only when exclusion beats support. A little noise frees a stuck half-state; too much melts everything.
+- **CLM-70 · Claim:** Heat from misfit is strain: completions an assembly calls for that held evidence refuses. It needs the evidence held; energy alone can't tell a misfit from a gap.
+- **DEC-15 · Decision:** Start the experiments afresh from first principles (the owner's): small standalone code, one idea at a time, each proven before the next; hand-placed structure accepted in lab experiments.
+- **Contract:** confirmed CTR-1 DEF-2; confirmed CTR-1 DEF-3; confirmed CTR-1 CON-6; confirmed CTR-1 CAP-3
+- **Lesson:** Strain is the heat of misfit, and it shows where.
+
+### QST-22 · Question: With one miscalibrated assembly, where does strain show, is the cause visible, and what does heat build if it adds structure where strain sits?
+
+- **Heat:** The owner: find the cause of the strain, not patch the symptom; the cause may be somewhere else.
+- **Experiments:** [C217](../../experiments/sketches/C217-strain-and-its-cause/)
+- **Given by hand:** The sums, places and fault by hand; which places are in play given by the page; exclusion run at 3, 5 and 10; the release threshold.
+- **Closed by OUT-79 · Outcome (partly):** Bonds between pairs couldn't add, so assemblies were rebuilt as wholes. A wrong sum strains the substrate on its own, clashing with other sums. On a chained page the strain sits downstream or on the fault, depending on how the contest breaks; with a mistake on the page it names the correction about half the time. Counting conflicts picked a correct sum; comparing pages singled out the fault. Heat that builds where strain sits made the patch ("4+1=6") or the repair ("2+3=5") about equally often (49% and 48% after the corrected re-run; first reported as 84% and 15%), and the patch damaged a correct sum ("4+1=?" answered 6 in 34% of probes); where strain sat on the fault it built the repair, which then tied with the fault.
+- **CLM-71 · Claim:** An assembly must be a whole, with a cell of its own: bonds among shared cells can't hold "this and that together".
+- **CLM-72 · Claim:** The cause is the assembly that is never quiet, even on its own; found by comparing situations, not by counting conflicts (seen from outside, not yet by the substrate).
+- **APT-22 · Anti-pattern:** Building structure where strain shows makes patches that hide the symptom about as often as repairs, as the owner predicted, and a patch can get the right answer for the wrong reason.
+- **Contract:** confirmed CTR-1 CAP-1; confirmed CTR-1 CON-13; confirmed CTR-1 CON-6; confirmed CTR-1 DEF-14
+- **Lesson:** Strain locates trouble; the cause takes comparing.
+
+### QST-23 · Question: An exploration: what happens once assemblies tire while on and recover while off?
+
+- **Heat:** Everything so far settled once and stopped; the dynamics that move were untouched.
+- **Experiments:** [C218](../../experiments/sketches/C218-assemblies-that-tire/)
+- **Given by hand:** The tiring and recovery rates, noise and strengths, by hand.
+- **Closed by OUT-80 · Outcome (worked):** One ingredient brought in time: held letters make an assembly blink; a tie becomes turn-taking (the loser, only just supported, rests); a cue let go fades, often handing over to its neighbour first; a shared letter lets the substrate wander. Without tiring, a held memory drifts between neighbours that share most of their cells.
+- **CLM-73 · Claim:** Holding in mind is stable only for an assembly with no close neighbour; being only just supported behaves differently from being fully supported.
+- **DEC-16 · Decision:** Explore breadth first (the owner's): novelty search across the fundamental dynamics before digging into any one; written carefully so that what's kept can be relied on.
+- **Contract:** confirmed CTR-1 CAP-12; shaped CTR-1 CAP-10; challenged CTR-1 CON-9
+- **Lesson:** Tiring turns settling into movement.
+
+### QST-24 · Question: An exploration: where do assemblies come from? Starting with none, shown words once each, what forms, when does the substrate recognise rather than form, and when do overlapping experiences merge?
+
+- **Heat:** In C216 to C218 every assembly was placed by hand.
+- **Experiments:** [C219](../../experiments/sketches/C219-forming/)
+- **Given by hand:** Letters, places, strengths, noise and a pool of 20 spare cells by hand; the forming step's timing; in the strain-gate arms, the decision not to bind when strained is the code reading the substrate's strain.
+- **Closed by OUT-81 · Outcome (worked):** Plain Hebbian binding with two letters to recognise merged everything into one or two blurred assemblies, and recall invented words never shown (15%). With three letters to recognise, one assembly per word, but two letters couldn't recall (70% nothing). With strain gating binding (a strained assembly doesn't bind; a fresh cell is recruited), exactly one assembly per word in all 100 orders, none merged, and every recall a word actually shown: right on every cue that fits one word, a chance pick between the two right words on cues that fit two.
+- **CLM-74 · Claim:** One showing is enough to form an assembly; repeats are recognised, not copied.
+- **CLM-75 · Claim:** Strain tells the same from the similar: an experience that brings an assembly on and fits it is a repeat; one that brings it on but strains it is new. With plain binding, recognising from a part and keeping overlapping experiences apart can't both be had.
+- **APT-23 · Anti-pattern:** Binding whatever is on together merges overlapping experiences, and the merged assembly recalls inventions: half of one experience joined to half of another.
+- **Contract:** confirmed CTR-1 CAP-4; confirmed CTR-1 CAP-3; confirmed CTR-1 OPZ-1; confirmed CTR-1 DEF-3
+- **Lesson:** What doesn't fit marks what is new.
+
+### QST-25 · Question: An exploration of leading on (the owner's name, for now): is one assembly reliably giving way to a particular next one, and not back, an element, or a compound of others?
+
+- **Heat:** Everything built so far is symmetric: overlap pulls both ways, so a handover could just as well go back.
+- **Experiments:** [C220](../../experiments/sketches/C220-leading-on/)
+- **Given by hand:** Assemblies, one-way links, strengths, tiring, recovery and the trace's fade, all by hand; two link variants added after the first run (disclosed).
+- **Closed by OUT-82 · Outcome (partly):** A one-way link from one assembly's own cell to the next failed two ways: the whole chain lit at once, so the far end jumped the queue ("cat" → "pig", skipping "dog"), and the push vanished the moment the first let go, so the handover usually failed. Links into the next one's letters were no better. A push that lingers after the first lets go carried handovers across the gap ("cat" → "cot" 97% along the overlap) but the chain still lit at once. Along overlapping assemblies the link only had to choose the direction, and going back fell from 20% to 1%.
+- **CLM-76 · Claim:** Leading on is a compound, not an element: it needs tiring (to let go), something that outlasts the first assembly (to cross the gap), and a link that passes on only once the next has actually happened (or the chain fires all at once). Overlap gives the last for free; a link between cells doesn't.
+- **Contract:** confirmed CTR-1 CAP-12; shaped CTR-1 CAP-10; confirmed CTR-1 CON-19
+- **Lesson:** Order needs a link that waits for something to really happen.
+
+### QST-26 · Question: An exploration of context (the owner's name): one assembly changing what other assemblies are allowed to do without being part of them. A compound of completion, or an element?
+
+- **Heat:** The substrate had no way for one assembly to push another off, or to change how much evidence another needs.
+- **Experiments:** [C221](../../experiments/sketches/C221-context/)
+- **Given by hand:** The context cells held on or off by the code; all strengths and thresholds by hand; the measure fixed after the first run to require an assembly's own cell to be on (disclosed).
+- **Closed by OUT-83 · Outcome (worked):** A context acting as an extra member did nothing: both rival cells were already over threshold, and a cell calls at the same strength however much support it has. Pushing the rival off decided every tie and switched at once, but when the context disagreed with the page it refused to recognise what was written. Changing how much evidence an assembly needs decided every tie, yielded to the page when they disagreed (the clash showing as strain), shut down with no context, and was slow to follow a switch.
+- **CLM-77 · Claim:** In an all-or-none substrate, support beyond the threshold is invisible: a context matters only if it changes whether a cell is on.
+- **CLM-78 · Claim:** Context is not an element: it is one assembly applying competition (pushing another off: fast, but can override evidence) or bias (changing how much evidence another needs: yields to evidence, a disagreement becomes strain) to another. Corrected after the owner's challenge; first written as two new elements.
+- **Contract:** confirmed CTR-1 CAP-10; confirmed CTR-1 CON-9; confirmed CTR-1 CON-6
+- **Lesson:** Context is bias or competition applied by one assembly to another; bias respects the evidence.
+
+### QST-27 · Question: An exploration of sparsity (the owner's): not a dynamic but a property that affects competition. Swept, does it change how the elements behave, and surface a family of behaviours?
+
+- **Heat:** The letter lab could not vary sparsity: every assembly overlapped heavily.
+- **Experiments:** [C222](../../experiments/sketches/C222-sparsity/)
+- **Given by hand:** Strengths, thresholds, noise, item length by hand; random items, not experience; clean and blurred measures and more trials added after the first run (disclosed).
+- **Closed by OUT-84 · Outcome (worked):** Three regimes. Sparse (12 or 24 symbols a place): clean completion at every load, no false recall, strain at the misfit, one assembly per item. Middle (6): crowded, completion failing with load and strain spreading. Dense (3): fine when lightly loaded, then a sudden flood at 80 items: every place blurred, any three random symbols recall something, forming merges nearly everything, and a misfit produces no strain at all. Strain's precision breaks first as overlap rises. Sparse completion fails only by crowding: the target is recognised, but neighbours woken by its own completion take a place or two.
+- **CLM-79 · Claim:** Sparsity sets regimes (clean, crowded, flooded), with a sudden change into the flood; the elements break in an order, strain's precision first.
+- **CLM-80 · Claim:** A dense enough substrate can't feel heat: in the flood nothing is refused, so a misfit makes no strain (masking, as in C188 and C215, now as a property of density).
+- **Contract:** confirmed CTR-1 CAP-2; confirmed CTR-1 CON-6; challenged CTR-1 OPZ-5
+- **Lesson:** Sparsity is the condition that lets the elements work, and lets heat be felt.
+
+### QST-28 · Question: An exploration of separation, chosen because it was observed (C219), not theorised: do two similar experiences come out as less alike assemblies, as alike, or as one? Element or compound?
+
+- **Heat:** In C219, plain binding merged "cot" into "cat"; letting strain decide kept them apart.
+- **Experiments:** [C223](../../experiments/sketches/C223-separation/)
+- **Given by hand:** Random wiring of the pool; competition for the code written as "the 4 most driven win"; one forming step; random strings; the felt-strain rule a declared design choice.
+- **Closed by OUT-85 · Outcome (worked):** Random wiring alone separates a little (half the places shared gives 19% of code shared). Plain binding pulls similar experiences together: from half the places shared, the second takes the first's code (90%). When a code cell's drive is lowered by each of its symbols that is refused, the substrate separates beyond chance at low similarity (0% up to two of six shared places, against 4 to 12% from wiring alone; at chance at three), then switches to merging at high similarity (85% at four of six shared, 100% at five; figures from the corrected re-run).
+- **CLM-81 · Claim:** Separation is a compound (forming, competition for the code, strain felt by the assembly's own cells), and completion and separation are two sides of one balance: below a similarity threshold strain wins and the substrate separates; above it support wins and it recognises the same thing. The dynamics set the threshold, like a category boundary.
+- **PAT-23 · Pattern:** Follow what the experiments show, not what the theory expects: separation was chosen from an observation, and it led somewhere neither the theory nor the assistant had proposed (the owner's).
+- **Contract:** confirmed CTR-1 CAP-1; confirmed CTR-1 CAP-4; confirmed CTR-1 DEF-3; confirmed CTR-1 CON-7
+- **Lesson:** Strain separates; support completes; the balance between them is a boundary.
+
+### HYP-61 · Hypothesis: The completion-separation balance (C223) is real, not put in by a strain rule that mirrored the support rule.
+
+- **Heat:** The owner liked the symmetry; the assistant warned it might have been built in.
+- **Experiments:** [C224](../../experiments/sketches/C224-the-balance-checked/)
+- **Given by hand:** As C223; in the dynamics check, the push between pool cells, threshold and temperature by hand.
+- **Closed by OUT-86 · Outcome (worked):** For every weight of strain above zero, the same shape (separation beyond chance below a similarity boundary, merging above), with the boundary sliding smoothly from about 2 shared places to 5 as strain counts for more. The shape survived real dynamics. With two places shared and the rest blank the stored assembly completed 92% of the time; with the rest contradicting it, never. A family of variants stored first didn't pull new experiences in; it pushed them slightly away.
+- **CLM-82 · Claim:** Completion and separation are one balance between support and strain; any strain separates, and how much a refusal counts sets where the boundary falls (theory note: completion and separation).
+- **CLM-83 · Claim:** A gap is not a contradiction: missing evidence is filled by completion, contradicting evidence refuses it.
+- **CLM-84 · Claim:** The balance doesn't learn which differences don't matter: variety in some places doesn't loosen the boundary there; that would need kinds.
+- **Contract:** confirmed CTR-1 DEF-3; confirmed CTR-1 CAP-3; challenged CTR-1 CAP-8; confirmed CTR-2 PRN-3
+- **Lesson:** What fits completes, what's refused separates; the line between them is one setting.
+
+### QST-29 · Question: An exploration of mixing, chosen from observation (C216's "c o g", C219's inventions, C222's flood): parts of more than one stored assembly on together, matching none, with no structure changing. When does it happen, does it hold, is it strained?
+
+- **Heat:** Seen three times, never studied.
+- **Experiments:** [C225](../../experiments/sketches/C225-mixing/)
+- **Given by hand:** Random items; strengths, thresholds and noise by hand; the cue by the code; which assemblies make up a mixture recorded after the first run (disclosed).
+- **Closed by OUT-87 · Outcome (worked):** With evidence split evenly between two items, both assemblies came on and each held its half: a mixture in every run, lasting 44 sweeps before noise knocked one half out. Unbalanced evidence gave no mixture of the two, but completion woke neighbours that joined the winner (16 to 18%). Mixtures were always strained (10 to 13, against under 1 once one item won). Cold, they held (92% after 200 sweeps); warmer, they barely formed. Overlap between the two items made mixtures stable (58% still mixed).
+- **CLM-85 · Claim:** Mixing is completion and competition under balanced evidence, not an element; but a mixture is always strained: misfit between assemblies with no page against it. Noise decides whether it is a trap (cold), passing (moderate) or never forms (warm).
+- **Contract:** confirmed CTR-1 DEF-3; confirmed CTR-1 CON-7; confirmed CTR-1 CAP-3
+- **Lesson:** A mixture is heat between assemblies.
+
+### QST-30 · Question: An exploration of waking, chosen from observation (seen four times): one assembly coming on wakes others that share its cells. Is it more than completion through overlap, and how far does it spread?
+
+- **Heat:** C217's wrong sum woke correct ones; C220's chains lit at once; C222's completion was crowded; C225's winners mixed with neighbours.
+- **Experiments:** [C226](../../experiments/sketches/C226-waking/)
+- **Given by hand:** Random items; strengths, thresholds, noise by hand; the spread count changed after the first run to need 10 sweeps on (disclosed).
+- **Closed by OUT-88 · Outcome (worked):** While an item was held, every item sharing 3 or more of its places came on (99 to 100%), almost none sharing fewer. Let go, waking reached about the direct neighbours and little further up to a waking count of nearly 5 (chains added 0 to 3), because woken neighbours are refused where the first item holds and can't complete. At a waking count of about 20 everything woke, through chains. Once let go, the first item often lost places to what it woke (a mixture in 27 to 59% of runs at moderate settings).
+- **CLM-86 · Claim:** Waking is completion through overlap, with a sharp threshold, not an element. Strain is a brake on spreading: a woken neighbour refused where the first item holds can't complete or pass waking on. The brake fails only far up, into the flood. Waking erodes a held memory once nothing holds it.
+- **Contract:** confirmed CTR-1 CAP-3; confirmed CTR-1 CAP-2; confirmed CTR-1 DEF-3
+- **Lesson:** Strain keeps waking local.
+
+### INC-18 · Incident: The random generator in every experiment since C216, and in 17 earlier ones from C188, fell into a cycle of about 11 million draws: in JavaScript, seed × 1103515245 exceeds what a number holds exactly.
+
+- **Heat:** In C227, two settings came out identical line for line.
+- **Experiments:** [C216](../../experiments/sketches/C216-completion-competition-heat/), [C217](../../experiments/sketches/C217-strain-and-its-cause/), [C218](../../experiments/sketches/C218-assemblies-that-tire/), [C219](../../experiments/sketches/C219-forming/), [C220](../../experiments/sketches/C220-leading-on/), [C221](../../experiments/sketches/C221-context/), [C222](../../experiments/sketches/C222-sparsity/), [C223](../../experiments/sketches/C223-separation/), [C224](../../experiments/sketches/C224-the-balance-checked/), [C225](../../experiments/sketches/C225-mixing/), [C226](../../experiments/sketches/C226-waking/), [C227](../../experiments/sketches/C227-stickiness/)
+- **Given by hand:** —
+- **Closed by SOL-27 · Solution:** Replaced with mulberry32 in C216 to C227 and all re-run, the original outputs kept. Conclusions stood, numbers shifting by a few points, except two: C217's heat-built structure made patches and repairs about equally often (not mostly patches), and C223's separation beyond chance holds up to two shared places, not three. C188 to C215 use the same generator and have not been checked.
+- **PAT-24 · Pattern:** When two different settings give identical results, suspect the machinery before the finding.
+- **Contract:** confirmed CTR-2 PRN-2; confirmed CTR-2 PRN-3
+- **Lesson:** Check the randomness before trusting the statistics.
+
+### QST-31 · Question: An exploration of stickiness, chosen from observation (a broken tie holding, the old assembly outlasting a context switch, a cue held indefinitely): does what was on before decide what wins now, for the same evidence?
+
+- **Heat:** Seen three times, never studied.
+- **Experiments:** [C227](../../experiments/sketches/C227-stickiness/)
+- **Given by hand:** Random items; strengths, thresholds, noise and tiring by hand; the starting state set by the code; the first run invalid (INC-18).
+- **Closed by OUT-89 · Outcome (worked):** With balanced or missing evidence, whatever was on before won every time (history changed the outcome in 99 to 100%); from nothing, the same evidence gave a toss-up or nothing. With lopsided evidence the page won, but a minority incumbent survived in a mixture about one run in six. Noise erased history (7% at the highest temperature, 78% at the lowest); tiring dissolved it; how strongly letters exclude each other made no difference once exclusion beats an assembly's call.
+- **CLM-87 · Claim:** Stickiness is a compound (an assembly holding itself up, and its letters blocking rivals' places) that gives the substrate history: when evidence doesn't decide, what was on does. Noise and tiring erase it by different routes.
+- **Contract:** confirmed CTR-1 CAP-12; confirmed CTR-1 CAP-10; confirmed CTR-1 CON-9
+- **Lesson:** When the evidence doesn't decide, history does.
+
+### QST-32 · Question: An exploration of being only just supported (seen three times: the tie's loser, the halves of a mixture, the balance point): a property of its own, or noise against the margin?
+
+- **Heat:** Assemblies with exactly enough evidence kept behaving differently.
+- **Experiments:** [C228](../../experiments/sketches/C228-only-just-supported/)
+- **Given by hand:** Random items; strengths, thresholds, noise by hand; the page held by the code.
+- **Closed by OUT-90 · Outcome (worked):** An assembly one member above its threshold, with completion blocked, dropped out under noise (13 times per 100 sweeps at the highest temperature); one member more, almost never. With completion free it completed to all six members and almost never dropped out. A drop-out mattered only where a rival could take its places.
+- **CLM-88 · Claim:** Fragility is noise against the margin, not an element; strained assemblies sit at the edge, so noise removes them first: a selection by fit, made by noise.
+- **Contract:** confirmed CTR-1 DEF-3; shaped CTR-1 CAP-7
+- **Lesson:** Fragile assemblies are strained assemblies.
+
+### QST-33 · Question: Refractoriness (the owner's idea): after a cell switches off it can't switch on for a while. A fundamental dynamic, and what does it do to the others?
+
+- **Heat:** Neurons have a refractory period after firing; the substrate had none.
+- **Experiments:** [C229](../../experiments/sketches/C229-refractory/)
+- **Given by hand:** Random items; strengths, thresholds, noise and the refractory periods by hand.
+- **Closed by OUT-91 · Outcome (partly):** Ties, mixtures and stickiness hardly changed; completion fell a little at the longest period. The one clear effect: a memory held with nothing on the page leaked when letters were refractory (still on after 300 sweeps in 45 to 47% of runs at 10 sweeps, against 91%). On assemblies' own cells it did almost nothing, because a well-supported cell rarely switches off.
+- **CLM-89 · Claim:** In a substrate of sustained on/off states, refractoriness is a small leak in held memories, not a fundamental dynamic; what it does in a brain depends on spikes, which this substrate doesn't model.
+- **Contract:** shaped CTR-1 CAP-12; shaped CTR-1 CON-18
+- **Lesson:** What a dynamic does depends on the level the substrate is built at.
+
+### QST-34 · Question: One rhythm: is a tiring assembly's blinking a true rhythm or random on-and-off, and what sets its beat? (The first step towards synchronisation, the owner's.)
+
+- **Heat:** C218 saw blinking but measured only average spells; synchronisation needs a real rhythm.
+- **Experiments:** [C230](../../experiments/sketches/C230-one-rhythm/)
+- **Given by hand:** One stored item; tiring, recovery, thresholds and noise by hand; the distribution of periods examined after the run (disclosed).
+- **Closed by OUT-92 · Outcome (worked):** A real rhythm: with almost no noise the main cycles averaged 138 sweeps (139 predicted from tiring and recovery), each within about 6% of the last; switching by noise alone had no beat (spread 0.78). Tiring and recovery set the beat; noise shortened it and made it jitter, and at the highest temperature nearly destroyed it. About one cycle in ten was a quick re-flicker at the switching-off moment, from cells updated one at a time.
+- **CLM-90 · Claim:** Oscillation is a compound: tiring plus a threshold gives a real rhythm whose beat is set by how fast it tires and recovers; noise is the enemy of the beat.
+- **Contract:** confirmed CTR-1 CAP-12; challenged CTR-1 CON-2
+- **Lesson:** A slow wear and a fast switch make a beat.
+
+### QST-35 · Question: Two rhythms with nothing linking them: how does the phase between them behave? (The baseline for synchronisation, the owner's step by step.)
+
+- **Heat:** Synchronisation needs a baseline: what two rhythms do with no link.
+- **Experiments:** [C231](../../experiments/sketches/C231-two-rhythms-unlinked/)
+- **Given by hand:** Two items on separate places; tiring, recovery, thresholds, noise by hand; C230's re-flickers left out of the phase readings.
+- **Closed by OUT-93 · Outcome (worked):** With almost no noise each pair kept its starting offset (lock 0.84, drift 0.08 of a cycle), offsets spread across runs. Noise set the offset wandering (lock 0.30 at temperature 0.1, 0.15 at 0.2); different beats slid (0.21). No falling into step; one borderline count (32 of 50 near in step at the lowest noise, about two standard deviations from chance) noted, not claimed.
+- **CLM-91 · Claim:** Unlinked rhythms keep their offset without noise and wander with it; any synchronisation from a link must beat a lock of about 0.3 at temperature 0.1 and gather offsets near in step.
+- **Contract:** confirmed CTR-2 PRN-2
+- **Lesson:** The baseline: no link, no pull.
+
+### QST-36 · Question: Two rhythms with a supporting link between them: do they fall into step? (The third step towards synchronisation, the owner's.)
+
+- **Heat:** C231's baseline: no link, no pull.
+- **Experiments:** [C232](../../experiments/sketches/C232-two-rhythms-linked/)
+- **Given by hand:** As C231, plus the link and its strength by hand.
+- **Closed by OUT-94 · Outcome (worked):** With a link both ways, every run at temperature 0.1 ended near in step, for every strength tried (lock 0.68 at the weakest, 0.95 at a link of 1, against 0.28 without). Without noise, a weak link left some pairs stuck at their starting offset (14 of 50 at 0.25); with noise none were. Linked rhythms beat more slowly (116 to 181 sweeps) and spent more time on together (53% to 79%). A one-way link made a follower (lock 0.78) and left the leader's beat unchanged.
+- **CLM-92 · Claim:** Synchronisation is a compound: oscillation plus a supporting link, with noise helping the pair find step. Support between rhythms gives in-step; competition gives opposite-phase (C218).
+- **CLM-93 · Claim:** Support below a threshold is invisible to a cell well above it (C221) but shifts the timing of a cell approaching it: even a weak link synchronised.
+- **Contract:** confirmed CTR-1 CAP-12; shaped CTR-1 CAP-10; challenged CTR-1 CON-9
+- **Lesson:** Support pulls rhythms into step; noise helps them find it.
+
+### HYP-62 · Hypothesis: Weak support matters after all wherever cells come near their threshold, by shifting when they switch (C232's weak link synchronised rhythms, against C221's "support beyond the threshold is invisible").
+
+- **Heat:** A finding already in the table might need correcting.
+- **Experiments:** [C233](../../experiments/sketches/C233-weak-support-and-timing/)
+- **Given by hand:** As C221, plus tiring and recovery by hand.
+- **Closed by OUT-95 · Outcome (not borne out):** Without tiring, weak support for one side of a tie made no difference at either temperature, at any strength up to 1. With tiring, a small bias that grew with strength (55 to 60% at a strength of 1), and almost none for weak support.
+- **CLM-94 · Claim:** Weak support acts only through timing near the threshold; the effect adds up in a rhythm (falling into step, C232) but barely decides a single contest. C221's finding stands for contests.
+- **Contract:** confirmed CTR-1 CON-9; confirmed CTR-2 PRN-2
+- **Lesson:** Timing decides only where it adds up.
+
+### HYP-63 · Hypothesis: Binding by timing: when two things are on at once, support between each thing's parts (in step, C232) and competition between rival parts (opposite phase, C218) keep each thing's parts together and the two things apart, so the pairing can be read from timing.
+
+- **Heat:** The binding problem (what stops "red circle" when a red square and a blue circle are both seen?), raised earlier as part-swapping.
+- **Experiments:** [C234](../../experiments/sketches/C234-binding-by-timing/)
+- **Given by hand:** Which parts belong together (the support links) and which compete, by hand; strengths, rates and noise by hand.
+- **Closed by OUT-96 · Outcome (worked):** With support, competition and tiring, the two objects took turns, each clean about half the time, no wrong pairing ever. Without support, parts paired by chance (49% swapped). Without competition, all four fell into step (58% all on: pairing unreadable). Without tiring, one object won and held, and in 45 of 50 runs the other never got a turn.
+- **CLM-95 · Claim:** Timing can carry a binding the substrate already holds: support keeps a thing's parts in step, competition keeps rival things in turns, and tiring makes the turns. Each ingredient is needed. How the binding is learned is open.
+- **Contract:** confirmed CTR-1 CAP-12; confirmed CTR-1 CAP-2; confirmed CTR-2 PRN-3
+- **Lesson:** What is on together, belongs together.
+
+### QST-37 · Question: Learning while rhythms run (the owner's question): with forming going on while parts oscillate, synchronise and take turns, can the substrate learn the binding C234 was given, and does the order of experience matter?
+
+- **Heat:** C234's binding was placed by hand; forming (C219) had only been tried on static activity.
+- **Experiments:** [C235](../../experiments/sketches/C235-learning-while-rhythms-run/)
+- **Given by hand:** Competition between same-kind parts given; strengths, rates, noise and the 10-sweep dwell by hand; the schedule of showing by the code.
+- **Closed by OUT-97 · Outcome (partly):** Shown one object at a time, forming linked each object's parts and nothing else, and the learned links worked as the hand-placed ones (0% swapped). Shown only together, right and wrong links formed equally (50% swapped). Shown separately first and then together, wrong links were halved but not stopped (13% swapped); together first, 18%. The wrong links formed at the handovers, when one object's part was still on as the other's came on.
+- **CLM-96 · Claim:** Learning and timing feed each other; one thing at a time teaches cleanly, all at once teaches a muddle. A learned binding protects itself only partly: wrong learning happens at the switching moments, where the dynamics are weakest.
+- **Contract:** confirmed CTR-1 CAP-4; confirmed CTR-1 CAP-12; shaped CTR-1 GOL-1
+- **Lesson:** Handovers are where learning goes wrong.
+
+### QST-38 · Question: Does holding learning back while a part is strained (calling a partner that is refused) stop the handover leak of C235, or is it no better than requiring longer co-activity?
+
+- **Heat:** C235: learned bindings leaked at the handovers.
+- **Experiments:** [C236](../../experiments/sketches/C236-learning-held-back-by-strain/)
+- **Given by hand:** As C235; the gate is the code reading strain and holding back the forming count; a 30-sweep dwell as a control.
+- **Closed by OUT-98 · Outcome (worked):** Seen separately first, then together: with the gate no wrong links formed (0.66 plain, 0.36 with a longer dwell) and the test swapped 1%. Seen only together, no strain exists, and the gate couldn't help. Seen together first, then separately: the gate blocked correct learning (1 of 2 correct links; 47% swapped), because a wrong link made its part strained when the true partner came on.
+- **CLM-97 · Claim:** Strain is a good signal for "don't learn this now", closing the leak at transitions better than waiting longer; but learning held back by strain protects whatever was learned first, right or wrong: first impressions entrench.
+- **Contract:** confirmed CTR-1 CAP-4; confirmed CTR-1 DEF-3; shaped CTR-1 CON-8
+- **Lesson:** Strain guards what is held, mistakes included.
+
+### QST-39 · Question: Can the substrate tell a transition from a mistake by how long strain lasts (brief at a handover, lasting behind a wrong link), and so learn cleanly through transitions yet still correct after an early mistake?
+
+- **Heat:** C236: strain-gated learning closed the handover leak but entrenched early mistakes.
+- **Experiments:** [C237](../../experiments/sketches/C237-brief-and-lasting-strain/)
+- **Given by hand:** As C236; the cut-off a choice (10, 30, 100 reported); the strain check fixed after the first run to need the part on (disclosed).
+- **Closed by OUT-99 · Outcome (partly):** Strain at handovers lasted a median of 1 sweep (middle half 1 to 3); behind a wrong link, 54 (22 to 72). With learning held back only while strain was shorter than 30 sweeps, handovers leaked little (0.18 wrong links, 4% swapped) and correct links were learned after an early mistake (2 of 2); the early wrong links stayed (14% swapped). Shorter cut-offs leaked; longer ones blocked correct learning again.
+- **CLM-98 · Claim:** Strain carries time information: brief strain marks a transition, lasting strain a misfit that stays. Holding learning back only on brief strain gets most of both, as a trade-off with no perfect cut-off; it adds right links beside wrong ones but doesn't undo them.
+- **Contract:** confirmed CTR-1 DEF-3; confirmed CTR-1 CAP-12; challenged CTR-1 CON-2
+- **Lesson:** How long a misfit lasts says what kind it is.
+
 ## Index back: experiments
 
 | Experiment | Entries |
@@ -1359,6 +1681,56 @@ The story of how the system came to be: each entry is an arc that opens with a g
 | [C185](../../experiments/sketches/C185-breadth-from-the-trouble/) | HYP-55 |
 | [C186](../../experiments/sketches/C186-hubs-from-overlap/) | HYP-56 |
 | [C187](../../experiments/sketches/C187-the-final-adding/) | PRB-24 |
+| [C188](../../experiments/sketches/C188-a-cue-in-the-ledger/) | HYP-57 |
+| [C189](../../experiments/sketches/C189-what-the-structure-gives/) | HYP-57 |
+| [C190](../../experiments/sketches/C190-kinds-of-kinds/) | QST-19 |
+| [C191](../../experiments/sketches/C191-energy-at-every-level/) | QST-19 |
+| [C192](../../experiments/sketches/C192-substitution-and-energy/) | QST-19 |
+| [C193](../../experiments/sketches/C193-level-one-on-the-books/) | PRB-25 |
+| [C194](../../experiments/sketches/C194-weaving/) | PRB-25 |
+| [C195](../../experiments/sketches/C195-strength-on-every-association/) | PRB-25 |
+| [C196](../../experiments/sketches/C196-kinds-then-levels/) | PRB-25 |
+| [C197](../../experiments/sketches/C197-image-completion/) | QST-20 |
+| [C198](../../experiments/sketches/C198-trickle-down/) | QST-20 |
+| [C199](../../experiments/sketches/C199-random-super-assemblies/) | QST-20 |
+| [C200](../../experiments/sketches/C200-long-threads/) | QST-20 |
+| [C201](../../experiments/sketches/C201-core-cells/) | QST-20 |
+| [C202](../../experiments/sketches/C202-recursing-up/) | QST-20 |
+| [C203](../../experiments/sketches/C203-a-small-world/) | QST-20 |
+| [C204](../../experiments/sketches/C204-the-field-grows-to-its-edges/) | HYP-58 |
+| [C205](../../experiments/sketches/C205-the-next-level-up/) | HYP-58 |
+| [C206](../../experiments/sketches/C206-assemblies-settle-themselves/) | HYP-59 |
+| [C207](../../experiments/sketches/C207-wholes-split-into-parts/) | HYP-59 |
+| [C208](../../experiments/sketches/C208-the-two-directions-meet/) | HYP-59 |
+| [C209](../../experiments/sketches/C209-growing-in-phases/) | HYP-59 |
+| [C210](../../experiments/sketches/C210-phases-with-energy/) | HYP-59 |
+| [C211](../../experiments/sketches/C211-every-seed-sees-the-page/) | HYP-59 |
+| [C212](../../experiments/sketches/C212-the-next-level-in-phases/) | QST-21 |
+| [C213](../../experiments/sketches/C213-heat-steers-the-seeds/) | QST-21 |
+| [C214](../../experiments/sketches/C214-heat-loosens/) | QST-21 |
+| [C215](../../experiments/sketches/C215-a-local-energy-rule/) | QST-21 |
+| [C216](../../experiments/sketches/C216-completion-competition-heat/) | HYP-60, INC-18 |
+| [C217](../../experiments/sketches/C217-strain-and-its-cause/) | QST-22, INC-18 |
+| [C218](../../experiments/sketches/C218-assemblies-that-tire/) | QST-23, INC-18 |
+| [C219](../../experiments/sketches/C219-forming/) | QST-24, INC-18 |
+| [C220](../../experiments/sketches/C220-leading-on/) | QST-25, INC-18 |
+| [C221](../../experiments/sketches/C221-context/) | QST-26, INC-18 |
+| [C222](../../experiments/sketches/C222-sparsity/) | QST-27, INC-18 |
+| [C223](../../experiments/sketches/C223-separation/) | QST-28, INC-18 |
+| [C224](../../experiments/sketches/C224-the-balance-checked/) | HYP-61, INC-18 |
+| [C225](../../experiments/sketches/C225-mixing/) | QST-29, INC-18 |
+| [C226](../../experiments/sketches/C226-waking/) | QST-30, INC-18 |
+| [C227](../../experiments/sketches/C227-stickiness/) | INC-18, QST-31 |
+| [C228](../../experiments/sketches/C228-only-just-supported/) | QST-32 |
+| [C229](../../experiments/sketches/C229-refractory/) | QST-33 |
+| [C230](../../experiments/sketches/C230-one-rhythm/) | QST-34 |
+| [C231](../../experiments/sketches/C231-two-rhythms-unlinked/) | QST-35 |
+| [C232](../../experiments/sketches/C232-two-rhythms-linked/) | QST-36 |
+| [C233](../../experiments/sketches/C233-weak-support-and-timing/) | HYP-62 |
+| [C234](../../experiments/sketches/C234-binding-by-timing/) | HYP-63 |
+| [C235](../../experiments/sketches/C235-learning-while-rhythms-run/) | QST-37 |
+| [C236](../../experiments/sketches/C236-learning-held-back-by-strain/) | QST-38 |
+| [C237](../../experiments/sketches/C237-brief-and-lasting-strain/) | QST-39 |
 
 ## Index forward: contract clauses
 
@@ -1367,8 +1739,8 @@ What shaped each clause. A clause with no entries hasn't been tested or argued f
 | Clause | | Entries |
 |---|---|---|
 | CTR-1 DEF-1 | Energy: the cost of the whole description: what the machine keeps (DEF-4) plus what it costs to ex | PRB-1 (created), PRB-18 (confirmed), PRB-20 (confirmed) |
-| CTR-1 DEF-2 | Heat: energy that a better description could remove: anything not yet cheaply explained. | QST-1 (shaped) |
-| CTR-1 DEF-3 | Misfit: parts that don't fit cheaply together: a gap, a conflict, something unexplained. The sourc | QST-1 (shaped) |
+| CTR-1 DEF-2 | Heat: energy that a better description could remove: anything not yet cheaply explained. | QST-1 (shaped), HYP-60 (confirmed) |
+| CTR-1 DEF-3 | Misfit: parts that don't fit cheaply together: a gap, a conflict, something unexplained. The sourc | QST-1 (shaped), HYP-60 (confirmed), QST-24 (confirmed), QST-28 (confirmed), HYP-61 (confirmed), QST-29 (confirmed), QST-30 (confirmed), QST-32 (confirmed), QST-38 (confirmed), QST-39 (confirmed) |
 | CTR-1 DEF-4 | Structure: what the machine keeps: parts, things built from parts, memories. | — |
 | CTR-1 DEF-5 | Flow: what it costs to explain what the machine receives with the structure it has. | PRB-1 (created) |
 | CTR-1 DEF-6 | Change: what it costs to describe what moved from one moment to the next. | QST-4 (shaped), HYP-8 (created) |
@@ -1379,52 +1751,52 @@ What shaped each clause. A clause with no entries hasn't been tested or argued f
 | CTR-1 DEF-11 | Memory: structure kept because it lowers energy, recalled from part of itself. | — |
 | CTR-1 DEF-12 | Cell: one unit inside a column; a column over each input expands it into a population of cells.  | PRB-12 (created) |
 | CTR-1 DEF-13 | Segment: one memory's evidence on one cell: a set of links from other cells, firing when two or mor | PRB-12 (created) |
-| CTR-1 DEF-14 | Assembly: a set of cells, across columns, that stands for a thing: nothing but those cells and the l | PRB-12 (created), HYP-31 (confirmed) |
-| CTR-1 GOL-1 | Learns unsupervised: placed in any world (DEF-8), it resolves the misfits (DEF-3) in what  | QST-2 (confirmed), PRB-4 (challenged), PRB-8 (created), QST-13 (challenged), HYP-15 (shaped), QST-14 (shaped), HYP-18 (confirmed), HYP-20 (confirmed), HYP-28 (confirmed), HYP-29 (confirmed), THY-8 (shaped), PRO-9 (confirmed) |
+| CTR-1 DEF-14 | Assembly: a set of cells, across columns, that stands for a thing: nothing but those cells and the l | PRB-12 (created), HYP-31 (confirmed), QST-22 (confirmed) |
+| CTR-1 GOL-1 | Learns unsupervised: placed in any world (DEF-8), it resolves the misfits (DEF-3) in what  | QST-2 (confirmed), PRB-4 (challenged), PRB-8 (created), QST-13 (challenged), HYP-15 (shaped), QST-14 (shaped), HYP-18 (confirmed), HYP-20 (confirmed), HYP-28 (confirmed), HYP-29 (confirmed), THY-8 (shaped), PRO-9 (confirmed), QST-37 (shaped) |
 | CTR-1 GOL-2 | Useful on the job: no training phase before use. It starts doing useful work at once, or n | PRB-8 (created), HYP-17 (shaped) |
-| CTR-1 GOL-3 | Acts on its own heat: what it looks at and does comes from its own heat (DEF-2), with noth | THY-3 (created) |
+| CTR-1 GOL-3 | Acts on its own heat: what it looks at and does comes from its own heat (DEF-2), with noth | THY-3 (created), QST-21 (shaped) |
 | CTR-1 GOL-4 | Regions (DEF-10) settle each other: heat in one is resolved by the system as a whole. | HYP-13 (shaped), THY-2 (created), THY-4 (confirmed) |
 | CTR-1 GOL-5 | Explains itself: for anything it does (a member coming on, an assembly winning, something | — |
 | CTR-1 GOL-6 | Understandable: what it has learnt can be explored directly, by people and agents, through | — |
 | CTR-1 OPZ-4 | Heat: explain its world more completely: more misfits resolved, never masked (CON-6). | PRB-11 (changed), PRO-7 (confirmed) |
-| CTR-1 OPZ-1 | Information: learn as much or more from far less information than today's AI needs. | HYP-5 (shaped), PRB-8 (created), HYP-17 (confirmed), HYP-18 (confirmed), HYP-19 (confirmed), HYP-22 (confirmed), HYP-28 (confirmed) |
-| CTR-1 OPZ-3 | Minimality: the fewest constructs that explain the most. | HYP-3 (shaped), PRB-8 (created), PRB-11 (changed), HYP-23 (confirmed), PRO-4 (confirmed), HYP-24 (confirmed), HYP-26 (confirmed), PRB-14 (confirmed), HYP-31 (confirmed), HYP-32 (confirmed), PRB-16 (challenged), HYP-35 (confirmed), INC-9 (confirmed) |
+| CTR-1 OPZ-1 | Information: learn as much or more from far less information than today's AI needs. | HYP-5 (shaped), PRB-8 (created), HYP-17 (confirmed), HYP-18 (confirmed), HYP-19 (confirmed), HYP-22 (confirmed), HYP-28 (confirmed), HYP-58 (confirmed), QST-24 (confirmed) |
+| CTR-1 OPZ-3 | Minimality: the fewest constructs that explain the most. | HYP-3 (shaped), PRB-8 (created), PRB-11 (changed), HYP-23 (confirmed), PRO-4 (confirmed), HYP-24 (confirmed), HYP-26 (confirmed), PRB-14 (confirmed), HYP-31 (confirmed), HYP-32 (confirmed), PRB-16 (challenged), HYP-35 (confirmed), INC-9 (confirmed), HYP-59 (confirmed) |
 | CTR-1 OPZ-2 | Compute: fewer resources (time, memory, power) for the same learning, on ordinary CPUs (CO | HYP-2 (shaped), HYP-16 (confirmed), PRB-11 (changed), HYP-23 (confirmed) |
-| CTR-1 OPZ-5 | Scale: the more it stores, the less each addition costs it: the work of receiving and reca | PRB-4 (shaped), HYP-25 (confirmed), PRB-12 (changed), THY-7 (shaped), HYP-31 (confirmed), PRB-17 (challenged), THY-9 (confirmed) |
+| CTR-1 OPZ-5 | Scale: the more it stores, the less each addition costs it: the work of receiving and reca | PRB-4 (shaped), HYP-25 (confirmed), PRB-12 (changed), THY-7 (shaped), HYP-31 (confirmed), PRB-17 (challenged), THY-9 (confirmed), QST-27 (challenged) |
 | CTR-1 OPZ-6 | Explanations: its explanations as short and readable as possible, from one gate to the who | — |
 | CTR-1 OPZ-7 | Understanding: exploring what it has learnt as easy as possible at scale: few steps from a | — |
-| CTR-1 CON-11 | It can't learn what isn't in what it receives. | — |
+| CTR-1 CON-11 | It can't learn what isn't in what it receives. | HYP-58 (confirmed) |
 | CTR-1 CON-12 | It can't try every explanation: search at rest is always partial. | HYP-5 (shaped), HYP-55 (confirmed) |
 | CTR-1 CON-14 | Memory is finite: good enough, not exact; exact records live outside it. | QST-10 (shaped), HYP-34 (shaped), HYP-35 (shaped), PRB-19 (challenged), PRB-21 (shaped), PRB-22 (challenged) |
-| CTR-1 CON-13 | Evidence alone can't settle a true tie: only more evidence can (looking, acting). | QST-12 (created), HYP-50 (confirmed), HYP-53 (confirmed) |
-| CTR-1 CON-1 | One rule: a change to its structure is kept only if energy (DEF-1) falls. | HYP-5 (shaped), HYP-8 (confirmed), HYP-9 (confirmed), QST-7 (confirmed), HYP-14 (confirmed), PRO-3 (confirmed), INC-3 (challenged), INC-4 (challenged), HYP-30 (challenged), HYP-32 (challenged), HYP-33 (challenged), HYP-34 (challenged), PRB-16 (challenged), HYP-35 (shaped), QST-16 (shaped), HYP-37 (shaped), HYP-42 (confirmed), HYP-44 (confirmed), HYP-55 (challenged) |
-| CTR-1 CON-2 | One currency, taken from the world: no hand-set weights or tuned parameters. | HYP-1 (shaped), HYP-3 (shaped), PRB-1 (created), PRB-3 (confirmed), HYP-20 (challenged), PRB-18 (confirmed), HYP-46 (confirmed), PRB-20 (confirmed), HYP-54 (challenged) |
-| CTR-1 CON-6 | Resolve, don't mask: energy may only fall because a misfit is resolved, never because its  | PRB-6 (shaped), THY-3 (created), INC-9 (confirmed) |
+| CTR-1 CON-13 | Evidence alone can't settle a true tie: only more evidence can (looking, acting). | QST-12 (created), HYP-50 (confirmed), HYP-53 (confirmed), QST-22 (confirmed) |
+| CTR-1 CON-1 | One rule: a change to its structure is kept only if energy (DEF-1) falls. | HYP-5 (shaped), HYP-8 (confirmed), HYP-9 (confirmed), QST-7 (confirmed), HYP-14 (confirmed), PRO-3 (confirmed), INC-3 (challenged), INC-4 (challenged), HYP-30 (challenged), HYP-32 (challenged), HYP-33 (challenged), HYP-34 (challenged), PRB-16 (challenged), HYP-35 (shaped), QST-16 (shaped), HYP-37 (shaped), HYP-42 (confirmed), HYP-44 (confirmed), HYP-55 (challenged), QST-19 (confirmed), PRB-25 (confirmed), HYP-59 (confirmed) |
+| CTR-1 CON-2 | One currency, taken from the world: no hand-set weights or tuned parameters. | HYP-1 (shaped), HYP-3 (shaped), PRB-1 (created), PRB-3 (confirmed), HYP-20 (challenged), PRB-18 (confirmed), HYP-46 (confirmed), PRB-20 (confirmed), HYP-54 (challenged), QST-34 (challenged), QST-39 (challenged) |
+| CTR-1 CON-6 | Resolve, don't mask: energy may only fall because a misfit is resolved, never because its  | PRB-6 (shaped), THY-3 (created), INC-9 (confirmed), HYP-57 (confirmed), QST-21 (confirmed), HYP-60 (confirmed), QST-22 (confirmed), QST-26 (confirmed), QST-27 (confirmed) |
 | CTR-1 CON-3 | General: nothing in it is written for one task or one kind of world. Fixed architecture is | PRB-2 (created), QST-8 (confirmed), PRB-5 (confirmed), HYP-43 (confirmed), HYP-48 (confirmed), QST-18 (confirmed) |
 | CTR-1 CON-20 | Nothing happens without a recorded cause: every change to structure, and every activation, | — |
 | CTR-1 CON-4 | Learns online, from nothing: no training set, no labels, no backpropagation. | QST-1 (shaped), HYP-42 (shaped) |
-| CTR-1 CON-7 | Don't guess: when the evidence fits two explanations equally, take neither. | PRB-2 (created), PRB-6 (confirmed), HYP-21 (confirmed), HYP-22 (confirmed), HYP-23 (challenged), HYP-26 (challenged), INC-4 (confirmed), HYP-30 (confirmed), PRB-15 (confirmed), HYP-50 (confirmed), PRB-23 (confirmed), HYP-53 (confirmed) |
-| CTR-1 CON-8 | Imagined is never stored as lived: what it joins or imagines never becomes an experience. | QST-9 (created), HYP-52 (confirmed) |
+| CTR-1 CON-7 | Don't guess: when the evidence fits two explanations equally, take neither. | PRB-2 (created), PRB-6 (confirmed), HYP-21 (confirmed), HYP-22 (confirmed), HYP-23 (challenged), HYP-26 (challenged), INC-4 (confirmed), HYP-30 (confirmed), PRB-15 (confirmed), HYP-50 (confirmed), PRB-23 (confirmed), HYP-53 (confirmed), QST-28 (confirmed), QST-29 (confirmed) |
+| CTR-1 CON-8 | Imagined is never stored as lived: what it joins or imagines never becomes an experience. | QST-9 (created), HYP-52 (confirmed), QST-38 (shaped) |
 | CTR-1 CON-10 | Its deepest set points (DEF-9) come from outside and are declared. | THY-2 (created) |
-| CTR-1 CON-18 | Sparse, event-driven computation: work happens only where something is active or changes; | THY-5 (created), THY-6 (confirmed), HYP-16 (confirmed), HYP-21 (challenged), HYP-22 (challenged), HYP-23 (confirmed), PRO-4 (confirmed), HYP-24 (confirmed), HYP-25 (confirmed), PRO-6 (confirmed), HYP-38 (confirmed), HYP-39 (confirmed), HYP-46 (confirmed) |
-| CTR-1 CON-19 | Cells and segments first: what the machine does (waking, completion, competition, fitting, | PRB-12 (created), HYP-26 (confirmed), THY-7 (shaped), PRB-13 (shaped), HYP-27 (confirmed), PRO-5 (confirmed), HYP-28 (confirmed), HYP-29 (confirmed), INC-3 (challenged), INC-4 (confirmed), PRO-6 (confirmed), INC-5 (confirmed), HYP-42 (challenged), HYP-45 (challenged), HYP-46 (confirmed), HYP-47 (confirmed), PRO-9 (confirmed), HYP-51 (confirmed) |
+| CTR-1 CON-18 | Sparse, event-driven computation: work happens only where something is active or changes; | THY-5 (created), THY-6 (confirmed), HYP-16 (confirmed), HYP-21 (challenged), HYP-22 (challenged), HYP-23 (confirmed), PRO-4 (confirmed), HYP-24 (confirmed), HYP-25 (confirmed), PRO-6 (confirmed), HYP-38 (confirmed), HYP-39 (confirmed), HYP-46 (confirmed), QST-33 (shaped) |
+| CTR-1 CON-19 | Cells and segments first: what the machine does (waking, completion, competition, fitting, | PRB-12 (created), HYP-26 (confirmed), THY-7 (shaped), PRB-13 (shaped), HYP-27 (confirmed), PRO-5 (confirmed), HYP-28 (confirmed), HYP-29 (confirmed), INC-3 (challenged), INC-4 (confirmed), PRO-6 (confirmed), INC-5 (confirmed), HYP-42 (challenged), HYP-45 (challenged), HYP-46 (confirmed), HYP-47 (confirmed), PRO-9 (confirmed), HYP-51 (confirmed), QST-25 (confirmed) |
 | CTR-1 CON-5 | Runs on ordinary CPUs: no GPU, TPU or other specialised hardware. | — |
-| CTR-1 CON-9 | Cells carry no numbers: no strengths or activation levels; evidence is counted per memory, | HYP-10 (created), PRB-11 (changed), HYP-20 (challenged), HYP-33 (confirmed), HYP-34 (confirmed), HYP-46 (confirmed), HYP-47 (confirmed), HYP-50 (confirmed), HYP-55 (confirmed) |
+| CTR-1 CON-9 | Cells carry no numbers: no strengths or activation levels; evidence is counted per memory, | HYP-10 (created), PRB-11 (changed), HYP-20 (challenged), HYP-33 (confirmed), HYP-34 (confirmed), HYP-46 (confirmed), HYP-47 (confirmed), HYP-50 (confirmed), HYP-55 (confirmed), PRB-25 (challenged), QST-21 (challenged), QST-23 (challenged), QST-26 (confirmed), QST-31 (confirmed), QST-36 (challenged), HYP-62 (confirmed) |
 | CTR-1 CON-16 | No labels or teacher as a shortcut (breaks GOL-1). | QST-15 (shaped) |
 | CTR-1 CON-15 | No perfect memory (breaks CON-1 and OPZ-2). | — |
 | CTR-1 CON-17 | No exhaustive search for the best answer (breaks OPZ-2). | HYP-49 (challenged), HYP-52 (challenged) |
-| CTR-1 CAP-1 | Learning by comparing: two things side by side give what they share, directly. | HYP-3 (shaped), HYP-5 (created), HYP-7 (confirmed), QST-13 (challenged), HYP-17 (confirmed), HYP-26 (confirmed), HYP-30 (confirmed), HYP-37 (shaped), HYP-38 (shaped), HYP-39 (shaped), HYP-40 (shaped), HYP-43 (confirmed), PRB-23 (confirmed), HYP-56 (confirmed), PRB-24 (challenged) |
-| CTR-1 CAP-4 | Binding what happens together (Hebbian in spirit): things active together become one memor | QST-11 (created), HYP-20 (shaped), HYP-24 (confirmed), HYP-29 (confirmed), HYP-31 (confirmed), HYP-32 (shaped), QST-15 (shaped), HYP-50 (confirmed), HYP-55 (confirmed) |
-| CTR-1 CAP-3 | Auto-associative memory: a few active pieces bring back the whole memory they belong to. | QST-3 (created), HYP-10 (confirmed), HYP-19 (confirmed), HYP-20 (shaped), HYP-21 (confirmed), HYP-22 (confirmed), HYP-24 (confirmed), HYP-26 (confirmed), HYP-31 (confirmed), PRO-7 (confirmed), PRB-17 (challenged), HYP-49 (confirmed), PRO-9 (confirmed), THY-9 (confirmed), HYP-56 (confirmed) |
-| CTR-1 CAP-2 | Sparse distributed representations: a thing is a small set of cells; which cell says where | HYP-6 (created), QST-6 (challenged), PRB-11 (changed), HYP-25 (confirmed), HYP-27 (confirmed) |
+| CTR-1 CAP-1 | Learning by comparing: two things side by side give what they share, directly. | HYP-3 (shaped), HYP-5 (created), HYP-7 (confirmed), QST-13 (challenged), HYP-17 (confirmed), HYP-26 (confirmed), HYP-30 (confirmed), HYP-37 (shaped), HYP-38 (shaped), HYP-39 (shaped), HYP-40 (shaped), HYP-43 (confirmed), PRB-23 (confirmed), HYP-56 (confirmed), PRB-24 (challenged), HYP-57 (confirmed), HYP-58 (confirmed), HYP-59 (confirmed), QST-22 (confirmed), QST-28 (confirmed) |
+| CTR-1 CAP-4 | Binding what happens together (Hebbian in spirit): things active together become one memor | QST-11 (created), HYP-20 (shaped), HYP-24 (confirmed), HYP-29 (confirmed), HYP-31 (confirmed), HYP-32 (shaped), QST-15 (shaped), HYP-50 (confirmed), HYP-55 (confirmed), QST-24 (confirmed), QST-28 (confirmed), QST-37 (confirmed), QST-38 (confirmed) |
+| CTR-1 CAP-3 | Auto-associative memory: a few active pieces bring back the whole memory they belong to. | QST-3 (created), HYP-10 (confirmed), HYP-19 (confirmed), HYP-20 (shaped), HYP-21 (confirmed), HYP-22 (confirmed), HYP-24 (confirmed), HYP-26 (confirmed), HYP-31 (confirmed), PRO-7 (confirmed), PRB-17 (challenged), HYP-49 (confirmed), PRO-9 (confirmed), THY-9 (confirmed), HYP-56 (confirmed), HYP-57 (confirmed), QST-20 (confirmed), HYP-60 (confirmed), QST-24 (confirmed), HYP-61 (confirmed), QST-29 (confirmed), QST-30 (confirmed) |
+| CTR-1 CAP-2 | Sparse distributed representations: a thing is a small set of cells; which cell says where | HYP-6 (created), QST-6 (challenged), PRB-11 (changed), HYP-25 (confirmed), HYP-27 (confirmed), QST-20 (confirmed), QST-27 (confirmed), QST-30 (confirmed), HYP-63 (confirmed) |
 | CTR-1 CAP-6 | Thresholds from prices: when to keep, recall or recognise follows from the currency (CON-2 | PRB-1 (created), QST-3 (confirmed), HYP-24 (shaped), PRB-14 (confirmed), PRO-7 (shaped), HYP-42 (shaped), PRB-18 (confirmed), HYP-46 (shaped) |
-| CTR-1 CAP-9 | The same engine at every level: regions (DEF-10) stacked with no new mechanism. | HYP-11 (created), HYP-18 (confirmed), HYP-29 (confirmed) |
-| CTR-1 CAP-8 | Sharing: parts, kinds and shared changes let one thing learnt cover many cases. | QST-2 (shaped), HYP-7 (created), HYP-8 (confirmed), HYP-12 (challenged), QST-13 (shaped), HYP-15 (confirmed), QST-14 (shaped), QST-18 (confirmed), THY-9 (confirmed), HYP-56 (confirmed) |
+| CTR-1 CAP-9 | The same engine at every level: regions (DEF-10) stacked with no new mechanism. | HYP-11 (created), HYP-18 (confirmed), HYP-29 (confirmed), QST-19 (challenged), QST-20 (confirmed) |
+| CTR-1 CAP-8 | Sharing: parts, kinds and shared changes let one thing learnt cover many cases. | QST-2 (shaped), HYP-7 (created), HYP-8 (confirmed), HYP-12 (challenged), QST-13 (shaped), HYP-15 (confirmed), QST-14 (shaped), QST-18 (confirmed), THY-9 (confirmed), HYP-56 (confirmed), HYP-57 (confirmed), HYP-61 (challenged) |
 | CTR-1 CAP-5 | Rest: reorganising and replaying while nothing comes in. | HYP-5 (created), PRB-6 (confirmed), HYP-44 (shaped) |
-| CTR-1 CAP-7 | Heat as a valve: search opens only where there is heat (DEF-2). | HYP-2 (shaped), THY-1 (shaped), PRB-5 (created), QST-11 (confirmed), HYP-23 (confirmed), HYP-44 (confirmed), THY-8 (shaped), HYP-49 (confirmed), HYP-54 (confirmed) |
+| CTR-1 CAP-7 | Heat as a valve: search opens only where there is heat (DEF-2). | HYP-2 (shaped), THY-1 (shaped), PRB-5 (created), QST-11 (confirmed), HYP-23 (confirmed), HYP-44 (confirmed), THY-8 (shaped), HYP-49 (confirmed), HYP-54 (confirmed), QST-21 (confirmed), QST-32 (shaped) |
 | CTR-1 CAP-13 | Not knowing is a reason to look: a refused tie (CON-7) becomes a cue for more evidence. | QST-12 (created) |
-| CTR-1 CAP-12 | History in the state: what was a moment ago is part of now. | QST-5 (created), HYP-27 (confirmed), HYP-28 (confirmed), HYP-29 (shaped), HYP-46 (confirmed), THY-8 (confirmed), HYP-51 (confirmed) |
-| CTR-1 CAP-10 | Holding: a held context, want or episode steers what comes next. | QST-4 (shaped), HYP-14 (confirmed), THY-6 (shaped), HYP-39 (shaped), HYP-40 (confirmed), HYP-41 (confirmed), THY-8 (shaped), PRB-23 (confirmed), HYP-51 (confirmed) |
+| CTR-1 CAP-12 | History in the state: what was a moment ago is part of now. | QST-5 (created), HYP-27 (confirmed), HYP-28 (confirmed), HYP-29 (shaped), HYP-46 (confirmed), THY-8 (confirmed), HYP-51 (confirmed), QST-23 (confirmed), QST-25 (confirmed), QST-31 (confirmed), QST-33 (shaped), QST-34 (confirmed), QST-36 (confirmed), HYP-63 (confirmed), QST-37 (confirmed), QST-39 (confirmed) |
+| CTR-1 CAP-10 | Holding: a held context, want or episode steers what comes next. | QST-4 (shaped), HYP-14 (confirmed), THY-6 (shaped), HYP-39 (shaped), HYP-40 (confirmed), HYP-41 (confirmed), THY-8 (shaped), PRB-23 (confirmed), HYP-51 (confirmed), QST-23 (shaped), QST-25 (shaped), QST-26 (confirmed), QST-31 (confirmed), QST-36 (shaped) |
 | CTR-1 CAP-15 | Held states as other regions' activity: what one volume holds is the stable activity of an | THY-5 (created), THY-6 (shaped), HYP-16 (shaped), HYP-36 (shaped), QST-17 (shaped), HYP-41 (shaped) |
 | CTR-1 CAP-11 | Two kinds of memory: general memory keeps what pays over repetition; experiences are kept  | HYP-1 (shaped), HYP-4 (shaped), QST-10 (created), HYP-14 (confirmed), HYP-17 (confirmed), HYP-33 (shaped), HYP-36 (shaped), QST-17 (shaped), HYP-37 (shaped), HYP-41 (shaped), HYP-44 (confirmed), HYP-53 (confirmed) |
 | CTR-1 CAP-14 | Exact records kept outside, in something it can read and write. | — |
@@ -1468,8 +1840,8 @@ What shaped each clause. A clause with no entries hasn't been tested or argued f
 | CTR-2 CAP-2 | Visuals and the sandbox: agreeing how something works by seeing it. | PRB-9 (created), PRO-6 (confirmed) |
 | CTR-2 CAP-5 | The system itself as a helper ("Neil"), once it can hold our history. | — |
 | CTR-2 PRN-1 | Don't change anything until you understand it. | — |
-| CTR-2 PRN-2 | Measure against a baseline before believing a result; an explanation is not evidence. | HYP-40 (confirmed), HYP-45 (confirmed), INC-9 (confirmed) |
-| CTR-2 PRN-3 | A result that looks too good is checked for what was given by hand (CON-2). | QST-12 (created), HYP-16 (confirmed), HYP-43 (confirmed), HYP-52 (confirmed) |
+| CTR-2 PRN-2 | Measure against a baseline before believing a result; an explanation is not evidence. | HYP-40 (confirmed), HYP-45 (confirmed), INC-9 (confirmed), PRB-25 (confirmed), INC-18 (confirmed), QST-35 (confirmed), HYP-62 (confirmed) |
+| CTR-2 PRN-3 | A result that looks too good is checked for what was given by hand (CON-2). | QST-12 (created), HYP-16 (confirmed), HYP-43 (confirmed), HYP-52 (confirmed), QST-19 (confirmed), HYP-61 (confirmed), INC-18 (confirmed), HYP-63 (confirmed) |
 | CTR-2 PRN-7 | Explore freely, then distil: once a handful of experiments have made a result worth keepin | PRB-10 (created), PRO-3 (confirmed) |
 | CTR-2 PRN-4 | Inspired, not copied. | — |
 | CTR-2 PRN-6 | Detail where misreading is likely: a reader fills gaps with their own picture. | PRB-9 (created) |

@@ -1,0 +1,16 @@
+C204 · burgess-busterbrown.txt · learnt on 57501 letters as one continuous ledger; read on the unseen last tenth (6319)
+  100 cues: 41287 candidates proposed so far, 1058 held (paying), 40229 discarded · 4 s
+  200 cues: 41398 candidates proposed so far, 1060 held (paying), 40338 discarded · 5 s
+  300 cues: 41455 candidates proposed so far, 1062 held (paying), 40393 discarded · 5 s
+learning: 300 cues, 5 s; 1062 pieces held, 40393 discarded
+
+unseen last tenth (the yardstick):
+  clean 75%  coverage 68%  words whole 33%  cuts at a word boundary 45% (chance 26%)
+  "the" read inside a piece 100%; mean piece length 4.7
+  most read: to(53) and(46) he(46) it(30) ing(28) his(28) re(25) th(21) er(20) the(20) in(20) that(20) you(12) had(11) buster(10) was(10) ight(10) all(9) berries(9) one(9) hehad(9) they(8) have(8) farmerbrownsboy(8) where(7) but(7) more(7) thepail(7) could(7) ill(7)
+  reads: [hecould]pe[er][out][and]see[without][being]seen[ofcourse][chatterertheredsquirrel][and][happyjack][the]graysquir[re]l[were][there][there][they][all]sat[in]a[great]circle[around][him]each[where][he]feltsafe[but][where][he][couldsee][and]e[very][oneofthem][laugh][ing][and]mak[ing]funof[buster][thiefthiefthief]sc[re]amed[sammy][until][his][th]roat[was]so[re][the]wors[to]f[itwas][buster][knew][thateverybody]
+
+the learnt nine tenths:
+  clean 81%  coverage 82%  words whole 25%  cuts at a word boundary 53% (chance 26%)
+  "the" read inside a piece 100%; mean piece length 6.6
+  most read: to(292) and(272) he(244) it(176) the(144) re(144) in(136) ing(118) that(99) his(83) er(78) but(71) was(70) him(68) one(67) for(64) all(63) buster(59) had(58) th(54) busterbear(49) farmerbrownsboy(48) very(44) you(44) what(43) just(43) littlejoe(39) out(37) they(36) there(33)

@@ -1,0 +1,36 @@
+03 · assemblies that tire · 100 runs × 600 sweeps; recovery 5% a sweep; T 0.1
+
+1 completion, held: page "ca." held
+  tiring | time each whole assembly is on (– = none)      | changes per run | average spell on | last sweep anything was on | after a spell: same back, another takes over (runs ending in nothing)
+  0      | cat 100%, – 0%                                 |    0.5          |   600 sweeps     |  600                       | 0 same, 0 another (0)
+  0.01   | cat 88%, – 12%                                 |   11.4          |    82 sweeps     |  599                       | 512 same, 0 another (10)
+  0.03   | cat 66%, – 34%                                 |   26.2          |    29 sweeps     |  596                       | 1242 same, 0 another (41)
+  0.1    | – 63%, cat 37%                                 |   42.4          |    10 sweeps     |  593                       | 2047 same, 0 another (67)
+
+2 a tie, held: page "c.t" held
+  tiring | time each whole assembly is on (– = none)      | changes per run | average spell on | last sweep anything was on | after a spell: same back, another takes over (runs ending in nothing)
+  0      | cot 51%, cat 48%, – 0%                         |    5.3          |   137 sweeps     |  600                       | 0 same, 247 another (0)
+  0.01   | cat 50%, cot 48%, – 2%                         |   13.8          |    65 sweeps     |  600                       | 5 same, 709 another (2)
+  0.03   | cot 47%, cat 46%, – 7%                         |   36.8          |    27 sweeps     |  600                       | 42 same, 1863 another (4)
+  0.1    | – 39%, cot 31%, cat 31%                        |   77.2          |     9 sweeps     |  598                       | 250 same, 3643 another (30)
+
+3 a misfit, held: page "cog" held
+  tiring | time each whole assembly is on (– = none)      | changes per run | average spell on | last sweep anything was on | after a spell: same back, another takes over (runs ending in nothing)
+  0      | – 100%                                         |    0.0          |     0 sweeps     |    0                       | 0 same, 0 another (0)
+  0.01   | – 100%                                         |    0.0          |     0 sweeps     |    0                       | 0 same, 0 another (0)
+  0.03   | – 100%                                         |    0.0          |     0 sweeps     |    0                       | 0 same, 0 another (0)
+  0.1    | – 100%                                         |    0.0          |     0 sweeps     |    0                       | 0 same, 0 another (0)
+
+4 a cue, then let go: page "ca." as a brief cue
+  tiring | time each whole assembly is on (– = none)      | changes per run | average spell on | last sweep anything was on | after a spell: same back, another takes over (runs ending in nothing)
+  0      | cat 56%, cot 42%, – 2%                         |    5.2          |   140 sweeps     |  588                       | 0 same, 238 another (0)
+  0.01   | – 71%, cat 19%, cot 10%                        |    4.0          |    68 sweeps     |  177                       | 0 same, 122 another (98)
+  0.03   | – 91%, cat 7%, cot 1%                          |    2.4          |    34 sweeps     |   52                       | 0 same, 37 another (99)
+  0.1    | – 97%, cat 2%, cot 0%                          |    1.7          |    13 sweeps     |   16                       | 0 same, 15 another (100)
+
+5 a shared letter alone: page ".o." held
+  tiring | time each whole assembly is on (– = none)      | changes per run | average spell on | last sweep anything was on | after a spell: same back, another takes over (runs ending in nothing)
+  0      | cot 48%, dog 38%, – 14%                        |    6.0          |   147 sweeps     |  599                       | 1 same, 0 another (1)
+  0.01   | – 53%, cot 25%, dog 22%                        |    7.1          |    75 sweeps     |  562                       | 73 same, 106 another (51)
+  0.03   | – 73%, cot 14%, dog 13%                        |    8.8          |    36 sweeps     |  522                       | 105 same, 184 another (77)
+  0.1    | – 89%, cot 6%, dog 5%                          |    9.3          |    14 sweeps     |  506                       | 125 same, 221 another (94)
