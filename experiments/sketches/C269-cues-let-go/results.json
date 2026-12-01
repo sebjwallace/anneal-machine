@@ -1,0 +1,2606 @@
+{
+ "one": [
+  {
+   "rate": 0,
+   "rivalry": false,
+   "F": 5,
+   "atRelease": 1,
+   "windows": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "lasts": 600,
+   "toEnd": 12,
+   "relights": 0,
+   "others": 0.3333333333333333,
+   "othersSharing": 0.3333333333333333,
+   "outside": 5.666666666666667,
+   "ends": [
+    12,
+    0,
+    0
+   ],
+   "trials": [
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 32,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 1,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 35,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    }
+   ]
+  },
+  {
+   "rate": 0,
+   "rivalry": false,
+   "F": 20,
+   "atRelease": 1,
+   "windows": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "lasts": 600,
+   "toEnd": 12,
+   "relights": 0,
+   "others": 0.5,
+   "othersSharing": 0.5,
+   "outside": 6.166666666666667,
+   "ends": [
+    12,
+    0,
+    0
+   ],
+   "trials": [
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 32,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 2,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 2,
+     "othersSharing": 2,
+     "outside": 40,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    }
+   ]
+  },
+  {
+   "rate": 0,
+   "rivalry": false,
+   "F": 100,
+   "atRelease": 1,
+   "windows": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "lasts": 600,
+   "toEnd": 12,
+   "relights": 0,
+   "others": 0.4166666666666667,
+   "othersSharing": 0.4166666666666667,
+   "outside": 6.083333333333333,
+   "ends": [
+    12,
+    0,
+    0
+   ],
+   "trials": [
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 32,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 2,
+     "othersSharing": 2,
+     "outside": 40,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 1,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    }
+   ]
+  },
+  {
+   "rate": 0,
+   "rivalry": true,
+   "F": 5,
+   "atRelease": 1,
+   "windows": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "lasts": 600,
+   "toEnd": 12,
+   "relights": 0,
+   "others": 0.3333333333333333,
+   "othersSharing": 0.3333333333333333,
+   "outside": 0,
+   "ends": [
+    12,
+    0,
+    0
+   ],
+   "trials": [
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    }
+   ]
+  },
+  {
+   "rate": 0,
+   "rivalry": true,
+   "F": 20,
+   "atRelease": 1,
+   "windows": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "lasts": 600,
+   "toEnd": 12,
+   "relights": 0,
+   "others": 0.3333333333333333,
+   "othersSharing": 0.3333333333333333,
+   "outside": 0,
+   "ends": [
+    12,
+    0,
+    0
+   ],
+   "trials": [
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    }
+   ]
+  },
+  {
+   "rate": 0,
+   "rivalry": true,
+   "F": 100,
+   "atRelease": 1,
+   "windows": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "lasts": 600,
+   "toEnd": 12,
+   "relights": 0,
+   "others": 0.3333333333333333,
+   "othersSharing": 0.3333333333333333,
+   "outside": 0,
+   "ends": [
+    12,
+    0,
+    0
+   ],
+   "trials": [
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 1,
+     "othersSharing": 1,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "lasts": 600,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "on"
+    }
+   ]
+  },
+  {
+   "rate": 0.25,
+   "rivalry": false,
+   "F": 5,
+   "atRelease": 1,
+   "windows": [
+    1,
+    0.5311631944444445,
+    0,
+    0
+   ],
+   "lasts": 32,
+   "toEnd": 0,
+   "relights": 0,
+   "others": 0,
+   "othersSharing": 0,
+   "outside": 0,
+   "ends": [
+    0,
+    12,
+    0
+   ],
+   "trials": [
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.6078125,
+      0,
+      0
+     ],
+     "lasts": 35,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.6291666666666667,
+      0,
+      0
+     ],
+     "lasts": 36,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.5651041666666667,
+      0,
+      0
+     ],
+     "lasts": 33,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.5338541666666666,
+      0,
+      0
+     ],
+     "lasts": 32,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.5661458333333333,
+      0,
+      0
+     ],
+     "lasts": 33,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.490625,
+      0,
+      0
+     ],
+     "lasts": 30,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.5218750000000001,
+      0,
+      0
+     ],
+     "lasts": 32,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.5239583333333333,
+      0,
+      0
+     ],
+     "lasts": 32,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.5442708333333333,
+      0,
+      0
+     ],
+     "lasts": 32,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.4348958333333333,
+      0,
+      0
+     ],
+     "lasts": 28,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.421875,
+      0,
+      0
+     ],
+     "lasts": 28,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.534375,
+      0,
+      0
+     ],
+     "lasts": 32,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    }
+   ]
+  },
+  {
+   "rate": 0.25,
+   "rivalry": false,
+   "F": 20,
+   "atRelease": 1,
+   "windows": [
+    0.9994791666666667,
+    0.17604166666666665,
+    0,
+    0
+   ],
+   "lasts": 17.5,
+   "toEnd": 0,
+   "relights": 0,
+   "others": 0,
+   "othersSharing": 0,
+   "outside": 0,
+   "ends": [
+    0,
+    12,
+    0
+   ],
+   "trials": [
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.34895833333333337,
+      0,
+      0
+     ],
+     "lasts": 24,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.2255208333333333,
+      0,
+      0
+     ],
+     "lasts": 20,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.23177083333333334,
+      0,
+      0
+     ],
+     "lasts": 20,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.14114583333333333,
+      0,
+      0
+     ],
+     "lasts": 17,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.18229166666666666,
+      0,
+      0
+     ],
+     "lasts": 19,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.090625,
+      0,
+      0
+     ],
+     "lasts": 14,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      0.9958333333333333,
+      0.2338541666666667,
+      0,
+      0
+     ],
+     "lasts": 20,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.11979166666666667,
+      0,
+      0
+     ],
+     "lasts": 16,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      0.9979166666666666,
+      0.15416666666666665,
+      0,
+      0
+     ],
+     "lasts": 17,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.10729166666666665,
+      0,
+      0
+     ],
+     "lasts": 15,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.09479166666666666,
+      0,
+      0
+     ],
+     "lasts": 15,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.18229166666666669,
+      0,
+      0
+     ],
+     "lasts": 18,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    }
+   ]
+  },
+  {
+   "rate": 0.25,
+   "rivalry": false,
+   "F": 100,
+   "atRelease": 0.6753472222222222,
+   "windows": [
+    0.39409722222222215,
+    0.09327256944444444,
+    0,
+    0
+   ],
+   "lasts": 2,
+   "toEnd": 0,
+   "relights": 0,
+   "others": 0,
+   "othersSharing": 0,
+   "outside": 0,
+   "ends": [
+    0,
+    12,
+    0
+   ],
+   "trials": [
+    {
+     "atRelease": 0.5,
+     "windows": [
+      0.041666666666666664,
+      0,
+      0,
+      0
+     ],
+     "lasts": 1,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 0.5,
+     "windows": [
+      0.01875,
+      0,
+      0,
+      0
+     ],
+     "lasts": 0,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 0.5,
+     "windows": [
+      0.09375,
+      0,
+      0,
+      0
+     ],
+     "lasts": 2,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 0.6666666666666666,
+     "windows": [
+      0.90625,
+      0.421875,
+      0,
+      0
+     ],
+     "lasts": 29,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 0.5,
+     "windows": [
+      0.03958333333333333,
+      0,
+      0,
+      0
+     ],
+     "lasts": 1,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 0.5,
+     "windows": [
+      0.029166666666666667,
+      0,
+      0,
+      0
+     ],
+     "lasts": 1,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 0.9375,
+     "windows": [
+      0.9604166666666666,
+      0.03177083333333334,
+      0,
+      0
+     ],
+     "lasts": 12,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.4307291666666665,
+      0,
+      0
+     ],
+     "lasts": 34,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 0.5,
+     "windows": [
+      0.05,
+      0,
+      0,
+      0
+     ],
+     "lasts": 1,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.23489583333333336,
+      0,
+      0
+     ],
+     "lasts": 20,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 0.5,
+     "windows": [
+      0.10208333333333333,
+      0,
+      0,
+      0
+     ],
+     "lasts": 2,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      0.4875,
+      0,
+      0,
+      0
+     ],
+     "lasts": 6,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    }
+   ]
+  },
+  {
+   "rate": 0.25,
+   "rivalry": true,
+   "F": 5,
+   "atRelease": 1,
+   "windows": [
+    1,
+    0.5311631944444445,
+    0,
+    0
+   ],
+   "lasts": 32,
+   "toEnd": 0,
+   "relights": 0,
+   "others": 0,
+   "othersSharing": 0,
+   "outside": 0,
+   "ends": [
+    0,
+    12,
+    0
+   ],
+   "trials": [
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.6078125,
+      0,
+      0
+     ],
+     "lasts": 35,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.6291666666666667,
+      0,
+      0
+     ],
+     "lasts": 36,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.5651041666666667,
+      0,
+      0
+     ],
+     "lasts": 33,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.5338541666666666,
+      0,
+      0
+     ],
+     "lasts": 32,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.5661458333333333,
+      0,
+      0
+     ],
+     "lasts": 33,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.490625,
+      0,
+      0
+     ],
+     "lasts": 30,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.5218750000000001,
+      0,
+      0
+     ],
+     "lasts": 32,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.5239583333333333,
+      0,
+      0
+     ],
+     "lasts": 32,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.5442708333333333,
+      0,
+      0
+     ],
+     "lasts": 32,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.4348958333333333,
+      0,
+      0
+     ],
+     "lasts": 28,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.421875,
+      0,
+      0
+     ],
+     "lasts": 28,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.534375,
+      0,
+      0
+     ],
+     "lasts": 32,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    }
+   ]
+  },
+  {
+   "rate": 0.25,
+   "rivalry": true,
+   "F": 20,
+   "atRelease": 1,
+   "windows": [
+    0.9994791666666667,
+    0.17604166666666665,
+    0,
+    0
+   ],
+   "lasts": 17.5,
+   "toEnd": 0,
+   "relights": 0,
+   "others": 0,
+   "othersSharing": 0,
+   "outside": 0,
+   "ends": [
+    0,
+    12,
+    0
+   ],
+   "trials": [
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.34895833333333337,
+      0,
+      0
+     ],
+     "lasts": 24,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.2255208333333333,
+      0,
+      0
+     ],
+     "lasts": 20,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.23177083333333334,
+      0,
+      0
+     ],
+     "lasts": 20,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.14114583333333333,
+      0,
+      0
+     ],
+     "lasts": 17,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.18229166666666666,
+      0,
+      0
+     ],
+     "lasts": 19,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.090625,
+      0,
+      0
+     ],
+     "lasts": 14,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      0.9958333333333333,
+      0.2338541666666667,
+      0,
+      0
+     ],
+     "lasts": 20,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.11979166666666667,
+      0,
+      0
+     ],
+     "lasts": 16,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      0.9979166666666666,
+      0.15416666666666665,
+      0,
+      0
+     ],
+     "lasts": 17,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.10729166666666665,
+      0,
+      0
+     ],
+     "lasts": 15,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.09479166666666666,
+      0,
+      0
+     ],
+     "lasts": 15,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.18229166666666669,
+      0,
+      0
+     ],
+     "lasts": 18,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    }
+   ]
+  },
+  {
+   "rate": 0.25,
+   "rivalry": true,
+   "F": 100,
+   "atRelease": 0.6753472222222222,
+   "windows": [
+    0.39409722222222215,
+    0.08875868055555557,
+    0,
+    0
+   ],
+   "lasts": 2,
+   "toEnd": 0,
+   "relights": 0,
+   "others": 0,
+   "othersSharing": 0,
+   "outside": 0,
+   "ends": [
+    0,
+    12,
+    0
+   ],
+   "trials": [
+    {
+     "atRelease": 0.5,
+     "windows": [
+      0.041666666666666664,
+      0,
+      0,
+      0
+     ],
+     "lasts": 1,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 0.5,
+     "windows": [
+      0.01875,
+      0,
+      0,
+      0
+     ],
+     "lasts": 0,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 0.5,
+     "windows": [
+      0.09375,
+      0,
+      0,
+      0
+     ],
+     "lasts": 2,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 0.6666666666666666,
+     "windows": [
+      0.90625,
+      0.421875,
+      0,
+      0
+     ],
+     "lasts": 29,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 0.5,
+     "windows": [
+      0.03958333333333333,
+      0,
+      0,
+      0
+     ],
+     "lasts": 1,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 0.5,
+     "windows": [
+      0.029166666666666667,
+      0,
+      0,
+      0
+     ],
+     "lasts": 1,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 0.9375,
+     "windows": [
+      0.9604166666666666,
+      0.03177083333333334,
+      0,
+      0
+     ],
+     "lasts": 12,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.37656249999999997,
+      0,
+      0
+     ],
+     "lasts": 26,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 0.5,
+     "windows": [
+      0.05,
+      0,
+      0,
+      0
+     ],
+     "lasts": 1,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      1,
+      0.23489583333333336,
+      0,
+      0
+     ],
+     "lasts": 20,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 0.5,
+     "windows": [
+      0.10208333333333333,
+      0,
+      0,
+      0
+     ],
+     "lasts": 2,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    },
+    {
+     "atRelease": 1,
+     "windows": [
+      0.4875,
+      0,
+      0,
+      0
+     ],
+     "lasts": 6,
+     "relights": 0,
+     "others": 0,
+     "othersSharing": 0,
+     "outside": 0,
+     "end": "gone"
+    }
+   ]
+  }
+ ],
+ "many": [
+  {
+   "rate": 0,
+   "rivalry": false,
+   "before": {
+    "flashed": 40,
+    "never": 58.5,
+    "on": 2742.75
+   },
+   "checks": [
+    {
+     "at": 10,
+     "flashed": 40,
+     "never": 58.5,
+     "on": 2742.75
+    },
+    {
+     "at": 50,
+     "flashed": 40,
+     "never": 58.5,
+     "on": 2742.75
+    },
+    {
+     "at": 200,
+     "flashed": 40,
+     "never": 58.5,
+     "on": 2742.75
+    },
+    {
+     "at": 600,
+     "flashed": 40,
+     "never": 58.5,
+     "on": 2742.75
+    }
+   ]
+  },
+  {
+   "rate": 0,
+   "rivalry": true,
+   "before": {
+    "flashed": 40,
+    "never": 37,
+    "on": 1135.5
+   },
+   "checks": [
+    {
+     "at": 10,
+     "flashed": 30,
+     "never": 22,
+     "on": 813.25
+    },
+    {
+     "at": 50,
+     "flashed": 29.75,
+     "never": 21.75,
+     "on": 809.75
+    },
+    {
+     "at": 200,
+     "flashed": 29.25,
+     "never": 21.5,
+     "on": 804.5
+    },
+    {
+     "at": 600,
+     "flashed": 29,
+     "never": 21.75,
+     "on": 802.75
+    }
+   ]
+  },
+  {
+   "rate": 0.25,
+   "rivalry": false,
+   "before": {
+    "flashed": 40,
+    "never": 58.5,
+    "on": 2742.75
+   },
+   "checks": [
+    {
+     "at": 10,
+     "flashed": 40,
+     "never": 58.25,
+     "on": 2729
+    },
+    {
+     "at": 50,
+     "flashed": 0,
+     "never": 0,
+     "on": 0
+    },
+    {
+     "at": 200,
+     "flashed": 0,
+     "never": 0,
+     "on": 0
+    },
+    {
+     "at": 600,
+     "flashed": 0,
+     "never": 0,
+     "on": 0
+    }
+   ]
+  },
+  {
+   "rate": 0.25,
+   "rivalry": true,
+   "before": {
+    "flashed": 40,
+    "never": 33.25,
+    "on": 1027
+   },
+   "checks": [
+    {
+     "at": 10,
+     "flashed": 19.25,
+     "never": 9,
+     "on": 541
+    },
+    {
+     "at": 50,
+     "flashed": 0,
+     "never": 0,
+     "on": 0
+    },
+    {
+     "at": 200,
+     "flashed": 0,
+     "never": 0,
+     "on": 0
+    },
+    {
+     "at": 600,
+     "flashed": 0,
+     "never": 0,
+     "on": 0
+    }
+   ]
+  }
+ ]
+}

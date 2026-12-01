@@ -1,0 +1,37 @@
+C247 · dynamic sparsity · C246's local cap (k free cells per 8 × 8 tile) changing over a 90-sweep hold; 100 memories of 48 cells; gates t 0.5; temperature 0.25; 30 trials per setting and pattern
+corner cue held throughout · active: free cells on, averaged over the hold · precision: share of them in the memory, averaged · best: highest recall of the rest at any sweep · end: recall near · far, and spill (memory-sizes)
+
+local memories, r = 4:
+  pattern               | active | precision | best | end: near · far | spill | k at the end (following)
+  fixed 2               |      9 |       39% |  16% |  18% ·   1%     |  0.11 | 
+  fixed 4               |     15 |       32% |  23% |  27% ·   4%     |  0.22 | 
+  fixed 16              |     68 |       23% |  58% |  62% ·  35%     |  1.39 | 
+  tightening 16 → 1     |     33 |       29% |  49% |  10% ·   1%     |  0.07 | 
+  loosening 1 → 16      |     35 |       24% |  42% |  51% ·  20%     |  1.29 | 
+  breathing, fast (10)  |     22 |       28% |  40% |  37% ·  14%     |  0.41 | 
+  breathing, slow (30)  |     27 |       33% |  47% |  45% ·  14%     |  0.73 | 
+  following activity    |     42 |       24% |  47% |  48% ·  23%     |  0.73 | 11.1 (range 4.0 to 14.3)
+
+local memories, r = 8:
+  pattern               | active | precision | best | end: near · far | spill | k at the end (following)
+  fixed 2               |      4 |      100% |  19% |  22% ·   3%     |  0.00 | 
+  fixed 4               |     11 |      100% |  38% |  47% ·  25%     |  0.00 | 
+  fixed 16              |     18 |      100% |  64% |  67% ·  56%     |  0.00 | 
+  tightening 16 → 1     |     15 |       99% |  64% |  16% ·   2%     |  0.00 | 
+  loosening 1 → 16      |     12 |       99% |  51% |  51% ·  45%     |  0.06 | 
+  breathing, fast (10)  |     12 |      100% |  61% |  56% ·  41%     |  0.00 | 
+  breathing, slow (30)  |     13 |       99% |  57% |  57% ·  54%     |  0.01 | 
+  following activity    |     21 |       99% |  74% |  74% ·  69%     |  0.02 | 15.8 (range 4.0 to 16.0)
+
+scattered memories, r = 16:
+  pattern               | active | precision | best | end: near · far | spill | k at the end (following)
+  fixed 2               |     12 |       69% |  43% |  47% ·  30%     |  0.04 | 
+  fixed 4               |     12 |       74% |  41% |  45% ·  27%     |  0.04 | 
+  fixed 16              |     12 |       75% |  40% |  44% ·  26%     |  0.05 | 
+  tightening 16 → 1     |     13 |       75% |  43% |  38% ·  23%     |  0.03 | 
+  loosening 1 → 16      |     16 |       83% |  57% |  61% ·  42%     |  0.04 | 
+  breathing, fast (10)  |     10 |       68% |  40% |  41% ·  29%     |  0.04 | 
+  breathing, slow (30)  |     13 |       76% |  48% |  52% ·  33%     |  0.03 | 
+  following activity    |     12 |       74% |  39% |  43% ·  25%     |  0.04 | 16.0 (range 4.0 to 16.0)
+
+(20 s)

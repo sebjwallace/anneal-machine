@@ -191,5 +191,5 @@ Each declared choice has its own note in `docs/decisions/`.
 | What it exposes | `docs/engine-api.md` |
 | Words | `docs/glossary.md` |
 | Every experiment | `experiments/sketches/Cnn-*/` and `experiments/findings/Cnn-*.md` (C02–C33) |
-| Backlog and your ideas | `docs/backlog.md`, `docs/ideas.md` |
+| Backlog (one file per parked experiment) and your ideas | `docs/backlog/`, `docs/ideas.md` |
 | The sandbox | `sandbox/` (Sandkit; chapter 1 is the basics) |

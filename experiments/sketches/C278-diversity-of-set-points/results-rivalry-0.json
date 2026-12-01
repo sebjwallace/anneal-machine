@@ -1,0 +1,658 @@
+[
+ {
+  "spread": "none",
+  "beta": 0,
+  "rate": 0,
+  "sheets": [
+   {
+    "lit": 0,
+    "onLate": 0,
+    "offLate": 100,
+    "different": 100,
+    "label": "swinging",
+    "lits": [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     100,
+     100,
+     0,
+     0,
+     0
+    ],
+    "on": 0,
+    "targetCorr": 1,
+    "alwaysLit": 0,
+    "neverLit": 0
+   },
+   {
+    "lit": 1,
+    "onLate": 1,
+    "offLate": 99,
+    "different": 100,
+    "label": "swinging",
+    "lits": [
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     99,
+     99,
+     0,
+     0,
+     1
+    ],
+    "on": 48,
+    "targetCorr": 1,
+    "alwaysLit": 0,
+    "neverLit": 0
+   },
+   {
+    "lit": 0,
+    "onLate": 0,
+    "offLate": 100,
+    "different": 100,
+    "label": "swinging",
+    "lits": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     100,
+     100,
+     0,
+     0,
+     0
+    ],
+    "on": 0,
+    "targetCorr": 1,
+    "alwaysLit": 0,
+    "neverLit": 0
+   }
+  ]
+ },
+ {
+  "spread": "none",
+  "beta": 0,
+  "rate": 0.02,
+  "sheets": [
+   {
+    "lit": 0,
+    "onLate": 100,
+    "offLate": 100,
+    "different": 100,
+    "label": "swinging",
+    "lits": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     99,
+     0,
+     0,
+     1,
+     1,
+     99,
+     0
+    ],
+    "on": 0,
+    "targetCorr": 4.1968633930841224e-14,
+    "alwaysLit": 0,
+    "neverLit": 0
+   },
+   {
+    "lit": 100,
+    "onLate": 100,
+    "offLate": 0,
+    "different": 100,
+    "label": "swinging",
+    "lits": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     100,
+     0,
+     0,
+     0,
+     0,
+     0,
+     100
+    ],
+    "on": 2796,
+    "targetCorr": 1,
+    "alwaysLit": 0,
+    "neverLit": 0
+   },
+   {
+    "lit": 100,
+    "onLate": 100,
+    "offLate": 0,
+    "different": 100,
+    "label": "swinging",
+    "lits": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     100,
+     0,
+     0,
+     0,
+     0,
+     0,
+     100
+    ],
+    "on": 2712,
+    "targetCorr": 1,
+    "alwaysLit": 0,
+    "neverLit": 0
+   }
+  ]
+ },
+ {
+  "spread": "narrow targets",
+  "beta": 0,
+  "rate": 0,
+  "sheets": [
+   {
+    "lit": 0,
+    "onLate": 0,
+    "offLate": 99,
+    "different": 0,
+    "label": "swinging",
+    "lits": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     100,
+     99,
+     0,
+     0,
+     0,
+     0
+    ],
+    "on": 0,
+    "targetCorr": -0.10443132215991019,
+    "alwaysLit": 0,
+    "neverLit": 0
+   },
+   {
+    "lit": 0,
+    "onLate": 1,
+    "offLate": 100,
+    "different": 3,
+    "label": "swinging",
+    "lits": [
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     99,
+     3,
+     0,
+     0,
+     0
+    ],
+    "on": 0,
+    "targetCorr": 0.16430532356562247,
+    "alwaysLit": 0,
+    "neverLit": 0
+   },
+   {
+    "lit": 0,
+    "onLate": 0,
+    "offLate": 100,
+    "different": 0,
+    "label": "swinging",
+    "lits": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     100,
+     100,
+     0,
+     0,
+     0,
+     0
+    ],
+    "on": 0,
+    "targetCorr": -1.564963297615988e-14,
+    "alwaysLit": 0,
+    "neverLit": 0
+   }
+  ]
+ },
+ {
+  "spread": "narrow targets",
+  "beta": 0,
+  "rate": 0.02,
+  "sheets": [
+   {
+    "lit": 0,
+    "onLate": 100,
+    "offLate": 100,
+    "different": 100,
+    "label": "swinging",
+    "lits": [
+     0,
+     0,
+     0,
+     1,
+     97,
+     91,
+     0,
+     0,
+     0,
+     100,
+     1,
+     0
+    ],
+    "on": 0,
+    "targetCorr": -0.13979798090686613,
+    "alwaysLit": 0,
+    "neverLit": 0
+   },
+   {
+    "lit": 0,
+    "onLate": 100,
+    "offLate": 100,
+    "different": 100,
+    "label": "swinging",
+    "lits": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     100,
+     0,
+     0,
+     0,
+     0,
+     100,
+     0
+    ],
+    "on": 0,
+    "targetCorr": 1.3895254853616685e-14,
+    "alwaysLit": 0,
+    "neverLit": 0
+   },
+   {
+    "lit": 0,
+    "onLate": 100,
+    "offLate": 100,
+    "different": 100,
+    "label": "swinging",
+    "lits": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     100,
+     0,
+     0,
+     0,
+     0,
+     100,
+     0
+    ],
+    "on": 0,
+    "targetCorr": -1.564963297615988e-14,
+    "alwaysLit": 0,
+    "neverLit": 0
+   }
+  ]
+ },
+ {
+  "spread": "wide targets",
+  "beta": 0,
+  "rate": 0,
+  "sheets": [
+   {
+    "lit": 2,
+    "onLate": 100,
+    "offLate": 98,
+    "different": 100,
+    "label": "swinging",
+    "lits": [
+     1,
+     1,
+     0,
+     0,
+     0,
+     100,
+     76,
+     0,
+     0,
+     0,
+     100,
+     2
+    ],
+    "on": 48,
+    "targetCorr": -0.013120819742383341,
+    "alwaysLit": 0,
+    "neverLit": 0
+   },
+   {
+    "lit": 45,
+    "onLate": 100,
+    "offLate": 55,
+    "different": 100,
+    "label": "swinging",
+    "lits": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     100,
+     15,
+     0,
+     0,
+     1,
+     100,
+     45
+    ],
+    "on": 805,
+    "targetCorr": -0.02029636410640785,
+    "alwaysLit": 0,
+    "neverLit": 0
+   },
+   {
+    "lit": 100,
+    "onLate": 100,
+    "offLate": 0,
+    "different": 100,
+    "label": "swinging",
+    "lits": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     100,
+     85,
+     0,
+     0,
+     0,
+     7,
+     100
+    ],
+    "on": 2566,
+    "targetCorr": 0.3406847328888613,
+    "alwaysLit": 0,
+    "neverLit": 0
+   }
+  ]
+ },
+ {
+  "spread": "wide targets",
+  "beta": 0,
+  "rate": 0.02,
+  "sheets": [
+   {
+    "lit": 24,
+    "onLate": 124,
+    "offLate": 100,
+    "different": 100,
+    "label": "swinging",
+    "lits": [
+     0,
+     0,
+     0,
+     100,
+     1,
+     0,
+     95,
+     0,
+     65,
+     100,
+     0,
+     24
+    ],
+    "on": 379,
+    "targetCorr": 0.23167650362683176,
+    "alwaysLit": 0,
+    "neverLit": 0
+   },
+   {
+    "lit": 0,
+    "onLate": 156,
+    "offLate": 156,
+    "different": 97,
+    "label": "swinging",
+    "lits": [
+     0,
+     0,
+     1,
+     0,
+     3,
+     0,
+     100,
+     0,
+     96,
+     0,
+     60,
+     0
+    ],
+    "on": 0,
+    "targetCorr": 0.2696944602327089,
+    "alwaysLit": 0,
+    "neverLit": 0
+   },
+   {
+    "lit": 81,
+    "onLate": 115,
+    "offLate": 34,
+    "different": 96,
+    "label": "circulating",
+    "lits": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     0,
+     92,
+     0,
+     19,
+     4,
+     21,
+     81
+    ],
+    "on": 1909,
+    "targetCorr": 0.17170689929480495,
+    "alwaysLit": 0,
+    "neverLit": 1
+   }
+  ]
+ },
+ {
+  "spread": "wide speeds",
+  "beta": 0,
+  "rate": 0,
+  "sheets": [
+   {
+    "lit": 0,
+    "onLate": 0,
+    "offLate": 0,
+    "different": 0,
+    "label": "dark",
+    "lits": [
+     10,
+     1,
+     0,
+     0,
+     0,
+     100,
+     100,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "on": 2,
+    "targetCorr": 1,
+    "alwaysLit": 0,
+    "neverLit": 0
+   },
+   {
+    "lit": 0,
+    "onLate": 0,
+    "offLate": 0,
+    "different": 0,
+    "label": "dark",
+    "lits": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     100,
+     100,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "on": 0,
+    "targetCorr": 1,
+    "alwaysLit": 0,
+    "neverLit": 0
+   },
+   {
+    "lit": 0,
+    "onLate": 0,
+    "offLate": 0,
+    "different": 0,
+    "label": "dark",
+    "lits": [
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     100,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "on": 1,
+    "targetCorr": 1,
+    "alwaysLit": 0,
+    "neverLit": 0
+   }
+  ]
+ },
+ {
+  "spread": "wide speeds",
+  "beta": 0,
+  "rate": 0.02,
+  "sheets": [
+   {
+    "lit": 0,
+    "onLate": 100,
+    "offLate": 100,
+    "different": 100,
+    "label": "swinging",
+    "lits": [
+     0,
+     0,
+     0,
+     0,
+     100,
+     85,
+     0,
+     0,
+     0,
+     0,
+     100,
+     0
+    ],
+    "on": 0,
+    "targetCorr": 1.2536481405869133e-14,
+    "alwaysLit": 0,
+    "neverLit": 0
+   },
+   {
+    "lit": 0,
+    "onLate": 99,
+    "offLate": 100,
+    "different": 99,
+    "label": "swinging",
+    "lits": [
+     0,
+     0,
+     1,
+     0,
+     99,
+     0,
+     0,
+     1,
+     0,
+     0,
+     99,
+     0
+    ],
+    "on": 0,
+    "targetCorr": 4.082213286433575e-14,
+    "alwaysLit": 0,
+    "neverLit": 0
+   },
+   {
+    "lit": 100,
+    "onLate": 100,
+    "offLate": 0,
+    "different": 100,
+    "label": "swinging",
+    "lits": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     100,
+     0,
+     0,
+     0,
+     0,
+     0,
+     100
+    ],
+    "on": 2708,
+    "targetCorr": 1,
+    "alwaysLit": 0,
+    "neverLit": 0
+   }
+  ]
+ }
+]

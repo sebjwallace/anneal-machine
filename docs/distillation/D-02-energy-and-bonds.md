@@ -15,4 +15,4 @@ read against the reference models and both contracts. The owner decided on the t
 
 **What stays open:** the energy rule at the level of cells (RM-9) is still the largest gap. C85 gives the strongest lead
 so far (the bill at the fit, with somewhere for one-offs' heat to go), and it waits on QST-16. The next experiment is in
-the [backlog](../backlog.md): pruning by heat rather than by capacity.
+the [backlog](../backlog/earlier-list.md): pruning by heat rather than by capacity.

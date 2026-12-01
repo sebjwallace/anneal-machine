@@ -1,0 +1,11 @@
+C271 · the in-between window · reach R 8 · blank 64 × 64 sheet (each cell one gate of its neighbours within 2, t 0.25); rivalry from non-partners within R; temperature 0.3; no tiring; 20% on at random to start, nothing held
+route: approach (rivalry 0 → β over 150 sweeps) · hold (β, 600 sweeps, no learning) · bonding (β, 600 sweeps; every 20, each on cell gets a gate of the on cells within 4 unless 80% explained) · test (assemblies of 8+ cued by a third, 60 sweeps); 3 runs per β
+"something emerging" (set beforehand): steady (2–80% of the sheet on at 750, changing under a quarter from 450 to 750); patches; spacing; assemblies; completion
+
+β 0.15: cells on per run at 150/450/750/1350: 404/403/410/573 | 414/386/405/552 | 412/405/400/555 · steady 3 of 3
+  end of hold (750):  405 on ·  23 patches of  17.4 · spacing 12.8/12.8/12.8 (10.2)
+  end of bonding (1350):  560 on ·  23 patches of  24.0 · spacing 12.8/12.8/12.8 (11.6) · stayed  63% · gates formed 471
+  assemblies (8+): 24, 23, 23 per run · largest 28/28/28/27/27 | 27/25/25/25/24 | 28/28/27/26/26
+  test: 30 cued: completion 100% · spill 0.01 × size | 12 pairs: both complete 100% · one only   0%
+
+(49 s)

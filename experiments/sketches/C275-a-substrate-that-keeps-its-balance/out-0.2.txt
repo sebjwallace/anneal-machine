@@ -1,0 +1,27 @@
+C275 · a substrate that keeps its balance · self-balancing on, target 0.2 · C271's blank sheet (gates of neighbours within 2, t 0.25; rivalry within 4; temperature 0.3; no tiring); start: 20% on at random, rivalry at full strength from the first sweep
+each cell: running average a += 0.01 × (on − a); offset += speed × (a − target), within ±10; wipe (all off) at 1500, flood (all on) at 2000, end 2500; 2 sheets
+per row: on settled (1201–1500) · after the wipe (1801–2000) · after the flood (2301–2500) · steadiness (spread of on, settled) · patches of (size) · spacing (prominence) · offsets: spread, share above / below the middle by 1+, at the bound
+
+target 0.2, speed 0.01
+  rivalry 0.05 | on   0%/  0% · after wipe   0%/  0% · after flood  23%/  0% · steadiness   0% ·   0 patches of    0.0 · spacing 0.0/0.0 (0.0) · offsets: spread 0.04, above   0% / below   0%, at the bound 0/0
+  rivalry 0.1  | on   0%/  0% · after wipe   0%/  0% · after flood  27%/ 24% · steadiness   0% ·   0 patches of    0.0 · spacing 0.0/0.0 (0.0) · offsets: spread 0.06, above   0% / below   0%, at the bound 0/0
+  rivalry 0.15 | on  54%/ 66% · after wipe   0%/  0% · after flood   0%/  0% · steadiness  20% ·   3 patches of  525.0 · spacing 64.0/64.0 (12.4) · offsets: spread 0.37, above   0% / below   1%, at the bound 0/0
+  rivalry 0.2  | on  21%/ 22% · after wipe  36%/ 32% · after flood  13%/ 17% · steadiness   1% ·  32 patches of   28.7 · spacing 64.0/8.0 (4.8) · offsets: spread 0.40, above   1% / below   0%, at the bound 0/0
+  rivalry 0.25 | on  20%/ 19% · after wipe  28%/ 29% · after flood  21%/ 20% · steadiness   1% ·  50 patches of   16.5 · spacing 9.1/8.0 (4.7) · offsets: spread 0.37, above   1% / below   0%, at the bound 0/0
+  rivalry 0.3  | on  21%/ 21% · after wipe  23%/ 22% · after flood  22%/ 21% · steadiness   1% ·  69 patches of   11.9 · spacing 7.1/6.4 (6.1) · offsets: spread 0.36, above   0% / below   0%, at the bound 0/0
+  rivalry 0.35 | on  23%/ 23% · after wipe  21%/ 22% · after flood  21%/ 21% · steadiness   0% ·  83 patches of   11.0 · spacing 6.4/6.4 (8.3) · offsets: spread 0.37, above   1% / below   0%, at the bound 0/0
+  rivalry 0.4  | on  22%/ 22% · after wipe  22%/ 22% · after flood  21%/ 21% · steadiness   0% ·  85 patches of   10.7 · spacing 6.4/6.4 (8.1) · offsets: spread 0.40, above   1% / below   0%, at the bound 0/0
+  rivalry 0.45 | on  22%/ 21% · after wipe  21%/ 21% · after flood  21%/ 21% · steadiness   0% ·  90 patches of   10.0 · spacing 6.4/6.4 (8.1) · offsets: spread 0.45, above   2% / below   1%, at the bound 0/0
+
+target 0.2, speed 0.05
+  rivalry 0.05 | on  66%/ 63% · after wipe   0%/  0% · after flood   0%/  0% · steadiness  47% ·   1 patches of 4096.0 · spacing 0.0/0.0 (0.0) · offsets: spread 0.19, above   0% / below   0%, at the bound 0/0
+  rivalry 0.1  | on   9%/ 18% · after wipe   0%/  0% · after flood   0%/  0% · steadiness  31% ·   0 patches of    0.0 · spacing 0.0/0.0 (0.0) · offsets: spread 0.19, above   0% / below   0%, at the bound 0/0
+  rivalry 0.15 | on  22%/ 21% · after wipe  16%/ 12% · after flood  40%/ 35% · steadiness  16% ·   3 patches of   42.0 · spacing 64.0/64.0 (10.7) · offsets: spread 0.86, above   9% / below  14%, at the bound 0/0
+  rivalry 0.2  | on  20%/ 20% · after wipe  18%/ 18% · after flood  24%/ 21% · steadiness   3% ·  32 patches of   21.6 · spacing 16.0/32.0 (5.0) · offsets: spread 0.85, above  13% / below  12%, at the bound 0/0
+  rivalry 0.25 | on  21%/ 20% · after wipe  20%/ 20% · after flood  21%/ 20% · steadiness   1% ·  53 patches of   15.8 · spacing 7.1/8.0 (4.9) · offsets: spread 0.87, above  14% / below  11%, at the bound 0/0
+  rivalry 0.3  | on  20%/ 20% · after wipe  21%/ 21% · after flood  21%/ 21% · steadiness   1% ·  62 patches of   12.7 · spacing 6.4/8.0 (4.9) · offsets: spread 0.88, above  14% / below  12%, at the bound 0/0
+  rivalry 0.35 | on  20%/ 20% · after wipe  21%/ 21% · after flood  20%/ 20% · steadiness   1% ·  77 patches of   10.8 · spacing 7.1/6.4 (5.4) · offsets: spread 0.93, above  15% / below  14%, at the bound 0/0
+  rivalry 0.4  | on  20%/ 20% · after wipe  20%/ 20% · after flood  21%/ 20% · steadiness   0% ·  79 patches of   10.4 · spacing 6.4/6.4 (5.8) · offsets: spread 0.97, above  17% / below  15%, at the bound 0/0
+  rivalry 0.45 | on  20%/ 19% · after wipe  21%/ 21% · after flood  20%/ 20% · steadiness   0% ·  87 patches of    9.5 · spacing 6.4/6.4 (6.0) · offsets: spread 0.99, above  17% / below  15%, at the bound 0/0
+
+(283 s)

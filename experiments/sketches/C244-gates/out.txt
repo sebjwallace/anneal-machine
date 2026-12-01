@@ -1,0 +1,48 @@
+C244 · gates · pooled support against gates (one per memory, opening at a fraction t of their members on); the same memories, cells, exclusion (3 per rival cell) and temperature (0.1 s)
+
+Part A · the 55 sums, each s cells chosen at random from each of its columns (C238); "a + b = ?" with whole columns, 60 sweeps; 3 substrates × 4 runs per sum
+right / wrong / blurred / nothing
+
+   K |  s | pooled                      | gates t 0.25                | gates t 0.5                 | gates t 0.75                | gates of 8, t 0.5          
+   1 |  1 |  25% /  75% /   0% /   0%   |  14% /  86% /   0% /   0%   | 100% /   0% /   0% /   0%   |  99% /   0% /   0% /   1%   | 100% /   0% /   0% /   0%  
+   4 |  4 |  23% /  77% /   0% /   0%   |  64% /  36% /   0% /   0%   | 100% /   0% /   0% /   0%   | 100% /   0% /   0% /   0%   |  77% /  22% /   0% /   0%  
+   8 |  4 |  42% /  58% /   0% /   0%   |  57% /  43% /   0% /   0%   |  97% /   3% /   0% /   0%   | 100% /   0% /   0% /   0%   |  77% /  23% /   0% /   0%  
+  16 |  4 |  66% /  34% /   0% /   0%   |  53% /  47% /   0% /   0%   |  97% /   3% /   0% /   0%   | 100% /   0% /   0% /   0%   |  77% /  23% /   0% /   0%  
+  64 |  4 |  95% /   5% /   0% /   0%   |  48% /  52% /   0% /   0%   |  98% /   2% /   0% /   0%   | 100% /   0% /   0% /   0%   |  77% /  23% /   0% /   0%  
+
+Part B · items formed with strain felt (C239) on a pooled substrate; the gated twins use the same cells; 100 trials per measure
+completion: clean, from half an item (whole-column page · own-cells page) · false recall: three symbols from no item · misfit: strain on the item's own cells at the changed place · waking: one sweep of a whole item then let go 100 sweeps: items woken (half their cells on for 10+ sweeps), of them through chains · end: first item clean
+
+  12 symbols, 80 items:
+    arm                 | completion: column · own | false recall | misfit located | woken · chain | end clean
+    pooled              |  79% ·  95%              | 100%         | 100%           |   0.7 ·  0.0  |  93%
+    gates t 0.25        |  89% · 100%              | 100%         | 100%           |   0.9 ·  0.0  |  92%
+    gates t 0.5         |  97% · 100%              |   0%         | 100%           |   0.1 ·  0.0  | 100%
+    gates t 0.75        |   0% ·   0%              |   0%         | 100%           |   0.1 ·  0.0  | 100%
+    gates of 8, t 0.5   |  81% · 100%              |  97%         | 100%           |   0.1 ·  0.0  | 100%
+
+  12 symbols, 320 items:
+    arm                 | completion: column · own | false recall | misfit located | woken · chain | end clean
+    pooled              |  25% ·  81%              | 100%         | 100%           |   3.4 ·  0.0  |  82%
+    gates t 0.25        |  54% ·  84%              | 100%         | 100%           |   3.4 ·  0.0  |  96%
+    gates t 0.5         |  92% ·  99%              |   0%         | 100%           |   0.3 ·  0.0  | 100%
+    gates t 0.75        |   0% ·   0%              |   0%         | 100%           |   0.2 ·  0.0  | 100%
+    gates of 8, t 0.5   |  49% ·  94%              | 100%         | 100%           |   0.3 ·  0.0  | 100%
+
+  6 symbols, 320 items:
+    arm                 | completion: column · own | false recall | misfit located | woken · chain | end clean
+    pooled              |   2% ·  23%              | 100%         | 100%           |  19.3 ·  0.0  | 100%
+    gates t 0.25        |   2% ·  47%              | 100%         | 100%           |  19.3 ·  0.0  | 100%
+    gates t 0.5         |  42% ·  92%              |   3%         | 100%           |   2.9 ·  0.0  | 100%
+    gates t 0.75        |   0% ·   0%              |   0%         | 100%           |   0.9 ·  0.0  | 100%
+    gates of 8, t 0.5   |   5% ·  73%              | 100%         | 100%           |   2.5 ·  0.0  | 100%
+
+check (added after the first run) · completion clean by places written (own-cells page), 12 symbols, 80 items
+    arm                 | 1 of 6 | 2 of 6 | 3 of 6 | 4 of 6 | 5 of 6
+    pooled              |  92%   |  92%   |  97%   |  97%   |  98%  
+    gates t 0.25        |  88%   |  91%   |  94%   |  95%   |  97%  
+    gates t 0.5         |   0%   |   0%   |  97%   |  99%   | 100%  
+    gates t 0.75        |   0%   |   0%   |   0%   | 100%   | 100%  
+    gates of 8, t 0.5   |  24%   |  97%   |  99%   |  98%   |  99%  
+
+(149 s)

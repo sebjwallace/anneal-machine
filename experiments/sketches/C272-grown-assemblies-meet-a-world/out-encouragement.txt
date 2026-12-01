@@ -1,0 +1,16 @@
+C272 · grown assemblies meet a world · arm: encouragement · 64 × 64 sheet; dynamics throughout: t 0.25, temperature 0.3, rivalry from non-partners within 8 at β 0.15
+world (C252's): 12 features of 20 cells, 18 usual pairs (80% of experiences); 300 experiences of two features 60% shown, 15 sweeps on a cleared sheet, then forming within 4; 3 trials
+
+trial 0: nothing grown
+  after  50 | world gates  831 (outside features 447) | feature from 30%: rest  63% · usual partners  32% · others  31% · outside 10.26 × feature
+  after 300 | world gates 1449 (outside features 820) | feature from 30%: rest  75% · usual partners  46% · others  53% · outside 16.96 × feature
+
+trial 1: nothing grown
+  after  50 | world gates  744 (outside features 380) | feature from 30%: rest  66% · usual partners  23% · others  32% · outside 7.65 × feature
+  after 300 | world gates 1351 (outside features 771) | feature from 30%: rest  71% · usual partners  53% · others  55% · outside 16.57 × feature
+
+trial 2: nothing grown
+  after  50 | world gates  830 (outside features 443) | feature from 30%: rest  57% · usual partners  40% · others  31% · outside 10.24 × feature
+  after 300 | world gates 1391 (outside features 757) | feature from 30%: rest  73% · usual partners  62% · others  53% · outside 15.68 × feature
+
+(196 s)

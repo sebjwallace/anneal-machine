@@ -1,0 +1,37 @@
+C276 · balance on memories · C269 Part 3's sheet (100 memories of 48, patch 8, gates r 8, t 0.5, no rivalry; recovery 0.95); self-balancing (C275): running average rate 0.01, offset += speed × (average − target), within ±10, on cells with gates
+Map B · 40 of 100 memories flashed at staggered times (each 20 sweeps, starting within the first 200); 3000 sweeps after the last release; balancing target 0.2; 3 sheets
+  per row: per sheet, memories lit at the end (switched on / off over the last 1,000 sweeps) → outcome · lit memories every 500 sweeps (sheet 0)
+  balancing target 0.2, speed 0.01
+    temp 0.25 · tiring 0    |   0 (+0 −0) dark |   0 (+0 −0) dark |   0 (+0 −0) dark | sheet 0: 100, 99, 0, 0, 0, 0 | offsets spread 1.69, at the bound 0/0/0
+    temp 0.25 · tiring 0.02 |   0 (+0 −0) dark |   0 (+0 −0) dark |   0 (+0 −0) dark | sheet 0: 0, 0, 0, 0, 0, 0 | offsets spread 0.65, at the bound 0/0/0
+    temp 0.25 · tiring 0.05 |   0 (+0 −0) dark |   0 (+0 −0) dark |   0 (+0 −0) dark | sheet 0: 0, 0, 0, 0, 0, 0 | offsets spread 0.36, at the bound 0/0/0
+    temp 0.25 · tiring 0.1  |   0 (+0 −0) dark |   0 (+0 −0) dark |   0 (+0 −0) dark | sheet 0: 0, 0, 0, 0, 0, 0 | offsets spread 0.52, at the bound 0/0/0
+    temp 0.25 · tiring 0.25 |   0 (+0 −0) dark |   0 (+0 −0) dark |   0 (+0 −0) dark | sheet 0: 0, 0, 0, 0, 0, 0 | offsets spread 0.31, at the bound 0/0/0
+    temp 0.35 · tiring 0    |   0 (+0 −0) dark |   0 (+0 −0) dark |   0 (+0 −0) dark | sheet 0: 100, 99, 0, 0, 0, 0 | offsets spread 1.31, at the bound 0/0/0
+    temp 0.35 · tiring 0.02 |   0 (+0 −0) dark |   0 (+0 −0) dark |   0 (+0 −0) dark | sheet 0: 0, 0, 0, 0, 0, 0 | offsets spread 0.66, at the bound 0/0/0
+    temp 0.35 · tiring 0.05 |   0 (+0 −0) dark |   0 (+0 −0) dark |   0 (+0 −0) dark | sheet 0: 0, 0, 0, 0, 0, 0 | offsets spread 0.35, at the bound 0/0/0
+    temp 0.35 · tiring 0.1  | 100 (+100 −0) alive |   0 (+0 −0) dark |   0 (+0 −0) dark | sheet 0: 0, 0, 0, 0, 0, 100 | offsets spread 0.52, at the bound 0/0/0
+    temp 0.35 · tiring 0.25 |   0 (+100 −100) dark | 100 (+100 −0) alive |   0 (+0 −0) dark | sheet 0: 0, 0, 0, 0, 0, 0 | offsets spread 0.30, at the bound 0/0/0
+    temp 0.5 · tiring 0    |   0 (+0 −0) dark |   0 (+0 −0) dark |   0 (+0 −0) dark | sheet 0: 100, 92, 0, 0, 0, 0 | offsets spread 1.29, at the bound 0/0/0
+    temp 0.5 · tiring 0.02 |   0 (+0 −0) dark |   0 (+0 −0) dark |   0 (+0 −0) dark | sheet 0: 0, 0, 0, 0, 0, 0 | offsets spread 0.64, at the bound 0/0/0
+    temp 0.5 · tiring 0.05 |   0 (+0 −0) dark |   0 (+0 −0) dark |   4 (+4 −0) alive | sheet 0: 0, 0, 0, 0, 0, 0 | offsets spread 0.35, at the bound 0/0/0
+    temp 0.5 · tiring 0.1  | 100 (+100 −0) alive |   0 (+0 −0) dark |  42 (+42 −0) alive | sheet 0: 0, 0, 0, 0, 0, 100 | offsets spread 0.48, at the bound 0/0/0
+    temp 0.5 · tiring 0.25 |   0 (+100 −100) dark |   0 (+0 −0) dark |   0 (+0 −0) dark | sheet 0: 0, 0, 0, 0, 100, 0 | offsets spread 0.30, at the bound 0/0/0
+  balancing target 0.2, speed 0.05
+    temp 0.25 · tiring 0    |   0 (+0 −100) dark |   1 (+1 −99) alive |   0 (+0 −100) dark | sheet 0: 0, 0, 0, 100, 0, 0 | offsets spread 0.79, at the bound 0/0/0
+    temp 0.25 · tiring 0.02 |  99 (+100 −1) alive |   0 (+0 −0) dark | 100 (+100 −0) alive | sheet 0: 0, 1, 99, 0, 1, 99 | offsets spread 1.10, at the bound 9/0/0
+    temp 0.25 · tiring 0.05 |   0 (+100 −100) dark |   0 (+99 −99) dark |   0 (+100 −100) dark | sheet 0: 0, 0, 0, 0, 0, 0 | offsets spread 1.05, at the bound 0/0/0
+    temp 0.25 · tiring 0.1  |   0 (+6 −6) dark |   0 (+0 −0) dark |   0 (+100 −100) dark | sheet 0: 0, 0, 100, 0, 0, 0 | offsets spread 1.30, at the bound 0/0/0
+    temp 0.25 · tiring 0.25 |   0 (+0 −2) dark |   0 (+1 −100) dark |   0 (+100 −100) dark | sheet 0: 100, 0, 0, 2, 0, 0 | offsets spread 1.15, at the bound 0/0/0
+    temp 0.35 · tiring 0    |   0 (+0 −100) dark |   1 (+1 −99) alive |   0 (+0 −100) dark | sheet 0: 1, 0, 0, 100, 0, 0 | offsets spread 0.76, at the bound 0/0/0
+    temp 0.35 · tiring 0.02 |   0 (+100 −100) dark | 100 (+100 −0) alive | 100 (+100 −0) alive | sheet 0: 0, 1, 99, 0, 1, 0 | offsets spread 1.08, at the bound 0/0/0
+    temp 0.35 · tiring 0.05 |   0 (+99 −99) dark |   0 (+100 −100) dark |   0 (+100 −100) dark | sheet 0: 0, 97, 0, 0, 0, 0 | offsets spread 1.23, at the bound 0/0/0
+    temp 0.35 · tiring 0.1  |   0 (+101 −101) dark |   0 (+100 −100) dark |   0 (+100 −200) dark | sheet 0: 0, 0, 100, 0, 0, 0 | offsets spread 1.41, at the bound 0/0/0
+    temp 0.35 · tiring 0.25 |   0 (+0 −0) dark |   0 (+0 −100) dark |   0 (+27 −27) dark | sheet 0: 0, 0, 0, 0, 0, 0 | offsets spread 1.13, at the bound 0/0/0
+    temp 0.5 · tiring 0    |   0 (+0 −100) dark |   0 (+0 −100) dark |   0 (+0 −100) dark | sheet 0: 0, 0, 0, 100, 0, 0 | offsets spread 0.31, at the bound 0/0/0
+    temp 0.5 · tiring 0.02 |   0 (+100 −100) dark | 100 (+101 −1) alive | 100 (+100 −0) alive | sheet 0: 0, 1, 99, 0, 1, 0 | offsets spread 1.03, at the bound 3/0/0
+    temp 0.5 · tiring 0.05 | 100 (+100 −100) alive |   0 (+99 −99) dark | 100 (+100 −96) alive | sheet 0: 0, 100, 0, 100, 0, 100 | offsets spread 1.07, at the bound 0/0/0
+    temp 0.5 · tiring 0.1  |   0 (+100 −100) dark |   0 (+0 −100) dark |   0 (+100 −100) dark | sheet 0: 5, 0, 0, 0, 100, 0 | offsets spread 1.35, at the bound 0/0/0
+    temp 0.5 · tiring 0.25 |   2 (+2 −0) alive |   0 (+0 −100) dark |   0 (+0 −0) dark | sheet 0: 0, 0, 1, 0, 0, 2 | offsets spread 1.07, at the bound 0/0/0
+
+(71 s)

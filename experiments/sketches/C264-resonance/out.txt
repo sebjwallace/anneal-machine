@@ -1,0 +1,34 @@
+C264 · resonance · C253's sheet (100 local memories of 48, gates r 8, t 0.5, temperature 0.25, no inhibition); one memory cued (16 cells held); tiring on every free cell (recovery 0.95); push: bias A × sin(2π × sweep / P); 1200 sweeps, the first 200 not read; 6 trials
+response: the memory's swing at the push's period, as a share of full on-to-off swinging (floor: the same with no push); its period under the push (entrained: within 10% of P); share on
+
+── tiring 1: its own period 210 sweeps (per trial 248, 370, 76, 84, 225, 256; rhythm 0.19); on 6% ──
+     P | floor | A 0.5: response · its period · entrained · on | A 1: response · its period · entrained · on
+    12 |  0.01 | 0.02 · 163 · 0 of 6 · 7%                    | 0.04 · 104 · 0 of 6 · 9%                   
+    18 |  0.02 | 0.09 · 171 · 0 of 6 · 7%                    | 0.14 ·  99 · 0 of 6 · 9%                   
+    24 |  0.03 | 0.10 · 176 · 0 of 6 · 7%                    | 0.16 · 120 · 0 of 6 · 9%                   
+    32 |  0.03 | 0.10 · 143 · 0 of 6 · 7%                    | 0.17 · 129 · 0 of 6 · 9%                   
+    40 |  0.05 | 0.12 · 194 · 0 of 6 · 7%                    | 0.17 · 167 · 0 of 6 · 9%                   
+    48 |  0.04 | 0.10 · 250 · 0 of 6 · 7%                    | 0.18 · 207 · 1 of 6 · 9%                   
+    56 |  0.03 | 0.13 · 180 · 1 of 6 · 7%                    | 0.19 · 166 · 2 of 6 · 9%                   
+    64 |  0.02 | 0.12 · 201 · 2 of 6 · 7%                    | 0.19 · 203 · 1 of 6 · 9%                   
+    80 |  0.06 | 0.12 · 160 · 2 of 6 · 6%                    | 0.16 · 145 · 2 of 6 · 7%                   
+    96 |  0.02 | 0.09 · 219 · 0 of 6 · 7%                    | 0.15 · 190 · 2 of 6 · 7%                   
+   128 |  0.02 | 0.07 · 241 · 0 of 6 · 6%                    | 0.11 · 238 · 2 of 6 · 7%                   
+   192 |  0.02 | 0.06 · 196 · 3 of 6 · 6%                    | 0.11 · 253 · 4 of 6 · 7%                   
+
+── tiring 4: its own period 163 sweeps (per trial 362, 42, 126, 65, 32, 351; rhythm 0.13); on 1% ──
+     P | floor | A 0.5: response · its period · entrained · on | A 1: response · its period · entrained · on
+    12 |  0.01 | 0.02 · 117 · 0 of 6 · 1%                    | 0.03 · 167 · 0 of 6 · 2%                   
+    18 |  0.01 | 0.02 · 154 · 0 of 6 · 1%                    | 0.03 · 189 · 0 of 6 · 2%                   
+    24 |  0.00 | 0.02 · 187 · 0 of 6 · 1%                    | 0.03 · 216 · 0 of 6 · 1%                   
+    32 |  0.00 | 0.01 · 156 · 2 of 6 · 1%                    | 0.02 · 170 · 1 of 6 · 1%                   
+    40 |  0.01 | 0.02 · 199 · 0 of 6 · 1%                    | 0.02 · 180 · 1 of 6 · 1%                   
+    48 |  0.00 | 0.01 · 159 · 0 of 6 · 1%                    | 0.03 · 256 · 1 of 6 · 1%                   
+    56 |  0.00 | 0.01 · 177 · 1 of 6 · 1%                    | 0.03 · 245 · 1 of 6 · 1%                   
+    64 |  0.01 | 0.01 · 186 · 1 of 6 · 1%                    | 0.02 · 201 · 1 of 6 · 1%                   
+    80 |  0.00 | 0.01 · 196 · 1 of 6 · 1%                    | 0.02 · 160 · 1 of 6 · 1%                   
+    96 |  0.01 | 0.01 · 183 · 0 of 6 · 1%                    | 0.02 · 202 · 3 of 6 · 1%                   
+   128 |  0.00 | 0.01 · 293 · 0 of 6 · 1%                    | 0.02 · 239 · 0 of 6 · 1%                   
+   192 |  0.00 | 0.01 · 170 · 1 of 6 · 1%                    | 0.02 · 210 · 1 of 6 · 1%                   
+
+(79 s)

@@ -1,0 +1,31 @@
+C248 · flood and resettle · cue 20 sweeps (held) → let go, sustain 30 → flood 20 (no cap) → resettle 40 (cap back); control: cap throughout · local memories (100 of 48 cells), gates t 0.5, temperature 0.25, cap k per 8 × 8 tile; 30 trials
+A = state after sustain, B = state after resettle · cued: share of the cued memory's cells on · cells: cells on · lead: the memory with the largest share on (at least a quarter): cued / other / none · A→B: overlap of the cells on (shared over either) · changed: B led by a different memory than A
+
+r = 4:
+   k  | run     | A: cued · cells · lead (cued/other/none) | flood: cells | B: cued · cells · lead (cued/other/none) | A→B overlap | changed
+    4 | flood   |   4% ·    8 · 2/1/27                  |     30       |   2% ·    7 · 0/0/30                  |  15%        | 3 of 30
+    4 | control |   4% ·    8 · 1/1/28                  |      –       |   3% ·    7 · 1/1/28                  |  14%        | 2 of 30
+    8 | flood   |  21% ·   29 · 11/11/8                 |    224       |  16% ·   47 · 7/16/7                  |  28%        | 14 of 30
+    8 | control |  23% ·   27 · 11/10/9                 |      –       |  22% ·   25 · 10/10/10                |  53%        | 5 of 30
+   16 | flood   |  49% ·   63 · 18/11/1                 |    391       |  40% ·  189 · 6/23/1                  |  23%        | 22 of 30
+   16 | control |  45% ·   67 · 13/16/1                 |      –       |  47% ·   75 · 15/14/1                 |  66%        | 6 of 30
+
+r = 6:
+   k  | run     | A: cued · cells · lead (cued/other/none) | flood: cells | B: cued · cells · lead (cued/other/none) | A→B overlap | changed
+    4 | flood   |   1% ·    1 · 1/0/29                  |      1       |   1% ·    1 · 1/0/29                  |  97%        | 0 of 30
+    4 | control |   0% ·    0 · 0/0/30                  |      –       |   0% ·    0 · 0/0/30                  | 100%        | 0 of 30
+    8 | flood   |  37% ·   18 · 15/0/15                 |     48       |  30% ·   15 · 12/1/17                 |  88%        | 3 of 30
+    8 | control |  33% ·   16 · 15/1/14                 |      –       |  31% ·   15 · 15/0/15                 |  90%        | 2 of 30
+   16 | flood   |  48% ·   27 · 16/2/12                 |     78       |  42% ·   46 · 14/4/12                 |  85%        | 4 of 30
+   16 | control |  51% ·   33 · 19/3/8                  |      –       |  51% ·   33 · 19/3/8                  |  96%        | 1 of 30
+
+r = 8:
+   k  | run     | A: cued · cells · lead (cued/other/none) | flood: cells | B: cued · cells · lead (cued/other/none) | A→B overlap | changed
+    4 | flood   |   0% ·    0 · 0/0/30                  |      0       |   0% ·    0 · 0/0/30                  | 100%        | 0 of 30
+    4 | control |   0% ·    0 · 0/0/30                  |      –       |   0% ·    0 · 0/0/30                  | 100%        | 0 of 30
+    8 | flood   |  26% ·   13 · 11/0/19                 |     18       |  26% ·   13 · 11/0/19                 |  98%        | 0 of 30
+    8 | control |  30% ·   14 · 13/0/17                 |      –       |  30% ·   14 · 13/0/17                 |  98%        | 0 of 30
+   16 | flood   |  50% ·   26 · 15/1/14                 |     30       |  50% ·   27 · 15/1/14                 |  98%        | 1 of 30
+   16 | control |  48% ·   25 · 14/1/15                 |      –       |  48% ·   25 · 14/1/15                 | 100%        | 0 of 30
+
+(16 s)

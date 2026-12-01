@@ -1,0 +1,16 @@
+C275 · a substrate that keeps its balance · self-balancing off · C271's blank sheet (gates of neighbours within 2, t 0.25; rivalry within 4; temperature 0.3; no tiring); start: 20% on at random, rivalry at full strength from the first sweep
+each cell: running average a += 0.01 × (on − a); offset += speed × (a − target), within ±10; wipe (all off) at 1500, flood (all on) at 2000, end 2500; 2 sheets
+per row: on settled (1201–1500) · after the wipe (1801–2000) · after the flood (2301–2500) · steadiness (spread of on, settled) · patches of (size) · spacing (prominence) · offsets: spread, share above / below the middle by 1+, at the bound
+
+self-balancing off
+  rivalry 0.05 | on 100%/100% · after wipe   0%/  0% · after flood 100%/100% · steadiness   0% ·   1 patches of 4096.0 · spacing 0.0/0.0 (0.0)
+  rivalry 0.1  | on 100%/100% · after wipe   0%/  0% · after flood 100%/100% · steadiness   0% ·   1 patches of 4096.0 · spacing 0.0/0.0 (0.0)
+  rivalry 0.15 | on  99%/100% · after wipe   0%/  0% · after flood 100%/100% · steadiness   1% ·   1 patches of 4096.0 · spacing 0.0/0.0 (0.0)
+  rivalry 0.2  | on  16%/ 16% · after wipe   0%/  0% · after flood  15%/ 17% · steadiness   1% ·  33 patches of   20.9 · spacing 9.1/12.8 (5.1)
+  rivalry 0.25 | on   5%/  6% · after wipe   0%/  0% · after flood  12%/ 11% · steadiness   0% ·  20 patches of   10.7 · spacing 9.1/9.1 (4.2)
+  rivalry 0.3  | on   0%/  0% · after wipe   0%/  0% · after flood   2%/  4% · steadiness   0% ·   1 patches of    0.5 · spacing 21.3/0.0 (0.5)
+  rivalry 0.35 | on   0%/  0% · after wipe   0%/  0% · after flood   0%/  0% · steadiness   0% ·   1 patches of    0.5 · spacing 21.3/0.0 (0.5)
+  rivalry 0.4  | on   0%/  0% · after wipe   0%/  0% · after flood   0%/  0% · steadiness   0% ·   1 patches of    0.5 · spacing 21.3/0.0 (0.5)
+  rivalry 0.45 | on   0%/  0% · after wipe   0%/  0% · after flood   0%/  0% · steadiness   0% ·   1 patches of    0.5 · spacing 21.3/0.0 (0.5)
+
+(129 s)

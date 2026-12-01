@@ -1,0 +1,46 @@
+C274 · connections that grow · 64 × 64 wrapping sheet, no connections at the start; 32768 connections added one at a time (8 per cell on average): a random cell picks a partner within reach R, chance ∝ (connections it receives + 1)^α, none over the cap; 3 sheets; hubs receive 32+
+per row: most received · top 1% share · receiving none · hubs (spacing, prominence) · hub-to-hub share (chance) · clustering · steps apart
+
+reach 4, cap none:
+  α 0   | most 18/19/18       · top 1%   2% · none    1 · hubs 0/0/0        (–, –, –) · hub-to-hub   0% (  0%) · clustering 0.176 · steps 7.96
+  α 0.5 | most 24/23/25       · top 1%   2% · none   48 · hubs 0/0/0        (–, –, –) · hub-to-hub   0% (  0%) · clustering 0.181 · steps 7.96
+  α 1   | most 33/35/35       · top 1%   4% · none  324 · hubs 2/6/4        (64.0:1.6, 10.7:1.4, 10.7:1.2) · hub-to-hub   1% (  0%) · clustering 0.220 · steps 7.95
+  α 1.5 | most 48/47/48       · top 1%   5% · none 1022 · hubs 239/252/243  (2.4:1.6, 2.8:1.4, 4.6:1.4) · hub-to-hub  24% (  6%) · clustering 0.327 · steps 7.89
+  α 2   | most 48/48/48       · top 1%   6% · none 1742 · hubs 483/477/473  (2.9:1.4, 6.4:1.8, 4.0:1.5) · hub-to-hub  54% ( 12%) · clustering 0.415 · steps 7.84
+
+reach 4, cap 32:
+  α 0   | most 19/19/19       · top 1%   2% · none    1 · hubs 0/0/0        (–, –, –) · hub-to-hub   0% (  0%) · clustering 0.170 · steps 7.96
+  α 0.5 | most 26/23/24       · top 1%   2% · none   43 · hubs 0/0/0        (–, –, –) · hub-to-hub   0% (  0%) · clustering 0.186 · steps 7.96
+  α 1   | most 32/32/32       · top 1%   4% · none  337 · hubs 6/5/5        (2.5:1.2, 21.3:1.5, 12.8:1.6) · hub-to-hub   1% (  0%) · clustering 0.218 · steps 7.92
+  α 1.5 | most 32/32/32       · top 1%   4% · none  996 · hubs 256/267/252  (6.4:1.5, 3.8:1.4, 7.1:1.4) · hub-to-hub  23% (  6%) · clustering 0.300 · steps 7.89
+  α 2   | most 32/32/32       · top 1%   4% · none 1647 · hubs 637/643/635  (2.3:1.3, 6.4:1.4, 6.4:1.5) · hub-to-hub  60% ( 16%) · clustering 0.374 · steps 7.89
+
+reach 16, cap none:
+  α 0   | most 20/20/20       · top 1%   2% · none    2 · hubs 0/0/0        (–, –, –) · hub-to-hub   0% (  0%) · clustering 0.012 · steps 3.43
+  α 0.5 | most 28/27/25       · top 1%   3% · none   55 · hubs 0/0/0        (–, –, –) · hub-to-hub   0% (  0%) · clustering 0.012 · steps 3.44
+  α 1   | most 91/64/74       · top 1%   6% · none  470 · hubs 91/100/92    (4.9:1.3, 21.3:1.3, 10.7:1.5) · hub-to-hub  12% (  2%) · clustering 0.018 · steps 3.38
+  α 1.5 | most 725/681/734    · top 1%  37% · none 1511 · hubs 183/180/181  (32.0:1.6, 8.0:1.3, 3.0:1.3) · hub-to-hub  63% (  4%) · clustering 0.175 · steps 2.91
+  α 2   | most 783/788/784    · top 1%  76% · none 2721 · hubs 80/74/83     (6.4:1.4, 4.9:1.3, 8.0:1.3) · hub-to-hub  85% (  2%) · clustering 0.476 · steps 2.67
+
+reach 16, cap 32:
+  α 0   | most 19/18/22       · top 1%   2% · none    2 · hubs 0/0/0        (–, –, –) · hub-to-hub   0% (  0%) · clustering 0.012 · steps 3.43
+  α 0.5 | most 32/27/32       · top 1%   3% · none   70 · hubs 1/0/1        (–, –, –) · hub-to-hub   0% (  0%) · clustering 0.011 · steps 3.44
+  α 1   | most 32/32/32       · top 1%   4% · none  435 · hubs 89/91/74     (8.0:1.4, 3.4:1.3, 5.3:1.4) · hub-to-hub   7% (  2%) · clustering 0.019 · steps 3.40
+  α 1.5 | most 32/32/32       · top 1%   4% · none 1148 · hubs 534/547/533  (12.8:1.4, 16.0:1.4, 5.3:1.4) · hub-to-hub  53% ( 13%) · clustering 0.027 · steps 3.39
+  α 2   | most 32/32/32       · top 1%   4% · none 1813 · hubs 837/832/836  (12.8:1.5, 4.6:1.5, 32.0:1.8) · hub-to-hub  81% ( 20%) · clustering 0.031 · steps 3.33
+
+reach sheet, cap none:
+  α 0   | most 20/18/20       · top 1%   2% · none    1 · hubs 0/0/0        (–, –, –) · hub-to-hub   0% (  0%) · clustering 0.004 · steps 3.29
+  α 0.5 | most 28/26/31       · top 1%   3% · none   61 · hubs 0/0/0        (–, –, –) · hub-to-hub   0% (  0%) · clustering 0.004 · steps 3.26
+  α 1   | most 78/78/66       · top 1%   6% · none  465 · hubs 88/82/91     (10.7:1.4, 64.0:1.8, 21.3:1.5) · hub-to-hub  11% (  2%) · clustering 0.006 · steps 3.20
+  α 1.5 | most 2619/4007/3730 · top 1%  56% · none 1671 · hubs 131/90/116   (10.7:1.4, 32.0:1.6, 4.3:1.3) · hub-to-hub  67% (  3%) · clustering 0.348 · steps 2.17
+  α 2   | most 4095/4095/4095 · top 1%  93% · none 2996 · hubs 15/13/12     (3.0:1.3, 10.7:1.3, 64.0:2.1) · hub-to-hub  93% (  0%) · clustering 0.965 · steps 2.00
+
+reach sheet, cap 32:
+  α 0   | most 21/20/20       · top 1%   2% · none    1 · hubs 0/0/0        (–, –, –) · hub-to-hub   0% (  0%) · clustering 0.005 · steps 3.32
+  α 0.5 | most 32/29/28       · top 1%   3% · none   71 · hubs 1/0/0        (–, –, –) · hub-to-hub   0% (  0%) · clustering 0.005 · steps 3.28
+  α 1   | most 32/32/32       · top 1%   4% · none  456 · hubs 109/112/101  (12.8:1.5, 32.0:1.9, 3.2:1.4) · hub-to-hub  10% (  3%) · clustering 0.006 · steps 3.23
+  α 1.5 | most 32/32/32       · top 1%   4% · none 1164 · hubs 578/536/560  (9.1:1.4, 4.3:1.7, 64.0:1.5) · hub-to-hub  54% ( 14%) · clustering 0.010 · steps 3.17
+  α 2   | most 32/32/32       · top 1%   4% · none 1831 · hubs 853/850/832  (64.0:1.5, 32.0:1.7, 32.0:1.4) · hub-to-hub  83% ( 21%) · clustering 0.010 · steps 3.14
+
+(31 s)

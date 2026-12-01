@@ -1,0 +1,1721 @@
+[
+ {
+  "reach": 4,
+  "beta": 0.05,
+  "runs": [
+   {
+    "reads": {
+     "150": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "450": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "750": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "1350": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     }
+    },
+    "steady": false,
+    "stayed": 1,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "reads": {
+     "150": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "450": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "750": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "1350": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     }
+    },
+    "steady": false,
+    "stayed": 1,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "reads": {
+     "150": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "450": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "750": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "1350": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     }
+    },
+    "steady": false,
+    "stayed": 1,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   }
+  ],
+  "steady": 0,
+  "formed": 0,
+  "assemblies": [
+   0,
+   0,
+   0
+  ],
+  "sizes": [
+   [],
+   [],
+   []
+  ],
+  "completion": 0,
+  "spill": 0,
+  "tested": 0,
+  "pairs": 0,
+  "pairBoth": 0,
+  "pairOne": 0
+ },
+ {
+  "reach": 4,
+  "beta": 0.1,
+  "runs": [
+   {
+    "reads": {
+     "150": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "450": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "750": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "1350": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     }
+    },
+    "steady": false,
+    "stayed": 1,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "reads": {
+     "150": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "450": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "750": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "1350": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     }
+    },
+    "steady": false,
+    "stayed": 1,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "reads": {
+     "150": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "450": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "750": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "1350": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     }
+    },
+    "steady": false,
+    "stayed": 1,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   }
+  ],
+  "steady": 0,
+  "formed": 0,
+  "assemblies": [
+   0,
+   0,
+   0
+  ],
+  "sizes": [
+   [],
+   [],
+   []
+  ],
+  "completion": 0,
+  "spill": 0,
+  "tested": 0,
+  "pairs": 0,
+  "pairBoth": 0,
+  "pairOne": 0
+ },
+ {
+  "reach": 4,
+  "beta": 0.15,
+  "runs": [
+   {
+    "reads": {
+     "150": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "450": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "750": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "1350": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     }
+    },
+    "steady": false,
+    "stayed": 1,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "reads": {
+     "150": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "450": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "750": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "1350": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     }
+    },
+    "steady": false,
+    "stayed": 1,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "reads": {
+     "150": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "450": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "750": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "1350": {
+      "on": 4096,
+      "patches": 1,
+      "patchSize": 4096,
+      "wavelength": 64,
+      "prominence": 0
+     }
+    },
+    "steady": false,
+    "stayed": 1,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   }
+  ],
+  "steady": 0,
+  "formed": 0,
+  "assemblies": [
+   0,
+   0,
+   0
+  ],
+  "sizes": [
+   [],
+   [],
+   []
+  ],
+  "completion": 0,
+  "spill": 0,
+  "tested": 0,
+  "pairs": 0,
+  "pairBoth": 0,
+  "pairOne": 0
+ },
+ {
+  "reach": 4,
+  "beta": 0.2,
+  "runs": [
+   {
+    "reads": {
+     "150": {
+      "on": 3559,
+      "patches": 1,
+      "patchSize": 3559,
+      "wavelength": 64,
+      "prominence": 10.499357872875613
+     },
+     "450": {
+      "on": 764,
+      "patches": 17,
+      "patchSize": 44.94117647058823,
+      "wavelength": 10.666666666666666,
+      "prominence": 4.292875830339972
+     },
+     "750": {
+      "on": 727,
+      "patches": 17,
+      "patchSize": 42.76470588235294,
+      "wavelength": 21.333333333333332,
+      "prominence": 5.1835414819641
+     },
+     "1350": {
+      "on": 1690,
+      "patches": 14,
+      "patchSize": 120.71428571428571,
+      "wavelength": 10.666666666666666,
+      "prominence": 5.764513633300587
+     }
+    },
+    "steady": true,
+    "stayed": 0.4226015303119482,
+    "formed": 1478,
+    "assemblies": [
+     1675
+    ],
+    "tests": [
+     {
+      "size": 1675,
+      "completion": 0.7538048343777977,
+      "spill": 0.014208955223880597
+     }
+    ],
+    "pairs": []
+   },
+   {
+    "reads": {
+     "150": {
+      "on": 3516,
+      "patches": 1,
+      "patchSize": 3516,
+      "wavelength": 64,
+      "prominence": 8.2404658122351
+     },
+     "450": {
+      "on": 859,
+      "patches": 15,
+      "patchSize": 57.266666666666666,
+      "wavelength": 21.333333333333332,
+      "prominence": 4.6747853478054795
+     },
+     "750": {
+      "on": 847,
+      "patches": 15,
+      "patchSize": 56.46666666666667,
+      "wavelength": 10.666666666666666,
+      "prominence": 4.058985687445474
+     },
+     "1350": {
+      "on": 1741,
+      "patches": 15,
+      "patchSize": 116.06666666666666,
+      "wavelength": 9.142857142857142,
+      "prominence": 6.0470720344762645
+     }
+    },
+    "steady": true,
+    "stayed": 0.4830945558739255,
+    "formed": 1455,
+    "assemblies": [
+     1732
+    ],
+    "tests": [
+     {
+      "size": 1732,
+      "completion": 0.6416450216450216,
+      "spill": 0.0075635103926097
+     }
+    ],
+    "pairs": []
+   },
+   {
+    "reads": {
+     "150": {
+      "on": 3689,
+      "patches": 1,
+      "patchSize": 3689,
+      "wavelength": 64,
+      "prominence": 16.92696638985966
+     },
+     "450": {
+      "on": 730,
+      "patches": 18,
+      "patchSize": 40.55555555555556,
+      "wavelength": 16,
+      "prominence": 4.7101607270812895
+     },
+     "750": {
+      "on": 638,
+      "patches": 18,
+      "patchSize": 35.44444444444444,
+      "wavelength": 9.142857142857142,
+      "prominence": 4.318746265696875
+     },
+     "1350": {
+      "on": 1694,
+      "patches": 18,
+      "patchSize": 94.11111111111111,
+      "wavelength": 9.142857142857142,
+      "prominence": 5.770062891600793
+     }
+    },
+    "steady": true,
+    "stayed": 0.36294564582115724,
+    "formed": 1510,
+    "assemblies": [
+     1688
+    ],
+    "tests": [
+     {
+      "size": 1688,
+      "completion": 0.37226666666666675,
+      "spill": 0.007464454976303317
+     }
+    ],
+    "pairs": []
+   }
+  ],
+  "steady": 3,
+  "formed": 1481,
+  "assemblies": [
+   1,
+   1,
+   1
+  ],
+  "sizes": [
+   [
+    1675
+   ],
+   [
+    1732
+   ],
+   [
+    1688
+   ]
+  ],
+  "completion": 0.5892388408964954,
+  "spill": 0.009745640197597872,
+  "tested": 3,
+  "pairs": 0,
+  "pairBoth": 0,
+  "pairOne": 0
+ },
+ {
+  "reach": 4,
+  "beta": 0.25,
+  "runs": [
+   {
+    "reads": {
+     "150": {
+      "on": 591,
+      "patches": 34,
+      "patchSize": 17.38235294117647,
+      "wavelength": 9.142857142857142,
+      "prominence": 4.017132233676985
+     },
+     "450": {
+      "on": 355,
+      "patches": 34,
+      "patchSize": 10.441176470588236,
+      "wavelength": 9.142857142857142,
+      "prominence": 3.8518087873573057
+     },
+     "750": {
+      "on": 328,
+      "patches": 30,
+      "patchSize": 10.933333333333334,
+      "wavelength": 9.142857142857142,
+      "prominence": 4.436400303693955
+     },
+     "1350": {
+      "on": 822,
+      "patches": 31,
+      "patchSize": 26.516129032258064,
+      "wavelength": 10.666666666666666,
+      "prominence": 4.715257830920527
+     }
+    },
+    "steady": true,
+    "stayed": 0.3545347467608952,
+    "formed": 798,
+    "assemblies": [
+     274,
+     151,
+     96,
+     81,
+     69,
+     52,
+     39,
+     29,
+     20
+    ],
+    "tests": [
+     {
+      "size": 274,
+      "completion": 0.37923497267759554,
+      "spill": 0.12481751824817519
+     },
+     {
+      "size": 151,
+      "completion": 0.5643564356435642,
+      "spill": 0.27483443708609273
+     },
+     {
+      "size": 96,
+      "completion": 0.21875,
+      "spill": 0.017708333333333333
+     },
+     {
+      "size": 81,
+      "completion": 0.3888888888888889,
+      "spill": 0.7271604938271605
+     },
+     {
+      "size": 69,
+      "completion": 0.3478260869565217,
+      "spill": 0.5478260869565217
+     },
+     {
+      "size": 52,
+      "completion": 0.4285714285714285,
+      "spill": 0.49230769230769234
+     },
+     {
+      "size": 39,
+      "completion": 1,
+      "spill": 0.8230769230769232
+     },
+     {
+      "size": 29,
+      "completion": 1,
+      "spill": 1.2275862068965517
+     },
+     {
+      "size": 20,
+      "completion": 1,
+      "spill": 1.2349999999999999
+     }
+    ],
+    "pairs": [
+     {
+      "a": 0.2568306010928962,
+      "b": 0.47524752475247534
+     },
+     {
+      "a": 0.2502732240437159,
+      "b": 0.203125
+     },
+     {
+      "a": 0.10273224043715848,
+      "b": 0.611111111111111
+     },
+     {
+      "a": 0.4371584699453551,
+      "b": 1
+     },
+     {
+      "a": 0.053551912568306013,
+      "b": 1
+     }
+    ]
+   },
+   {
+    "reads": {
+     "150": {
+      "on": 586,
+      "patches": 34,
+      "patchSize": 17.235294117647058,
+      "wavelength": 12.8,
+      "prominence": 4.51804634262388
+     },
+     "450": {
+      "on": 400,
+      "patches": 36,
+      "patchSize": 11.11111111111111,
+      "wavelength": 9.142857142857142,
+      "prominence": 5.2025605173448755
+     },
+     "750": {
+      "on": 329,
+      "patches": 32,
+      "patchSize": 10.28125,
+      "wavelength": 9.142857142857142,
+      "prominence": 5.04957546468479
+     },
+     "1350": {
+      "on": 847,
+      "patches": 32,
+      "patchSize": 26.46875,
+      "wavelength": 9.142857142857142,
+      "prominence": 5.106990701780729
+     }
+    },
+    "steady": true,
+    "stayed": 0.3333333333333333,
+    "formed": 835,
+    "assemblies": [
+     145,
+     134,
+     98,
+     81,
+     65,
+     63,
+     56,
+     54,
+     42,
+     32,
+     31,
+     24,
+     20
+    ],
+    "tests": [
+     {
+      "size": 145,
+      "completion": 0.5154639175257731,
+      "spill": 0.3082758620689655
+     },
+     {
+      "size": 134,
+      "completion": 0.4943820224719101,
+      "spill": 0.009701492537313432
+     },
+     {
+      "size": 98,
+      "completion": 0.5076923076923077,
+      "spill": 0.3765306122448979
+     },
+     {
+      "size": 81,
+      "completion": 0.07407407407407407,
+      "spill": 0.011111111111111112
+     },
+     {
+      "size": 65,
+      "completion": 0.16279069767441864,
+      "spill": 0.05076923076923077
+     },
+     {
+      "size": 63,
+      "completion": 0.5476190476190476,
+      "spill": 0.012698412698412698
+     },
+     {
+      "size": 56,
+      "completion": 0.3243243243243244,
+      "spill": 0.0017857142857142859
+     },
+     {
+      "size": 54,
+      "completion": 0.31388888888888894,
+      "spill": 0.03333333333333333
+     },
+     {
+      "size": 42,
+      "completion": 1,
+      "spill": 0.6404761904761904
+     },
+     {
+      "size": 32,
+      "completion": 1,
+      "spill": 0.015625
+     }
+    ],
+    "pairs": [
+     {
+      "a": 0.02061855670103093,
+      "b": 0.22471910112359555
+     },
+     {
+      "a": 0.26804123711340205,
+      "b": 0.5076923076923077
+     },
+     {
+      "a": 0.25773195876288657,
+      "b": 0.09523809523809523
+     },
+     {
+      "a": 0.021649484536082477,
+      "b": 0.17027027027027028
+     },
+     {
+      "a": 0.2164948453608248,
+      "b": 0.31111111111111117
+     }
+    ]
+   },
+   {
+    "reads": {
+     "150": {
+      "on": 569,
+      "patches": 34,
+      "patchSize": 16.735294117647058,
+      "wavelength": 8,
+      "prominence": 4.52418428252327
+     },
+     "450": {
+      "on": 399,
+      "patches": 36,
+      "patchSize": 11.083333333333334,
+      "wavelength": 8,
+      "prominence": 4.663915732971331
+     },
+     "750": {
+      "on": 324,
+      "patches": 32,
+      "patchSize": 10.125,
+      "wavelength": 9.142857142857142,
+      "prominence": 5.173268477349112
+     },
+     "1350": {
+      "on": 844,
+      "patches": 32,
+      "patchSize": 26.375,
+      "wavelength": 9.142857142857142,
+      "prominence": 4.501445257007265
+     }
+    },
+    "steady": true,
+    "stayed": 0.3394495412844037,
+    "formed": 828,
+    "assemblies": [
+     511,
+     81,
+     56,
+     47,
+     39,
+     34,
+     32,
+     23,
+     16
+    ],
+    "tests": [
+     {
+      "size": 511,
+      "completion": 0.14369501466275664,
+      "spill": 0.05244618395303327
+     },
+     {
+      "size": 81,
+      "completion": 0.3888888888888889,
+      "spill": 0.5543209876543209
+     },
+     {
+      "size": 56,
+      "completion": 0.4054054054054054,
+      "spill": 1.1035714285714284
+     },
+     {
+      "size": 47,
+      "completion": 0.2580645161290322,
+      "spill": 1.0851063829787233
+     },
+     {
+      "size": 39,
+      "completion": 0.3461538461538462,
+      "spill": 0.5769230769230769
+     },
+     {
+      "size": 34,
+      "completion": 1,
+      "spill": 0.6823529411764706
+     },
+     {
+      "size": 32,
+      "completion": 1,
+      "spill": 0.73125
+     },
+     {
+      "size": 23,
+      "completion": 1,
+      "spill": 1.9043478260869564
+     },
+     {
+      "size": 16,
+      "completion": 1,
+      "spill": 4.51875
+     }
+    ],
+    "pairs": [
+     {
+      "a": 0.19090909090909094,
+      "b": 0.11111111111111113
+     },
+     {
+      "a": 0.24926686217008792,
+      "b": 0.2580645161290322
+     },
+     {
+      "a": 0.17302052785923758,
+      "b": 0.3461538461538462
+     },
+     {
+      "a": 0.17888563049853376,
+      "b": 1
+     },
+     {
+      "a": 0.07917888563049855,
+      "b": 1
+     }
+    ]
+   }
+  ],
+  "steady": 3,
+  "formed": 820.3333333333334,
+  "assemblies": [
+   9,
+   13,
+   9
+  ],
+  "sizes": [
+   [
+    274,
+    151,
+    96,
+    81,
+    69
+   ],
+   [
+    145,
+    134,
+    98,
+    81,
+    65
+   ],
+   [
+    511,
+    81,
+    56,
+    47,
+    39
+   ]
+  ],
+  "completion": 0.5646453844374527,
+  "spill": 0.6478461956643439,
+  "tested": 28,
+  "pairs": 15,
+  "pairBoth": 0,
+  "pairOne": 0.4
+ },
+ {
+  "reach": 4,
+  "beta": 0.3,
+  "runs": [
+   {
+    "reads": {
+     "150": {
+      "on": 394,
+      "patches": 42,
+      "patchSize": 9.380952380952381,
+      "wavelength": 8,
+      "prominence": 4.0082352641290155
+     },
+     "450": {
+      "on": 145,
+      "patches": 16,
+      "patchSize": 9.0625,
+      "wavelength": 10.666666666666666,
+      "prominence": 3.361433708781431
+     },
+     "750": {
+      "on": 33,
+      "patches": 4,
+      "patchSize": 8.25,
+      "wavelength": 64,
+      "prominence": 4.575046093145281
+     },
+     "1350": {
+      "on": 56,
+      "patches": 3,
+      "patchSize": 18.666666666666668,
+      "wavelength": 64,
+      "prominence": 8.353525748008046
+     }
+    },
+    "steady": false,
+    "stayed": 0.3484848484848485,
+    "formed": 54,
+    "assemblies": [
+     20,
+     18,
+     16
+    ],
+    "tests": [
+     {
+      "size": 20,
+      "completion": 1,
+      "spill": 0.025
+     },
+     {
+      "size": 18,
+      "completion": 1,
+      "spill": 0.016666666666666666
+     },
+     {
+      "size": 16,
+      "completion": 1,
+      "spill": 1.275
+     }
+    ],
+    "pairs": [
+     {
+      "a": 1,
+      "b": 1
+     },
+     {
+      "a": 1,
+      "b": 1
+     }
+    ]
+   },
+   {
+    "reads": {
+     "150": {
+      "on": 416,
+      "patches": 43,
+      "patchSize": 9.674418604651162,
+      "wavelength": 7.111111111111111,
+      "prominence": 4.071705653701501
+     },
+     "450": {
+      "on": 166,
+      "patches": 19,
+      "patchSize": 8.736842105263158,
+      "wavelength": 9.142857142857142,
+      "prominence": 3.8953135926074736
+     },
+     "750": {
+      "on": 98,
+      "patches": 11,
+      "patchSize": 8.909090909090908,
+      "wavelength": 32,
+      "prominence": 6.54721026583595
+     },
+     "1350": {
+      "on": 200,
+      "patches": 11,
+      "patchSize": 18.181818181818183,
+      "wavelength": 32,
+      "prominence": 9.327699928964892
+     }
+    },
+    "steady": false,
+    "stayed": 0.39906103286384975,
+    "formed": 194,
+    "assemblies": [
+     37,
+     36,
+     26,
+     23,
+     20,
+     19,
+     18,
+     16
+    ],
+    "tests": [
+     {
+      "size": 37,
+      "completion": 0.11200000000000002,
+      "spill": 0.016216216216216217
+     },
+     {
+      "size": 36,
+      "completion": 0.33333333333333337,
+      "spill": 0.011111111111111112
+     },
+     {
+      "size": 26,
+      "completion": 1,
+      "spill": 1.526923076923077
+     },
+     {
+      "size": 23,
+      "completion": 1,
+      "spill": 1.4782608695652173
+     },
+     {
+      "size": 20,
+      "completion": 1,
+      "spill": 3.0300000000000002
+     },
+     {
+      "size": 19,
+      "completion": 1,
+      "spill": 0.021052631578947368
+     },
+     {
+      "size": 18,
+      "completion": 1,
+      "spill": 2.1555555555555554
+     },
+     {
+      "size": 16,
+      "completion": 1,
+      "spill": 0.86875
+     }
+    ],
+    "pairs": [
+     {
+      "a": 0.44000000000000006,
+      "b": 0.33333333333333337
+     },
+     {
+      "a": 1,
+      "b": 1
+     }
+    ]
+   },
+   {
+    "reads": {
+     "150": {
+      "on": 324,
+      "patches": 35,
+      "patchSize": 9.257142857142858,
+      "wavelength": 9.142857142857142,
+      "prominence": 4.538530316972936
+     },
+     "450": {
+      "on": 174,
+      "patches": 19,
+      "patchSize": 9.157894736842104,
+      "wavelength": 10.666666666666666,
+      "prominence": 2.8689204568051387
+     },
+     "750": {
+      "on": 114,
+      "patches": 12,
+      "patchSize": 9.5,
+      "wavelength": 10.666666666666666,
+      "prominence": 3.2542740006035342
+     },
+     "1350": {
+      "on": 205,
+      "patches": 12,
+      "patchSize": 17.083333333333332,
+      "wavelength": 32,
+      "prominence": 4.334206156566063
+     }
+    },
+    "steady": false,
+    "stayed": 0.5118483412322274,
+    "formed": 205,
+    "assemblies": [
+     20,
+     20,
+     19,
+     19,
+     18,
+     18,
+     17,
+     16,
+     16,
+     15,
+     14,
+     13
+    ],
+    "tests": [
+     {
+      "size": 20,
+      "completion": 1,
+      "spill": 0.835
+     },
+     {
+      "size": 20,
+      "completion": 1,
+      "spill": 0.67
+     },
+     {
+      "size": 19,
+      "completion": 1,
+      "spill": 0.7894736842105263
+     },
+     {
+      "size": 19,
+      "completion": 1,
+      "spill": 0.9526315789473685
+     },
+     {
+      "size": 18,
+      "completion": 1,
+      "spill": 0.8055555555555556
+     },
+     {
+      "size": 18,
+      "completion": 1,
+      "spill": 0.044444444444444446
+     },
+     {
+      "size": 17,
+      "completion": 1,
+      "spill": 0.8235294117647058
+     },
+     {
+      "size": 16,
+      "completion": 1,
+      "spill": 1.04375
+     },
+     {
+      "size": 16,
+      "completion": 1,
+      "spill": 0.06875
+     },
+     {
+      "size": 15,
+      "completion": 1,
+      "spill": 1.9
+     }
+    ],
+    "pairs": [
+     {
+      "a": 1,
+      "b": 1
+     },
+     {
+      "a": 1,
+      "b": 1
+     },
+     {
+      "a": 1,
+      "b": 1
+     },
+     {
+      "a": 1,
+      "b": 1
+     },
+     {
+      "a": 1,
+      "b": 1
+     }
+    ]
+   }
+  ],
+  "steady": 0,
+  "formed": 151,
+  "assemblies": [
+   3,
+   8,
+   12
+  ],
+  "sizes": [
+   [
+    20,
+    18,
+    16
+   ],
+   [
+    37,
+    36,
+    26,
+    23,
+    20
+   ],
+   [
+    20,
+    20,
+    19,
+    19,
+    18
+   ]
+  ],
+  "completion": 0.925968253968254,
+  "spill": 0.8741748001209234,
+  "tested": 21,
+  "pairs": 9,
+  "pairBoth": 0.8888888888888888,
+  "pairOne": 0
+ },
+ {
+  "reach": 4,
+  "beta": 0.35,
+  "runs": [
+   {
+    "reads": {
+     "150": {
+      "on": 308,
+      "patches": 36,
+      "patchSize": 8.555555555555555,
+      "wavelength": 8,
+      "prominence": 4.404670159251711
+     },
+     "450": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "750": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "1350": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     }
+    },
+    "steady": false,
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "reads": {
+     "150": {
+      "on": 321,
+      "patches": 38,
+      "patchSize": 8.447368421052632,
+      "wavelength": 8,
+      "prominence": 3.7558353531848856
+     },
+     "450": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "750": {
+      "on": 1,
+      "patches": 1,
+      "patchSize": 1,
+      "wavelength": 21.333333333333332,
+      "prominence": 1.0000000000000002
+     },
+     "1350": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     }
+    },
+    "steady": false,
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "reads": {
+     "150": {
+      "on": 324,
+      "patches": 38,
+      "patchSize": 8.526315789473685,
+      "wavelength": 8,
+      "prominence": 3.8810125199739405
+     },
+     "450": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "750": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "1350": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     }
+    },
+    "steady": false,
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   }
+  ],
+  "steady": 0,
+  "formed": 0,
+  "assemblies": [
+   0,
+   0,
+   0
+  ],
+  "sizes": [
+   [],
+   [],
+   []
+  ],
+  "completion": 0,
+  "spill": 0,
+  "tested": 0,
+  "pairs": 0,
+  "pairBoth": 0,
+  "pairOne": 0
+ },
+ {
+  "reach": 4,
+  "beta": 0.4,
+  "runs": [
+   {
+    "reads": {
+     "150": {
+      "on": 193,
+      "patches": 25,
+      "patchSize": 7.72,
+      "wavelength": 64,
+      "prominence": 3.245797570462953
+     },
+     "450": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "750": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "1350": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     }
+    },
+    "steady": false,
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "reads": {
+     "150": {
+      "on": 199,
+      "patches": 27,
+      "patchSize": 7.37037037037037,
+      "wavelength": 12.8,
+      "prominence": 3.081572039667024
+     },
+     "450": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "750": {
+      "on": 1,
+      "patches": 1,
+      "patchSize": 1,
+      "wavelength": 21.333333333333332,
+      "prominence": 1.0000000000000002
+     },
+     "1350": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     }
+    },
+    "steady": false,
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "reads": {
+     "150": {
+      "on": 131,
+      "patches": 19,
+      "patchSize": 6.894736842105263,
+      "wavelength": 9.142857142857142,
+      "prominence": 3.692225086945288
+     },
+     "450": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "750": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "1350": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     }
+    },
+    "steady": false,
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   }
+  ],
+  "steady": 0,
+  "formed": 0,
+  "assemblies": [
+   0,
+   0,
+   0
+  ],
+  "sizes": [
+   [],
+   [],
+   []
+  ],
+  "completion": 0,
+  "spill": 0,
+  "tested": 0,
+  "pairs": 0,
+  "pairBoth": 0,
+  "pairOne": 0
+ },
+ {
+  "reach": 4,
+  "beta": 0.45,
+  "runs": [
+   {
+    "reads": {
+     "150": {
+      "on": 83,
+      "patches": 14,
+      "patchSize": 5.928571428571429,
+      "wavelength": 9.142857142857142,
+      "prominence": 3.8272313910972873
+     },
+     "450": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "750": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "1350": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     }
+    },
+    "steady": false,
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "reads": {
+     "150": {
+      "on": 63,
+      "patches": 10,
+      "patchSize": 6.3,
+      "wavelength": 12.8,
+      "prominence": 2.95930041543469
+     },
+     "450": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "750": {
+      "on": 1,
+      "patches": 1,
+      "patchSize": 1,
+      "wavelength": 21.333333333333332,
+      "prominence": 1.0000000000000002
+     },
+     "1350": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     }
+    },
+    "steady": false,
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "reads": {
+     "150": {
+      "on": 62,
+      "patches": 12,
+      "patchSize": 5.166666666666667,
+      "wavelength": 32,
+      "prominence": 3.7756273824698314
+     },
+     "450": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "750": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     },
+     "1350": {
+      "on": 0,
+      "patches": 0,
+      "patchSize": 0,
+      "wavelength": 64,
+      "prominence": 0
+     }
+    },
+    "steady": false,
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   }
+  ],
+  "steady": 0,
+  "formed": 0,
+  "assemblies": [
+   0,
+   0,
+   0
+  ],
+  "sizes": [
+   [],
+   [],
+   []
+  ],
+  "completion": 0,
+  "spill": 0,
+  "tested": 0,
+  "pairs": 0,
+  "pairBoth": 0,
+  "pairOne": 0
+ }
+]

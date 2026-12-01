@@ -1497,6 +1497,466 @@ The story of how the system came to be: each entry is an arc that opens with a g
 - **Contract:** confirmed CTR-1 DEF-3; confirmed CTR-1 CAP-12; challenged CTR-1 CON-2
 - **Lesson:** How long a misfit lasts says what kind it is.
 
+### HYP-64 · Hypothesis: C217's rule that an assembly must be a whole with a cell of its own is a property of small substrates: with each digit at each place a column of many cells, and each sum a few cells from each column joined by pair bonds alone, the substrate holds sums as wholes (the owner's hunch about scale, and his old fix of turning a shared cell into a column).
+
+- **Heat:** C217 (CLM-71): pair bonds among shared digit cells couldn't add, so every experiment since gave each assembly a cell of its own. All of C216 to C237 ran on one cell per symbol per place, never on sparse distributed codes (CTR-1 CAP-2).
+- **Experiments:** [C238](../../experiments/sketches/C238-wholes-without-a-cell-of-their-own/)
+- **Given by hand:** Which cells each sum uses chosen at random (standing in for forming); every sum stored; the page holding whole columns; θ, T and exclusion set by hand in units of s; exclusion by cell added as a second arm after the first run, with a stray-cell count, Part B averaged over substrates, a reading of other sums' result cells and a 600-sweep check (all disclosed); clock sums as a stand-in for load. A new lab substrate (lab/, tested) replaces the per-experiment dense code.
+- **Closed by OUT-100 · Outcome (worked):** One cell per digit (C217's setting) answered 22% right; 128 cells per column with 4 per sum, 91% (98% with exclusion counted by cells). Every wrong answer came from stray cells: result cells that by chance belong to both "2 + something" and "something + 3"; their count predicts the right-answer rate under the designed exclusion within 6 points in all 26 settings. Exclusion by cells lets a whole sum outweigh a stray and needs about a quarter of the cells. Cost: about 20 cells per stored sum for 95% right, up to 1,600 sums. A direct contradiction strains at every size; C217's woven strain (a wrong "4" waking "1+3=4" and "2+2=4", which then call refused operands) travels through the same chance sharing and fades as cells grow (0.82, 0.47, 0.14 on the first "1"), unchanged by holds ten times longer.
+- **CLM-99 · Claim:** An assembly needs cells of its own, not a cell of its own: in large enough columns, chance gives each whole cells that belong mostly to it, and pair bonds hold "this and that together". Narrows CLM-71, which held for one cell per symbol.
+- **CLM-100 · Claim:** Wrong recall in a distributed substrate comes from chance sharing (strays, about s²/K per rival), so the cells needed per column grow with how many wholes share a column.
+- **TRD-14 · Trade-off:** Clean wholes against felt inconsistency: the chance sharing that causes wrong answers is also what lets a wrong whole strain its neighbours, so a substrate that holds wholes reliably barely feels a wrong one it isn't contradicted on. Also cells against reliability: about 20 cells per whole for 95%.
+- **PAT-25 · Pattern:** One small, tested lab substrate copied into each experiment folder, instead of dense code rebuilt per experiment; and check an explanation by predicting the numbers from it (the stray count), not only by telling it.
+- **Contract:** confirmed CTR-1 CAP-2; confirmed CTR-1 DEF-14; confirmed CTR-1 CAP-3; challenged CTR-1 OPZ-5
+- **Lesson:** Scale removed an element and showed a hidden cost.
+
+### QST-40 · Question: Re-checking forming on the larger substrate (the owner's choice: confirm the foundations before exploring further): when the substrate chooses each whole's cells itself, plainly or with strain felt by the cell, does it do better or worse than chance, and does C223's balance of completion and separation hold?
+
+- **Heat:** C238 chose each whole's cells at random and left open whether the substrate's own choice helps; C219 and C223 ran on one cell per symbol or a small pool.
+- **Experiments:** [C239](../../experiments/sketches/C239-forming-at-scale/)
+- **Given by hand:** The s most driven cells in a column win (a rule, as in C223); forming once per experience, one showing each, random order; the page holding whole columns; θ, T and exclusion by hand (C238's); a fewest-bonds arm as the code's reference. Nothing changed after the run.
+- **Closed by OUT-101 · Outcome (worked):** Plain forming collapsed: because each whole's cells in a column are bonded to each other, and the page switches the whole column on, already-used cells always had the most support, so every sum landed on the same few cells (25% right on ordinary sums, 2 to 7% on clock sums, at any column size). Strain felt by the cell chose fresh cells, matching the fewest-bonds reference: 100% right with no strays wherever columns had room (random: 95 to 97%), and still ahead of random when they didn't (80% against 66% at 1,600 sums). On similar experiences, strain felt separated completely up to three shared places of six and merged from four, C223's boundary; plain merged anything sharing one place.
+- **CLM-101 · Claim:** At scale, forming needs strain: plain forming collapses a large substrate back to one cell per symbol, while strain felt by the cell gives each whole cells of its own, better than chance; the balance of completion and separation (CLM-82) holds on the new substrate with the same boundary.
+- **APT-24 · Anti-pattern:** A page that switches whole columns on wakes every whole those columns are part of (through the cells a whole has bonded within one column): reuse looks supported when it is only crowding.
+- **Contract:** confirmed CTR-1 CAP-4; confirmed CTR-1 CAP-2; confirmed CTR-1 DEF-3; shaped CTR-1 OPZ-5
+- **Lesson:** Strain keeps forming from collapsing.
+
+### QST-41 · Question: Re-checking completion (C222) and waking (C226) on the larger substrate, with items formed by strain felt (C239): does completion from half an item hold, does waking still stop after one step, does the flood far up still come, and how much depends on whether a written symbol lights its whole column or only the cued item's cells?
+
+- **Heat:** C239: a page lighting a whole column wakes every item using that symbol; on the new substrate, sharing a symbol no longer means sharing cells, which it always did in C222 and C226.
+- **Experiments:** [C240](../../experiments/sketches/C240-completion-and-waking-at-scale/)
+- **Given by hand:** C239's forming rule; random items; θ, T and exclusion by hand; the woken rule (half an item's cells on for 10+ sweeps); the own-cells page (the code knows the cued item's cells) as a declared crutch separating two causes; a reuse reading added after the first run.
+- **Closed by OUT-102 · Outcome (partly):** With whole columns lit, waking reached exactly the direct neighbours (woken 0.4, 3.5, 4.9, 20.2 against waking counts 0.53, 3.11, 4.95, 19.62) and almost never further: the strain brake held at every load, and C226's flood (all 320 items at a waking count of about 20) never came. Completion from half an item crowded early without context (31% clean at 12 symbols and 320 items, 3% at 6), losing to rivals sharing two written symbols. With only the cued item's cells lit, completion held (93 to 98% where cells weren't reused) and waking all but vanished; errors and chains came only from reused cells.
+- **CLM-102 · Claim:** Waking is completion through overlap braked by strain after one step, at any load; the flood far up was a property of one cell per symbol. Narrows CLM-86.
+- **CLM-103 · Claim:** On a substrate formed with strain felt, memories meet only through a symbol lit without context: lit that way it connects (and crowds) every memory using it; lit in context, memories stay separate. Similar memories share no structure below the merging boundary, so where shared parts and kinds come from is open (with CLM-84).
+- **Contract:** confirmed CTR-1 CAP-3; challenged CTR-1 CAP-8; confirmed CTR-1 CAP-2; shaped CTR-1 OPZ-5
+- **Lesson:** Context keeps memories apart; a bare symbol joins them.
+
+### QST-42 · Question: Re-checking sparsity and load (C222) on the larger substrate: are there still clean, crowded and flooded regimes, is the change into the flood sudden, and does strain still vanish there?
+
+- **Heat:** C240: C226's flood didn't happen on the larger substrate; C222's flood (no strain felt at high density, CLM-80) was the next to check.
+- **Experiments:** [C241](../../experiments/sketches/C241-sparsity-at-scale/)
+- **Given by hand:** C239's forming; random items; θ, T and exclusion by hand; whole-column page (own-cells page for completion as a comparison); a temperature check added after the first run.
+- **Closed by OUT-103 · Outcome (partly):** No flood in 16 settings: a misfit strained the item's own cells at the changed place in every trial, more strongly the busier the substrate, and activity rose gradually to 29% of cells. Completion stayed clean while columns had room and fell as cells were reused (88% at 9% reuse, 33% at 76%, 7% at 96%), mostly to wrong items. Not expected: false recall of 39 to 100%, items completing into empty places from a single shared symbol through noise; at half the temperature, 2 to 31%.
+- **CLM-104 · Claim:** The flood, its sudden onset and the loss of felt strain at high density were properties of one cell per symbol: on a larger substrate a misfit is always felt, and crowding is set by how full the columns are. Narrows CLM-79 and CLM-80.
+- **CLM-105 · Claim:** At scale the same temperature acts warmer: with many cells per item, noise has many chances, and gaps fill from a single shared symbol. Temperature has to be read against size.
+- **Contract:** confirmed CTR-1 DEF-3; challenged CTR-1 CON-2; confirmed CTR-1 CAP-3
+- **Lesson:** More cells, more chances for noise.
+
+### QST-43 · Question: Re-checking stickiness (C227) on the larger substrate: does history still decide when evidence doesn't, does the page win when it is lopsided, and do noise and exclusion act as before?
+
+- **Heat:** The last item on the re-check list agreed with the owner.
+- **Experiments:** [C242](../../experiments/sketches/C242-stickiness-at-scale/)
+- **Given by hand:** C239's forming; X and Y differing everywhere, eight other random items; the incumbent switched on by the code; θ, T and exclusion by hand; no tiring (the substrate has none yet). Nothing changed after the run.
+- **Closed by OUT-104 · Outcome (partly):** History decided under balanced evidence, as before, and also against evidence of three places to one (100%, where C227's page won); the page won only when the incumbent had no place on it (four to none: 98%). History changed 78% of outcomes at baseline (C227: 59%) and still 58% at the warmest setting (C227: 7%), where whole items also lit from nothing. Halving exclusion let lopsided evidence win while balanced evidence stayed with history: exclusion now sets stubborn against resilient (it made no difference in C227).
+- **CLM-106 · Claim:** History in the state is stronger on a larger substrate: an incumbent held by many cells resists clear evidence unless the page gives it nothing, and resists noise; how strongly its cells exclude rivals sets whether it is stubborn or resilient. Qualifies CLM-87.
+- **TRD-15 · Trade-off:** Stubborn against resilient: strong exclusion keeps what is held against clear evidence (entrenchment in the activity itself, like C236's in learning); weaker exclusion lets clear evidence win and keeps history only for unclear evidence.
+- **Contract:** confirmed CTR-1 CAP-12; confirmed CTR-1 CON-13; challenged CTR-1 CON-2
+- **Lesson:** Stubbornness is set by how hard the incumbent pushes back.
+
+### QST-44 · Question: On a substrate that keeps memories clean and separate, do similar memories (families sharing a core, varying elsewhere) come to share structure where they agree, does it grow as more members are seen, and what does it cost? (The owner's follow-up after the re-check.)
+
+- **Heat:** C240: below the merging boundary, memories formed with strain felt share no structure, so where shared parts and kinds come from is open (CLM-84, CLM-103).
+- **Experiments:** [C243](../../experiments/sketches/C243-shared-structure-in-families/)
+- **Given by hand:** Families made by the code; forming by the top-s rule with drive = support − λ × refused (λ by hand); the recall page in context; θ, T and exclusion by hand; a temperature check added after the first run; the core-of-4 recall cue found to be below threshold and set aside (disclosed).
+- **Closed by OUT-105 · Outcome (not borne out):** No setting formed one shared part per family that held as the family grew and stayed within it. With strain on, the core was shared in small groups whose number rose with members (core of 3, λ 0.5: 1.0, 1.7, 2.5, 3.7 sets for 2, 4, 8, 16 members); with strain off, one shared part formed but leaked into other families (58 to 100%). Recall of a member from part of its own cells fell as families grew and strain loosened (λ 1: 88% to 21% clean; λ 0.5: 90% to 6%), mostly by blurring through shared cells, partly through noise.
+- **CLM-107 · Claim:** With strain-felt forming, repetition with variety splits a shared part instead of tightening it: each member's difference at a varying place counts as a refusal of the cells the members share. The rule can't tell a place that varies within a family from a contradiction.
+- **TRD-16 · Trade-off:** Shared against specific: the more a family shares, the less one member can be told from part of itself; and loosening strain enough to share inside a family also shares across families.
+- **Contract:** challenged CTR-1 CAP-8; challenged CTR-1 CAP-1; shaped CTR-1 CAP-4
+- **Lesson:** Variety read as contradiction pushes families apart.
+
+### QST-45 · Question: An exploration of structure (the owner's choice): what changes when cells weigh each memory separately through gates (one per memory, opening at a share t of its other cells) instead of pooling support from every bonded partner?
+
+- **Heat:** Every substrate since C216 pooled support; the owner named gates (dendritic segments) as a structural change to explore, with no result sought.
+- **Experiments:** [C244](../../experiments/sketches/C244-gates/)
+- **Given by hand:** Memories' cells chosen at random (sums) or formed with strain felt on a pooled substrate (items), then built into pooled and gated twins; one gate per memory per cell built by the code; t, gate size, exclusion and temperature by hand; a completion-by-cue-size check added after the first run.
+- **Closed by OUT-106 · Outcome (worked):** With gates at t 0.5: sums were held even with one cell per digit (100%, pooled 25%) and stray cells stopped mattering at any column size; completion under load held (92% against 25%; 92% against 23% with every cell reused); false recall from one shared symbol fell from 100% to 0%; waking nearly stopped (0.1 to 2.9 woken against 0.7 to 19.3); a sharp floor appeared on the share of an item needed to complete (nothing below half, nearly all from half; t 0.75 moved it to four of six), where pooled support completed from one place through noise. Strain at a misfit was felt in every arm. t 0.25 behaved much like pooling; sampled gates of 8 let chance overlaps back in.
+- **CLM-108 · Claim:** Weighing evidence per memory (gates) instead of pooling holds wholes without a cell per memory or large columns, removes chance-sharing errors, gap-filling by noise and waking, and gives a sharp, adjustable floor on how much of a memory brings it back; strain survives the change. Narrows CLM-71 and CLM-99 again.
+- **Contract:** confirmed CTR-1 CON-9; confirmed CTR-1 DEF-13; confirmed CTR-1 CAP-3; shaped CTR-1 CAP-2
+- **Lesson:** The whole can live in the gate.
+
+### QST-46 · Question: An exploration of structure (the owner's choice): give the substrate a shape, cells on a sheet connecting only within a radius, and watch its behaviour as the radius grows from very local to everything.
+
+- **Heat:** No substrate so far had geometry; the owner asked to see how behaviour changes as local connections widen.
+- **Experiments:** [C245](../../experiments/sketches/C245-neighbourhoods/)
+- **Given by hand:** Memories placed by hand (in a patch or scattered); gates built by the code, one per memory per cell, holding the memory's other cells within r; t 0.5 and temperature by hand; no competition, so strain couldn't be read. Nothing changed after the run.
+- **Closed by OUT-107 · Outcome (worked):** Three regimes in order as the radius grew, for both shapes of memory at different radii: floods at small radius (tiny gates opened by one member let activity percolate through overlapping memories across the sheet: spill of 25 memory-sizes at 50 memories, about 70 at 200); a middle band where completion from a corner of a memory travelled outward, near before far (local memories at r 4: 61% near, 43% far, about 18 sweeps to nine tenths; scattered at r 12: 74% and 55%, 32 sweeps) with little spill; and from the radius where gates reach the whole memory, nothing completed from a third (C244's floor).
+- **CLM-109 · Claim:** On a substrate with a shape, the neighbourhood radius sets three regimes: floods, travelling completion and a floor on partial cues. In the middle band, how much of a memory is needed becomes local, and completion moves through space from the cue.
+- **Contract:** confirmed CTR-1 CAP-3; shaped CTR-1 CON-18; shaped CTR-1 CAP-2
+- **Lesson:** Give it a shape and completion travels.
+
+### QST-47 · Question: An exploration (the owner's): sparsity as a cap on how many cells can be active, local (per tile, sparse and distributed) or global, crossed with radius on the sheet; what kinds of competition does it bring?
+
+- **Heat:** The owner sees sparsity as closely tied to competition; C245's sheet had no cap and flooded over much of its range.
+- **Experiments:** [C246](../../experiments/sketches/C246-sparsity-on-a-sheet/)
+- **Given by hand:** As C245; the cap applied by the code after each sweep, keeping the cells with the most open gates; tiles of 8 × 8; held cells outside the cap; memories placed without regard to the cap. Nothing changed after the run. A first version of C246 (sparsity as cells per memory) was set aside by the owner and removed.
+- **Closed by OUT-109 · Outcome (partly):** A cap bounded floods but didn't pick the memory out: spill grew with the cap (about 1 to 20 memory-sizes over the five levels), with 1 to 4% of active cells belonging to the memory in most flood settings. Where completion travelled (local memories, r 4), a cap cut spill from 17 to 0.1 to 1.3 and raised precision from 8% to 22 to 39%, but the far half rarely came back (0 to 16%). A local cap of one or two per tile couldn't hold memories bunched in a patch (r 8: 12% and 26% near) where a global cap of the same total left them whole (61%); scattered memories fitted a local cap. The tightest caps silenced floods entirely.
+- **CLM-111 · Claim:** Competition by a cap on active cells sets how much is on, not what, unless the signal it ranks by separates the memory from the rest; where completion travels, a cap trades spread for precision. Local and global sparsity are different constraints: local sparsity limits how dense a memory can be in any one area.
+- **Contract:** shaped CTR-1 CAP-2; shaped CTR-1 CON-18; confirmed CTR-1 CAP-3
+- **Lesson:** A cap decides how much, not what.
+
+### QST-48 · Question: An exploration (the owner's idea): what happens to activity if sparsity is dynamic, the cap on active cells changing over time instead of staying fixed for the substrate's life?
+
+- **Heat:** C246 treated sparsity as fixed.
+- **Experiments:** [C247](../../experiments/sketches/C247-dynamic-sparsity/)
+- **Given by hand:** As C246, with the local cap's k following a schedule (tightening, loosening, breathing fast and slow) or a rule following activity (target one memory's worth), all by hand; a check with more trials added after the first run, which showed an apparent advantage of opening up slowly to be noise.
+- **Closed by OUT-110 · Outcome (worked):** Activity followed the cap sweep for sweep (slow breathing: about 6 to 49 cells on and back, each cycle), the memory pruned back to the cue in each tight phase and growing out again in each loose one. A tightening cap erased what had been completed (best recall 49% and 64%, then 10% and 16% at the end). Loosening ended where a loose fixed cap does. A cap following activity settled by itself where the sheet would flood (about 11 per tile, holding 45 cells on against a target of 48, no swinging), halving the spill of a loose fixed cap; where nothing floods it opened to the top.
+- **CLM-112 · Claim:** Changing sparsity over time moves activity along the same trade as fixed sparsity; a completed memory has no hold against a closing cap; breathing pumps a memory out from its cue and back; and a cap driven by activity finds a stable level by itself where the substrate would otherwise flood.
+- **Contract:** shaped CTR-1 DEF-9; shaped CTR-1 CAP-2
+- **Lesson:** A cap that listens to activity settles.
+
+### QST-49 · Question: A quick exploration of the owner's hunch (held loosely): cue a memory, let it sustain itself, raise density until it floods, lower it again: does it settle somewhere other than where it was?
+
+- **Heat:** C247: a tightening cap pruned a recalled memory back to its held cue; what happens with nothing held?
+- **Experiments:** [C248](../../experiments/sketches/C248-flood-and-resettle/)
+- **Given by hand:** As C247, with the cue let go after 20 sweeps; phases by hand (sustain 30, flood with no cap 20, resettle 40); a control without the flood; the lead rule (largest share on, at least a quarter). Nothing changed after the run.
+- **Closed by OUT-111 · Outcome (worked):** Where the sheet floods (r 4), it settled elsewhere: overlap with the state before was 23 to 28% (control 53 to 66%), the leading memory changed in 14 and 22 of 30 trials (control 5 and 6), most often to another memory, and the state after was larger (47 cells against 29; 189 against 63), because the local cap trims only crowded tiles and keeps what the flood left elsewhere. Where the flood was small (r 6) it mostly came back (85 to 88%); with no flood (r 8) it returned (98%). At 4 per tile nothing survived being let go.
+- **CLM-113 · Claim:** A flood and a return to the same sparsity is not a round trip where the substrate floods: it leaves a wider state, often led by a different memory; a local cap keeps what the flood spread into tiles under its limit. Where floods are small or absent, the substrate returns.
+- **Contract:** shaped CTR-1 CAP-12; shaped CTR-1 CAP-2
+- **Lesson:** Flood and tighten, and it lands somewhere new.
+
+### QST-50 · Question: Back into the tiring family on the newer substrates (agreed with the owner): does a memory of many cells, each tiring on its own, still blink as one, with pooled support and with gates?
+
+- **Heat:** C218 and C230 to C237 ran on one cell per memory; since C238 a memory is many cells and nothing has tired.
+- **Experiments:** [C249](../../experiments/sketches/C249-one-memory-tiring/)
+- **Given by hand:** One memory of 96 cells stored alone, half held by the code; tiring added to both lab substrates (+rate while on, ×0.95 while off), rates, thresholds and temperature by hand; a check with random starting tiredness added after the first run.
+- **Closed by OUT-112 · Outcome (worked):** On both substrates the 48 free cells blinked as one (synchrony 0.97 to 0.99, independent would be 0.14) in a regular rhythm (autocorrelation peaks 0.78 to 0.90), faster with faster tiring (pooled periods 90 to 27 sweeps, gated 107 to 47). Started out of step (random tiredness), the memory pulled itself into step with the same numbers. Gated memories blinked slower and were off longer (at rate 1: off 49% against 29%), their free cells depending almost entirely on each other.
+- **CLM-114 · Claim:** A memory of many cells, each tiring on its own, blinks as one and pulls itself into step: mutual support holds a memory together in time as well as in content. C230's rhythm survives the move to many cells, in the most favourable case (one fully connected memory alone).
+- **Contract:** confirmed CTR-1 CAP-12; confirmed CTR-1 CAP-3
+- **Lesson:** Support keeps a memory together in time.
+
+### QST-51 · Question: Breaking C249's most favourable case (agreed with the owner): does a memory spread over a sheet still blink as one, and do two memories with many cells each fall into step when they share cells, take turns when they are rivals, and keep an offset when unlinked?
+
+- **Heat:** C249: one fully connected memory alone blinks as one; C231, C232 and C218 found offset, in step and turn-taking with one cell per memory.
+- **Experiments:** [C250](../../experiments/sketches/C250-tiring-shared-and-spread/)
+- **Given by hand:** Memories and overlaps built by the code; halves or corners held; tiring, thresholds, temperature, exclusion by hand; random starting tiredness in the two-memory part. Nothing changed after the run.
+- **Closed by OUT-113 · Outcome (worked):** Two memories sharing cells fell into step (gated: an eighth shared gave 0.98; pooled needed a quarter, 0.90); rivals took turns (one on at a time in 82 to 99% of sweeps); memories sharing nothing kept a steady offset (match 0.74 and 0.80 at lags of about 31 and 22 sweeps) and were both on in 47% and 32% of sweeps: concurrent at different phases. A memory spread over a sheet didn't blink as one (synchrony 0.41 to 0.70, rhythm 0.18 to 0.45, on 4 to 25%), with no wave out from the corner; the far half's activity led the near half's.
+- **CLM-115 · Claim:** With many cells per memory, the tiring compounds survive: shared cells pull memories into step (gates more readily), rivalry makes turns, and unlinked memories keep an offset, so they can be on together at different phases. Partial connectivity loosens a memory's own rhythm.
+- **Contract:** confirmed CTR-1 CAP-12; shaped CTR-1 CAP-2
+- **Lesson:** Share and step together; compete and take turns.
+
+### QST-52 · Question: The owner's question, explored without engineering it in: with radius, local sparsity and tiring together on a sheet and several memories on at once, do memories end up on concurrently at different phases?
+
+- **Heat:** C250: unlinked memories kept offsets and overlapped in time; the owner wonders whether phases arise, and whether content could flip memories between them.
+- **Experiments:** [C251](../../experiments/sketches/C251-phases-on-a-sheet/)
+- **Given by hand:** Four neighbouring memories cued at once, corners held; the tile cap as a rule ranking by gate margin less tiredness; rates and thresholds by hand; the pair rule fixed before the run. Nothing changed after the run.
+- **Closed by OUT-114 · Outcome (partly):** Mostly in step: with tiring and no or a loose cap, 54 to 73% of pairs moved together (neighbours share cells). A cap without tiring made neighbours trade activity in opposite directions (17 to 40% of pairs), noise moving shared tiles' slots between them. Tight caps with tiring left memories mostly off and unrelated (65 to 90%). Pairs on together at a different phase were rare: 0 to 10% (most at r 8, no cap, tiring 0.25, lag about 21).
+- **CLM-116 · Claim:** On a sheet with tiring, neighbouring memories mostly lock in step through shared cells; a cap without tiring makes them trade activity instead; memories concurrent at different phases arise but rarely with these ingredients combined this way.
+- **Contract:** shaped CTR-1 CAP-12; shaped CTR-1 CAP-2
+- **Lesson:** Neighbours lock together; phases are rare here.
+
+### QST-53 · Question: An exploration (agreed with the owner): with nothing placed by hand, what does the sheet build when it forms its own memories from a stream of experiences, binding whatever is on together?
+
+- **Heat:** Every experiment since C238 used hand-placed memories; what the substrate builds by itself was the largest blind spot.
+- **Experiments:** [C252](../../experiments/sketches/C252-memories-that-form-themselves/)
+- **Given by hand:** The world (12 features at random places, 18 usual pairs, 60% showings) made by the code; forming by hand (every cell on gets a gate of the cells on within r, unless already 80% explained); t, temperature, cap, tiring by hand; a check by distance and partnership added after the first run.
+- **Closed by OUT-115 · Outcome (worked):** At r 4 the sheet learned features that completed from 30% (96% of the rest after 300 experiences); at r 8 only 38 to 51%, and learning stopped almost at once (238 gates after 50 experiences, 241 after 300) because each showing completed and so counted as explained. Association followed position, not co-occurrence: features overlapping or within reach lit 63 to 84%, further ones through chains of neighbours; usual partners, all further apart than r, came on less than non-partners (35% against 49%). No structure formed outside shown cells (a gate-less cell can never come on). With tiring, learned features barely blinked and pairs showed no relation in time.
+- **CLM-117 · Claim:** When a sheet forms its own memories, small neighbourhoods learn features that complete from part of themselves, while large ones complete before they form and stop learning; association is bounded by reach, so things seen together far apart are never bound, and what is associated maps where things are.
+- **TRD-17 · Trade-off:** Completing against learning: a substrate that completes what it is shown before it forms sees nothing new to learn (seen with large gates, which completed from one sample and then stopped forming).
+- **Contract:** shaped CTR-1 CAP-4; shaped CTR-1 GOL-1; shaped CTR-1 CAP-2
+- **Lesson:** What is near is what gets bound.
+
+### QST-54 · Question: An exploration (agreed with the owner): add a background rhythm, the same rise and fall in excitability for every cell, as a plain ingredient. With several memories on at once, where does each sit in the rhythm? (The owner hopes, without engineering it, to see memories on concurrently at different phases.)
+
+- **Heat:** C251: radius, cap and tiring together mostly locked neighbours in step; C250: unlinked memories kept offsets.
+- **Experiments:** [C253](../../experiments/sketches/C253-a-background-rhythm/)
+- **Given by hand:** Memories placed by hand, corners held; the rhythm (a sine wave added to every cell's drive), amplitude, period, tiring, temperature by hand; four memories chosen apart or as neighbours; thresholds for locked and apart fixed before the run; a stability check added after the first run.
+- **Closed by OUT-116 · Outcome (worked):** Four memories sharing no cells, tiring, under a weak slow rhythm (A 1, P 60), locked to it (97%) at different points: average gap 0.16 of a cycle, 67% of pairs more than a tenth apart, about one memory on at a time; each memory's point was stable within a run (drift 0.034 between halves against a gap of 0.154). Stronger rhythms pulled them to one point (gap 0.09, 0.07); a fast rhythm barely locked them; without tiring the rhythm did nothing; neighbours sharing cells locked at one shared point (gap 0.02 to 0.06).
+- **CLM-118 · Claim:** Memories on concurrently at different phases arise from plain ingredients: memories that share no cells, each with its own cycle from tiring, under a weak, slow background rhythm common to all. A strong rhythm sweeps them to one phase; shared cells merge their phases; without tiring a rhythm has nothing to act on.
+- **Contract:** shaped CTR-1 CAP-12; shaped CTR-1 CAP-10
+- **Lesson:** A gentle wave lets each memory find its own moment.
+
+### QST-55 · Question: The owner's idea after C253: can a change of content (what is cued) move memories between points in a background rhythm?
+
+- **Heat:** C253: memories sharing no cells, tiring, under a weak slow rhythm, settle at their own stable points in the cycle.
+- **Experiments:** [C254](../../experiments/sketches/C254-content-and-phase/)
+- **Given by hand:** As C253; the changes (swap, add, remove, re-cue from another corner, add a memory sharing cells) made by the code at sweep 800; 200 sweeps to settle; the locking threshold from C253. Nothing changed after the run.
+- **Closed by OUT-117 · Outcome (worked):** Re-cueing a memory from a different corner moved its point by 0.134 of a cycle (an unchanged memory drifted 0.025); adding a memory sharing cells with A moved A by 0.129 to sit with the newcomer (0.056 apart). Swapping, adding or removing memories that share nothing left the others in place (0.024 to 0.045, control 0.040), and a newcomer took its own point (0.147 from the one it replaced), not the vacated one.
+- **CLM-119 · Claim:** A memory's point in a background rhythm is set by its own content (which of its cells are held) and by what it shares cells with: changing either moves it between phases, while memories that share nothing are indifferent to each other's arrival and departure. Phases here are not slots shared out among memories.
+- **Contract:** shaped CTR-1 CAP-12; shaped CTR-1 CAP-10
+- **Lesson:** Content sets the phase.
+
+### QST-56 · Question: The owner's: how does travelling completion on the sheet behave with competition run as dynamics (local inhibition between cells that don't belong together), alone and when two fronts meet?
+
+- **Heat:** C246 met travelling completion only with a cap applied as a rule, which stopped the leak and the front together.
+- **Experiments:** [C255](../../experiments/sketches/C255-travelling-completion-and-competition/)
+- **Given by hand:** Local inhibition added to the gated substrate (a cell loses β per active non-partner within r; partners from built gates); β, r, temperature by hand; memories placed by hand, corners held; a check on an asymmetry added after the first run (it was the sample).
+- **Closed by OUT-118 · Outcome (worked):** One front at r 6: spill fell from 4.5 memory-sizes to 0 with recall unchanged (about 60% near, 47% far): competition sorting by belonging kept the front and cut the leak. At r 4 it stopped the flood (13.9 to under 0.1) but halved the front (86% · 76% to about 46% · 24%), which had been helped by neighbouring memories' cells. Two overlapping memories cued from opposite corners, which both filled in and mixed without inhibition, stopped short of each other with it: 78 to 86% of the stretch between them stayed empty, facing halves 10 to 28%, with strain nearer the line between them at r 4. β from 0.5 to 2 made little difference.
+- **CLM-120 · Claim:** Local inhibition that spares partners is competition by belonging, not by strength: at a suitable radius it keeps travelling completion clean without shortening it. Two fronts meeting under it stop apart, leaving an empty boundary marked by strain; neither invades. Its strength hardly matters once present.
+- **Contract:** confirmed CTR-1 DEF-3; shaped CTR-1 CAP-2; shaped CTR-1 CON-18
+- **Lesson:** Two fronts stop apart, with strain between.
+
+### QST-57 · Question: After the owner's question about brain rhythms: can inhibition with a delay (feedback inhibition building and fading over a few sweeps) make the substrate produce rhythms of its own?
+
+- **Heat:** Every competition so far acted within a sweep, so the only rhythm the substrate made itself was tiring's slow one; in brains fast rhythms come from delayed excitation-inhibition loops.
+- **Experiments:** [C256](../../experiments/sketches/C256-delayed-inhibition/)
+- **Given by hand:** Delayed inhibition added to the gated substrate (each cell's inhibition follows the count of active cells within r with lag τ); β, τ, temperature by hand; memories placed by hand, corners held; Part B's setting by a rule fixed before running; a check leaving held cells out of the inhibition count added after the first run.
+- **Closed by OUT-119 · Outcome (not borne out):** No rhythm of its own appeared: activity settled at a lower level (cue left out of the count: 31%, 20%, 11% on for β 0.25, 0.5, 1) with weak irregular fluctuations (rhythm 0.11 to 0.26) and periods that didn't follow τ (1 to 8). Counting the always-on held cue silenced the memory from β 0.5. Inhibition removed spill entirely. Four memories without tiring under a slow wave locked to it at one shared point (gap 0.06). The nesting reading proved unreliable at this activity.
+- **CLM-121 · Claim:** Delayed, non-choosy inhibition acts as a damper on this substrate, setting a steadier, lower level and removing spill, not as a pacemaker: gradual, stochastic gated excitation and smoothed inhibition meet at a balance rather than overshooting. A constant input that feeds inhibition can silence what it cues.
+- **Contract:** shaped CTR-1 DEF-9; shaped CTR-1 CAP-12
+- **Lesson:** A late brake steadies; it doesn't swing.
+
+### QST-58 · Question: The owner's choice: what do short-term changes in the connections (gates weakening or strengthening briefly with use) do, compared with tiring in the cells?
+
+- **Heat:** All tiring so far (C249 to C254) was in cells; brains have short-term depression and facilitation in their connections too.
+- **Experiments:** [C257](../../experiments/sketches/C257-tiring-connections/)
+- **Given by hand:** A per-gate factor added to the gated substrate (used gates depress or facilitate, unused recover towards 1), rates, maxima, recovery by hand; memories and cues placed by hand; a check reading recall at its best sweep added after the first run, since depression switched memories off again during recall.
+- **Closed by OUT-120 · Outcome (worked):** Depressing connections made a held memory blink as one (synchrony 0.94 to 0.97, rhythm 0.68 to 0.83, periods 30 to 48 sweeps) and brought back the two-memory relations (sharing: in step 0.97; rivals: alternating, one on 57% of sweeps). After a memory was used and everything switched off, facilitating connections let a two-place cue, normally useless (0%), bring it back completely for 50 to about 100 sweeps; depressing connections made a three-place cue, normally enough (100%), fail for a memory used 0 or 20 sweeps earlier (0 to 2% at best), recovering by 50.
+- **CLM-122 · Claim:** Tiring connections behave like tiring cells for activity (blinking, in step, alternating), and add a trace of recent use that outlasts activity: facilitation keeps a used memory easier to bring back with nothing on (working memory without activity), depression makes it harder for a while; how long is set by the connections' recovery, and it matters only for cues near threshold.
+- **Contract:** confirmed CTR-1 CAP-12; shaped CTR-1 CAP-10
+- **Lesson:** Connections remember what was just used.
+
+### QST-59 · Question: The last of the owner's three brain mechanisms: what does one global dial do that turns completion down while learning (as acetylcholine is thought to in the hippocampus) and back up for recall, on the self-forming sheet?
+
+- **Heat:** C252: a sheet that completed what it was shown before forming stopped learning.
+- **Experiments:** [C258](../../experiments/sketches/C258-learning-and-recall-switch/)
+- **Given by hand:** C252's world, stream and forming exactly (calibration: the dial at 1 reproduced C252); a completion dial added to the gated substrate (gates count members times the dial), down during each showing, up for forming's check and tests; dial values by hand. Nothing changed after the run.
+- **Closed by OUT-121 · Outcome (worked):** With completion turned down while learning, the large-radius sheet kept learning (about 1,050 gates after 50 experiences and 4,700 to 5,200 after 300, against C252's 241) and features came back from 30% (93 to 100%, against 38 to 42%). At r 4 it formed five to six times as many gates and one feature then lit almost every feature in the world (91 to 98%), partners and non-partners alike. A dial of 0.5 behaved like 0. Association still followed position. Forming never stopped, since a fresh partial sample rarely counts as already explained.
+- **CLM-123 · Claim:** Turning completion down while learning keeps a substrate learning what completion would cover over, from many partial samples, so things come back from much less of themselves; it learns more of everything within reach (on a small radius, one cue then lights nearly everything), doesn't make co-occurrence count, and removes the natural stop on forming.
+- **TRD-18 · Trade-off:** Learning against stopping: with completion on while learning, the substrate stops early (it already knows); with it off, it never stops, and storage grows with the stream.
+- **Contract:** shaped CTR-1 CAP-4; shaped CTR-1 GOL-1; challenged CTR-1 OPZ-2
+- **Lesson:** Look before you fill in, and you keep learning.
+
+### QST-60 · Question: From physics (the owner's choice): what happens when strain produces heat that spreads over the sheet and cools, and each cell's noise follows the heat where it sits?
+
+- **Heat:** Temperature had always been one fixed number; the owner's parked idea: strain in one place, heat propagating out from it.
+- **Experiments:** [C259](../../experiments/sketches/C259-heat-that-spreads/)
+- **Given by hand:** C255's sheet and inhibition; heat rules (+1 per strained cell per sweep, spread 0.2, cool 0.1) and the heat-to-noise link by hand; held corners; strain read within 16 cells of the cued memories. Nothing changed after the run.
+- **Closed by OUT-122 · Outcome (not borne out):** Heat melted rather than reorganised: between two meeting fronts the empty stretch grew (67% to 81% from no heat to k 2) and both memories eroded (facing halves 42% and 31% to 18% and 21%), while strain stayed at 13 to 15 cells; heat pooled only slightly at the boundary (7.0 to 7.4 cells from the midpoint against 7.5 to 8.3 for active cells). For one front, heat melted the far side (28% to 9%) and raised strain (3.4 to 6.3): noise let rivals flicker on, refusing more of the memory, making more heat.
+- **CLM-124 · Claim:** Heat from strain that acts only on noise melts rather than resolves: it erodes memories around a misfit and widens the boundary between rivals without reducing the strain, and heat and strain can feed each other. In the theory heat loosens structure, which this substrate never did; this was heat without plasticity.
+- **Contract:** challenged CTR-1 DEF-2; shaped CTR-1 CAP-7; confirmed CTR-1 DEF-3
+- **Lesson:** Heat that only shakes, melts.
+
+### QST-61 · Question: The owner's two pictures, both held loosely: does heat from strain, given plasticity (forming where hot), reconfigure structure until things fit, or build patches over the symptom?
+
+- **Heat:** C259: heat acting only on noise melted memories and left strain in place; heat without plasticity.
+- **Experiments:** [C260](../../experiments/sketches/C260-heat-with-plasticity/)
+- **Given by hand:** C259's heat; forming where heat ≥ 1 (bind what is on within r, every 10 sweeps, unless 80% explained), additive only; a wrong memory F overlapping X, and two rival memories, placed by hand; held cues; tests with heat effects off. Nothing changed after the run.
+- **Closed by OUT-123 · Outcome (not borne out):** Heat alone hardly triggered forming (about 1 gate per episode): heat is made by strained cells, which are refused and so off, and forming binds what is on. With heat also raising noise, refused cells flickered on and were bound with the cells refusing them (49 gates with the wrong memory): afterwards recalling X brought 17% of F's own cells (0% otherwise) and strain on recall tripled (16.5 against 5.7), while heat during the episode rose (62 to 163). With two rivals the effect was small (1 to 2% cross-recall). Neither a repair nor a patch that relieved heat: the conflict was built into the structure.
+- **CLM-125 · Claim:** Heat sits where cells are refused, so plasticity triggered by heat finds little to bind; when noise brings refused cells on and forming binds them, it joins the two sides of the misfit, carrying the conflict into future recall with more strain. Additive forming at the site of a misfit is not a repair on this evidence; where a repair would come from is open.
+- **Contract:** challenged CTR-1 CON-6; challenged CTR-1 CAP-7; shaped CTR-1 DEF-2
+- **Lesson:** Learning where it's hot binds the conflict in.
+
+### QST-62 · Question: From the physics list: started from a random jumble with no cues, does a sheet of memories form domains that coarsen when quenched, or freeze; and does a slow anneal end cleaner than a quench?
+
+- **Heat:** C259 and C260: heat from strain shook activity and built structure; the cooling half of the owner's anneal picture untested.
+- **Experiments:** [C261](../../experiments/sketches/C261-domains-quench-and-anneal/)
+- **Given by hand:** C255's sheet (local memories, gates r 4, inhibition between non-partners) with no new mechanism; half the cells on at random to start; four schedules (0.1, 0.25, 0.5, an anneal 1.0 to 0.1) over 1024 sweeps; 100 and 300 memories; 8 trials. Nothing changed after the run.
+- **Closed by OUT-124 · Outcome (not borne out):** No domains or coarsening. Inhibition cleared the jumble in one sweep at every temperature; cold stayed silent. At 0.5 with 300 memories, memories lit from noise and spread into one connected territory (86 holders, largest group 85), strain rising with them (430, about five per holder) and never shrinking. The anneal lit 111 while hot and then froze: 118 holders and 579 strained cells locked in at 0.1, where the cold quench was empty.
+- **CLM-126 · Claim:** A sheet of memories with inhibition doesn't hold disorder: it clears it, and memories light from heat rather than from a jumble, spreading along shared cells. Strain grows with what is lit and does not coarsen, since walls are fixed by where memories sit. Slow cooling freezes in what heat built, strain included: cooling locks this substrate rather than letting it settle.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Cooling locks in what heat lit, strain and all.
+
+### QST-63 · Question: From the physics list: poked in one place, does a quiet sheet of memories give avalanches of every size (a tipping point, criticality), only small ones, or fizzles and sheet-wide runs?
+
+- **Heat:** C261: at a warm temperature with 300 memories, activity lit from noise spread across the sheet; cold stayed silent.
+- **Experiments:** [C262](../../experiments/sketches/C262-avalanches/)
+- **Given by hand:** C255's sheet with no new mechanism; temperature 0.1; a poke of 8 cells of one memory held 3 sweeps on a cleared sheet; run until 3 quiet sweeps or 300; 100, 200, 300, 400 memories; 128 pokes each. Nothing changed after the run.
+- **Closed by OUT-125 · Outcome (not borne out):** Below the tipping point at every density: the largest avalanche was 255 cells (6% of the sheet), and none ran sheet-wide. Denser packing widened the spread (fizzled 71% to 39%, mean size 6 to 24, largest 34 to 255), with counts falling gradually over five doubling bins at 400 but cut off well short of the sheet. A poke rarely completed its own memory. About half left a few cells holding themselves on afterwards.
+- **CLM-127 · Claim:** At a cold temperature, the sheet is subcritical at every density tried; density brings it towards the edge without reaching it, and against C261, temperature appears the stronger dial. Nothing in the substrate holds it at the edge by itself: that would need something that pushes back against spread.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Cold, every poke stays local; nothing finds the edge by itself.
+
+### QST-64 · Question: From the physics list: if activity is conserved (a fixed number of tokens passed between cells, to neighbours or anywhere), how do recall, strain and competition between cues change?
+
+- **Heat:** Caps (C246, C247) limited how much was on but let any cell light at once; C262 found the sheet keeps disturbances local when cold.
+- **Experiments:** [C263](../../experiments/sketches/C263-conserved-activity/)
+- **Given by hand:** C255's sheet; a token passes from cell a to cell b with probability σ of the drive difference, one attempt per token per sweep; 16, 64, 256 tokens, local or global moves, against the ordinary sheet; tokens scattered at the start; temperature 0.25; 200 sweeps; 16 trials. Nothing changed after the run.
+- **Closed by OUT-126 · Outcome (partly):** Recall became slow transport: with 64 global tokens X reached 30% by sweep 200 (still rising) against 28% within 10 sweeps on the ordinary sheet; local moves rarely reached X at all. Forced to hold 256, recall rose above the ordinary sheet (49% against 44%; two cues 56% and 55% against 35% and 40%), but strain rose about tenfold (59 against 5), most surplus away from either memory. Local moves eased that strain over time (55 to 31); global didn't. Two scarce-token cues shared about evenly: no winner taking all, and no shadow.
+- **CLM-128 · Claim:** With activity conserved, recall becomes a search, set by transport rather than by how strongly a cue calls. The ordinary sheet chooses to keep little on; holding more raises recall at the cost of strain in refused places. Local adjustment eases that strain over time where long jumps don't.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Conserved, recall is transport: slow, and paid in strain when forced.
+
+### QST-65 · Question: From the physics list: does a tiring memory, which blinks at a rhythm of its own, resonate with a rhythmic push (answer most near its own rhythm) and take the push's beat?
+
+- **Heat:** C249: a tiring memory blinks as one, faster for faster tiring; C253: a weak, slow background rhythm locked tiring memories, fast ones hardly.
+- **Experiments:** [C264](../../experiments/sketches/C264-resonance/)
+- **Given by hand:** C253's sheet; one memory cued; tiring on every free cell; push: a sine wave added to every free cell's drive, A 0.5 and 1, periods 12 to 192; 6 trials. Check after the first run (disclosed): first run (third cued, tiring 1 and 4) left the memory mostly dark with no rhythm; check cued half and used tiring 0.25, 0.5, 1, as C249.
+- **Closed by OUT-127 · Outcome (borne out):** In the check, response peaked near each memory's own rhythm and moved with it: tiring 0.25 (own about 62 sweeps) peaked at pushes of 56 to 64 (0.69 and 0.83 of full swinging), 0.5 (own about 50) at 40 to 48 (0.53, 0.74), 1 (own about 44) at 40 (0.31, 0.54), falling away on both sides (0.08 to 0.32 at 12 and 192). It took the push's beat over a band around its own, wider at the stronger push. Fast pushes were ignored. How much it was on didn't change. The first run, with no oscillator, showed nothing.
+- **CLM-129 · Claim:** A tiring memory is a real oscillator and resonates: its answer to a rhythmic push peaks near its own rhythm, which tiring sets, and it entrains over a band that widens with the push's strength. The push changes when a memory is on, not how much. It needs a real oscillator first: too much tiring for the cue leaves a dark memory that answers nothing.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A tiring memory rings at its own rhythm and answers pushes near it.
+
+### QST-66 · Question: With tiring the same for every cell, does anything about a memory's structure, its cue or its surroundings change the rhythm it blinks at?
+
+- **Heat:** C264: a tiring memory resonates with a push near its own rhythm; the owner wondered about selection by rhythm across the substrate (not chased, as asked).
+- **Experiments:** [C265](../../experiments/sketches/C265-what-sets-a-rhythm/)
+- **Given by hand:** C264's check setup (r 8, no inhibition, tiring 0.25); one memory cued, no push; one thing changed at a time from a base (48 cells, patch 8, half cued, 100 others): size 24/48/96, patch 5/8/12, cue a third/half/two thirds, 30/100/300 others; 8 trials each; then 128 of a sheet's own memories against their overlap. Nothing changed after the run.
+- **Closed by OUT-128 · Outcome (borne out):** Size, compactness and cue set the rhythm: 24, 48, 96 cells gave periods of about 50 (erratic), 65, 95 (tight); patch 5 about 102 (steady, rhythm 0.80), patch 12 erratic (0.37); a third, half, two thirds cued gave 88 (erratic), 65, 43. Crowding (66, 65.5, 69.5) and overlap with quiet neighbours (thirds 70, 69, 66.5; correlation −0.15) didn't. Ordinary memories on one sheet already ranged 57 to 82 across the middle half, unexplained by overlap.
+- **CLM-130 · Claim:** Even with uniform tiring, a memory's rhythm is its own: bigger and more compact memories blink slower and steadier, small or spread ones fast or erratic, and a stronger cue speeds the beat; quiet neighbours and crowding don't change it. Read as how firmly a memory holds itself up against how hard it's relit.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A memory's rhythm comes from its own shape and its cue, not its neighbours.
+
+### QST-67 · Question: What happens to memories' own rhythms when a neighbouring memory is active too: far apart, close without sharing, or overlapping; alike or different in size; as rivals or not?
+
+- **Heat:** C265: a memory's rhythm is set by its size, compactness and cue, not by quiet neighbours; C250 (older setup): sharing gave in-step, rivals took turns.
+- **Experiments:** [C266](../../experiments/sketches/C266-rhythms-side-by-side/)
+- **Given by hand:** C265's sheet with 100 background memories; two test memories placed by hand (32, 10 sharing nothing, or 6 apart), 48 and 48 or 48 and 96 cells, half of each held; inhibition between non-partners within 4, β 1, off or on; each run alone and together; 8 trials. Nothing changed after the run.
+- **Closed by OUT-129 · Outcome (partly):** Far pairs stayed independent. Overlapping pairs without rivalry blinked in step (0.95) at a compromise rhythm (95 and 124 alone, both 105.5 together). Near rivals took turns (both on 1 to 3%; in step −0.42, −0.72), and the smaller memory slowed to the bigger's pace (88.5 to 109.5, the bigger 108.5) in 6 of 8. Overlapping rivals sped up (94.5 and 124 alone, both 81 together). Unexpectedly, near pairs with no link and no rivalry were loosely pulled together (5 of 8; in step about 0.3), probably through background memories (unchecked).
+- **CLM-131 · Claim:** Active neighbours shape rhythm by relationship: sharing cells gives one in-step rhythm between the two; rivals alternate at the bigger, steadier memory's pace; overlapping rivals run faster than either alone; far ones stay independent. Close memories with no direct link still pull loosely together, likely through the substrate's other memories, which would make rhythm a property of neighbourhoods.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Neighbours set the beat: in step if sharing, turns if rivals.
+
+### QST-68 · Question: What carries the pull between close memories with no link (C266), and with many memories active on one sheet, do rhythms converge, form regions, or travel?
+
+- **Heat:** C266: close memories with no shared cells and no rivalry were still loosely pulled together; sharing gives in-step, rivals alternate.
+- **Experiments:** [C267](../../experiments/sketches/C267-rhythm-across-a-sheet/)
+- **Given by hand:** C266's setup. Part 1: near pairs with the background full, without bridges (memories sharing cells with both), only bridges, or none; 12 trials. Part 2: 40 of 100 memories half cued, together and each alone, rivalry off and on; 4 sheets. Nothing changed after the runs.
+- **Closed by OUT-130 · Outcome (partly):** Bridges carried the pull: in step 0.41 with the full background, −0.02 without the bridges, 0.31 with only them (48 and 96 cell pair). Without rivalry, 40 active memories converged on one faster rhythm (alone 52–80, together 44–55) and formed regions up to 33 of 40, in-step falling with distance but above zero even 24+ apart. With rivalry, rhythms broke up (together 42–163), in step near zero even across shared cells, groups mostly pairs, and clean pairwise alternation didn't scale. No travelling waves either way.
+- **CLM-132 · Claim:** Rhythm passes between memories through those that bridge them, so without rivalry chains of shared cells pull many active memories onto one faster, shared rhythm over regions of the sheet. With rivalry, many active memories don't settle: rhythms spread and fall out of step. The balance between sharing and rivalry decides whether a sheet hums as one or breaks into many.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Shared cells make a sheet hum as one; rivalry breaks it apart.
+
+### QST-69 · Question: Between no rivalry (one shared rhythm over regions) and full rivalry (rhythms broken apart), how do regions of shared rhythm give way, and is there a middle with clean regions?
+
+- **Heat:** C267: with 40 memories active, no rivalry gave regions up to 33 of 40 in step; β 1 broke rhythms apart.
+- **Experiments:** [C268](../../experiments/sketches/C268-between-hum-and-break/)
+- **Given by hand:** C267 Part 2's sheet; 40 of 100 memories half cued; inhibition between non-partners within 4 at β 0, 0.1, 0.2, 0.35, 0.5, 0.75, 1; 6 sheets; a viewer recording one sheet at 0, 0.35 and 1 (chosen beforehand). Nothing in the run changed after it; viewer colours adjusted (disclosed).
+- **Closed by OUT-131 · Outcome (not borne out):** Regions broke up gradually and early: largest per sheet 9 to 25 at β 0, 5 to 12 at 0.1, 3 to 8 at 0.2, two to four from 0.35, with 21 to 31 of 40 alone. In-step through bridges went first (not sharing, close: 0.22, 0.11, 0.00 by 0.2), direct sharing later (0.55, 0.40, 0.20). Taking turns peaked at 7%. Rhythms slowed and spread (middle half 38–55 to 42–147), on fell 69% to 37%. No middle with clean regions. No rivalry was already a patchwork of several regions, some at different beats, correcting C267's single hum.
+- **CLM-133 · Claim:** Without rivalry, active memories form a patchwork of in-step regions, some at different beats, with activity spilling into uncued memories between them. Rivalry dissolves it gradually and early, cutting the indirect links through bridges before direct sharing; no middle strength gave neat regions, and taking turns never became the pattern.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A little rivalry cuts the bridges, and the patchwork dissolves.
+
+### QST-70 · Question: With the cue flashed and then let go (nothing held), what does the substrate do by itself: hold the memory, keep blinking, fade, or wander?
+
+- **Heat:** Every experiment from C249 to C268 held its cues for the whole run; C265 found the cue sets the rhythm.
+- **Experiments:** [C269](../../experiments/sketches/C269-cues-let-go/)
+- **Given by hand:** C265 to C268's sheet; half a memory held for 5, 20 or 100 sweeps, then released, 600 sweeps after; tiring none or 0.25; rivalry off or on; one memory (12 trials) and forty at once (4 sheets). Nothing changed after the run.
+- **Closed by OUT-132 · Outcome (partly):** Two fixed outcomes, nothing between. Without tiring, a flashed memory stayed fully on to the end in every trial; forty flashed with no rivalry flooded the sheet (58.5 of 60 never-cued memories lit) and stayed. With tiring, a memory lasted a median of 32, 17.5 and 2 sweeps after flashes of 5, 20 and 100, with zero relightings in 72 trials; forty flashed were all dark by 50 sweeps after release, with or without rivalry. Nothing wandered.
+- **CLM-134 · Claim:** Without a held input, the substrate either latches (untired, a lit memory stays on indefinitely) or goes dark (tired, one round and done). The blinking, rhythms, resonance and regions of C249 to C268 were driven by the held cue relighting tired memories: responses to a steady input, not self-sustained. Memories lit together tire together and don't keep each other going.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Let go of the cue and it latches or goes dark; the rhythm was the cue's.
+
+### QST-71 · Question: The first developmental experiment: can a blank sheet (no memories), with local encouragement and farther-reaching rivalry, form a pattern of activity that bonding turns into assemblies nobody placed, and do they behave like memories?
+
+- **Heat:** C267 and C268: rivalry and sharing shape regions; C252: a sheet can form memories from what it is shown; the owner's developmental-biology question.
+- **Experiments:** [C270](../../experiments/sketches/C270-patterns-that-become-assemblies/)
+- **Given by hand:** A blank 64 × 64 sheet, each cell with one gate of its neighbours within 2 (t 0.25); rivalry from non-partners within 4, 6 or 8 (β 0.5) or none; tiring none or 0.25; temperature 0.3; 20% random start; pattern 300 sweeps, bonding 600, then a memory test. Check after the first run (disclosed): rivalry growing from 0 over the pattern stage. Diagnostic after (disclosed): cells on through that stage.
+- **Closed by OUT-133 · Outcome (not borne out):** No assemblies grew in any setting: the sheet ended all on (no rivalry; no gates formed) or all dark (rivalry from the start, or tiring), so the memory test had nothing to test. With rivalry growing, the diagnostic found a long in-between stretch: from a flood, a few hundred cells stayed on (R 4: 554, 298, 79 at sweeps 150, 200, 250) before dying out near rivalry 0.4, after which bonding began on an empty sheet.
+- **CLM-135 · Claim:** At a fixed balance, a blank sheet with local encouragement and wider rivalry ends all on or all dark, the third time this arc the substrate has shown two resting states with nothing stable between. A slowly changing balance passes through a stretch where activity coexists with darkness; whether it holds a pattern, and whether bonding there grows memory-like assemblies, is open (backlog B-18).
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Fixed balance: all on or all dark; the window lies in between.
+
+### QST-72 · Question: Mapped across rivalry's strength, what lives between flood and darkness on a blank sheet with local encouragement and farther-reaching rivalry, does bonding turn it into assemblies, and do they behave like memories?
+
+- **Heat:** C270: at a fixed balance the blank sheet ended all on or all dark; with rivalry growing, a long in-between stretch went unexamined (backlog B-18).
+- **Experiments:** [C271](../../experiments/sketches/C271-the-in-between-window/)
+- **Given by hand:** C270's blank sheet (gates of neighbours within 2, t 0.25; temperature 0.3; no tiring); rivalry from non-partners within 4 or 8, grown from 0 over 150 sweeps then held at 0.05 to 0.45 in nine steps chosen beforehand; 600 sweeps held, 600 bonding (C270's rule), then a memory test; 3 runs per step. One extra viewer recording added after, disclosed.
+- **Closed by OUT-134 · Outcome (borne out):** Every pre-set mark of "something emerging" was met in the window. Reach 8: steady at 0.05 to 0.25 (5 of 9 steps); from 0.1 to 0.25, about 19 to 23 evenly spaced spots (about 13 apart, every run); bonding grew 17 to 24 similar assemblies (16 to 40 cells) that completed 100% from a third, with spill 0.01 at 0.1 to 0.15, and neighbour pairs both completed every time. Reach 4: steady only at 0.2 and 0.25; one giant assembly at 0.2; at 0.25 uneven assemblies (39 to 511), completion 56%, spill 0.65, neighbours competing (one only in 40% of pairs). Flood below, darkness from 0.35.
+- **CLM-136 · Claim:** Between flood and darkness, a blank substrate with local encouragement and farther-reaching rivalry forms evenly spaced spots by itself, and bonding turns them into separate assemblies that complete from a part and coexist: a substrate can lay out its own memory structure before any experience. Rivalry's reach sets the window's width and the assemblies' cleanliness: wide and neat when it reaches far, a sliver with uneven, competing assemblies when it reaches near.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** In the balance, a blank sheet lays out its own recallable assemblies.
+
+### QST-73 · Question: Between latch and dark (C269), mapped across tiring, recovery and temperature: can activity keep itself going after cues let go, in one memory or many?
+
+- **Heat:** C269: at one setting, a released memory latched (untired) or went dark (tired); C270 and C271: interesting behaviour lives in a balance, found by mapping.
+- **Experiments:** [C269](../../experiments/sketches/C269-cues-let-go/)
+- **Given by hand:** C269 Part 3, added in place (Parts 1 and 2 unchanged): one memory flashed and released over tiring 0 to 0.25, recovery 0.9 to 0.99, temperature 0.25 to 0.5 (6 trials each); forty memories flashed at staggered times over tiring and temperature (3 sheets); a disclosed diagnostic after: tiring 0.02 to 3,000 sweeps with switches counted each way.
+- **Closed by OUT-135 · Outcome (partly):** One memory never relit (0 in 288 trials): it lasted in proportion to tiring (about 19, 65, 150, 400 and 800+ sweeps at 0.25, 0.1, 0.05, 0.02, 0.01), whatever the temperature or recovery. Forty staggered memories flooded the sheet; tiring 0 latched, 0.05 and up died; at 0.02 activity survived with real relighting for 3,000 sweeps in 4 of 9 long runs (lit memories waxing and waning, e.g. 38, 55, 63, 38, 53, 64), at temperatures 0.35 and 0.5, and died in 5, two all at once.
+- **CLM-137 · Claim:** A lone memory after its cue lets go is a timer set by tiring; it never relights. Many overlapping memories with gentle tiring can relight one another and keep activity going with no input, the first self-sustained activity of the arc, but only in a narrow band and not reliably. Again the interesting behaviour lived in the balance.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Alone a memory is a timer; together, in the balance, they keep each other going.
+
+### QST-74 · Question: Mapped along temperature, does a poked sheet of memories reach the edge where avalanches of every size appear, and where is it?
+
+- **Heat:** C262 Part 1: at temperature 0.1 every density was below the tipping point; C261: a warm sheet lit and spread everywhere; mapping found balances in C271 and C269 Part 3.
+- **Experiments:** [C262](../../experiments/sketches/C262-avalanches/)
+- **Given by hand:** C262 Part 2, added in place (Part 1 unchanged): temperature 0.1 to 0.5 in eight steps at 300 and 400 memories; 48 pokes per setting; size counted as cells on 3+ sweeps in a row; an unpoked control per sheet; 200-sweep limit. Nothing changed after the runs.
+- **Closed by OUT-136 · Outcome (partly):** At 400 memories, temperature 0.2 gave avalanche sizes spread over seven doubling bins (8 to 634 cells, mean 108) against an unpoked control of 21 and 29, and 0.25 a broad spread with a second bump at the largest sizes (mean 246, control 49 and 95); from 0.3 the control caught up (289 to 1,421) and pokes tracked noise. At 300 memories noise grew with the avalanches from 0.2, so no band stood out. The change was gradual; the shape was not a clean power law.
+- **CLM-138 · Claim:** With memories dense enough, a band of temperature exists where one poke can set off avalanches from small to large, well above what noise alone does: where a poke's spread outruns the sheet's self-lighting. With sparser memories the two arrive together and there is no band. The edge is found by mapping; nothing holds the substrate there by itself.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Dense enough and warm enough, one poke can set off any size of avalanche.
+
+### QST-75 · Question: When a world arrives, does a substrate use the assemblies it laid out for itself (C271), reshape them or ignore them, and does starting with them change what it learns?
+
+- **Heat:** C271: a blank sheet in the balance grew evenly spaced, recallable assemblies before any experience; C252: a sheet forming memories from a world associated by place, not co-occurrence.
+- **Experiments:** [C272](../../experiments/sketches/C272-grown-assemblies-meet-a-world/)
+- **Given by hand:** C252's world (12 features, 18 usual pairs, 300 experiences on a cleared sheet, forming within 4) on three sheets: blank; local encouragement only (each cell's gate of neighbours within 2); grown (C271 at reach 8, β 0.15); one set of dynamics for all (t 0.25, temperature 0.3, rivalry within 8 at β 0.15); 3 trials. Nothing changed after the runs.
+- **Closed by OUT-137 · Outcome (not borne out):** Grown and encouragement-only sheets learned nearly the same (means after 300: feature completion 70% against 73%, usual partners 49% against 53%, others 49% against 54%, lit outside features 15.7 against 16.4 times a feature, world gates 1,394 against 1,397). About 7 of 22 to 24 grown assemblies sat under a feature and were used; the rest were untouched; all still completed 100%. Where they overlapped, feature and grown assembly lit each other (36 to 68%; 18 to 49%, rising). Encouragement made learning spread far beyond what was shown (750 to 820 world gates outside features; none on the blank sheet). No sheet learned co-occurrence.
+- **CLM-139 · Claim:** Assemblies a substrate lays out before experience are absorbed where experience overlaps them and ignored elsewhere; they don't change what is learned, though where they overlap, world memories and ready-made ones bind in both directions. Plain local encouragement under every cell is the larger effect: learning spreads far beyond what is shown. Co-occurrence left no trace on any sheet.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Ready-made assemblies were absorbed where the world landed, else ignored.
+
+### QST-76 · Question: The first architectural experiment, with activity set aside: can identical cells become different kinds by local signalling, and can kinds then sort into regions by stickiness, by cells moving or by connections choosing partners?
+
+- **Heat:** The owner's architectural direction after C272: how cells interacting by simple local rules organise a substrate into parts that differ in kind (the agreed meaning of architecture).
+- **Experiments:** [C273](../../experiments/sketches/C273-kinds-and-sorting/)
+- **Given by hand:** A 64 × 64 sheet, no activity. Stage 1: lateral-inhibition signalling (signal → 1/(1+(n/0.35)^h)), reach 1 to 3, steepness 2 to 8, 400 steps, 3 sheets. Stage 2 from the reach-2, steepness-8 sheets: cells swapping places, or fixed cells' 8 connections within 4 choosing partners, under six stickiness arms, temperature 0.3, 2,000 sweeps. Nothing changed after the run.
+- **Closed by OUT-138 · Outcome (partly):** Kinds formed only in a band: salt-and-pepper (48% A) at reach 1 with steepness 4 or 8; a very regular fine maze (41% A, repeating every 2.6 cells) at reach 2, steepness 8; uniform at reach 2 below 8 and at reach 3. Moving cells sorted into regions, furthest at weak stickiness (48% of A on a border, 16 clusters), frozen at strong (80%). Fixed cells sorted their connections to 65%, 82% and 95% like to like (chance 51%), with each kind still one network spanning the sheet.
+- **CLM-140 · Claim:** Identical cells become different kinds by local signalling only in a band of reach and steepness. Kinds that can move sort into regions with borders, best with a light preference (a strong one freezes). Kinds that can't move sort their connections instead, giving two networks threaded through the same space: architecture in the wiring, with the cells interleaved.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Cells become kinds in a balance; fixed, they sort their wiring into two networks.
+
+### QST-77 · Question: With activity set aside, what shapes of wiring emerge when connections grow by a rich-get-richer rule, with or without a limited supply, and do cells become different kinds by how they're wired?
+
+- **Heat:** C273: the most striking architecture appeared in wiring (connections sorting into two interleaved networks); backlog B-21.
+- **Experiments:** [C274](../../experiments/sketches/C274-connections-that-grow/)
+- **Given by hand:** An empty 64 × 64 sheet; 32,768 connections added one at a time, a random cell picking a partner within reach 4, 16 or the whole sheet with chance in proportion to (received + 1)^α, α 0 to 2, cap none or 32; 3 sheets. One look at saved data after the run (disclosed): the spread of connections received.
+- **Closed by OUT-139 · Outcome (partly):** A gentle pull (α 0, 0.5) gave one hump, almost no cell left out, no hubs. A strong pull (α 1.5, 2) left 1,000 to 3,000 cells receiving none. At reach 4 and α 2 the spread had two humps (1,775 receiving none, 483 receiving 32 to 48): receivers and pure senders. At reach 16, a few giants (up to about 785) and a long tail; across the sheet, one cell received from all 4,095 others. Hubs linked to hubs far above chance (54 to 93%). Hubs showed no regular spacing (prominence at most 2.1).
+- **CLM-141 · Claim:** A strong rich-get-richer pull splits identical cells into kinds by wiring alone: within a short reach, full receivers and pure senders; across a wide reach, a few giants and a long tail. A gentle pull gives only a smoother spread. The receivers aren't laid out in any pattern: this is architecture in kinds of cell, not in space.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Rich get richer splits cells into receivers and senders by wiring alone.
+
+### QST-78 · Question: Frontier F-01: can each cell adjusting its own sensitivity towards a modest level of activity keep a substrate in the interesting band by itself, across a wide range of settings, and bring it back when pushed out?
+
+- **Heat:** Across the arc, interesting behaviour lived only in narrow bands found by mapping (C262, C264, C269, C271, C273); nothing held the substrate there.
+- **Experiments:** [C275](../../experiments/sketches/C275-a-substrate-that-keeps-its-balance/)
+- **Given by hand:** C271's blank sheet at reach 4, started at full rivalry from a 20% random start; per-cell offsets (a lab addition), each cell's running average of being on (rate 0.01) moving its offset by speed × (average − target); rivalry 0.05 to 0.45, self-balancing off or on at targets 0.05, 0.1, 0.2 and speeds 0.01, 0.05; a wipe at 1,500, a flood at 2,000; 2 sheets. One look at saved recordings after (disclosed).
+- **Closed by OUT-140 · Outcome (borne out):** Off: steady spots only at rivalry 0.2 and 0.25; flood below, darkness above; a wipe left every setting dark. On: from 0.2 to 0.45, at every target and speed, steady spots near the target share (3 to 7%, 8 to 17%, 19 to 23%), recovering after wipe and flood to within a few points. The target set how much, not the working range. At 0.05 and 0.1 it failed: cells regulated in unison and the whole sheet went from flood to dark at once (trace: all off at sweep 400).
+- **CLM-142 · Claim:** Cells each nudging their own sensitivity towards a modest level of activity keep a substrate in the interesting band across most of the range, and bring it back after it's wiped or flooded: the balance earlier found by mapping, now found by the substrate. Where nothing makes neighbours differ, self-balancing makes them move together and the sheet swings as one. The layout of activity seems to leave a trace in cells' sensitivity (seen, not measured).
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Cells minding themselves keep the sheet in the band, if something makes them differ.
+
+### QST-79 · Question: Does C275's self-balancing, unchanged, find and hold the band on C269's memory sheet (cues let go: latched, dark, or circulating at one hand-found tiring), without that setting being picked by hand?
+
+- **Heat:** C275: self-balancing held a blank sheet with rivalry in its band across most of the range, but made cells move in unison at weak rivalry.
+- **Experiments:** [C276](../../experiments/sketches/C276-balance-on-memories/)
+- **Given by hand:** C269 Part 3's sheet (no rivalry), flashes and map (tiring 0 to 0.25, temperature 0.25 to 0.5, 3 sheets; and one memory, 4 trials); C275's self-balancing unchanged at targets 0.1, 0.2 and speeds 0.01, 0.05. Outcome labels re-read after the runs (disclosed): whole-sheet swings separated from circulation.
+- **Closed by OUT-141 · Outcome (not borne out):** Off reproduced C269 (latched at tiring 0; circulating in 4 of 9 runs at 0.02; dark above). On, no setting latched or circulated: runs ended dark or swinging, nearly every memory switching on together and off together (about +100 and −100 per 1,000 sweeps; e.g. 0, 100, 0, 100, 0, 100 lit every 500 sweeps). The hand-found circulation at 0.02 was lost. One memory relit (up to 4 times) only when 99 others lit with it.
+- **CLM-143 · Claim:** On overlapping memories with no rivalry, self-balancing doesn't hold a band: cells regulate in unison and the whole sheet swings between flood and darkness on a slow cycle, erasing the out-of-step tiredness that circulation needed. Local self-balancing finds a band only where something makes neighbouring parts differ.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Without rivalry, self-balancing makes the whole sheet swing as one.
+
+### QST-80 · Question: With rivalry added to C269's memory sheet, does C275's self-balancing find and hold the band where memories keep circulating with no cue, across tiring, where without rivalry it swung (C276)?
+
+- **Heat:** C275: self-balancing settled a sheet with rivalry; C276: on memories without rivalry it made the sheet swing as one and lost the hand-found circulation.
+- **Experiments:** [C277](../../experiments/sketches/C277-balance-rivalry-and-memories/)
+- **Given by hand:** C269 Part 3's sheet and staggered flashes, temperature 0.35; rivalry within 4 at 0, 0.25, 0.5, 1; tiring 0, 0.02, 0.1; self-balancing off, target 0.1 speed 0.01, or target 0.2 speed 0.05; 3 sheets; labels (latched, dark, swinging, circulating, still) fixed beforehand. One viewer recording after (disclosed).
+- **Closed by OUT-142 · Outcome (borne out):** Fast self-balancing with rivalry 0.5 or 1: circulating in all 18 runs, at tiring 0, 0.02 and 0.1 alike (6 to 37 memories lit at the end; 52 to 123 switching on in the last 1,000 sweeps; 50 to 88 different memories lit), never swinging. Rivalry 0.25: circulating in 6 of 9 with surges. Rivalry 0: swinging in all 9. Slow self-balancing: dark in all 36 runs. Off: latched or nearly fixed partial sets without tiring, dark with tiring (C269's 2 circulating runs aside).
+- **CLM-144 · Claim:** Rivalry plus self-balancing lets a sheet of memories keep itself going with no input: a partial, changing set of memories lit, handing over to neighbours and visiting most of the repertoire over time, across every tiring setting tried, where by hand it needed one setting and survived half the time. Rivalry is what lets regulation settle rather than swing. On memories the regulator's speed mattered: the slower setting let the sheet die.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Rivalry plus self-balancing: memories keep circulating with no cue.
+
+### QST-81 · Question: Can self-regulating parts that want different things (diverse set points or response speeds) keep a memory sheet in the band without rivalry, as the owner's homeostatic picture of rivals with different stases suggests? With rivalry, do diversity and rivalry add up?
+
+- **Heat:** C276: identical self-regulating cells with no rivalry swung as one; C277: rivalry let them circulate. Backlog B-27, picked as most fundamental under the backlog's new guidance.
+- **Experiments:** [C278](../../experiments/sketches/C278-diversity-of-set-points/)
+- **Given by hand:** C277's memory sheet and self-balancing around its working setting (mean target 0.2, speed 0.05); each cell's target (0.15 to 0.25, or 0.05 to 0.35) or speed (0.01 to 0.09) drawn once; rivalry 0 or 0.5; tiring 0 or 0.02; 3 sheets; C277's labels. Nothing changed after the runs.
+- **Closed by OUT-143 · Outcome (not borne out):** Without rivalry every spread still swung as a whole sheet (or, wide speeds without tiring, went dark); one wide-target run sat just under the swing threshold (+115 switching on). With rivalry 0.5, all 24 runs circulated whatever the spread (1 to 62 lit, 63 to 124 switching on, 56 to 93 different memories in the last 1,000 sweeps). Diversity's effect was small: higher-target memories lit slightly more often (correlation mostly 0.05 to 0.18), none always lit.
+- **CLM-145 · Claim:** Diverse set points or response speeds don't stop self-regulating parts moving in unison when every connection between them helps; rivalry in the wiring does, with or without diversity. What keeps the balance is how parts are connected (some pulling together, some pushing apart), not what each wants: in the owner's homeostatic picture, the rivals that keep the dynamics going are rivals in the wiring.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Different wants don't break unison; rivalry in the wiring does.
+
+### QST-82 · Question: Gap G-01: is distance what stopped co-occurrence being learned (forming only binds what is on together within a local reach)? Widen forming's reach and see whether usual partners become linked more than never-paired features.
+
+- **Heat:** C252, C272: association followed place and spread, never co-occurrence; every forming rule bound only within a local reach.
+- **Experiments:** [C279](../../experiments/sketches/C279-learning-what-goes-together/)
+- **Given by hand:** C252's world and forming rule (one gate per cell per experience, everything on within reach, unless 80% explained), reach 4, 8, 16, 32 or the whole sheet; 4 worlds; partners compared with never-paired features at equal distance (near under 16, far). Check after the first run (disclosed): a 60% cue instead of 30%.
+- **Closed by OUT-144 · Outcome (not borne out):** Within reach, near usual partners lit more than near never-paired features (reach 4: 91% against 77%; 60% cue, reach 16: 51% against 25%); far, never (67% against 69% at reach 4; at most 74% against 68% at reach 32, where everything was lit). Widening reach broke recall from a 30% cue (95%, 47%, 29%, 11%, 0% of the rest) as gates grew (5 to 33 members); with a 60% cue, reach 32 bound everything to everything.
+- **CLM-146 · Claim:** Co-occurrence leaves a modest trace when things are within forming's reach, but widening the reach doesn't let far-apart co-occurrence be learned: binding everything on into one gate breaks recall from a part, then binds everything to everything. The likelier root of the gap is one-shot binding that stops once explained: a pair seen once and a pair seen often end up with the same structure, so frequency has nowhere to show.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** One-shot binding can't tell often from once.
+
+### QST-83 · Question: Gap G-01, second test: does letting repetition add structure (relaxing forming's "explained" stop, as structure over strength suggests) let often-seen pairs pull ahead of once-seen ones?
+
+- **Heat:** C279: co-occurrence leaves a modest trace within reach; the likelier root of the gap seemed to be one-shot binding that stops once explained.
+- **Experiments:** [C280](../../experiments/sketches/C280-letting-repetition-count/)
+- **Given by hand:** C279's world, stream and forming; stop at 80% (as before), 100%, or never; reach 4 and 8; 4 worlds; 30% and 60% cues; near pairs binned by times shown together. Nothing changed after the run.
+- **Closed by OUT-145 · Outcome (not borne out):** A 100% stop changed almost nothing. No stop flooded structure (41,546 gates at reach 4 from 455; 16,065 at reach 8 from 285). At reach 4 nearby features fused whatever their history (near pairs never shown together lit 99 to 100%; the partner advantage shrank from 90 vs 77% to 94 vs 90%). At reach 8, often-shown near pairs lit more than rare ones (56% against 24 to 27%), but already did with the stop (33% against 6 to 8%). Far pairs: nothing at any stop.
+- **CLM-147 · Claim:** Letting every showing add structure floods the substrate with binding and fuses nearby features; it raises everything rather than sharpening the frequency signal, which exists at moderate reach even with the stop. Forming binds everything on, including what overlap and spread light, so more forming amplifies the spatial signal too. Structure, like activity, seems to need a balance: growing where it's earned, not everywhere (frontier F-03).
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** More forming floods structure; learning needs a balance of its own.
+
 ## Index back: experiments
 
 | Experiment | Entries |
@@ -1731,6 +2191,49 @@ The story of how the system came to be: each entry is an arc that opens with a g
 | [C235](../../experiments/sketches/C235-learning-while-rhythms-run/) | QST-37 |
 | [C236](../../experiments/sketches/C236-learning-held-back-by-strain/) | QST-38 |
 | [C237](../../experiments/sketches/C237-brief-and-lasting-strain/) | QST-39 |
+| [C238](../../experiments/sketches/C238-wholes-without-a-cell-of-their-own/) | HYP-64 |
+| [C239](../../experiments/sketches/C239-forming-at-scale/) | QST-40 |
+| [C240](../../experiments/sketches/C240-completion-and-waking-at-scale/) | QST-41 |
+| [C241](../../experiments/sketches/C241-sparsity-at-scale/) | QST-42 |
+| [C242](../../experiments/sketches/C242-stickiness-at-scale/) | QST-43 |
+| [C243](../../experiments/sketches/C243-shared-structure-in-families/) | QST-44 |
+| [C244](../../experiments/sketches/C244-gates/) | QST-45 |
+| [C245](../../experiments/sketches/C245-neighbourhoods/) | QST-46 |
+| [C246](../../experiments/sketches/C246-sparsity-on-a-sheet/) | QST-47 |
+| [C247](../../experiments/sketches/C247-dynamic-sparsity/) | QST-48 |
+| [C248](../../experiments/sketches/C248-flood-and-resettle/) | QST-49 |
+| [C249](../../experiments/sketches/C249-one-memory-tiring/) | QST-50 |
+| [C250](../../experiments/sketches/C250-tiring-shared-and-spread/) | QST-51 |
+| [C251](../../experiments/sketches/C251-phases-on-a-sheet/) | QST-52 |
+| [C252](../../experiments/sketches/C252-memories-that-form-themselves/) | QST-53 |
+| [C253](../../experiments/sketches/C253-a-background-rhythm/) | QST-54 |
+| [C254](../../experiments/sketches/C254-content-and-phase/) | QST-55 |
+| [C255](../../experiments/sketches/C255-travelling-completion-and-competition/) | QST-56 |
+| [C256](../../experiments/sketches/C256-delayed-inhibition/) | QST-57 |
+| [C257](../../experiments/sketches/C257-tiring-connections/) | QST-58 |
+| [C258](../../experiments/sketches/C258-learning-and-recall-switch/) | QST-59 |
+| [C259](../../experiments/sketches/C259-heat-that-spreads/) | QST-60 |
+| [C260](../../experiments/sketches/C260-heat-with-plasticity/) | QST-61 |
+| [C261](../../experiments/sketches/C261-domains-quench-and-anneal/) | QST-62 |
+| [C262](../../experiments/sketches/C262-avalanches/) | QST-63, QST-74 |
+| [C263](../../experiments/sketches/C263-conserved-activity/) | QST-64 |
+| [C264](../../experiments/sketches/C264-resonance/) | QST-65 |
+| [C265](../../experiments/sketches/C265-what-sets-a-rhythm/) | QST-66 |
+| [C266](../../experiments/sketches/C266-rhythms-side-by-side/) | QST-67 |
+| [C267](../../experiments/sketches/C267-rhythm-across-a-sheet/) | QST-68 |
+| [C268](../../experiments/sketches/C268-between-hum-and-break/) | QST-69 |
+| [C269](../../experiments/sketches/C269-cues-let-go/) | QST-70, QST-73 |
+| [C270](../../experiments/sketches/C270-patterns-that-become-assemblies/) | QST-71 |
+| [C271](../../experiments/sketches/C271-the-in-between-window/) | QST-72 |
+| [C272](../../experiments/sketches/C272-grown-assemblies-meet-a-world/) | QST-75 |
+| [C273](../../experiments/sketches/C273-kinds-and-sorting/) | QST-76 |
+| [C274](../../experiments/sketches/C274-connections-that-grow/) | QST-77 |
+| [C275](../../experiments/sketches/C275-a-substrate-that-keeps-its-balance/) | QST-78 |
+| [C276](../../experiments/sketches/C276-balance-on-memories/) | QST-79 |
+| [C277](../../experiments/sketches/C277-balance-rivalry-and-memories/) | QST-80 |
+| [C278](../../experiments/sketches/C278-diversity-of-set-points/) | QST-81 |
+| [C279](../../experiments/sketches/C279-learning-what-goes-together/) | QST-82 |
+| [C280](../../experiments/sketches/C280-letting-repetition-count/) | QST-83 |
 
 ## Index forward: contract clauses
 
@@ -1739,20 +2242,20 @@ What shaped each clause. A clause with no entries hasn't been tested or argued f
 | Clause | | Entries |
 |---|---|---|
 | CTR-1 DEF-1 | Energy: the cost of the whole description: what the machine keeps (DEF-4) plus what it costs to ex | PRB-1 (created), PRB-18 (confirmed), PRB-20 (confirmed) |
-| CTR-1 DEF-2 | Heat: energy that a better description could remove: anything not yet cheaply explained. | QST-1 (shaped), HYP-60 (confirmed) |
-| CTR-1 DEF-3 | Misfit: parts that don't fit cheaply together: a gap, a conflict, something unexplained. The sourc | QST-1 (shaped), HYP-60 (confirmed), QST-24 (confirmed), QST-28 (confirmed), HYP-61 (confirmed), QST-29 (confirmed), QST-30 (confirmed), QST-32 (confirmed), QST-38 (confirmed), QST-39 (confirmed) |
+| CTR-1 DEF-2 | Heat: energy that a better description could remove: anything not yet cheaply explained. | QST-1 (shaped), HYP-60 (confirmed), QST-60 (challenged), QST-61 (shaped), QST-62 (shaped), QST-63 (shaped), QST-64 (shaped), QST-65 (shaped), QST-66 (shaped), QST-67 (shaped), QST-68 (shaped), QST-69 (shaped), QST-70 (shaped), QST-71 (shaped), QST-72 (shaped), QST-73 (shaped), QST-74 (shaped), QST-75 (shaped), QST-76 (shaped), QST-77 (shaped), QST-78 (shaped), QST-79 (shaped), QST-80 (shaped), QST-81 (shaped), QST-82 (shaped), QST-83 (shaped) |
+| CTR-1 DEF-3 | Misfit: parts that don't fit cheaply together: a gap, a conflict, something unexplained. The sourc | QST-1 (shaped), HYP-60 (confirmed), QST-24 (confirmed), QST-28 (confirmed), HYP-61 (confirmed), QST-29 (confirmed), QST-30 (confirmed), QST-32 (confirmed), QST-38 (confirmed), QST-39 (confirmed), QST-40 (confirmed), QST-42 (confirmed), QST-56 (confirmed), QST-60 (confirmed) |
 | CTR-1 DEF-4 | Structure: what the machine keeps: parts, things built from parts, memories. | — |
 | CTR-1 DEF-5 | Flow: what it costs to explain what the machine receives with the structure it has. | PRB-1 (created) |
 | CTR-1 DEF-6 | Change: what it costs to describe what moved from one moment to the next. | QST-4 (shaped), HYP-8 (created) |
 | CTR-1 DEF-7 | Settling: the machine changing its structure so that energy falls; it settles when no change lowers  | — |
 | CTR-1 DEF-8 | World: whatever information the machine is placed in: what it receives, of any kind and size. | — |
-| CTR-1 DEF-9 | Set point: a state the machine (or a part of it) is held towards from outside; distance from it is he | THY-2 (created) |
+| CTR-1 DEF-9 | Set point: a state the machine (or a part of it) is held towards from outside; distance from it is he | THY-2 (created), QST-48 (shaped), QST-57 (shaped) |
 | CTR-1 DEF-10 | Volume: one machine of this kind among several, each settling its own heat and receiving from othe | THY-2 (created) |
 | CTR-1 DEF-11 | Memory: structure kept because it lowers energy, recalled from part of itself. | — |
 | CTR-1 DEF-12 | Cell: one unit inside a column; a column over each input expands it into a population of cells.  | PRB-12 (created) |
-| CTR-1 DEF-13 | Segment: one memory's evidence on one cell: a set of links from other cells, firing when two or mor | PRB-12 (created) |
-| CTR-1 DEF-14 | Assembly: a set of cells, across columns, that stands for a thing: nothing but those cells and the l | PRB-12 (created), HYP-31 (confirmed), QST-22 (confirmed) |
-| CTR-1 GOL-1 | Learns unsupervised: placed in any world (DEF-8), it resolves the misfits (DEF-3) in what  | QST-2 (confirmed), PRB-4 (challenged), PRB-8 (created), QST-13 (challenged), HYP-15 (shaped), QST-14 (shaped), HYP-18 (confirmed), HYP-20 (confirmed), HYP-28 (confirmed), HYP-29 (confirmed), THY-8 (shaped), PRO-9 (confirmed), QST-37 (shaped) |
+| CTR-1 DEF-13 | Segment: one memory's evidence on one cell: a set of links from other cells, firing when two or mor | PRB-12 (created), QST-45 (confirmed) |
+| CTR-1 DEF-14 | Assembly: a set of cells, across columns, that stands for a thing: nothing but those cells and the l | PRB-12 (created), HYP-31 (confirmed), QST-22 (confirmed), HYP-64 (confirmed) |
+| CTR-1 GOL-1 | Learns unsupervised: placed in any world (DEF-8), it resolves the misfits (DEF-3) in what  | QST-2 (confirmed), PRB-4 (challenged), PRB-8 (created), QST-13 (challenged), HYP-15 (shaped), QST-14 (shaped), HYP-18 (confirmed), HYP-20 (confirmed), HYP-28 (confirmed), HYP-29 (confirmed), THY-8 (shaped), PRO-9 (confirmed), QST-37 (shaped), QST-53 (shaped), QST-59 (shaped) |
 | CTR-1 GOL-2 | Useful on the job: no training phase before use. It starts doing useful work at once, or n | PRB-8 (created), HYP-17 (shaped) |
 | CTR-1 GOL-3 | Acts on its own heat: what it looks at and does comes from its own heat (DEF-2), with noth | THY-3 (created), QST-21 (shaped) |
 | CTR-1 GOL-4 | Regions (DEF-10) settle each other: heat in one is resolved by the system as a whole. | HYP-13 (shaped), THY-2 (created), THY-4 (confirmed) |
@@ -1761,42 +2264,42 @@ What shaped each clause. A clause with no entries hasn't been tested or argued f
 | CTR-1 OPZ-4 | Heat: explain its world more completely: more misfits resolved, never masked (CON-6). | PRB-11 (changed), PRO-7 (confirmed) |
 | CTR-1 OPZ-1 | Information: learn as much or more from far less information than today's AI needs. | HYP-5 (shaped), PRB-8 (created), HYP-17 (confirmed), HYP-18 (confirmed), HYP-19 (confirmed), HYP-22 (confirmed), HYP-28 (confirmed), HYP-58 (confirmed), QST-24 (confirmed) |
 | CTR-1 OPZ-3 | Minimality: the fewest constructs that explain the most. | HYP-3 (shaped), PRB-8 (created), PRB-11 (changed), HYP-23 (confirmed), PRO-4 (confirmed), HYP-24 (confirmed), HYP-26 (confirmed), PRB-14 (confirmed), HYP-31 (confirmed), HYP-32 (confirmed), PRB-16 (challenged), HYP-35 (confirmed), INC-9 (confirmed), HYP-59 (confirmed) |
-| CTR-1 OPZ-2 | Compute: fewer resources (time, memory, power) for the same learning, on ordinary CPUs (CO | HYP-2 (shaped), HYP-16 (confirmed), PRB-11 (changed), HYP-23 (confirmed) |
-| CTR-1 OPZ-5 | Scale: the more it stores, the less each addition costs it: the work of receiving and reca | PRB-4 (shaped), HYP-25 (confirmed), PRB-12 (changed), THY-7 (shaped), HYP-31 (confirmed), PRB-17 (challenged), THY-9 (confirmed), QST-27 (challenged) |
+| CTR-1 OPZ-2 | Compute: fewer resources (time, memory, power) for the same learning, on ordinary CPUs (CO | HYP-2 (shaped), HYP-16 (confirmed), PRB-11 (changed), HYP-23 (confirmed), QST-59 (challenged) |
+| CTR-1 OPZ-5 | Scale: the more it stores, the less each addition costs it: the work of receiving and reca | PRB-4 (shaped), HYP-25 (confirmed), PRB-12 (changed), THY-7 (shaped), HYP-31 (confirmed), PRB-17 (challenged), THY-9 (confirmed), QST-27 (challenged), HYP-64 (challenged), QST-40 (shaped), QST-41 (shaped) |
 | CTR-1 OPZ-6 | Explanations: its explanations as short and readable as possible, from one gate to the who | — |
 | CTR-1 OPZ-7 | Understanding: exploring what it has learnt as easy as possible at scale: few steps from a | — |
 | CTR-1 CON-11 | It can't learn what isn't in what it receives. | HYP-58 (confirmed) |
 | CTR-1 CON-12 | It can't try every explanation: search at rest is always partial. | HYP-5 (shaped), HYP-55 (confirmed) |
 | CTR-1 CON-14 | Memory is finite: good enough, not exact; exact records live outside it. | QST-10 (shaped), HYP-34 (shaped), HYP-35 (shaped), PRB-19 (challenged), PRB-21 (shaped), PRB-22 (challenged) |
-| CTR-1 CON-13 | Evidence alone can't settle a true tie: only more evidence can (looking, acting). | QST-12 (created), HYP-50 (confirmed), HYP-53 (confirmed), QST-22 (confirmed) |
+| CTR-1 CON-13 | Evidence alone can't settle a true tie: only more evidence can (looking, acting). | QST-12 (created), HYP-50 (confirmed), HYP-53 (confirmed), QST-22 (confirmed), QST-43 (confirmed) |
 | CTR-1 CON-1 | One rule: a change to its structure is kept only if energy (DEF-1) falls. | HYP-5 (shaped), HYP-8 (confirmed), HYP-9 (confirmed), QST-7 (confirmed), HYP-14 (confirmed), PRO-3 (confirmed), INC-3 (challenged), INC-4 (challenged), HYP-30 (challenged), HYP-32 (challenged), HYP-33 (challenged), HYP-34 (challenged), PRB-16 (challenged), HYP-35 (shaped), QST-16 (shaped), HYP-37 (shaped), HYP-42 (confirmed), HYP-44 (confirmed), HYP-55 (challenged), QST-19 (confirmed), PRB-25 (confirmed), HYP-59 (confirmed) |
-| CTR-1 CON-2 | One currency, taken from the world: no hand-set weights or tuned parameters. | HYP-1 (shaped), HYP-3 (shaped), PRB-1 (created), PRB-3 (confirmed), HYP-20 (challenged), PRB-18 (confirmed), HYP-46 (confirmed), PRB-20 (confirmed), HYP-54 (challenged), QST-34 (challenged), QST-39 (challenged) |
-| CTR-1 CON-6 | Resolve, don't mask: energy may only fall because a misfit is resolved, never because its  | PRB-6 (shaped), THY-3 (created), INC-9 (confirmed), HYP-57 (confirmed), QST-21 (confirmed), HYP-60 (confirmed), QST-22 (confirmed), QST-26 (confirmed), QST-27 (confirmed) |
+| CTR-1 CON-2 | One currency, taken from the world: no hand-set weights or tuned parameters. | HYP-1 (shaped), HYP-3 (shaped), PRB-1 (created), PRB-3 (confirmed), HYP-20 (challenged), PRB-18 (confirmed), HYP-46 (confirmed), PRB-20 (confirmed), HYP-54 (challenged), QST-34 (challenged), QST-39 (challenged), QST-42 (challenged), QST-43 (challenged) |
+| CTR-1 CON-6 | Resolve, don't mask: energy may only fall because a misfit is resolved, never because its  | PRB-6 (shaped), THY-3 (created), INC-9 (confirmed), HYP-57 (confirmed), QST-21 (confirmed), HYP-60 (confirmed), QST-22 (confirmed), QST-26 (confirmed), QST-27 (confirmed), QST-61 (challenged) |
 | CTR-1 CON-3 | General: nothing in it is written for one task or one kind of world. Fixed architecture is | PRB-2 (created), QST-8 (confirmed), PRB-5 (confirmed), HYP-43 (confirmed), HYP-48 (confirmed), QST-18 (confirmed) |
 | CTR-1 CON-20 | Nothing happens without a recorded cause: every change to structure, and every activation, | — |
 | CTR-1 CON-4 | Learns online, from nothing: no training set, no labels, no backpropagation. | QST-1 (shaped), HYP-42 (shaped) |
 | CTR-1 CON-7 | Don't guess: when the evidence fits two explanations equally, take neither. | PRB-2 (created), PRB-6 (confirmed), HYP-21 (confirmed), HYP-22 (confirmed), HYP-23 (challenged), HYP-26 (challenged), INC-4 (confirmed), HYP-30 (confirmed), PRB-15 (confirmed), HYP-50 (confirmed), PRB-23 (confirmed), HYP-53 (confirmed), QST-28 (confirmed), QST-29 (confirmed) |
 | CTR-1 CON-8 | Imagined is never stored as lived: what it joins or imagines never becomes an experience. | QST-9 (created), HYP-52 (confirmed), QST-38 (shaped) |
 | CTR-1 CON-10 | Its deepest set points (DEF-9) come from outside and are declared. | THY-2 (created) |
-| CTR-1 CON-18 | Sparse, event-driven computation: work happens only where something is active or changes; | THY-5 (created), THY-6 (confirmed), HYP-16 (confirmed), HYP-21 (challenged), HYP-22 (challenged), HYP-23 (confirmed), PRO-4 (confirmed), HYP-24 (confirmed), HYP-25 (confirmed), PRO-6 (confirmed), HYP-38 (confirmed), HYP-39 (confirmed), HYP-46 (confirmed), QST-33 (shaped) |
+| CTR-1 CON-18 | Sparse, event-driven computation: work happens only where something is active or changes; | THY-5 (created), THY-6 (confirmed), HYP-16 (confirmed), HYP-21 (challenged), HYP-22 (challenged), HYP-23 (confirmed), PRO-4 (confirmed), HYP-24 (confirmed), HYP-25 (confirmed), PRO-6 (confirmed), HYP-38 (confirmed), HYP-39 (confirmed), HYP-46 (confirmed), QST-33 (shaped), QST-46 (shaped), QST-47 (shaped), QST-56 (shaped) |
 | CTR-1 CON-19 | Cells and segments first: what the machine does (waking, completion, competition, fitting, | PRB-12 (created), HYP-26 (confirmed), THY-7 (shaped), PRB-13 (shaped), HYP-27 (confirmed), PRO-5 (confirmed), HYP-28 (confirmed), HYP-29 (confirmed), INC-3 (challenged), INC-4 (confirmed), PRO-6 (confirmed), INC-5 (confirmed), HYP-42 (challenged), HYP-45 (challenged), HYP-46 (confirmed), HYP-47 (confirmed), PRO-9 (confirmed), HYP-51 (confirmed), QST-25 (confirmed) |
 | CTR-1 CON-5 | Runs on ordinary CPUs: no GPU, TPU or other specialised hardware. | — |
-| CTR-1 CON-9 | Cells carry no numbers: no strengths or activation levels; evidence is counted per memory, | HYP-10 (created), PRB-11 (changed), HYP-20 (challenged), HYP-33 (confirmed), HYP-34 (confirmed), HYP-46 (confirmed), HYP-47 (confirmed), HYP-50 (confirmed), HYP-55 (confirmed), PRB-25 (challenged), QST-21 (challenged), QST-23 (challenged), QST-26 (confirmed), QST-31 (confirmed), QST-36 (challenged), HYP-62 (confirmed) |
+| CTR-1 CON-9 | Cells carry no numbers: no strengths or activation levels; evidence is counted per memory, | HYP-10 (created), PRB-11 (changed), HYP-20 (challenged), HYP-33 (confirmed), HYP-34 (confirmed), HYP-46 (confirmed), HYP-47 (confirmed), HYP-50 (confirmed), HYP-55 (confirmed), PRB-25 (challenged), QST-21 (challenged), QST-23 (challenged), QST-26 (confirmed), QST-31 (confirmed), QST-36 (challenged), HYP-62 (confirmed), QST-45 (confirmed) |
 | CTR-1 CON-16 | No labels or teacher as a shortcut (breaks GOL-1). | QST-15 (shaped) |
 | CTR-1 CON-15 | No perfect memory (breaks CON-1 and OPZ-2). | — |
 | CTR-1 CON-17 | No exhaustive search for the best answer (breaks OPZ-2). | HYP-49 (challenged), HYP-52 (challenged) |
-| CTR-1 CAP-1 | Learning by comparing: two things side by side give what they share, directly. | HYP-3 (shaped), HYP-5 (created), HYP-7 (confirmed), QST-13 (challenged), HYP-17 (confirmed), HYP-26 (confirmed), HYP-30 (confirmed), HYP-37 (shaped), HYP-38 (shaped), HYP-39 (shaped), HYP-40 (shaped), HYP-43 (confirmed), PRB-23 (confirmed), HYP-56 (confirmed), PRB-24 (challenged), HYP-57 (confirmed), HYP-58 (confirmed), HYP-59 (confirmed), QST-22 (confirmed), QST-28 (confirmed) |
-| CTR-1 CAP-4 | Binding what happens together (Hebbian in spirit): things active together become one memor | QST-11 (created), HYP-20 (shaped), HYP-24 (confirmed), HYP-29 (confirmed), HYP-31 (confirmed), HYP-32 (shaped), QST-15 (shaped), HYP-50 (confirmed), HYP-55 (confirmed), QST-24 (confirmed), QST-28 (confirmed), QST-37 (confirmed), QST-38 (confirmed) |
-| CTR-1 CAP-3 | Auto-associative memory: a few active pieces bring back the whole memory they belong to. | QST-3 (created), HYP-10 (confirmed), HYP-19 (confirmed), HYP-20 (shaped), HYP-21 (confirmed), HYP-22 (confirmed), HYP-24 (confirmed), HYP-26 (confirmed), HYP-31 (confirmed), PRO-7 (confirmed), PRB-17 (challenged), HYP-49 (confirmed), PRO-9 (confirmed), THY-9 (confirmed), HYP-56 (confirmed), HYP-57 (confirmed), QST-20 (confirmed), HYP-60 (confirmed), QST-24 (confirmed), HYP-61 (confirmed), QST-29 (confirmed), QST-30 (confirmed) |
-| CTR-1 CAP-2 | Sparse distributed representations: a thing is a small set of cells; which cell says where | HYP-6 (created), QST-6 (challenged), PRB-11 (changed), HYP-25 (confirmed), HYP-27 (confirmed), QST-20 (confirmed), QST-27 (confirmed), QST-30 (confirmed), HYP-63 (confirmed) |
+| CTR-1 CAP-1 | Learning by comparing: two things side by side give what they share, directly. | HYP-3 (shaped), HYP-5 (created), HYP-7 (confirmed), QST-13 (challenged), HYP-17 (confirmed), HYP-26 (confirmed), HYP-30 (confirmed), HYP-37 (shaped), HYP-38 (shaped), HYP-39 (shaped), HYP-40 (shaped), HYP-43 (confirmed), PRB-23 (confirmed), HYP-56 (confirmed), PRB-24 (challenged), HYP-57 (confirmed), HYP-58 (confirmed), HYP-59 (confirmed), QST-22 (confirmed), QST-28 (confirmed), QST-44 (challenged) |
+| CTR-1 CAP-4 | Binding what happens together (Hebbian in spirit): things active together become one memor | QST-11 (created), HYP-20 (shaped), HYP-24 (confirmed), HYP-29 (confirmed), HYP-31 (confirmed), HYP-32 (shaped), QST-15 (shaped), HYP-50 (confirmed), HYP-55 (confirmed), QST-24 (confirmed), QST-28 (confirmed), QST-37 (confirmed), QST-38 (confirmed), QST-40 (confirmed), QST-44 (shaped), QST-53 (shaped), QST-59 (shaped) |
+| CTR-1 CAP-3 | Auto-associative memory: a few active pieces bring back the whole memory they belong to. | QST-3 (created), HYP-10 (confirmed), HYP-19 (confirmed), HYP-20 (shaped), HYP-21 (confirmed), HYP-22 (confirmed), HYP-24 (confirmed), HYP-26 (confirmed), HYP-31 (confirmed), PRO-7 (confirmed), PRB-17 (challenged), HYP-49 (confirmed), PRO-9 (confirmed), THY-9 (confirmed), HYP-56 (confirmed), HYP-57 (confirmed), QST-20 (confirmed), HYP-60 (confirmed), QST-24 (confirmed), HYP-61 (confirmed), QST-29 (confirmed), QST-30 (confirmed), HYP-64 (confirmed), QST-41 (confirmed), QST-42 (confirmed), QST-45 (confirmed), QST-46 (confirmed), QST-47 (confirmed), QST-50 (confirmed) |
+| CTR-1 CAP-2 | Sparse distributed representations: a thing is a small set of cells; which cell says where | HYP-6 (created), QST-6 (challenged), PRB-11 (changed), HYP-25 (confirmed), HYP-27 (confirmed), QST-20 (confirmed), QST-27 (confirmed), QST-30 (confirmed), HYP-63 (confirmed), HYP-64 (confirmed), QST-40 (confirmed), QST-41 (confirmed), QST-45 (shaped), QST-46 (shaped), QST-47 (shaped), QST-48 (shaped), QST-49 (shaped), QST-51 (shaped), QST-52 (shaped), QST-53 (shaped), QST-56 (shaped) |
 | CTR-1 CAP-6 | Thresholds from prices: when to keep, recall or recognise follows from the currency (CON-2 | PRB-1 (created), QST-3 (confirmed), HYP-24 (shaped), PRB-14 (confirmed), PRO-7 (shaped), HYP-42 (shaped), PRB-18 (confirmed), HYP-46 (shaped) |
 | CTR-1 CAP-9 | The same engine at every level: regions (DEF-10) stacked with no new mechanism. | HYP-11 (created), HYP-18 (confirmed), HYP-29 (confirmed), QST-19 (challenged), QST-20 (confirmed) |
-| CTR-1 CAP-8 | Sharing: parts, kinds and shared changes let one thing learnt cover many cases. | QST-2 (shaped), HYP-7 (created), HYP-8 (confirmed), HYP-12 (challenged), QST-13 (shaped), HYP-15 (confirmed), QST-14 (shaped), QST-18 (confirmed), THY-9 (confirmed), HYP-56 (confirmed), HYP-57 (confirmed), HYP-61 (challenged) |
+| CTR-1 CAP-8 | Sharing: parts, kinds and shared changes let one thing learnt cover many cases. | QST-2 (shaped), HYP-7 (created), HYP-8 (confirmed), HYP-12 (challenged), QST-13 (shaped), HYP-15 (confirmed), QST-14 (shaped), QST-18 (confirmed), THY-9 (confirmed), HYP-56 (confirmed), HYP-57 (confirmed), HYP-61 (challenged), QST-41 (challenged), QST-44 (challenged) |
 | CTR-1 CAP-5 | Rest: reorganising and replaying while nothing comes in. | HYP-5 (created), PRB-6 (confirmed), HYP-44 (shaped) |
-| CTR-1 CAP-7 | Heat as a valve: search opens only where there is heat (DEF-2). | HYP-2 (shaped), THY-1 (shaped), PRB-5 (created), QST-11 (confirmed), HYP-23 (confirmed), HYP-44 (confirmed), THY-8 (shaped), HYP-49 (confirmed), HYP-54 (confirmed), QST-21 (confirmed), QST-32 (shaped) |
+| CTR-1 CAP-7 | Heat as a valve: search opens only where there is heat (DEF-2). | HYP-2 (shaped), THY-1 (shaped), PRB-5 (created), QST-11 (confirmed), HYP-23 (confirmed), HYP-44 (confirmed), THY-8 (shaped), HYP-49 (confirmed), HYP-54 (confirmed), QST-21 (confirmed), QST-32 (shaped), QST-60 (shaped), QST-61 (challenged) |
 | CTR-1 CAP-13 | Not knowing is a reason to look: a refused tie (CON-7) becomes a cue for more evidence. | QST-12 (created) |
-| CTR-1 CAP-12 | History in the state: what was a moment ago is part of now. | QST-5 (created), HYP-27 (confirmed), HYP-28 (confirmed), HYP-29 (shaped), HYP-46 (confirmed), THY-8 (confirmed), HYP-51 (confirmed), QST-23 (confirmed), QST-25 (confirmed), QST-31 (confirmed), QST-33 (shaped), QST-34 (confirmed), QST-36 (confirmed), HYP-63 (confirmed), QST-37 (confirmed), QST-39 (confirmed) |
-| CTR-1 CAP-10 | Holding: a held context, want or episode steers what comes next. | QST-4 (shaped), HYP-14 (confirmed), THY-6 (shaped), HYP-39 (shaped), HYP-40 (confirmed), HYP-41 (confirmed), THY-8 (shaped), PRB-23 (confirmed), HYP-51 (confirmed), QST-23 (shaped), QST-25 (shaped), QST-26 (confirmed), QST-31 (confirmed), QST-36 (shaped) |
+| CTR-1 CAP-12 | History in the state: what was a moment ago is part of now. | QST-5 (created), HYP-27 (confirmed), HYP-28 (confirmed), HYP-29 (shaped), HYP-46 (confirmed), THY-8 (confirmed), HYP-51 (confirmed), QST-23 (confirmed), QST-25 (confirmed), QST-31 (confirmed), QST-33 (shaped), QST-34 (confirmed), QST-36 (confirmed), HYP-63 (confirmed), QST-37 (confirmed), QST-39 (confirmed), QST-43 (confirmed), QST-49 (shaped), QST-50 (confirmed), QST-51 (confirmed), QST-52 (shaped), QST-54 (shaped), QST-55 (shaped), QST-57 (shaped), QST-58 (confirmed) |
+| CTR-1 CAP-10 | Holding: a held context, want or episode steers what comes next. | QST-4 (shaped), HYP-14 (confirmed), THY-6 (shaped), HYP-39 (shaped), HYP-40 (confirmed), HYP-41 (confirmed), THY-8 (shaped), PRB-23 (confirmed), HYP-51 (confirmed), QST-23 (shaped), QST-25 (shaped), QST-26 (confirmed), QST-31 (confirmed), QST-36 (shaped), QST-54 (shaped), QST-55 (shaped), QST-58 (shaped) |
 | CTR-1 CAP-15 | Held states as other regions' activity: what one volume holds is the stable activity of an | THY-5 (created), THY-6 (shaped), HYP-16 (shaped), HYP-36 (shaped), QST-17 (shaped), HYP-41 (shaped) |
 | CTR-1 CAP-11 | Two kinds of memory: general memory keeps what pays over repetition; experiences are kept  | HYP-1 (shaped), HYP-4 (shaped), QST-10 (created), HYP-14 (confirmed), HYP-17 (confirmed), HYP-33 (shaped), HYP-36 (shaped), QST-17 (shaped), HYP-37 (shaped), HYP-41 (shaped), HYP-44 (confirmed), HYP-53 (confirmed) |
 | CTR-1 CAP-14 | Exact records kept outside, in something it can read and write. | — |

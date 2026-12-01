@@ -1,0 +1,59 @@
+C271 · the in-between window · reach R 4 · blank 64 × 64 sheet (each cell one gate of its neighbours within 2, t 0.25); rivalry from non-partners within R; temperature 0.3; no tiring; 20% on at random to start, nothing held
+route: approach (rivalry 0 → β over 150 sweeps) · hold (β, 600 sweeps, no learning) · bonding (β, 600 sweeps; every 20, each on cell gets a gate of the on cells within 4 unless 80% explained) · test (assemblies of 8+ cued by a third, 60 sweeps); 3 runs per β
+"something emerging" (set beforehand): steady (2–80% of the sheet on at 750, changing under a quarter from 450 to 750); patches; spacing; assemblies; completion
+
+β 0.05: cells on per run at 150/450/750/1350: 4096/4096/4096/4096 | 4096/4096/4096/4096 | 4096/4096/4096/4096 · steady 0 of 3
+  end of hold (750): 4096 on ·   1 patches of 4096.0 · spacing 64.0/64.0/64.0 (0.0)
+  end of bonding (1350): 4096 on ·   1 patches of 4096.0 · spacing 64.0/64.0/64.0 (0.0) · stayed 100% · gates formed 0
+  assemblies (8+): 0, 0, 0 per run · largest – | – | –
+  test: 0 cued: completion   0% · spill 0.00 × size | 0 pairs: both complete   0% · one only   0%
+
+β 0.1: cells on per run at 150/450/750/1350: 4096/4096/4096/4096 | 4096/4096/4096/4096 | 4096/4096/4096/4096 · steady 0 of 3
+  end of hold (750): 4096 on ·   1 patches of 4096.0 · spacing 64.0/64.0/64.0 (0.0)
+  end of bonding (1350): 4096 on ·   1 patches of 4096.0 · spacing 64.0/64.0/64.0 (0.0) · stayed 100% · gates formed 0
+  assemblies (8+): 0, 0, 0 per run · largest – | – | –
+  test: 0 cued: completion   0% · spill 0.00 × size | 0 pairs: both complete   0% · one only   0%
+
+β 0.15: cells on per run at 150/450/750/1350: 4096/4096/4096/4096 | 4096/4096/4096/4096 | 4096/4096/4096/4096 · steady 0 of 3
+  end of hold (750): 4096 on ·   1 patches of 4096.0 · spacing 64.0/64.0/64.0 (0.0)
+  end of bonding (1350): 4096 on ·   1 patches of 4096.0 · spacing 64.0/64.0/64.0 (0.0) · stayed 100% · gates formed 0
+  assemblies (8+): 0, 0, 0 per run · largest – | – | –
+  test: 0 cued: completion   0% · spill 0.00 × size | 0 pairs: both complete   0% · one only   0%
+
+β 0.2: cells on per run at 150/450/750/1350: 3559/764/727/1690 | 3516/859/847/1741 | 3689/730/638/1694 · steady 3 of 3
+  end of hold (750):  737 on ·  17 patches of  44.9 · spacing 21.3/10.7/9.1 (4.5)
+  end of bonding (1350): 1708 on ·  16 patches of 110.3 · spacing 10.7/9.1/9.1 (5.9) · stayed  42% · gates formed 1481
+  assemblies (8+): 1, 1, 1 per run · largest 1675 | 1732 | 1688
+  test: 3 cued: completion  59% · spill 0.01 × size | 0 pairs: both complete   0% · one only   0%
+
+β 0.25: cells on per run at 150/450/750/1350: 591/355/328/822 | 586/400/329/847 | 569/399/324/844 · steady 3 of 3
+  end of hold (750):  327 on ·  31 patches of  10.4 · spacing 9.1/9.1/9.1 (4.9)
+  end of bonding (1350):  838 on ·  32 patches of  26.5 · spacing 10.7/9.1/9.1 (4.8) · stayed  34% · gates formed 820
+  assemblies (8+): 9, 13, 9 per run · largest 274/151/96/81/69 | 145/134/98/81/65 | 511/81/56/47/39
+  test: 28 cued: completion  56% · spill 0.65 × size | 15 pairs: both complete   0% · one only  40%
+
+β 0.3: cells on per run at 150/450/750/1350: 394/145/33/56 | 416/166/98/200 | 324/174/114/205 · steady 0 of 3
+  end of hold (750):   82 on ·   9 patches of   8.9 · spacing 64.0/32.0/10.7 (4.8)
+  end of bonding (1350):  154 on ·   9 patches of  18.0 · spacing 64.0/32.0/32.0 (7.3) · stayed  42% · gates formed 151
+  assemblies (8+): 3, 8, 12 per run · largest 20/18/16 | 37/36/26/23/20 | 20/20/19/19/18
+  test: 21 cued: completion  93% · spill 0.87 × size | 9 pairs: both complete  89% · one only   0%
+
+β 0.35: cells on per run at 150/450/750/1350: 308/0/0/0 | 321/0/1/0 | 324/0/0/0 · steady 0 of 3
+  end of hold (750):    0 on ·   0 patches of   0.3 · spacing 64.0/21.3/64.0 (0.3)
+  end of bonding (1350):    0 on ·   0 patches of   0.0 · spacing 64.0/64.0/64.0 (0.0) · stayed   0% · gates formed 0
+  assemblies (8+): 0, 0, 0 per run · largest – | – | –
+  test: 0 cued: completion   0% · spill 0.00 × size | 0 pairs: both complete   0% · one only   0%
+
+β 0.4: cells on per run at 150/450/750/1350: 193/0/0/0 | 199/0/1/0 | 131/0/0/0 · steady 0 of 3
+  end of hold (750):    0 on ·   0 patches of   0.3 · spacing 64.0/21.3/64.0 (0.3)
+  end of bonding (1350):    0 on ·   0 patches of   0.0 · spacing 64.0/64.0/64.0 (0.0) · stayed   0% · gates formed 0
+  assemblies (8+): 0, 0, 0 per run · largest – | – | –
+  test: 0 cued: completion   0% · spill 0.00 × size | 0 pairs: both complete   0% · one only   0%
+
+β 0.45: cells on per run at 150/450/750/1350: 83/0/0/0 | 63/0/1/0 | 62/0/0/0 · steady 0 of 3
+  end of hold (750):    0 on ·   0 patches of   0.3 · spacing 64.0/21.3/64.0 (0.3)
+  end of bonding (1350):    0 on ·   0 patches of   0.0 · spacing 64.0/64.0/64.0 (0.0) · stayed   0% · gates formed 0
+  assemblies (8+): 0, 0, 0 per run · largest – | – | –
+  test: 0 cued: completion   0% · spill 0.00 × size | 0 pairs: both complete   0% · one only   0%
+
+(139 s)

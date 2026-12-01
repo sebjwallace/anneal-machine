@@ -1,0 +1,5 @@
+C253 check (added after the first run) · apart, tiring 0.25, P 60; 1,800 sweeps; preferred phase in the first and second halves
+   A | memories locked in both halves | own drift between halves (mean) | gap between different memories (mean, second half) | pairs > 0.1 apart
+   1 | 46 of 64                       | 0.034                           | 0.154                                              |  63% of 54
+   2 | 52 of 64                       | 0.021                           | 0.092                                              |  37% of 63
+   4 | 64 of 64                       | 0.005                           | 0.042                                              |   8% of 96

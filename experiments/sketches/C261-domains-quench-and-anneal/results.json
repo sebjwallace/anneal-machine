@@ -1,0 +1,530 @@
+[
+ {
+  "memories": 100,
+  "schedule": "quench cold 0.1",
+  "checks": [
+   {
+    "at": 1,
+    "on": 0,
+    "strain": 0,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 2026.875
+   },
+   {
+    "at": 4,
+    "on": 0.125,
+    "strain": 0,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 0.375
+   },
+   {
+    "at": 16,
+    "on": 0,
+    "strain": 0,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 0.25
+   },
+   {
+    "at": 64,
+    "on": 0.25,
+    "strain": 0,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 0
+   },
+   {
+    "at": 256,
+    "on": 0.375,
+    "strain": 0,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 0.125
+   },
+   {
+    "at": 1024,
+    "on": 0.25,
+    "strain": 0,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 0
+   }
+  ]
+ },
+ {
+  "memories": 100,
+  "schedule": "quench 0.25",
+  "checks": [
+   {
+    "at": 1,
+    "on": 0.375,
+    "strain": 0,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 2026.75
+   },
+   {
+    "at": 4,
+    "on": 2.5,
+    "strain": 0,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 3.875
+   },
+   {
+    "at": 16,
+    "on": 2.625,
+    "strain": 0,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 4.5
+   },
+   {
+    "at": 64,
+    "on": 3.25,
+    "strain": 0,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 4.75
+   },
+   {
+    "at": 256,
+    "on": 3.5,
+    "strain": 0,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 4
+   },
+   {
+    "at": 1024,
+    "on": 2.5,
+    "strain": 0,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 3
+   }
+  ]
+ },
+ {
+  "memories": 100,
+  "schedule": "quench warm 0.5",
+  "checks": [
+   {
+    "at": 1,
+    "on": 2.125,
+    "strain": 0.125,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 2027
+   },
+   {
+    "at": 4,
+    "on": 21.625,
+    "strain": 0.375,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 37.25
+   },
+   {
+    "at": 16,
+    "on": 25.5,
+    "strain": 0.25,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 39.75
+   },
+   {
+    "at": 64,
+    "on": 28.375,
+    "strain": 3.75,
+    "quarter": 0.375,
+    "half": 0,
+    "largest": 0.375,
+    "groups": 0.375,
+    "switched": 34.125
+   },
+   {
+    "at": 256,
+    "on": 29.375,
+    "strain": 2.75,
+    "quarter": 0.375,
+    "half": 0,
+    "largest": 0.375,
+    "groups": 0.375,
+    "switched": 35.625
+   },
+   {
+    "at": 1024,
+    "on": 40.25,
+    "strain": 4.625,
+    "quarter": 0.75,
+    "half": 0.125,
+    "largest": 0.75,
+    "groups": 0.5,
+    "switched": 34.375
+   }
+  ]
+ },
+ {
+  "memories": 100,
+  "schedule": "anneal 1.0 → 0.1",
+  "checks": [
+   {
+    "at": 1,
+    "on": 18.125,
+    "strain": 0.5,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 2026.75
+   },
+   {
+    "at": 4,
+    "on": 116.625,
+    "strain": 8.375,
+    "quarter": 0.25,
+    "half": 0,
+    "largest": 0.25,
+    "groups": 0.25,
+    "switched": 187.875
+   },
+   {
+    "at": 16,
+    "on": 135.375,
+    "strain": 13.5,
+    "quarter": 0.625,
+    "half": 0.125,
+    "largest": 0.5,
+    "groups": 0.625,
+    "switched": 197.75
+   },
+   {
+    "at": 64,
+    "on": 127.75,
+    "strain": 11.875,
+    "quarter": 1.125,
+    "half": 0.25,
+    "largest": 0.875,
+    "groups": 1,
+    "switched": 161.5
+   },
+   {
+    "at": 256,
+    "on": 114.625,
+    "strain": 13.25,
+    "quarter": 1.75,
+    "half": 0.875,
+    "largest": 0.875,
+    "groups": 1.75,
+    "switched": 113.75
+   },
+   {
+    "at": 1024,
+    "on": 47.375,
+    "strain": 6.625,
+    "quarter": 1.75,
+    "half": 0.75,
+    "largest": 0.875,
+    "groups": 1.625,
+    "switched": 0.75
+   }
+  ]
+ },
+ {
+  "memories": 300,
+  "schedule": "quench cold 0.1",
+  "checks": [
+   {
+    "at": 1,
+    "on": 29.625,
+    "strain": 1.25,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 2060.125
+   },
+   {
+    "at": 4,
+    "on": 0.875,
+    "strain": 0.25,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 1.25
+   },
+   {
+    "at": 16,
+    "on": 0.25,
+    "strain": 0,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 0.125
+   },
+   {
+    "at": 64,
+    "on": 0.25,
+    "strain": 0,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 0.125
+   },
+   {
+    "at": 256,
+    "on": 0.875,
+    "strain": 0,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 0.125
+   },
+   {
+    "at": 1024,
+    "on": 1.375,
+    "strain": 0.125,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 0.25
+   }
+  ]
+ },
+ {
+  "memories": 300,
+  "schedule": "quench 0.25",
+  "checks": [
+   {
+    "at": 1,
+    "on": 34.125,
+    "strain": 2.125,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 2058.625
+   },
+   {
+    "at": 4,
+    "on": 8,
+    "strain": 0.375,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 13.5
+   },
+   {
+    "at": 16,
+    "on": 9.75,
+    "strain": 0.25,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 11.75
+   },
+   {
+    "at": 64,
+    "on": 13.25,
+    "strain": 0.875,
+    "quarter": 0.125,
+    "half": 0,
+    "largest": 0.125,
+    "groups": 0.125,
+    "switched": 13.5
+   },
+   {
+    "at": 256,
+    "on": 19.125,
+    "strain": 3,
+    "quarter": 0.25,
+    "half": 0,
+    "largest": 0.25,
+    "groups": 0.25,
+    "switched": 15.5
+   },
+   {
+    "at": 1024,
+    "on": 26.5,
+    "strain": 7.5,
+    "quarter": 1.375,
+    "half": 0,
+    "largest": 1.25,
+    "groups": 0.75,
+    "switched": 13.875
+   }
+  ]
+ },
+ {
+  "memories": 300,
+  "schedule": "quench warm 0.5",
+  "checks": [
+   {
+    "at": 1,
+    "on": 52.75,
+    "strain": 3.625,
+    "quarter": 0,
+    "half": 0,
+    "largest": 0,
+    "groups": 0,
+    "switched": 2059
+   },
+   {
+    "at": 4,
+    "on": 71,
+    "strain": 6.125,
+    "quarter": 0.25,
+    "half": 0,
+    "largest": 0.25,
+    "groups": 0.125,
+    "switched": 110.875
+   },
+   {
+    "at": 16,
+    "on": 92.375,
+    "strain": 22.125,
+    "quarter": 2.625,
+    "half": 0.125,
+    "largest": 2.125,
+    "groups": 0.625,
+    "switched": 115.5
+   },
+   {
+    "at": 64,
+    "on": 143.875,
+    "strain": 64,
+    "quarter": 11.125,
+    "half": 2,
+    "largest": 10.125,
+    "groups": 1.625,
+    "switched": 114.5
+   },
+   {
+    "at": 256,
+    "on": 283.875,
+    "strain": 202.125,
+    "quarter": 38,
+    "half": 6.875,
+    "largest": 34.625,
+    "groups": 1.75,
+    "switched": 106.75
+   },
+   {
+    "at": 1024,
+    "on": 533.25,
+    "strain": 429.875,
+    "quarter": 86.375,
+    "half": 19.375,
+    "largest": 84.875,
+    "groups": 1.625,
+    "switched": 105.75
+   }
+  ]
+ },
+ {
+  "memories": 300,
+  "schedule": "anneal 1.0 → 0.1",
+  "checks": [
+   {
+    "at": 1,
+    "on": 150.125,
+    "strain": 27.375,
+    "quarter": 0.5,
+    "half": 0,
+    "largest": 0.5,
+    "groups": 0.375,
+    "switched": 2054.625
+   },
+   {
+    "at": 4,
+    "on": 294.25,
+    "strain": 92.375,
+    "quarter": 5,
+    "half": 0.125,
+    "largest": 2.375,
+    "groups": 3.125,
+    "switched": 430.625
+   },
+   {
+    "at": 16,
+    "on": 379.25,
+    "strain": 205.625,
+    "quarter": 34.625,
+    "half": 1.875,
+    "largest": 27.625,
+    "groups": 2.375,
+    "switched": 444.5
+   },
+   {
+    "at": 64,
+    "on": 501.375,
+    "strain": 367.375,
+    "quarter": 70.25,
+    "half": 9.25,
+    "largest": 69.375,
+    "groups": 1.25,
+    "switched": 397
+   },
+   {
+    "at": 256,
+    "on": 657.75,
+    "strain": 546.625,
+    "quarter": 111.375,
+    "half": 20.75,
+    "largest": 109.5,
+    "groups": 1.5,
+    "switched": 232.25
+   },
+   {
+    "at": 1024,
+    "on": 687.875,
+    "strain": 578.625,
+    "quarter": 118.25,
+    "half": 26.25,
+    "largest": 118.25,
+    "groups": 1,
+    "switched": 12.625
+   }
+  ]
+ }
+]

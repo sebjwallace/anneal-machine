@@ -1,0 +1,9 @@
+C279 · learning what goes together · C252's sheet and world (12 features of 20 cells, 18 usual pairs, 80% of experiences a usual pair; 300 experiences, each feature 60% shown, 15 sweeps, then forming within reach r unless 80% explained); gates t 0.5, temperature 0.25; 4 worlds, the same for every reach
+per row: gates (mean size) · from a 30% cue: rest of the feature · usual partners · never-paired features · cells on outside features (× a feature) | partners vs never-paired, near (centres under 16 apart) and far
+  reach 4     | gates   455 (  5.2) · rest  95% · partners  72% · never-paired  70% · outside 0.00 | near: partners  91% vs  77% · far: partners  67% vs  69% (pairs: near 28/64, far 116/320)
+  reach 8     | gates   285 ( 13.4) · rest  47% · partners   3% · never-paired   1% · outside 0.00 | near: partners  16% vs   4% · far: partners   0% vs   0% (pairs: near 28/64, far 116/320)
+  reach 16    | gates   389 ( 19.6) · rest  29% · partners   5% · never-paired   2% · outside 0.00 | near: partners  20% vs   8% · far: partners   2% vs   1% (pairs: near 28/64, far 116/320)
+  reach 32    | gates   716 ( 33.3) · rest  11% · partners   9% · never-paired   6% · outside 0.00 | near: partners  13% vs   6% · far: partners   9% vs   6% (pairs: near 28/64, far 116/320)
+  reach sheet | gates  1151 ( 26.6) · rest   0% · partners   0% · never-paired   0% · outside 0.00 | near: partners   2% vs   1% · far: partners   0% vs   0% (pairs: near 28/64, far 116/320)
+
+(11 s)

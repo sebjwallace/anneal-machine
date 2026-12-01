@@ -1,0 +1,25 @@
+C268 · between hum and break · C267 Part 2's sheet (100 memories of 48, patch 8, gates r 8, t 0.5, temperature 0.25, tiring 0.25, recovery 0.95); 40 memories half cued; rivalry: inhibition between non-partners within 4 at strength β; 6 sheets; 1200 sweeps, the first 200 not read
+per β: periods (median, middle half) · on · regions: largest, groups of 3+, alone (per sheet) · in step: sharing & close (<8) · sharing 8–16 · not sharing 8–16 · far 24+ · taking turns (close pairs at −0.3 or below) · group rhythms (lowest–highest median period among groups of 3+)
+
+β 0: periods 47 (38–55) · on  69% · largest 13, 12, 22, 9, 9, 25 · groups of 3+ 4, 3, 2, 5, 6, 1 · alone 1, 8, 8, 5, 8, 3
+       in step: sharing close 0.55 · sharing 8–16 0.34 · not sharing 8–16 0.22 · far 0.03 · taking turns   1% · group rhythms 28.5–326 (40/40/48/73.5 | 38/40.5/58.5 | 48/50 | 55/41/39/35/56 | 45/48/41.5/28.5/326/52 | 37)
+
+β 0.1: periods 44 (36–57) · on  66% · largest 12, 6, 5, 7, 5, 9 · groups of 3+ 3, 5, 4, 6, 7, 3 · alone 6, 16, 18, 13, 10, 10
+       in step: sharing close 0.40 · sharing 8–16 0.22 · not sharing 8–16 0.11 · far -0.00 · taking turns   1% · group rhythms 28–132 (38/39/51 | 32/54.5/51.5/101/38 | 45/47/28/50 | 40/41/40/33/132/73 | 43/45/28.5/46/44/57/31 | 36/36/38)
+
+β 0.2: periods 42 (35–66) · on  62% · largest 8, 6, 3, 5, 4, 6 · groups of 3+ 3, 3, 1, 2, 6, 3 · alone 18, 20, 31, 20, 15, 21
+       in step: sharing close 0.20 · sharing 8–16 0.11 · not sharing 8–16 0.00 · far -0.00 · taking turns   3% · group rhythms 22–73 (37.5/66/73 | 34.5/49/32 | 38 | 36/30 | 30/37/43/39/60/45 | 36.5/40.5/22)
+
+β 0.35: periods 43 (34–68) · on  56% · largest 3, 3, 3, 4, 3, 4 · groups of 3+ 1, 1, 1, 2, 3, 1 · alone 27, 25, 31, 21, 23, 30
+       in step: sharing close 0.07 · sharing 8–16 0.04 · not sharing 8–16 -0.03 · far 0.00 · taking turns   6% · group rhythms 25–72 (45 | 35 | 64 | 40/72 | 49/57/25 | 41)
+
+β 0.5: periods 48.5 (37–85) · on  50% · largest 3, 3, 3, 4, 3, 3 · groups of 3+ 1, 2, 1, 1, 2, 1 · alone 29, 24, 29, 24, 24, 29
+       in step: sharing close 0.04 · sharing 8–16 0.03 · not sharing 8–16 -0.04 · far -0.00 · taking turns   7% · group rhythms 22–74 (45 | 41/37 | 38 | 43 | 22/29 | 74)
+
+β 0.75: periods 61 (42–147) · on  42% · largest 3, 3, 2, 3, 3, 3 · groups of 3+ 2, 1, 0, 1, 1, 2 · alone 24, 25, 28, 25, 25, 22
+       in step: sharing close 0.08 · sharing 8–16 0.04 · not sharing 8–16 -0.04 · far 0.00 · taking turns   5% · group rhythms 19–149 (65/54 | 126 | – | 52 | 149 | 30/19)
+
+β 1: periods 63 (38–136) · on  37% · largest 3, 5, 5, 4, 3, 5 · groups of 3+ 1, 3, 1, 1, 2, 2 · alone 23, 21, 19, 28, 24, 22
+       in step: sharing close 0.13 · sharing 8–16 0.05 · not sharing 8–16 -0.03 · far 0.00 · taking turns   5% · group rhythms 17–327 (62 | 50/262/84 | 37 | 53.5 | 37/54 | 17/327)
+
+(116 s)

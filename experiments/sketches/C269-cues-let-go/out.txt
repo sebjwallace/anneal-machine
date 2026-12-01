@@ -1,0 +1,29 @@
+C269 · cues let go · 64 × 64 sheet, 100 memories of 48 (patch 8), gates r 8 (t 0.5), temperature 0.25; a flash: half a memory held for F sweeps, then released (nothing held afterwards); 600 sweeps after release; tiring none or 0.25 (recovery 0.95); rivalry: inhibition between non-partners within 4, β 1, off or on
+
+Part 1 · one memory X flashed; 12 trials
+  per row: X's share on in sweeps 1–10 · 11–50 · 51–200 · 201–600 after release | lasts (median, and trials lasting to the end) | relightings | at the end: other memories a quarter on (sharing cells with X) · cells on outside X | ends: X on / gone, nothing on / gone, something else on
+  tiring 0, rivalry off
+    flash   5 (X 100% at release) | 100% · 100% · 100% · 100% | lasts 600 (12 to the end) | relightings 0.0 | others 0.3 (0.3) · outside    6 | ends 12 / 0 / 0
+    flash  20 (X 100% at release) | 100% · 100% · 100% · 100% | lasts 600 (12 to the end) | relightings 0.0 | others 0.5 (0.5) · outside    6 | ends 12 / 0 / 0
+    flash 100 (X 100% at release) | 100% · 100% · 100% · 100% | lasts 600 (12 to the end) | relightings 0.0 | others 0.4 (0.4) · outside    6 | ends 12 / 0 / 0
+  tiring 0, rivalry on
+    flash   5 (X 100% at release) | 100% · 100% · 100% · 100% | lasts 600 (12 to the end) | relightings 0.0 | others 0.3 (0.3) · outside    0 | ends 12 / 0 / 0
+    flash  20 (X 100% at release) | 100% · 100% · 100% · 100% | lasts 600 (12 to the end) | relightings 0.0 | others 0.3 (0.3) · outside    0 | ends 12 / 0 / 0
+    flash 100 (X 100% at release) | 100% · 100% · 100% · 100% | lasts 600 (12 to the end) | relightings 0.0 | others 0.3 (0.3) · outside    0 | ends 12 / 0 / 0
+  tiring 0.25, rivalry off
+    flash   5 (X 100% at release) | 100% ·  53% ·   0% ·   0% | lasts  32 (0 to the end) | relightings 0.0 | others 0.0 (0.0) · outside    0 | ends 0 / 12 / 0
+    flash  20 (X 100% at release) | 100% ·  18% ·   0% ·   0% | lasts 17.5 (0 to the end) | relightings 0.0 | others 0.0 (0.0) · outside    0 | ends 0 / 12 / 0
+    flash 100 (X  68% at release) |  39% ·   9% ·   0% ·   0% | lasts   2 (0 to the end) | relightings 0.0 | others 0.0 (0.0) · outside    0 | ends 0 / 12 / 0
+  tiring 0.25, rivalry on
+    flash   5 (X 100% at release) | 100% ·  53% ·   0% ·   0% | lasts  32 (0 to the end) | relightings 0.0 | others 0.0 (0.0) · outside    0 | ends 0 / 12 / 0
+    flash  20 (X 100% at release) | 100% ·  18% ·   0% ·   0% | lasts 17.5 (0 to the end) | relightings 0.0 | others 0.0 (0.0) · outside    0 | ends 0 / 12 / 0
+    flash 100 (X  68% at release) |  39% ·   9% ·   0% ·   0% | lasts   2 (0 to the end) | relightings 0.0 | others 0.0 (0.0) · outside    0 | ends 0 / 12 / 0
+
+Part 2 · 40 of 100 memories flashed together for 20 sweeps, then released; 4 sheets
+  per row, at sweeps 10, 50, 200, 600 after release: flashed memories a quarter on (of 40) · never-cued memories a quarter on (of 60) · cells on
+  tiring 0, rivalry off | at release 40.0 · 58.5 · 2743 | 10: 40.0 · 58.5 · 2743 | 50: 40.0 · 58.5 · 2743 | 200: 40.0 · 58.5 · 2743 | 600: 40.0 · 58.5 · 2743
+  tiring 0, rivalry on  | at release 40.0 · 37.0 · 1136 | 10: 30.0 · 22.0 · 813 | 50: 29.8 · 21.8 · 810 | 200: 29.3 · 21.5 · 805 | 600: 29.0 · 21.8 · 803
+  tiring 0.25, rivalry off | at release 40.0 · 58.5 · 2743 | 10: 40.0 · 58.3 · 2729 | 50: 0.0 · 0.0 · 0 | 200: 0.0 · 0.0 · 0 | 600: 0.0 · 0.0 · 0
+  tiring 0.25, rivalry on  | at release 40.0 · 33.3 · 1027 | 10: 19.3 · 9.0 · 541 | 50: 0.0 · 0.0 · 0 | 200: 0.0 · 0.0 · 0 | 600: 0.0 · 0.0 · 0
+
+(99 s)

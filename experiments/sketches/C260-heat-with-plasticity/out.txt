@@ -1,0 +1,17 @@
+C260 · heat with plasticity · C259's sheet and heat (gates r 4, t 0.5, inhibition β 1; heat +1 per strained cell, spread 0.2, cool 0.1); noise: temperature 0.25 + 1 × heat; forming: every 10 sweeps, each cell on with heat ≥ 1 gets a gate of the cells on within r (unless 80% explained); episode 200 sweeps with the arm's heat effects, then tests (60 sweeps each) without; 16 trials, a fresh substrate each
+
+Scenario 1 · a memory X and a wrong memory F (16 of X's cells, 32 other cells in X's patch); episode: X cued from a corner third
+  arm          | episode: strain first → last · heat first → last · gates formed | test, X re-cued: X · F's own · strain · clean X / X with F | test, F cued: F's own · X
+  neither      |  6.4 →  7.7 ·   46 →   69 ·    0          |  27% ·   0% ·  5.7 · 1 / 0 of 16           |  29% ·  15%
+  noise only   |  7.9 → 10.2 ·   57 →   91 ·    0          |  27% ·   0% ·  5.7 · 1 / 0 of 16           |  29% ·  15%
+  forming only |  6.4 →  7.9 ·   47 →   71 ·    1          |  27% ·   1% ·  5.9 · 1 / 0 of 16           |  29% ·  15%
+  both         |  8.7 → 18.5 ·   62 →  163 ·   49          |  37% ·  17% · 16.5 · 1 / 1 of 16           |  32% ·  21%
+
+Scenario 2 · two overlapping memories A and B cued from opposite corners for the episode; tests: each alone
+  arm          | episode: strain first → last · heat first → last · gates formed | test A alone: A · B's cells | test B alone: B · A's cells
+  neither      |  4.3 →  5.1 ·   31 →   46 ·    0          |  27% ·   0%            |  25% ·   0%
+  noise only   |  4.3 →  5.7 ·   31 →   51 ·    0          |  27% ·   0%            |  25% ·   0%
+  forming only |  4.3 →  5.0 ·   31 →   45 ·    1          |  27% ·   0%            |  25% ·   0%
+  both         |  4.5 →  9.2 ·   32 →   78 ·   25          |  29% ·   2%            |  25% ·   1%
+
+(69 s)

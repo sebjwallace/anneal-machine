@@ -1,0 +1,24 @@
+C266 · rhythms side by side · C265's sheet (100 background memories of 48, gates r 8, t 0.5, temperature 0.25, tiring 0.25, recovery 0.95); two test memories A and B placed by hand, each half cued (the half farther from the other); rivalry: inhibition between non-partners within 4, β 1; 1200 sweeps, the first 200 not read; 8 trials
+per row: shared cells · A's period alone → together · B's period alone → together · pulled within 10% (alone → together, trials) · in step at no lag · best match (lag) · both on at once · A on · B on
+
+── rivalry off ──
+  alike (48, 48)
+    far         |  0.0 | A  56.5 →    69 | B    62 →    62 | pulled 0 → 0 of 8 | in step -0.02 | best 0.15 (lag 27) | both on  21% | A on  39% →  38% · B on  51% →  51%
+    near        |  0.0 | A    85 → 105.5 | B    72 →    88 | pulled 1 → 5 of 8 | in step  0.30 | best 0.41 (lag 9.5) | both on  21% | A on  30% →  31% · B on  40% →  41%
+    overlapping |  6.4 | A    85 →  82.5 | B  85.5 →  77.5 | pulled 1 → 7 of 8 | in step  0.95 | best 0.97 (lag 0) | both on  48% | A on  42% →  51% · B on  31% →  51%
+  different (48, 96)
+    far         |  0.0 | A  56.5 →    58 | B 112.5 → 111.5 | pulled 0 → 1 of 8 | in step  0.03 | best 0.14 (lag 18) | both on  31% | A on  47% →  48% · B on  61% →  61%
+    near        |  0.0 | A  88.5 →    93 | B   108 →   107 | pulled 0 → 5 of 8 | in step  0.28 | best 0.39 (lag 9.5) | both on  38% | A on  37% →  52% · B on  61% →  61%
+    overlapping | 12.5 | A  94.5 → 105.5 | B   124 → 105.5 | pulled 1 → 8 of 8 | in step  0.95 | best 0.95 (lag 0) | both on  59% | A on  36% →  59% · B on  54% →  63%
+
+── rivalry on ──
+  alike (48, 48)
+    far         |  0.0 | A  56.5 →  68.5 | B    62 →    62 | pulled 1 → 1 of 8 | in step -0.03 | best 0.12 (lag 26) | both on  21% | A on  39% →  38% · B on  51% →  51%
+    near        |  0.0 | A    86 →  88.5 | B    72 →    75 | pulled 1 → 5 of 8 | in step -0.42 | best 0.54 (lag 36) | both on   3% | A on  29% →  26% · B on  40% →  38%
+    overlapping |  6.4 | A  84.5 →  65.5 | B  85.5 →  59.5 | pulled 1 → 6 of 8 | in step  0.28 | best 0.69 (lag 8.5) | both on   9% | A on  42% →  36% · B on  31% →  35%
+  different (48, 96)
+    far         |  0.0 | A  56.5 →    58 | B 108.5 →   112 | pulled 0 → 0 of 8 | in step -0.06 | best 0.09 (lag 30.5) | both on  28% | A on  47% →  47% · B on  61% →  61%
+    near        |  0.0 | A  88.5 → 109.5 | B 109.5 → 108.5 | pulled 0 → 6 of 8 | in step -0.72 | best 0.53 (lag 46) | both on   1% | A on  37% →  29% · B on  60% →  59%
+    overlapping | 12.5 | A  94.5 →    81 | B   124 →    81 | pulled 1 → 8 of 8 | in step  0.82 | best 0.85 (lag 0) | both on  39% | A on  36% →  36% · B on  54% →  59%
+
+(335 s)

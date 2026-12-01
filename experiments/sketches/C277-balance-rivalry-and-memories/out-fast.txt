@@ -1,0 +1,16 @@
+C277 · balance, rivalry and memories · C269 Part 3's sheet (100 memories of 48, patch 8, gates r 8, t 0.5; recovery 0.95; temperature 0.35); 40 memories flashed 20 sweeps each at staggered times; 3000 sweeps after the last release; rivalry within 4 at β; self-balancing target 0.2, speed 0.05; 3 sheets
+per row: per sheet, memories lit at the end (switched on / off in the last 1,000 sweeps; different memories lit in that time) → label · lit memories every 500 sweeps (sheet 0)
+  rivalry 0    · tiring 0    |   0 (+0 −100; 100) swinging |   1 (+1 −99; 100) swinging |   0 (+0 −100; 100) swinging | sheet 0: 1, 0, 0, 100, 0, 0
+  rivalry 0    · tiring 0.02 |   0 (+100 −100; 100) swinging | 100 (+100 −0; 100) swinging | 100 (+100 −0; 100) swinging | sheet 0: 0, 1, 99, 0, 1, 0
+  rivalry 0    · tiring 0.1  |   0 (+101 −101; 100) swinging |   0 (+100 −100; 100) swinging |   0 (+100 −200; 100) swinging | sheet 0: 0, 0, 100, 0, 0, 0
+  rivalry 0.25 · tiring 0    |  17 (+20 −3; 20) circulating |  70 (+94 −24; 94) circulating |  28 (+29 −3; 29) circulating | sheet 0: 0, 2, 85, 0, 1, 17
+  rivalry 0.25 · tiring 0.02 |   9 (+78 −76; 77) circulating |  43 (+109 −71; 88) circulating |   4 (+95 −94; 94) circulating | sheet 0: 3, 2, 0, 7, 53, 9
+  rivalry 0.25 · tiring 0.1  |   0 (+6 −46; 6) dark |   0 (+75 −102; 75) dark |  64 (+163 −103; 99) swinging | sheet 0: 91, 57, 67, 40, 6, 0
+  rivalry 0.5  · tiring 0    |  22 (+80 −84; 72) circulating |  30 (+89 −64; 83) circulating |  11 (+88 −84; 88) circulating | sheet 0: 14, 14, 28, 26, 17, 22
+  rivalry 0.5  · tiring 0.02 |  35 (+120 −100; 85) circulating |  17 (+108 −98; 74) circulating |  33 (+123 −93; 88) circulating | sheet 0: 25, 20, 69, 15, 20, 35
+  rivalry 0.5  · tiring 0.1  |  29 (+97 −94; 76) circulating |  23 (+68 −76; 64) circulating |  27 (+66 −58; 62) circulating | sheet 0: 64, 2, 7, 26, 10, 29
+  rivalry 1    · tiring 0    |  19 (+77 −80; 71) circulating |  30 (+76 −72; 75) circulating |  22 (+77 −80; 81) circulating | sheet 0: 15, 19, 13, 22, 25, 19
+  rivalry 1    · tiring 0.02 |  18 (+76 −84; 68) circulating |  30 (+69 −68; 58) circulating |  37 (+89 −68; 74) circulating | sheet 0: 35, 11, 16, 26, 19, 18
+  rivalry 1    · tiring 0.1  |  18 (+72 −69; 63) circulating |   6 (+52 −55; 50) circulating |  11 (+74 −95; 66) circulating | sheet 0: 47, 27, 22, 15, 28, 18
+
+(232 s)

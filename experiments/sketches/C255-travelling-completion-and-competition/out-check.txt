@@ -1,0 +1,3 @@
+C255 check (added after the first run) · r 6, β 1, 100 fresh pairs: far-half recall of the first and second memory, as listed and swapped
+  as listed: first  20% · second  19%
+  swapped: first  19% · second  19%

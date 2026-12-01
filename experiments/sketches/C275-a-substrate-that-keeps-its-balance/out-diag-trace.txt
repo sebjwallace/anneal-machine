@@ -1,0 +1,4 @@
+rivalry 0.1, self-balancing off | cells on every 100 sweeps: 4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096, 0, 0, 1, 1, 0, 4096, 4096, 4096, 4096, 4096
+rivalry 0.35, self-balancing off | cells on every 100 sweeps: 28, 18, 10, 9, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 32, 1, 0, 0, 0
+rivalry 0.1, self-balancing on | cells on every 100 sweeps: 4096, 4096, 4096, 4096, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4093, 0, 0, 0, 0
+rivalry 0.35, self-balancing on | cells on every 100 sweeps: 23, 11, 9, 10, 20, 75, 138, 252, 398, 511, 602, 666, 695, 693, 674, 192, 417, 481, 583, 590, 613, 618, 574, 554, 558

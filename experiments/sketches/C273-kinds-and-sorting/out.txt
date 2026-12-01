@@ -1,0 +1,32 @@
+C273 · kinds and sorting · 64 × 64 wrapping sheet, no activity
+Stage 1 · becoming different kinds: signal 0.5 ± 0.01; each step (random order) a cell's signal moves 0.1 of the way to 1/(1+(n/0.35)^h), n = mean signal of neighbours within reach L; 400 steps; A = signal above 0.5; 3 sheets
+  per row: share A · A cells with no A neighbour · spacing (prominence) · cells changing kind in the last 50 steps · signal spread (lowest–highest)
+  reach 1, steepness 2 | A  38%  41%  40% · isolated 100% 100% 100% · spacing 64.0 (9.8), 64.0 (9.1), 32.0 (7.1) · changing 492, 376, 399 · signal 0.16–0.81, 0.16–0.82, 0.16–0.83
+  reach 1, steepness 4 | A  48%  48%  48% · isolated  92%  92%  91% · spacing 2.1 (1.9), 10.7 (1.8), 2.0 (2.3) · changing 48, 61, 52 · signal 0.01–1.00, 0.01–1.00, 0.01–1.00
+  reach 1, steepness 8 | A  48%  48%  48% · isolated  85%  87%  87% · spacing 2.0 (3.3), 2.0 (2.6), 2.0 (2.8) · changing 24, 41, 32 · signal 0.00–1.00, 0.00–1.00, 0.00–1.00
+  reach 2, steepness 2 | A   0%   0%   0% · isolated   0%   0%   0% · spacing 0.0 (0.0), 0.0 (0.0), 0.0 (0.0) · changing 0, 0, 0 · signal 0.42–0.42, 0.42–0.42, 0.42–0.42
+  reach 2, steepness 4 | A   0%   0%   0% · isolated   0%   0%   0% · spacing 0.0 (0.0), 0.0 (0.0), 0.0 (0.0) · changing 0, 0, 0 · signal 0.39–0.39, 0.39–0.39, 0.39–0.39
+  reach 2, steepness 8 | A  41%  42%  42% · isolated   4%   4%   4% · spacing 2.6 (11.0), 2.6 (10.9), 2.6 (11.6) · changing 40, 47, 42 · signal 0.01–0.99, 0.01–0.99, 0.01–1.00
+  reach 3, steepness 2 | A   0%   0%   0% · isolated   0%   0%   0% · spacing 0.0 (0.0), 0.0 (0.0), 0.0 (0.0) · changing 0, 0, 0 · signal 0.42–0.42, 0.42–0.42, 0.42–0.42
+  reach 3, steepness 4 | A   0%   0%   0% · isolated   0%   0%   0% · spacing 0.0 (0.0), 0.0 (0.0), 0.0 (0.0) · changing 0, 0, 0 · signal 0.39–0.39, 0.39–0.39, 0.39–0.39
+  reach 3, steepness 8 | A   0%   0%   0% · isolated   0%   0%   0% · spacing 0.0 (0.0), 0.0 (0.0), 0.0 (0.0) · changing 0, 0, 0 · signal 0.37–0.37, 0.37–0.37, 0.37–0.37
+
+Stage 2a · cells move: from Stage 1's sheets at reach 2, steepness 8; neighbouring cells swap, kept if total stickiness rises, else with probability e^(change/0.3); 2000 sweeps
+  per row, at sweeps 0, 100, 500, 2000: A clusters (largest as a share of A) · A touching B · B touching A
+  none       |    0:    2 (100%) · 100% · 100%  |   100:   56 ( 81%) · 100% ·  99%  |   500:   49 ( 89%) · 100% ·  99%  |  2000:   50 ( 88%) · 100% ·  99%
+  weak       |    0:    2 (100%) · 100% · 100%  |   100:   19 ( 38%) ·  76% ·  62%  |   500:   20 ( 25%) ·  60% ·  49%  |  2000:   16 ( 41%) ·  48% ·  38%
+  medium     |    0:    2 (100%) · 100% · 100%  |   100:   24 ( 17%) ·  82% ·  69%  |   500:   19 ( 21%) ·  71% ·  59%  |  2000:   14 ( 26%) ·  61% ·  49%
+  strong     |    0:    2 (100%) · 100% · 100%  |   100:   26 ( 18%) ·  86% ·  73%  |   500:   25 ( 15%) ·  84% ·  70%  |  2000:   25 ( 16%) ·  80% ·  67%
+  A stickier |    0:    2 (100%) · 100% · 100%  |   100:   33 ( 31%) ·  80% ·  70%  |   500:   36 ( 41%) ·  65% ·  54%  |  2000:   36 ( 56%) ·  55% ·  46%
+  B stickier |    0:    2 (100%) · 100% · 100%  |   100:   27 ( 61%) ·  81% ·  67%  |   500:   35 ( 48%) ·  67% ·  57%  |  2000:   39 ( 63%) ·  57% ·  47%
+
+Stage 2b · cells stay, connections sort: from the same sheets; each cell 8 connections to random cells within 4; a random connection is offered a random new partner within 4, kept by the same rule on that connection's stickiness; 2000 sweeps
+  per row, at sweeps 0, 100, 500, 2000: same-kind connections (chance) · largest A network joined by A–A connections (share of A) · largest B network (share of B)
+  none       |    0:  52% ( 51%) · 100% · 100%  |   100:  52% ( 51%) · 100% · 100%  |   500:  52% ( 51%) · 100% · 100%  |  2000:  52% ( 51%) · 100% · 100%
+  weak       |    0:  52% ( 51%) · 100% · 100%  |   100:  66% ( 51%) · 100% · 100%  |   500:  65% ( 51%) · 100% · 100%  |  2000:  65% ( 51%) · 100% · 100%
+  medium     |    0:  52% ( 51%) · 100% · 100%  |   100:  81% ( 51%) · 100% · 100%  |   500:  82% ( 51%) · 100% · 100%  |  2000:  82% ( 51%) · 100% · 100%
+  strong     |    0:  52% ( 51%) · 100% · 100%  |   100:  95% ( 51%) · 100% · 100%  |   500:  95% ( 51%) · 100% · 100%  |  2000:  95% ( 51%) · 100% · 100%
+  A stickier |    0:  52% ( 51%) · 100% · 100%  |   100:  59% ( 51%) · 100% · 100%  |   500:  59% ( 51%) · 100% · 100%  |  2000:  59% ( 51%) · 100% · 100%
+  B stickier |    0:  52% ( 51%) · 100% · 100%  |   100:  63% ( 51%) · 100% · 100%  |   500:  63% ( 51%) · 100% · 100%  |  2000:  63% ( 51%) · 100% · 100%
+
+(35 s)

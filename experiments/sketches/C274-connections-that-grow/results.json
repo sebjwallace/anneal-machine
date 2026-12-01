@@ -1,0 +1,1382 @@
+[
+ {
+  "alpha": 0,
+  "reach": 4,
+  "cap": null,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 18,
+    "top": 0.0189208984375,
+    "none": 0,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.18101253652762916,
+    "steps": 7.964542124542125
+   },
+   {
+    "made": 32768,
+    "max": 19,
+    "top": 0.01971435546875,
+    "none": 0,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.17194826378030154,
+    "steps": 7.947130647130646
+   },
+   {
+    "made": 32768,
+    "max": 18,
+    "top": 0.019378662109375,
+    "none": 3,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.1737366639969413,
+    "steps": 7.976007326007327
+   }
+  ]
+ },
+ {
+  "alpha": 0.5,
+  "reach": 4,
+  "cap": null,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 24,
+    "top": 0.0240478515625,
+    "none": 49,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.182468689056406,
+    "steps": 7.995836385836386
+   },
+   {
+    "made": 32768,
+    "max": 23,
+    "top": 0.02386474609375,
+    "none": 35,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.1785156025863611,
+    "steps": 7.954847374847375
+   },
+   {
+    "made": 32768,
+    "max": 25,
+    "top": 0.024169921875,
+    "none": 59,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.1821852680701846,
+    "steps": 7.93196581196581
+   }
+  ]
+ },
+ {
+  "alpha": 1,
+  "reach": 4,
+  "cap": null,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 33,
+    "top": 0.036163330078125,
+    "none": 318,
+    "hubs": 2,
+    "wavelength": 64,
+    "prominence": 1.5739120465552532,
+    "hubToHub": 0,
+    "hubChance": 0.00048828125,
+    "clustering": 0.2203358289718372,
+    "steps": 7.968583638583636
+   },
+   {
+    "made": 32768,
+    "max": 35,
+    "top": 0.036407470703125,
+    "none": 307,
+    "hubs": 6,
+    "wavelength": 10.666666666666666,
+    "prominence": 1.4342167989825807,
+    "hubToHub": 0.021739130434782608,
+    "hubChance": 0.00146484375,
+    "clustering": 0.21529912174626842,
+    "steps": 7.919365079365079
+   },
+   {
+    "made": 32768,
+    "max": 35,
+    "top": 0.03643798828125,
+    "none": 346,
+    "hubs": 4,
+    "wavelength": 10.666666666666666,
+    "prominence": 1.222558083169518,
+    "hubToHub": 0,
+    "hubChance": 0.0009765625,
+    "clustering": 0.2257822672377377,
+    "steps": 7.974065934065932
+   }
+  ]
+ },
+ {
+  "alpha": 1.5,
+  "reach": 4,
+  "cap": null,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 48,
+    "top": 0.054351806640625,
+    "none": 1030,
+    "hubs": 239,
+    "wavelength": 2.3703703703703702,
+    "prominence": 1.5987461141109938,
+    "hubToHub": 0.23914238592633316,
+    "hubChance": 0.058349609375,
+    "clustering": 0.32597593100974825,
+    "steps": 7.87995115995116
+   },
+   {
+    "made": 32768,
+    "max": 47,
+    "top": 0.054656982421875,
+    "none": 1000,
+    "hubs": 252,
+    "wavelength": 2.782608695652174,
+    "prominence": 1.3528846865306199,
+    "hubToHub": 0.25051546391752577,
+    "hubChance": 0.0615234375,
+    "clustering": 0.3307945535658835,
+    "steps": 7.874456654456653
+   },
+   {
+    "made": 32768,
+    "max": 48,
+    "top": 0.054962158203125,
+    "none": 1035,
+    "hubs": 243,
+    "wavelength": 4.571428571428571,
+    "prominence": 1.4323309333858003,
+    "hubToHub": 0.22550052687038988,
+    "hubChance": 0.059326171875,
+    "clustering": 0.3254553055857488,
+    "steps": 7.908217338217336
+   }
+  ]
+ },
+ {
+  "alpha": 2,
+  "reach": 4,
+  "cap": null,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 48,
+    "top": 0.059539794921875,
+    "none": 1775,
+    "hubs": 483,
+    "wavelength": 2.909090909090909,
+    "prominence": 1.3949265949090317,
+    "hubToHub": 0.5531914893617021,
+    "hubChance": 0.117919921875,
+    "clustering": 0.4161432847032062,
+    "steps": 7.840818070818071
+   },
+   {
+    "made": 32768,
+    "max": 48,
+    "top": 0.059539794921875,
+    "none": 1726,
+    "hubs": 477,
+    "wavelength": 6.4,
+    "prominence": 1.7681478338769923,
+    "hubToHub": 0.5161538461538462,
+    "hubChance": 0.116455078125,
+    "clustering": 0.4229199552364113,
+    "steps": 7.815506715506716
+   },
+   {
+    "made": 32768,
+    "max": 48,
+    "top": 0.0594482421875,
+    "none": 1726,
+    "hubs": 473,
+    "wavelength": 4,
+    "prominence": 1.5141609631412836,
+    "hubToHub": 0.5412621359223301,
+    "hubChance": 0.115478515625,
+    "clustering": 0.40536234619148953,
+    "steps": 7.8690354090354075
+   }
+  ]
+ },
+ {
+  "alpha": 0,
+  "reach": 4,
+  "cap": 32,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 19,
+    "top": 0.01873779296875,
+    "none": 1,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.16973536865316338,
+    "steps": 7.982698412698414
+   },
+   {
+    "made": 32768,
+    "max": 19,
+    "top": 0.019012451171875,
+    "none": 0,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.16819116657471966,
+    "steps": 7.960073260073261
+   },
+   {
+    "made": 32768,
+    "max": 19,
+    "top": 0.018951416015625,
+    "none": 1,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.17194823051671076,
+    "steps": 7.948681318681318
+   }
+  ]
+ },
+ {
+  "alpha": 0.5,
+  "reach": 4,
+  "cap": 32,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 26,
+    "top": 0.02392578125,
+    "none": 40,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.1859929997808041,
+    "steps": 8.007936507936506
+   },
+   {
+    "made": 32768,
+    "max": 23,
+    "top": 0.024078369140625,
+    "none": 37,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.18142676200590185,
+    "steps": 7.95009768009768
+   },
+   {
+    "made": 32768,
+    "max": 24,
+    "top": 0.02410888671875,
+    "none": 51,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.1897226833891945,
+    "steps": 7.936666666666667
+   }
+  ]
+ },
+ {
+  "alpha": 1,
+  "reach": 4,
+  "cap": 32,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.035308837890625,
+    "none": 346,
+    "hubs": 6,
+    "wavelength": 2.4615384615384617,
+    "prominence": 1.2227825776083892,
+    "hubToHub": 0,
+    "hubChance": 0.00146484375,
+    "clustering": 0.2179504091136559,
+    "steps": 7.903076923076924
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.035614013671875,
+    "none": 329,
+    "hubs": 5,
+    "wavelength": 21.333333333333332,
+    "prominence": 1.5112841134790025,
+    "hubToHub": 0,
+    "hubChance": 0.001220703125,
+    "clustering": 0.21831415270376384,
+    "steps": 7.935506715506716
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.03558349609375,
+    "none": 337,
+    "hubs": 5,
+    "wavelength": 12.8,
+    "prominence": 1.5978661410259014,
+    "hubToHub": 0.0392156862745098,
+    "hubChance": 0.001220703125,
+    "clustering": 0.21892627357037192,
+    "steps": 7.932783882783882
+   }
+  ]
+ },
+ {
+  "alpha": 1.5,
+  "reach": 4,
+  "cap": 32,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 975,
+    "hubs": 256,
+    "wavelength": 6.4,
+    "prominence": 1.5320513297467322,
+    "hubToHub": 0.22476840565577766,
+    "hubChance": 0.0625,
+    "clustering": 0.2911105500377601,
+    "steps": 7.8710307767464585
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 1032,
+    "hubs": 267,
+    "wavelength": 3.764705882352941,
+    "prominence": 1.3769737995214761,
+    "hubToHub": 0.2472606002858504,
+    "hubChance": 0.065185546875,
+    "clustering": 0.2951393765546659,
+    "steps": 7.851758671226183
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 980,
+    "hubs": 252,
+    "wavelength": 7.111111111111111,
+    "prominence": 1.368265789024381,
+    "hubToHub": 0.2214393558127831,
+    "hubChance": 0.0615234375,
+    "clustering": 0.31406053189395633,
+    "steps": 7.942661782661783
+   }
+  ]
+ },
+ {
+  "alpha": 2,
+  "reach": 4,
+  "cap": 32,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 1592,
+    "hubs": 637,
+    "wavelength": 2.2857142857142856,
+    "prominence": 1.3410607438222228,
+    "hubToHub": 0.5976342834981578,
+    "hubChance": 0.155517578125,
+    "clustering": 0.3780074398646887,
+    "steps": 7.932311263132176
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 1671,
+    "hubs": 643,
+    "wavelength": 6.4,
+    "prominence": 1.4144532000345698,
+    "hubToHub": 0.6013263116832456,
+    "hubChance": 0.156982421875,
+    "clustering": 0.3706592997236702,
+    "steps": 7.845946275946277
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 1677,
+    "hubs": 635,
+    "wavelength": 6.4,
+    "prominence": 1.5497065178269267,
+    "hubToHub": 0.5956435643564356,
+    "hubChance": 0.155029296875,
+    "clustering": 0.3727401656794042,
+    "steps": 7.896556776556777
+   }
+  ]
+ },
+ {
+  "alpha": 0,
+  "reach": 16,
+  "cap": null,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 20,
+    "top": 0.020294189453125,
+    "none": 2,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.011918800067817743,
+    "steps": 3.438192918192918
+   },
+   {
+    "made": 32768,
+    "max": 20,
+    "top": 0.02099609375,
+    "none": 0,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.013053718326225093,
+    "steps": 3.418461538461538
+   },
+   {
+    "made": 32768,
+    "max": 20,
+    "top": 0.020782470703125,
+    "none": 4,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.011076710935484275,
+    "steps": 3.427252747252747
+   }
+  ]
+ },
+ {
+  "alpha": 0.5,
+  "reach": 16,
+  "cap": null,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 28,
+    "top": 0.0286865234375,
+    "none": 51,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.014129251160499099,
+    "steps": 3.40903540903541
+   },
+   {
+    "made": 32768,
+    "max": 27,
+    "top": 0.02740478515625,
+    "none": 55,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.010415663201401177,
+    "steps": 3.442576312576313
+   },
+   {
+    "made": 32768,
+    "max": 25,
+    "top": 0.02764892578125,
+    "none": 60,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.01233517255709826,
+    "steps": 3.46067155067155
+   }
+  ]
+ },
+ {
+  "alpha": 1,
+  "reach": 16,
+  "cap": null,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 91,
+    "top": 0.058135986328125,
+    "none": 471,
+    "hubs": 91,
+    "wavelength": 4.923076923076923,
+    "prominence": 1.3394041601783067,
+    "hubToHub": 0.10762942779291552,
+    "hubChance": 0.022216796875,
+    "clustering": 0.01876943023874414,
+    "steps": 3.4097802197802194
+   },
+   {
+    "made": 32768,
+    "max": 64,
+    "top": 0.059234619140625,
+    "none": 469,
+    "hubs": 100,
+    "wavelength": 21.333333333333332,
+    "prominence": 1.2784191589204152,
+    "hubToHub": 0.12420785804816223,
+    "hubChance": 0.0244140625,
+    "clustering": 0.01762708863318785,
+    "steps": 3.3811965811965807
+   },
+   {
+    "made": 32768,
+    "max": 74,
+    "top": 0.05609130859375,
+    "none": 469,
+    "hubs": 92,
+    "wavelength": 10.666666666666666,
+    "prominence": 1.4629681139493016,
+    "hubToHub": 0.13598901098901098,
+    "hubChance": 0.0224609375,
+    "clustering": 0.01689679403056843,
+    "steps": 3.361892551892552
+   }
+  ]
+ },
+ {
+  "alpha": 1.5,
+  "reach": 16,
+  "cap": null,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 725,
+    "top": 0.38299560546875,
+    "none": 1513,
+    "hubs": 183,
+    "wavelength": 32,
+    "prominence": 1.6021326523490051,
+    "hubToHub": 0.6601123595505618,
+    "hubChance": 0.044677734375,
+    "clustering": 0.2012494354527015,
+    "steps": 2.8742735042735044
+   },
+   {
+    "made": 32768,
+    "max": 681,
+    "top": 0.347076416015625,
+    "none": 1489,
+    "hubs": 180,
+    "wavelength": 8,
+    "prominence": 1.308164266590099,
+    "hubToHub": 0.613588110403397,
+    "hubChance": 0.0439453125,
+    "clustering": 0.15215130973621047,
+    "steps": 2.951501831501832
+   },
+   {
+    "made": 32768,
+    "max": 734,
+    "top": 0.36505126953125,
+    "none": 1532,
+    "hubs": 181,
+    "wavelength": 3.0476190476190474,
+    "prominence": 1.3348903665038823,
+    "hubToHub": 0.611271676300578,
+    "hubChance": 0.044189453125,
+    "clustering": 0.17086410043310732,
+    "steps": 2.903907203907204
+   }
+  ]
+ },
+ {
+  "alpha": 2,
+  "reach": 16,
+  "cap": null,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 783,
+    "top": 0.764801025390625,
+    "none": 2697,
+    "hubs": 80,
+    "wavelength": 6.4,
+    "prominence": 1.4132161370911933,
+    "hubToHub": 0.8747993579454254,
+    "hubChance": 0.01953125,
+    "clustering": 0.4862510233939317,
+    "steps": 2.663663003663004
+   },
+   {
+    "made": 32768,
+    "max": 788,
+    "top": 0.771820068359375,
+    "none": 2724,
+    "hubs": 74,
+    "wavelength": 4.923076923076923,
+    "prominence": 1.3437092131219994,
+    "hubToHub": 0.8330658105939005,
+    "hubChance": 0.01806640625,
+    "clustering": 0.4853676872596302,
+    "steps": 2.6761480214948707
+   },
+   {
+    "made": 32768,
+    "max": 784,
+    "top": 0.75079345703125,
+    "none": 2743,
+    "hubs": 83,
+    "wavelength": 8,
+    "prominence": 1.302052260053943,
+    "hubToHub": 0.8348484848484848,
+    "hubChance": 0.020263671875,
+    "clustering": 0.45752906327515097,
+    "steps": 2.6695482295482296
+   }
+  ]
+ },
+ {
+  "alpha": 0,
+  "reach": 16,
+  "cap": 32,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 19,
+    "top": 0.0203857421875,
+    "none": 1,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.011622369655282056,
+    "steps": 3.463089133089133
+   },
+   {
+    "made": 32768,
+    "max": 18,
+    "top": 0.020965576171875,
+    "none": 4,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.010781785466754606,
+    "steps": 3.3931501831501834
+   },
+   {
+    "made": 32768,
+    "max": 22,
+    "top": 0.021209716796875,
+    "none": 0,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.012498541876602997,
+    "steps": 3.4382783882783876
+   }
+  ]
+ },
+ {
+  "alpha": 0.5,
+  "reach": 16,
+  "cap": 32,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.02825927734375,
+    "none": 67,
+    "hubs": 1,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0.000244140625,
+    "clustering": 0.010749645589586791,
+    "steps": 3.43059829059829
+   },
+   {
+    "made": 32768,
+    "max": 27,
+    "top": 0.02789306640625,
+    "none": 69,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.010408590031357792,
+    "steps": 3.433036150464093
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.02801513671875,
+    "none": 75,
+    "hubs": 1,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0.000244140625,
+    "clustering": 0.012436532988099396,
+    "steps": 3.45985347985348
+   }
+  ]
+ },
+ {
+  "alpha": 1,
+  "reach": 16,
+  "cap": 32,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 454,
+    "hubs": 89,
+    "wavelength": 8,
+    "prominence": 1.388722415777842,
+    "hubToHub": 0.08671328671328671,
+    "hubChance": 0.021728515625,
+    "clustering": 0.020090075469066288,
+    "steps": 3.3657142857142857
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 419,
+    "hubs": 91,
+    "wavelength": 3.3684210526315788,
+    "prominence": 1.3249977427622084,
+    "hubToHub": 0.06986301369863014,
+    "hubChance": 0.022216796875,
+    "clustering": 0.0187114338744418,
+    "steps": 3.432857142857143
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 431,
+    "hubs": 74,
+    "wavelength": 5.333333333333333,
+    "prominence": 1.444714159323514,
+    "hubToHub": 0.06540447504302926,
+    "hubChance": 0.01806640625,
+    "clustering": 0.019027198059507113,
+    "steps": 3.4020151441133364
+   }
+  ]
+ },
+ {
+  "alpha": 1.5,
+  "reach": 16,
+  "cap": 32,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 1176,
+    "hubs": 534,
+    "wavelength": 12.8,
+    "prominence": 1.3555367731711194,
+    "hubToHub": 0.5233778625954199,
+    "hubChance": 0.13037109375,
+    "clustering": 0.026265243053131517,
+    "steps": 3.41202052284388
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 1141,
+    "hubs": 547,
+    "wavelength": 16,
+    "prominence": 1.375857253701626,
+    "hubToHub": 0.5389595375722543,
+    "hubChance": 0.133544921875,
+    "clustering": 0.03058251034798308,
+    "steps": 3.3771372740595993
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 1126,
+    "hubs": 533,
+    "wavelength": 5.333333333333333,
+    "prominence": 1.3729700281161175,
+    "hubToHub": 0.517550058892815,
+    "hubChance": 0.130126953125,
+    "clustering": 0.025499584315919283,
+    "steps": 3.3763003663003657
+   }
+  ]
+ },
+ {
+  "alpha": 2,
+  "reach": 16,
+  "cap": 32,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 1816,
+    "hubs": 837,
+    "wavelength": 12.8,
+    "prominence": 1.4653120960429038,
+    "hubToHub": 0.8249509137592509,
+    "hubChance": 0.204345703125,
+    "clustering": 0.029728754334125293,
+    "steps": 3.340876893014167
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 1838,
+    "hubs": 832,
+    "wavelength": 4.571428571428571,
+    "prominence": 1.4571825327316097,
+    "hubToHub": 0.8078389507396675,
+    "hubChance": 0.203125,
+    "clustering": 0.03056666053230903,
+    "steps": 3.320090376160235
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 1784,
+    "hubs": 836,
+    "wavelength": 32,
+    "prominence": 1.8036181140398089,
+    "hubToHub": 0.8099210487114554,
+    "hubChance": 0.2041015625,
+    "clustering": 0.031606847523852684,
+    "steps": 3.33985347985348
+   }
+  ]
+ },
+ {
+  "alpha": 0,
+  "reach": "sheet",
+  "cap": null,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 20,
+    "top": 0.020660400390625,
+    "none": 2,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.0032286573611894505,
+    "steps": 3.3178266178266176
+   },
+   {
+    "made": 32768,
+    "max": 18,
+    "top": 0.020599365234375,
+    "none": 0,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.003938596896852504,
+    "steps": 3.295824175824176
+   },
+   {
+    "made": 32768,
+    "max": 20,
+    "top": 0.0206298828125,
+    "none": 0,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.004751831059439933,
+    "steps": 3.2502442002442002
+   }
+  ]
+ },
+ {
+  "alpha": 0.5,
+  "reach": "sheet",
+  "cap": null,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 28,
+    "top": 0.028350830078125,
+    "none": 70,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.003859185904342954,
+    "steps": 3.2478144078144084
+   },
+   {
+    "made": 32768,
+    "max": 26,
+    "top": 0.02734375,
+    "none": 52,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.004575356143950853,
+    "steps": 3.2749816849816846
+   },
+   {
+    "made": 32768,
+    "max": 31,
+    "top": 0.02734375,
+    "none": 61,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.00372421212012138,
+    "steps": 3.242234432234433
+   }
+  ]
+ },
+ {
+  "alpha": 1,
+  "reach": "sheet",
+  "cap": null,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 78,
+    "top": 0.0582275390625,
+    "none": 456,
+    "hubs": 88,
+    "wavelength": 10.666666666666666,
+    "prominence": 1.3938873275465926,
+    "hubToHub": 0.13043478260869565,
+    "hubChance": 0.021484375,
+    "clustering": 0.006191339500246945,
+    "steps": 3.191538461538462
+   },
+   {
+    "made": 32768,
+    "max": 78,
+    "top": 0.058624267578125,
+    "none": 493,
+    "hubs": 82,
+    "wavelength": 64,
+    "prominence": 1.8363266018093916,
+    "hubToHub": 0.09969788519637462,
+    "hubChance": 0.02001953125,
+    "clustering": 0.006656233487863814,
+    "steps": 3.195676599902296
+   },
+   {
+    "made": 32768,
+    "max": 66,
+    "top": 0.055694580078125,
+    "none": 446,
+    "hubs": 91,
+    "wavelength": 21.333333333333332,
+    "prominence": 1.5419938130692967,
+    "hubToHub": 0.1070931849791377,
+    "hubChance": 0.022216796875,
+    "clustering": 0.00623022258253709,
+    "steps": 3.2135531135531137
+   }
+  ]
+ },
+ {
+  "alpha": 1.5,
+  "reach": "sheet",
+  "cap": null,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 2619,
+    "top": 0.51995849609375,
+    "none": 1596,
+    "hubs": 131,
+    "wavelength": 10.666666666666666,
+    "prominence": 1.3766703203246597,
+    "hubToHub": 0.6566731141199227,
+    "hubChance": 0.031982421875,
+    "clustering": 0.1939236915241294,
+    "steps": 2.321501831501832
+   },
+   {
+    "made": 32768,
+    "max": 4007,
+    "top": 0.630828857421875,
+    "none": 1778,
+    "hubs": 90,
+    "wavelength": 32,
+    "prominence": 1.5535123926261627,
+    "hubToHub": 0.6775067750677507,
+    "hubChance": 0.02197265625,
+    "clustering": 0.5096783399313635,
+    "steps": 2.0517216117216117
+   },
+   {
+    "made": 32768,
+    "max": 3730,
+    "top": 0.540740966796875,
+    "none": 1638,
+    "hubs": 116,
+    "wavelength": 4.266666666666667,
+    "prominence": 1.3020778555373584,
+    "hubToHub": 0.6622222222222223,
+    "hubChance": 0.0283203125,
+    "clustering": 0.3400513471072838,
+    "steps": 2.131733821733822
+   }
+  ]
+ },
+ {
+  "alpha": 2,
+  "reach": "sheet",
+  "cap": null,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 4095,
+    "top": 0.931640625,
+    "none": 2956,
+    "hubs": 15,
+    "wavelength": 3.0476190476190474,
+    "prominence": 1.2818862420291044,
+    "hubToHub": 0.9298245614035088,
+    "hubChance": 0.003662109375,
+    "clustering": 0.9498779820845046,
+    "steps": 1.9978632478632476
+   },
+   {
+    "made": 32768,
+    "max": 4095,
+    "top": 0.935455322265625,
+    "none": 3004,
+    "hubs": 13,
+    "wavelength": 10.666666666666666,
+    "prominence": 1.3463195900815468,
+    "hubToHub": 0.9381443298969072,
+    "hubChance": 0.003173828125,
+    "clustering": 0.9748295586595803,
+    "steps": 1.997863247863248
+   },
+   {
+    "made": 32768,
+    "max": 4095,
+    "top": 0.93768310546875,
+    "none": 3029,
+    "hubs": 12,
+    "wavelength": 64,
+    "prominence": 2.1123129885821625,
+    "hubToHub": 0.9101123595505618,
+    "hubChance": 0.0029296875,
+    "clustering": 0.9688087123538607,
+    "steps": 1.997765567765568
+   }
+  ]
+ },
+ {
+  "alpha": 0,
+  "reach": "sheet",
+  "cap": 32,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 21,
+    "top": 0.020416259765625,
+    "none": 1,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.004708054357109148,
+    "steps": 3.28971916971917
+   },
+   {
+    "made": 32768,
+    "max": 20,
+    "top": 0.021148681640625,
+    "none": 2,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.004841337979200265,
+    "steps": 3.348095238095238
+   },
+   {
+    "made": 32768,
+    "max": 20,
+    "top": 0.020538330078125,
+    "none": 0,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.004008047513622376,
+    "steps": 3.3199023199023197
+   }
+  ]
+ },
+ {
+  "alpha": 0.5,
+  "reach": "sheet",
+  "cap": 32,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.027923583984375,
+    "none": 74,
+    "hubs": 1,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0.000244140625,
+    "clustering": 0.005084778569382344,
+    "steps": 3.246202686202687
+   },
+   {
+    "made": 32768,
+    "max": 29,
+    "top": 0.02764892578125,
+    "none": 64,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.00519196209017001,
+    "steps": 3.2825763125763125
+   },
+   {
+    "made": 32768,
+    "max": 28,
+    "top": 0.027252197265625,
+    "none": 76,
+    "hubs": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "hubToHub": 0,
+    "hubChance": 0,
+    "clustering": 0.003702176507988138,
+    "steps": 3.314114774114774
+   }
+  ]
+ },
+ {
+  "alpha": 1,
+  "reach": "sheet",
+  "cap": 32,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 471,
+    "hubs": 109,
+    "wavelength": 12.8,
+    "prominence": 1.485385135263772,
+    "hubToHub": 0.10225921521997622,
+    "hubChance": 0.026611328125,
+    "clustering": 0.007439119109756091,
+    "steps": 3.2270695970695975
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 453,
+    "hubs": 112,
+    "wavelength": 32,
+    "prominence": 1.8629432529022536,
+    "hubToHub": 0.09473684210526316,
+    "hubChance": 0.02734375,
+    "clustering": 0.005218297214686114,
+    "steps": 3.2700732600732607
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 443,
+    "hubs": 101,
+    "wavelength": 3.2,
+    "prominence": 1.3834300211625907,
+    "hubToHub": 0.10838709677419354,
+    "hubChance": 0.024658203125,
+    "clustering": 0.00413123367942831,
+    "steps": 3.193748473748474
+   }
+  ]
+ },
+ {
+  "alpha": 1.5,
+  "reach": "sheet",
+  "cap": 32,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 1167,
+    "hubs": 578,
+    "wavelength": 9.142857142857142,
+    "prominence": 1.4122201457416381,
+    "hubToHub": 0.5668122270742358,
+    "hubChance": 0.14111328125,
+    "clustering": 0.01108489323229727,
+    "steps": 3.18040293040293
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 1165,
+    "hubs": 536,
+    "wavelength": 4.266666666666667,
+    "prominence": 1.6894212033130207,
+    "hubToHub": 0.5147093433749117,
+    "hubChance": 0.130859375,
+    "clustering": 0.009558176845550919,
+    "steps": 3.1090964590964587
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 1159,
+    "hubs": 560,
+    "wavelength": 64,
+    "prominence": 1.5144229349130764,
+    "hubToHub": 0.5452127659574468,
+    "hubChance": 0.13671875,
+    "clustering": 0.008750877765500683,
+    "steps": 3.2086000488639144
+   }
+  ]
+ },
+ {
+  "alpha": 2,
+  "reach": "sheet",
+  "cap": 32,
+  "rows": [
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 1840,
+    "hubs": 853,
+    "wavelength": 64,
+    "prominence": 1.5361634315271893,
+    "hubToHub": 0.8348065497753949,
+    "hubChance": 0.208251953125,
+    "clustering": 0.009698544515552562,
+    "steps": 3.115873015873015
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 1834,
+    "hubs": 850,
+    "wavelength": 32,
+    "prominence": 1.6781567622957345,
+    "hubToHub": 0.8275462962962963,
+    "hubChance": 0.20751953125,
+    "clustering": 0.011058187824126714,
+    "steps": 3.19723986321446
+   },
+   {
+    "made": 32768,
+    "max": 32,
+    "top": 0.0400390625,
+    "none": 1819,
+    "hubs": 832,
+    "wavelength": 32,
+    "prominence": 1.4399763338572606,
+    "hubToHub": 0.8142793262781338,
+    "hubChance": 0.203125,
+    "clustering": 0.008446421703700493,
+    "steps": 3.099755740107474
+   }
+  ]
+ }
+]

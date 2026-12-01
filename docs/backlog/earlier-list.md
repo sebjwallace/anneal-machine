@@ -1,4 +1,4 @@
-# Backlog: things to fix or try (as of C24)
+# Earlier backlog (single list, as of C91; archived 2026-12-01 when the backlog became a folder)
 
 Grouped by where they came up. Nothing here is started.
 

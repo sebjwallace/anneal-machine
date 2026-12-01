@@ -1,0 +1,21 @@
+C263 · conserved activity · 64 × 64 sheet, 100 local memories of 48 (patch 8), gates r 4 (t 0.5), inhibition β 1, temperature 0.25; conserved: a fixed number of free tokens, a cell on only while holding one, a move passes a token from an on cell a to an off cell b (local: within r; global: anywhere) with probability σ((drive b − drive a) / temperature); one sweep = one attempt per token; tokens start scattered; 200 sweeps; 16 trials
+
+Scenario 1 · X cued (16 cells from a corner); at sweeps 10, 50, 200: X's recall · free activity near X (within 8 of its centre) · strain on the sheet; and free cells on
+  baseline (not conserved)  |  10:  28% ·  64% ·   5 ·  14 on  |   50:  33% ·  57% ·   5 ·  16 on  |  200:  44% ·  68% ·   5 ·  19 on
+  local, 16 tokens          |  10:   2% ·   6% ·   3 ·  16 on  |   50:   3% ·   7% ·   2 ·  16 on  |  200:   4% ·   8% ·   2 ·  16 on
+  global, 16 tokens         |  10:   1% ·   4% ·   3 ·  16 on  |   50:   4% ·   9% ·   3 ·  16 on  |  200:   9% ·  18% ·   3 ·  16 on
+  local, 64 tokens          |  10:   4% ·   5% ·   5 ·  64 on  |   50:   8% ·   5% ·   4 ·  64 on  |  200:  13% ·   7% ·   4 ·  64 on
+  global, 64 tokens         |  10:   8% ·   6% ·   5 ·  64 on  |   50:  16% ·   9% ·   7 ·  64 on  |  200:  30% ·  16% ·   7 ·  64 on
+  local, 256 tokens         |  10:  21% ·   5% ·  55 · 256 on  |   50:  30% ·   5% ·  40 · 256 on  |  200:  34% ·   5% ·  31 · 256 on
+  global, 256 tokens        |  10:  18% ·   5% ·  60 · 256 on  |   50:  36% ·   6% ·  61 · 256 on  |  200:  49% ·   8% ·  59 · 256 on
+
+Scenario 2 · X and Y far apart (centres 24+ apart), both cued; at sweep 200: X's recall · Y's recall · unevenness (bigger − smaller, per trial) · free activity near either · free cells on
+  baseline (not conserved)  |  35% ·  40% ·  37% ·  86% ·  27 on
+  local, 16 tokens          |   2% ·   3% ·   3% ·  12% ·  16 on
+  global, 16 tokens         |   6% ·   9% ·   7% ·  30% ·  16 on
+  local, 64 tokens          |  11% ·   9% ·   7% ·  12% ·  64 on
+  global, 64 tokens         |  20% ·  27% ·  21% ·  25% ·  64 on
+  local, 256 tokens         |  37% ·  38% ·  19% ·  11% · 256 on
+  global, 256 tokens        |  56% ·  55% ·  27% ·  16% · 256 on
+
+(19 s)

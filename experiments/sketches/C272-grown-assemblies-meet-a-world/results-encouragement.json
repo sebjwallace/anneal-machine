@@ -1,0 +1,74 @@
+[
+ {
+  "arm": "encouragement",
+  "trial": 0,
+  "after": 50,
+  "worldGates": 831,
+  "outside": 447,
+  "own": 0.6329365079365077,
+  "partner": 0.3215608465608466,
+  "other": 0.3084793871252204,
+  "outsideOn": 10.263888888888891,
+  "pulled": null
+ },
+ {
+  "arm": "encouragement",
+  "trial": 0,
+  "after": 300,
+  "worldGates": 1449,
+  "outside": 820,
+  "own": 0.75,
+  "partner": 0.45507605820105823,
+  "other": 0.5279552469135803,
+  "outsideOn": 16.958333333333332,
+  "pulled": null
+ },
+ {
+  "arm": "encouragement",
+  "trial": 1,
+  "after": 50,
+  "worldGates": 744,
+  "outside": 380,
+  "own": 0.6607142857142856,
+  "partner": 0.23125000000000004,
+  "other": 0.3181916887125221,
+  "outsideOn": 7.647222222222221,
+  "pulled": null
+ },
+ {
+  "arm": "encouragement",
+  "trial": 1,
+  "after": 300,
+  "worldGates": 1351,
+  "outside": 771,
+  "own": 0.7063492063492062,
+  "partner": 0.5262731481481482,
+  "other": 0.5502154982363315,
+  "outsideOn": 16.568055555555556,
+  "pulled": null
+ },
+ {
+  "arm": "encouragement",
+  "trial": 2,
+  "after": 50,
+  "worldGates": 830,
+  "outside": 443,
+  "own": 0.5674603174603174,
+  "partner": 0.39898148148148144,
+  "other": 0.30549823633156975,
+  "outsideOn": 10.243055555555555,
+  "pulled": null
+ },
+ {
+  "arm": "encouragement",
+  "trial": 2,
+  "after": 300,
+  "worldGates": 1391,
+  "outside": 757,
+  "own": 0.73015873015873,
+  "partner": 0.6179166666666666,
+  "other": 0.5273528439153439,
+  "outsideOn": 15.675000000000002,
+  "pulled": null
+ }
+]

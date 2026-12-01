@@ -1,0 +1,17 @@
+C259 · heat that spreads · C255's sheet (100 local memories of 48 cells, gates within r 4, t 0.5, local inhibition β 1 between non-partners); heat: +1 per strained cell per sweep, spreads 0.2 towards its four neighbours' average, cools 0.1; each cell's temperature = 0.25 + k × heat; 200 sweeps; 16 trials; strain read within 16 of the cued memories
+
+Part A · two overlapping memories cued from their far corners (294 candidate pairs)
+   k  | facing half: first · second | stretch: first · second · empty | strain | heat: total · distance from midpoint (heat vs active) | churn per sweep: near midpoint · elsewhere
+    0 |  42% ·  31%               |  19% ·  13% ·  67%          |   14.1 |    0.0 ·   – vs 7.4                     | 0.013 · 0.019
+  0.5 |  34% ·  33%               |  15% ·  16% ·  68%          |   14.5 |  132.6 · 7.0 vs 8.3                     | 0.068 · 0.057
+    1 |  25% ·  29%               |  13% ·  13% ·  74%          |   12.6 |  111.6 · 7.2 vs 7.5                     | 0.093 · 0.089
+    2 |  18% ·  21%               |   9% ·   9% ·  81%          |   14.8 |  138.5 · 7.4 vs 8.3                     | 0.114 · 0.154
+
+Part B · one memory, corner third held
+   k  | recall near · far | spill | strain | heat (total)
+    0 |  51% ·  28%       | 0.09 |    3.4 | 0.0
+  0.5 |  48% ·  23%       | 0.08 |    3.5 | 31.3
+    1 |  48% ·  20%       | 0.14 |    5.1 | 46.3
+    2 |  41% ·   9%       | 0.15 |    6.3 | 55.8
+
+(41 s)

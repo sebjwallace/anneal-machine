@@ -1,0 +1,16 @@
+C277 · balance, rivalry and memories · C269 Part 3's sheet (100 memories of 48, patch 8, gates r 8, t 0.5; recovery 0.95; temperature 0.35); 40 memories flashed 20 sweeps each at staggered times; 3000 sweeps after the last release; rivalry within 4 at β; self-balancing off; 3 sheets
+per row: per sheet, memories lit at the end (switched on / off in the last 1,000 sweeps; different memories lit in that time) → label · lit memories every 500 sweeps (sheet 0)
+  rivalry 0    · tiring 0    | 100 (+0 −0; 100) latched |  99 (+0 −0; 99) latched | 100 (+0 −0; 100) latched | sheet 0: 100, 100, 100, 100, 100, 100
+  rivalry 0    · tiring 0.02 |  64 (+46 −37; 64) circulating |   0 (+0 −0; 0) dark |  13 (+5 −4; 13) circulating | sheet 0: 84, 63, 64, 55, 38, 64
+  rivalry 0    · tiring 0.1  |   0 (+0 −0; 0) dark |   0 (+0 −0; 0) dark |   0 (+0 −0; 0) dark | sheet 0: 0, 0, 0, 0, 0, 0
+  rivalry 0.25 · tiring 0    |  90 (+0 −0; 90) latched |  91 (+0 −0; 91) latched |  96 (+0 −0; 96) latched | sheet 0: 90, 90, 90, 90, 90, 90
+  rivalry 0.25 · tiring 0.02 |   0 (+0 −0; 0) dark |   0 (+0 −0; 0) dark |   0 (+0 −0; 0) dark | sheet 0: 40, 0, 0, 0, 0, 0
+  rivalry 0.25 · tiring 0.1  |   0 (+0 −0; 0) dark |   0 (+0 −0; 0) dark |   0 (+0 −0; 0) dark | sheet 0: 0, 0, 0, 0, 0, 0
+  rivalry 0.5  · tiring 0    |  85 (+3 −0; 85) circulating |  85 (+0 −0; 85) still |  94 (+1 −1; 94) circulating | sheet 0: 82, 82, 82, 82, 85, 85
+  rivalry 0.5  · tiring 0.02 |   0 (+0 −0; 0) dark |   0 (+0 −0; 0) dark |   0 (+0 −0; 0) dark | sheet 0: 0, 0, 0, 0, 0, 0
+  rivalry 0.5  · tiring 0.1  |   0 (+0 −0; 0) dark |   0 (+0 −0; 0) dark |   0 (+0 −0; 0) dark | sheet 0: 0, 0, 0, 0, 0, 0
+  rivalry 1    · tiring 0    |  50 (+1 −2; 51) circulating |  60 (+5 −4; 61) circulating |  68 (+1 −2; 69) circulating | sheet 0: 51, 50, 50, 51, 51, 50
+  rivalry 1    · tiring 0.02 |   0 (+0 −0; 0) dark |   0 (+0 −0; 0) dark |   0 (+0 −0; 0) dark | sheet 0: 0, 0, 0, 0, 0, 0
+  rivalry 1    · tiring 0.1  |   0 (+0 −0; 0) dark |   0 (+0 −0; 0) dark |   0 (+0 −0; 0) dark | sheet 0: 0, 0, 0, 0, 0, 0
+
+(224 s)

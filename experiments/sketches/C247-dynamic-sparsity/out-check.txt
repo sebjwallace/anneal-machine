@@ -1,0 +1,8 @@
+C247 check (added after the first run) · 150 trials, fresh seeds · end recall near · far, and best
+  scattered memories, r = 16:
+    fixed 16              | end  48% ·  32% | best  46%
+    loosening 1 → 16      | end  49% ·  31% | best  45%
+  local memories, r = 8:
+    fixed 16              | end  60% ·  54% | best  60%
+    following activity    | end  58% ·  51% | best  57%
+    loosening 1 → 16      | end  56% ·  50% | best  56%

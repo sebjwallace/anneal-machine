@@ -1,0 +1,28 @@
+C265 · what sets a memory's rhythm · local memories on a 64 × 64 sheet, gates r 8 (t 0.5), temperature 0.25, no inhibition; tiring 0.25 (recovery 0.95) on every free cell; one memory cued, no push; 1200 sweeps, the first 200 not read
+
+Part 1 · one thing changed at a time from the base (test memory of 48 in a patch of 8, half cued, among 100 others); 8 trials each
+size:
+  24         | period   50 (middle half 33–203) · rhythm 0.50 · on 26% · per trial 32, 86, 203, 54, 32, 350, 33, 46
+  48         | period 65.5 (middle half 54–86) · rhythm 0.66 · on 50% · per trial 57, 86, 53, 74, 54, 88, 81, 42
+  96         | period   95 (middle half 88–115) · rhythm 0.70 · on 63% · per trial 88, 78, 104, 100, 88, 90, 122, 115
+spread (patch radius):
+  5          | period  102 (middle half 99–107) · rhythm 0.80 · on 63% · per trial 91, 106, 107, 96, 99, 103, 101, 112
+  8          | period 65.5 (middle half 54–86) · rhythm 0.66 · on 50% · per trial 57, 86, 53, 74, 54, 88, 81, 42
+  12         | period 98.5 (middle half 62–183) · rhythm 0.37 · on 22% · per trial 39, 237, 129, 68, 183, 44, 180, 62
+cue (share held):
+  33%        | period   88 (middle half 66–294) · rhythm 0.36 · on 23% · per trial 66, 143, 82, 35, 334, 294, 94, 57
+  50%        | period 65.5 (middle half 54–86) · rhythm 0.66 · on 50% · per trial 57, 86, 53, 74, 54, 88, 81, 42
+  67%        | period 42.5 (middle half 41–49) · rhythm 0.72 · on 58% · per trial 49, 109, 35, 43, 42, 46, 41, 36
+crowding (other memories):
+  30         | period   66 (middle half 53–85) · rhythm 0.71 · on 50% · per trial 59, 87, 51, 73, 53, 85, 79, 42
+  100        | period 65.5 (middle half 54–86) · rhythm 0.66 · on 50% · per trial 57, 86, 53, 74, 54, 88, 81, 42
+  300        | period 69.5 (middle half 55–107) · rhythm 0.59 · on 52% · per trial 57, 107, 52, 400, 55, 84, 82, 39
+
+Part 2 · 4 base sheets (100 memories of 48, patch 8), 32 of each sheet's own memories cued by half in turn: rhythm against overlap
+  overall: period 69 (middle half 57–82) · rhythm 0.69 · on 44% · no rhythm found 1 of 128
+  overlap third 1 (shares cells with 3–12 others; 57% of its cells shared) | period 70 (middle half 62–84) · rhythm 0.67 · on 43%
+  overlap third 2 (shares cells with 12–15 others; 70% of its cells shared) | period 69 (middle half 52–86) · rhythm 0.68 · on 44%
+  overlap third 3 (shares cells with 15–22 others; 77% of its cells shared) | period 66.5 (middle half 57–76) · rhythm 0.73 · on 46%
+  correlation of period with others sharing: -0.15; with share of its cells shared: -0.08 (memories with a rhythm only)
+
+(73 s)

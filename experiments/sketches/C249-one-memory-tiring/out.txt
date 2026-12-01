@@ -1,0 +1,20 @@
+C249 · one memory, tiring · one memory of 6 places × 16 cells, 3 places held, the other 48 cells free; pooled (θ 24) or gated (t 0.5); temperature 1.6; tiring: +rate while on, ×0.95 while off; 1000 sweeps, read after 200; 10 trials
+on: share of free cells on · period and rhythm: first peak of the autocorrelation of the share on (lag, height) · together: synchrony (1 = all switch together, about 0.14 = independent) · all / none: share of sweeps with 90%+ / 10%− of free cells on
+
+pooled:
+   rate | on   | period | rhythm | together | all on | none on
+      0 | 100% |      – |   0.00 |     0.00 | 100%   |   0%
+    0.5 |  82% |     90 |   0.78 |     0.98 |  81%   |  17%
+      1 |  69% |     54 |   0.86 |     0.98 |  68%   |  29%
+      2 |  54% |     36 |   0.89 |     0.98 |  51%   |  43%
+      4 |  37% |     27 |   0.90 |     0.97 |  34%   |  60%
+
+gated:
+   rate | on   | period | rhythm | together | all on | none on
+      0 | 100% |      – |   0.00 |     0.00 | 100%   |   0%
+    0.5 |  65% |    107 |   0.82 |     0.99 |  64%   |  34%
+      1 |  49% |     73 |   0.84 |     0.99 |  48%   |  49%
+      2 |  33% |     56 |   0.83 |     0.98 |  31%   |  66%
+      4 |  20% |     47 |   0.78 |     0.97 |  18%   |  78%
+
+(1 s)

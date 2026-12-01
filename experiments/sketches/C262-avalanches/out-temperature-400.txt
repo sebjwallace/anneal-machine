@@ -1,0 +1,27 @@
+C262 · Part 2 · avalanches along temperature · 400 memories of 48 (patch 8), gates r 4 (t 0.5), inhibition β 1; a poke: 8 cells of one memory held 3 sweeps on a cleared sheet, then let go; run until 3 quiet sweeps or 200; size = cells on 3+ sweeps in a row (not the poked); control: the same sheet unpoked for 200 sweeps; 2 sheets × 24 pokes
+
+temperature 0.1: fizzled  63% · mean 25 · largest 202 · reached a quarter of the sheet   0% · hit the limit  17% | unpoked control: size 0, 0 (on at the end 0, 0)
+  sizes: 0  7  1+  6  2+  9  4+  8  8+  9  16+  2  32+  1  64+  2  128+  4  256+  0  512+  0  1024+  0  2048+  0  4096+  0
+
+temperature 0.15: fizzled  15% · mean 46 · largest 244 · reached a quarter of the sheet   0% · hit the limit  92% | unpoked control: size 6, 13 (on at the end 2, 4)
+  sizes: 0  0  1+  0  2+  0  4+  7  8+ 16  16+ 12  32+  5  64+  1  128+  7  256+  0  512+  0  1024+  0  2048+  0  4096+  0
+
+temperature 0.2: fizzled   0% · mean 108 · largest 634 · reached a quarter of the sheet   0% · hit the limit 100% | unpoked control: size 21, 29 (on at the end 7, 5)
+  sizes: 0  0  1+  0  2+  0  4+  0  8+  1  16+ 13  32+ 19  64+  5  128+  4  256+  3  512+  3  1024+  0  2048+  0  4096+  0
+
+temperature 0.25: fizzled   0% · mean 246 · largest 796 · reached a quarter of the sheet   0% · hit the limit 100% | unpoked control: size 49, 95 (on at the end 7, 22)
+  sizes: 0  0  1+  0  2+  0  4+  0  8+  0  16+  0  32+ 11  64+ 13  128+  8  256+  5  512+ 11  1024+  0  2048+  0  4096+  0
+
+temperature 0.3: fizzled   0% · mean 451 · largest 945 · reached a quarter of the sheet   0% · hit the limit 100% | unpoked control: size 289, 842 (on at the end 170, 576)
+  sizes: 0  0  1+  0  2+  0  4+  0  8+  0  16+  0  32+  1  64+  1  128+ 16  256+  9  512+ 21  1024+  0  2048+  0  4096+  0
+
+temperature 0.35: fizzled   0% · mean 760 · largest 1103 · reached a quarter of the sheet  10% · hit the limit 100% | unpoked control: size 940, 1007 (on at the end 645, 673)
+  sizes: 0  0  1+  0  2+  0  4+  0  8+  0  16+  0  32+  0  64+  0  128+  1  256+  8  512+ 34  1024+  5  2048+  0  4096+  0
+
+temperature 0.4: fizzled   0% · mean 1020 · largest 1385 · reached a quarter of the sheet  52% · hit the limit 100% | unpoked control: size 998, 1100 (on at the end 629, 745)
+  sizes: 0  0  1+  0  2+  0  4+  0  8+  0  16+  0  32+  0  64+  0  128+  0  256+  0  512+ 23  1024+ 25  2048+  0  4096+  0
+
+temperature 0.5: fizzled   0% · mean 1489 · largest 1695 · reached a quarter of the sheet 100% · hit the limit 100% | unpoked control: size 1401, 1421 (on at the end 839, 887)
+  sizes: 0  0  1+  0  2+  0  4+  0  8+  0  16+  0  32+  0  64+  0  128+  0  256+  0  512+  0  1024+ 48  2048+  0  4096+  0
+
+(227 s)

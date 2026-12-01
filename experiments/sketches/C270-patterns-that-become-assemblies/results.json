@@ -1,0 +1,1082 @@
+[
+ {
+  "reach": 0,
+  "tiring": 0,
+  "at300": {
+   "on": 4096,
+   "patches": 1,
+   "patchSize": 4096,
+   "wavelength": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "prominence": 0
+  },
+  "at900": {
+   "on": 4096,
+   "patches": 1,
+   "patchSize": 4096,
+   "wavelength": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "prominence": 0
+  },
+  "stayed": 1,
+  "formed": 0,
+  "assemblies": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "sizes": [
+   [],
+   [],
+   [],
+   []
+  ],
+  "completion": 0,
+  "spill": 0,
+  "tested": 0,
+  "pairs": 0,
+  "pairBoth": 0,
+  "pairOne": 0,
+  "pairMean": 0,
+  "runs": [
+   {
+    "r300": {
+     "on": 4096,
+     "patches": 1,
+     "patchSize": 4096,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 4096,
+     "patches": 1,
+     "patchSize": 4096,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 1,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 4096,
+     "patches": 1,
+     "patchSize": 4096,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 4096,
+     "patches": 1,
+     "patchSize": 4096,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 1,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 4096,
+     "patches": 1,
+     "patchSize": 4096,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 4096,
+     "patches": 1,
+     "patchSize": 4096,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 1,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 4096,
+     "patches": 1,
+     "patchSize": 4096,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 4096,
+     "patches": 1,
+     "patchSize": 4096,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 1,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   }
+  ]
+ },
+ {
+  "reach": 0,
+  "tiring": 0.25,
+  "at300": {
+   "on": 0.5,
+   "patches": 0.5,
+   "patchSize": 0.25,
+   "wavelength": [
+    64,
+    64,
+    64,
+    16
+   ],
+   "prominence": 0.31797443187482727
+  },
+  "at900": {
+   "on": 0,
+   "patches": 0,
+   "patchSize": 0,
+   "wavelength": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "prominence": 0
+  },
+  "stayed": 0,
+  "formed": 0,
+  "assemblies": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "sizes": [
+   [],
+   [],
+   [],
+   []
+  ],
+  "completion": 0,
+  "spill": 0,
+  "tested": 0,
+  "pairs": 0,
+  "pairBoth": 0,
+  "pairOne": 0,
+  "pairMean": 0,
+  "runs": [
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 2,
+     "patches": 2,
+     "patchSize": 1,
+     "wavelength": 16,
+     "prominence": 1.271897727499309
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   }
+  ]
+ },
+ {
+  "reach": 4,
+  "tiring": 0,
+  "at300": {
+   "on": 0.5,
+   "patches": 0.5,
+   "patchSize": 0.25,
+   "wavelength": [
+    64,
+    64,
+    64,
+    16
+   ],
+   "prominence": 0.31797443187482727
+  },
+  "at900": {
+   "on": 0,
+   "patches": 0,
+   "patchSize": 0,
+   "wavelength": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "prominence": 0
+  },
+  "stayed": 0,
+  "formed": 0,
+  "assemblies": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "sizes": [
+   [],
+   [],
+   [],
+   []
+  ],
+  "completion": 0,
+  "spill": 0,
+  "tested": 0,
+  "pairs": 0,
+  "pairBoth": 0,
+  "pairOne": 0,
+  "pairMean": 0,
+  "runs": [
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 2,
+     "patches": 2,
+     "patchSize": 1,
+     "wavelength": 16,
+     "prominence": 1.271897727499309
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   }
+  ]
+ },
+ {
+  "reach": 4,
+  "tiring": 0.25,
+  "at300": {
+   "on": 0.5,
+   "patches": 0.5,
+   "patchSize": 0.25,
+   "wavelength": [
+    64,
+    64,
+    64,
+    16
+   ],
+   "prominence": 0.31797443187482727
+  },
+  "at900": {
+   "on": 0,
+   "patches": 0,
+   "patchSize": 0,
+   "wavelength": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "prominence": 0
+  },
+  "stayed": 0,
+  "formed": 0,
+  "assemblies": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "sizes": [
+   [],
+   [],
+   [],
+   []
+  ],
+  "completion": 0,
+  "spill": 0,
+  "tested": 0,
+  "pairs": 0,
+  "pairBoth": 0,
+  "pairOne": 0,
+  "pairMean": 0,
+  "runs": [
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 2,
+     "patches": 2,
+     "patchSize": 1,
+     "wavelength": 16,
+     "prominence": 1.271897727499309
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   }
+  ]
+ },
+ {
+  "reach": 6,
+  "tiring": 0,
+  "at300": {
+   "on": 0.5,
+   "patches": 0.5,
+   "patchSize": 0.25,
+   "wavelength": [
+    64,
+    64,
+    64,
+    16
+   ],
+   "prominence": 0.31797443187482727
+  },
+  "at900": {
+   "on": 0,
+   "patches": 0,
+   "patchSize": 0,
+   "wavelength": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "prominence": 0
+  },
+  "stayed": 0,
+  "formed": 0,
+  "assemblies": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "sizes": [
+   [],
+   [],
+   [],
+   []
+  ],
+  "completion": 0,
+  "spill": 0,
+  "tested": 0,
+  "pairs": 0,
+  "pairBoth": 0,
+  "pairOne": 0,
+  "pairMean": 0,
+  "runs": [
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 2,
+     "patches": 2,
+     "patchSize": 1,
+     "wavelength": 16,
+     "prominence": 1.271897727499309
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   }
+  ]
+ },
+ {
+  "reach": 6,
+  "tiring": 0.25,
+  "at300": {
+   "on": 0.5,
+   "patches": 0.5,
+   "patchSize": 0.25,
+   "wavelength": [
+    64,
+    64,
+    64,
+    16
+   ],
+   "prominence": 0.31797443187482727
+  },
+  "at900": {
+   "on": 0,
+   "patches": 0,
+   "patchSize": 0,
+   "wavelength": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "prominence": 0
+  },
+  "stayed": 0,
+  "formed": 0,
+  "assemblies": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "sizes": [
+   [],
+   [],
+   [],
+   []
+  ],
+  "completion": 0,
+  "spill": 0,
+  "tested": 0,
+  "pairs": 0,
+  "pairBoth": 0,
+  "pairOne": 0,
+  "pairMean": 0,
+  "runs": [
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 2,
+     "patches": 2,
+     "patchSize": 1,
+     "wavelength": 16,
+     "prominence": 1.271897727499309
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   }
+  ]
+ },
+ {
+  "reach": 8,
+  "tiring": 0,
+  "at300": {
+   "on": 0.5,
+   "patches": 0.5,
+   "patchSize": 0.25,
+   "wavelength": [
+    64,
+    64,
+    64,
+    16
+   ],
+   "prominence": 0.31797443187482727
+  },
+  "at900": {
+   "on": 0,
+   "patches": 0,
+   "patchSize": 0,
+   "wavelength": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "prominence": 0
+  },
+  "stayed": 0,
+  "formed": 0,
+  "assemblies": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "sizes": [
+   [],
+   [],
+   [],
+   []
+  ],
+  "completion": 0,
+  "spill": 0,
+  "tested": 0,
+  "pairs": 0,
+  "pairBoth": 0,
+  "pairOne": 0,
+  "pairMean": 0,
+  "runs": [
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 2,
+     "patches": 2,
+     "patchSize": 1,
+     "wavelength": 16,
+     "prominence": 1.271897727499309
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   }
+  ]
+ },
+ {
+  "reach": 8,
+  "tiring": 0.25,
+  "at300": {
+   "on": 0.5,
+   "patches": 0.5,
+   "patchSize": 0.25,
+   "wavelength": [
+    64,
+    64,
+    64,
+    16
+   ],
+   "prominence": 0.31797443187482727
+  },
+  "at900": {
+   "on": 0,
+   "patches": 0,
+   "patchSize": 0,
+   "wavelength": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "prominence": 0
+  },
+  "stayed": 0,
+  "formed": 0,
+  "assemblies": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "sizes": [
+   [],
+   [],
+   [],
+   []
+  ],
+  "completion": 0,
+  "spill": 0,
+  "tested": 0,
+  "pairs": 0,
+  "pairBoth": 0,
+  "pairOne": 0,
+  "pairMean": 0,
+  "runs": [
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   },
+   {
+    "r300": {
+     "on": 2,
+     "patches": 2,
+     "patchSize": 1,
+     "wavelength": 16,
+     "prominence": 1.271897727499309
+    },
+    "r900": {
+     "on": 0,
+     "patches": 0,
+     "patchSize": 0,
+     "wavelength": 64,
+     "prominence": 0
+    },
+    "stayed": 0,
+    "formed": 0,
+    "assemblies": [],
+    "tests": [],
+    "pairs": []
+   }
+  ]
+ }
+]

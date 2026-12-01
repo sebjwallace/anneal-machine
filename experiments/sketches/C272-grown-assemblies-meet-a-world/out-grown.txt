@@ -1,0 +1,16 @@
+C272 · grown assemblies meet a world · arm: grown · 64 × 64 sheet; dynamics throughout: t 0.25, temperature 0.3, rivalry from non-partners within 8 at β 0.15
+world (C252's): 12 features of 20 cells, 18 usual pairs (80% of experiences); 300 experiences of two features 60% shown, 15 sweeps on a cleared sheet, then forming within 4; 3 trials
+
+trial 0: grown 22 assemblies (sizes 27, 26, 26, 26, 25, 25, …), completing 100% from a third before the world
+  after  50 | world gates  785 (outside features 398) | feature from 30%: rest  61% · usual partners  31% · others  31% · outside 10.87 × feature | grown: under a feature 6 of 22, used 6, pulled in by a feature  36%, cued grown lights its features  18%, grown completion 100% → 100%
+  after 300 | world gates 1323 (outside features 724) | feature from 30%: rest  70% · usual partners  47% · others  47% · outside 15.28 × feature | grown: under a feature 6 of 22, used 6, pulled in by a feature  39%, cued grown lights its features  29%, grown completion 100% → 100%
+
+trial 1: grown 24 assemblies (sizes 27, 25, 25, 25, 25, 25, …), completing 100% from a third before the world
+  after  50 | world gates  723 (outside features 326) | feature from 30%: rest  57% · usual partners  28% · others  30% · outside 9.63 × feature | grown: under a feature 7 of 24, used 7, pulled in by a feature  41%, cued grown lights its features  31%, grown completion 100% → 100%
+  after 300 | world gates 1454 (outside features 783) | feature from 30%: rest  68% · usual partners  59% · others  55% · outside 19.07 × feature | grown: under a feature 7 of 24, used 8, pulled in by a feature  68%, cued grown lights its features  49%, grown completion 100% → 100%
+
+trial 2: grown 22 assemblies (sizes 28, 26, 26, 26, 25, 25, …), completing 100% from a third before the world
+  after  50 | world gates  760 (outside features 371) | feature from 30%: rest  65% · usual partners  30% · others  31% · outside 7.76 × feature | grown: under a feature 7 of 22, used 8, pulled in by a feature  47%, cued grown lights its features  34%, grown completion 100% → 100%
+  after 300 | world gates 1404 (outside features 739) | feature from 30%: rest  71% · usual partners  40% · others  44% · outside 12.88 × feature | grown: under a feature 7 of 22, used 9, pulled in by a feature  48%, cued grown lights its features  43%, grown completion 100% → 100%
+
+(240 s)

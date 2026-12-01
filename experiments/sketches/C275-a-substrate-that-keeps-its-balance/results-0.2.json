@@ -1,0 +1,632 @@
+[
+ {
+  "target": "0.2",
+  "speed": 0.01,
+  "beta": 0.05,
+  "runs": [
+   {
+    "settled": 0,
+    "afterWipe": 0,
+    "afterFlood": 0.23455322265625,
+    "steadiness": 0,
+    "patches": 0,
+    "patchSize": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "offsetSpread": 0.058037456888627124,
+    "above": 0,
+    "below": 0,
+    "atBound": 0
+   },
+   {
+    "settled": 0,
+    "afterWipe": 0,
+    "afterFlood": 0,
+    "steadiness": 0,
+    "patches": 0,
+    "patchSize": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "offsetSpread": 0.03066250922911471,
+    "above": 0,
+    "below": 0,
+    "atBound": 0
+   }
+  ]
+ },
+ {
+  "target": "0.2",
+  "speed": 0.01,
+  "beta": 0.1,
+  "runs": [
+   {
+    "settled": 0,
+    "afterWipe": 0,
+    "afterFlood": 0.27283447265625,
+    "steadiness": 0,
+    "patches": 0,
+    "patchSize": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "offsetSpread": 0.06878400289560703,
+    "above": 0,
+    "below": 0,
+    "atBound": 0
+   },
+   {
+    "settled": 0,
+    "afterWipe": 0,
+    "afterFlood": 0.2379248046875,
+    "steadiness": 0,
+    "patches": 0,
+    "patchSize": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "offsetSpread": 0.046969068105019794,
+    "above": 0,
+    "below": 0,
+    "atBound": 0
+   }
+  ]
+ },
+ {
+  "target": "0.2",
+  "speed": 0.01,
+  "beta": 0.15,
+  "runs": [
+   {
+    "settled": 0.535517578125,
+    "afterWipe": 0.000045166015625,
+    "afterFlood": 0.000965576171875,
+    "steadiness": 0.2235675534999684,
+    "patches": 4,
+    "patchSize": 114,
+    "wavelength": 64,
+    "prominence": 10.949950886630136,
+    "offsetSpread": 0.39941455033767886,
+    "above": 0.001953125,
+    "below": 0.013427734375,
+    "atBound": 0
+   },
+   {
+    "settled": 0.6618424479166667,
+    "afterWipe": 0.00003173828125,
+    "afterFlood": 0.00044677734375,
+    "steadiness": 0.18056115287353644,
+    "patches": 1,
+    "patchSize": 936,
+    "wavelength": 64,
+    "prominence": 13.892459774949215,
+    "offsetSpread": 0.3477489748815228,
+    "above": 0,
+    "below": 0.005859375,
+    "atBound": 0
+   }
+  ]
+ },
+ {
+  "target": "0.2",
+  "speed": 0.01,
+  "beta": 0.2,
+  "runs": [
+   {
+    "settled": 0.21206217447916667,
+    "afterWipe": 0.35787109375,
+    "afterFlood": 0.13148681640625,
+    "steadiness": 0.007091624512418261,
+    "patches": 32,
+    "patchSize": 27.25,
+    "wavelength": 64,
+    "prominence": 5.031959140739544,
+    "offsetSpread": 0.39763457564348426,
+    "above": 0.0068359375,
+    "below": 0.0029296875,
+    "atBound": 0
+   },
+   {
+    "settled": 0.21573160807291666,
+    "afterWipe": 0.32251708984375,
+    "afterFlood": 0.1679833984375,
+    "steadiness": 0.01484520484531869,
+    "patches": 32,
+    "patchSize": 30.21875,
+    "wavelength": 8,
+    "prominence": 4.659048928181571,
+    "offsetSpread": 0.393457404308126,
+    "above": 0.009765625,
+    "below": 0.001953125,
+    "atBound": 0
+   }
+  ]
+ },
+ {
+  "target": "0.2",
+  "speed": 0.01,
+  "beta": 0.25,
+  "runs": [
+   {
+    "settled": 0.19895589192708332,
+    "afterWipe": 0.27679931640625,
+    "afterFlood": 0.208907470703125,
+    "steadiness": 0.006816279699492218,
+    "patches": 50,
+    "patchSize": 16.64,
+    "wavelength": 9.142857142857142,
+    "prominence": 5.046174488202459,
+    "offsetSpread": 0.36481576711000063,
+    "above": 0.006591796875,
+    "below": 0.00146484375,
+    "atBound": 0
+   },
+   {
+    "settled": 0.18661702473958333,
+    "afterWipe": 0.28561767578125,
+    "afterFlood": 0.20071533203125,
+    "steadiness": 0.010817596394561684,
+    "patches": 49,
+    "patchSize": 16.428571428571427,
+    "wavelength": 8,
+    "prominence": 4.441350160865383,
+    "offsetSpread": 0.3686427370043465,
+    "above": 0.004150390625,
+    "below": 0.00634765625,
+    "atBound": 0
+   }
+  ]
+ },
+ {
+  "target": "0.2",
+  "speed": 0.01,
+  "beta": 0.3,
+  "runs": [
+   {
+    "settled": 0.21371012369791667,
+    "afterWipe": 0.230472412109375,
+    "afterFlood": 0.216771240234375,
+    "steadiness": 0.009721425413600767,
+    "patches": 68,
+    "patchSize": 12.147058823529411,
+    "wavelength": 7.111111111111111,
+    "prominence": 5.618331782334351,
+    "offsetSpread": 0.3640409018373963,
+    "above": 0.003662109375,
+    "below": 0.0029296875,
+    "atBound": 0
+   },
+   {
+    "settled": 0.21492594401041668,
+    "afterWipe": 0.21816650390625,
+    "afterFlood": 0.214310302734375,
+    "steadiness": 0.010049592435880038,
+    "patches": 70,
+    "patchSize": 11.714285714285714,
+    "wavelength": 6.4,
+    "prominence": 6.4994449917563655,
+    "offsetSpread": 0.36278625532779657,
+    "above": 0.002685546875,
+    "below": 0.00244140625,
+    "atBound": 0
+   }
+  ]
+ },
+ {
+  "target": "0.2",
+  "speed": 0.01,
+  "beta": 0.35,
+  "runs": [
+   {
+    "settled": 0.23178385416666666,
+    "afterWipe": 0.21453857421875,
+    "afterFlood": 0.213271484375,
+    "steadiness": 0.004529606897599697,
+    "patches": 81,
+    "patchSize": 11.37037037037037,
+    "wavelength": 6.4,
+    "prominence": 9.489446066838227,
+    "offsetSpread": 0.37123194847539204,
+    "above": 0.005859375,
+    "below": 0.001708984375,
+    "atBound": 0
+   },
+   {
+    "settled": 0.2283349609375,
+    "afterWipe": 0.218209228515625,
+    "afterFlood": 0.211793212890625,
+    "steadiness": 0.0044266880831334435,
+    "patches": 85,
+    "patchSize": 10.658823529411764,
+    "wavelength": 6.4,
+    "prominence": 7.03730928621113,
+    "offsetSpread": 0.3780966683525292,
+    "above": 0.005859375,
+    "below": 0.00341796875,
+    "atBound": 0
+   }
+  ]
+ },
+ {
+  "target": "0.2",
+  "speed": 0.01,
+  "beta": 0.4,
+  "runs": [
+   {
+    "settled": 0.22057210286458334,
+    "afterWipe": 0.215078125,
+    "afterFlood": 0.2123681640625,
+    "steadiness": 0.002738897912326759,
+    "patches": 82,
+    "patchSize": 10.768292682926829,
+    "wavelength": 6.4,
+    "prominence": 8.238586265385093,
+    "offsetSpread": 0.39725005862019186,
+    "above": 0.01123046875,
+    "below": 0.003662109375,
+    "atBound": 0
+   },
+   {
+    "settled": 0.22232666015625,
+    "afterWipe": 0.215560302734375,
+    "afterFlood": 0.211614990234375,
+    "steadiness": 0.003448934610312692,
+    "patches": 87,
+    "patchSize": 10.540229885057471,
+    "wavelength": 6.4,
+    "prominence": 7.952215555523826,
+    "offsetSpread": 0.39982372952653294,
+    "above": 0.009765625,
+    "below": 0.003173828125,
+    "atBound": 0
+   }
+  ]
+ },
+ {
+  "target": "0.2",
+  "speed": 0.01,
+  "beta": 0.45,
+  "runs": [
+   {
+    "settled": 0.215244140625,
+    "afterWipe": 0.21392822265625,
+    "afterFlood": 0.208985595703125,
+    "steadiness": 0.004317796118027557,
+    "patches": 91,
+    "patchSize": 9.923076923076923,
+    "wavelength": 6.4,
+    "prominence": 8.735725650766218,
+    "offsetSpread": 0.45011993365562214,
+    "above": 0.017822265625,
+    "below": 0.008544921875,
+    "atBound": 0
+   },
+   {
+    "settled": 0.21394287109375,
+    "afterWipe": 0.21065185546875,
+    "afterFlood": 0.20886474609375,
+    "steadiness": 0.0035211073902318194,
+    "patches": 89,
+    "patchSize": 10.02247191011236,
+    "wavelength": 6.4,
+    "prominence": 7.42173955630042,
+    "offsetSpread": 0.4467119278622212,
+    "above": 0.0146484375,
+    "below": 0.005859375,
+    "atBound": 0
+   }
+  ]
+ },
+ {
+  "target": "0.2",
+  "speed": 0.05,
+  "beta": 0.05,
+  "runs": [
+   {
+    "settled": 0.6605729166666666,
+    "afterWipe": 0,
+    "afterFlood": 0,
+    "steadiness": 0.46351687322596064,
+    "patches": 1,
+    "patchSize": 4096,
+    "wavelength": 0,
+    "prominence": 0,
+    "offsetSpread": 0.22059688198243774,
+    "above": 0,
+    "below": 0,
+    "atBound": 0
+   },
+   {
+    "settled": 0.63207275390625,
+    "afterWipe": 0,
+    "afterFlood": 0,
+    "steadiness": 0.47441821624164543,
+    "patches": 1,
+    "patchSize": 4096,
+    "wavelength": 0,
+    "prominence": 0,
+    "offsetSpread": 0.15767652290434442,
+    "above": 0,
+    "below": 0,
+    "atBound": 0
+   }
+  ]
+ },
+ {
+  "target": "0.2",
+  "speed": 0.05,
+  "beta": 0.1,
+  "runs": [
+   {
+    "settled": 0.08527669270833334,
+    "afterWipe": 0.000615234375,
+    "afterFlood": 0,
+    "steadiness": 0.2576626275314716,
+    "patches": 0,
+    "patchSize": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "offsetSpread": 0.20346055220689338,
+    "above": 0,
+    "below": 0,
+    "atBound": 0
+   },
+   {
+    "settled": 0.18374918619791666,
+    "afterWipe": 0.000003662109375,
+    "afterFlood": 0,
+    "steadiness": 0.37020828438395176,
+    "patches": 0,
+    "patchSize": 0,
+    "wavelength": 0,
+    "prominence": 0,
+    "offsetSpread": 0.17084031957614979,
+    "above": 0,
+    "below": 0,
+    "atBound": 0
+   }
+  ]
+ },
+ {
+  "target": "0.2",
+  "speed": 0.05,
+  "beta": 0.15,
+  "runs": [
+   {
+    "settled": 0.21710693359375,
+    "afterWipe": 0.156390380859375,
+    "afterFlood": 0.39744384765625,
+    "steadiness": 0.16324593384451105,
+    "patches": 2,
+    "patchSize": 21,
+    "wavelength": 64,
+    "prominence": 5.8802012235314365,
+    "offsetSpread": 0.8410347153629386,
+    "above": 0.08447265625,
+    "below": 0.131103515625,
+    "atBound": 0
+   },
+   {
+    "settled": 0.20838297526041666,
+    "afterWipe": 0.11719482421875,
+    "afterFlood": 0.354119873046875,
+    "steadiness": 0.16312475939903845,
+    "patches": 3,
+    "patchSize": 63,
+    "wavelength": 64,
+    "prominence": 15.6037752762155,
+    "offsetSpread": 0.8765291150863499,
+    "above": 0.100830078125,
+    "below": 0.151611328125,
+    "atBound": 0
+   }
+  ]
+ },
+ {
+  "target": "0.2",
+  "speed": 0.05,
+  "beta": 0.2,
+  "runs": [
+   {
+    "settled": 0.1955322265625,
+    "afterWipe": 0.175521240234375,
+    "afterFlood": 0.24020263671875,
+    "steadiness": 0.03244620333455252,
+    "patches": 30,
+    "patchSize": 21.866666666666667,
+    "wavelength": 16,
+    "prominence": 3.7716140461013996,
+    "offsetSpread": 0.8260999169008787,
+    "above": 0.123779296875,
+    "below": 0.109619140625,
+    "atBound": 0
+   },
+   {
+    "settled": 0.20171956380208333,
+    "afterWipe": 0.183184814453125,
+    "afterFlood": 0.205850830078125,
+    "steadiness": 0.021947835901271997,
+    "patches": 34,
+    "patchSize": 21.352941176470587,
+    "wavelength": 32,
+    "prominence": 6.187985542158501,
+    "offsetSpread": 0.8786164828800359,
+    "above": 0.13232421875,
+    "below": 0.123291015625,
+    "atBound": 0
+   }
+  ]
+ },
+ {
+  "target": "0.2",
+  "speed": 0.05,
+  "beta": 0.25,
+  "runs": [
+   {
+    "settled": 0.20563639322916666,
+    "afterWipe": 0.2006103515625,
+    "afterFlood": 0.20906005859375,
+    "steadiness": 0.010186852021727947,
+    "patches": 52,
+    "patchSize": 15.365384615384615,
+    "wavelength": 7.111111111111111,
+    "prominence": 4.281882290794594,
+    "offsetSpread": 0.8573476511156959,
+    "above": 0.133544921875,
+    "below": 0.1103515625,
+    "atBound": 0
+   },
+   {
+    "settled": 0.20337565104166666,
+    "afterWipe": 0.2000341796875,
+    "afterFlood": 0.20453857421875,
+    "steadiness": 0.011685436680899546,
+    "patches": 54,
+    "patchSize": 16.27777777777778,
+    "wavelength": 8,
+    "prominence": 5.577708065400224,
+    "offsetSpread": 0.8772075754284827,
+    "above": 0.143310546875,
+    "below": 0.10986328125,
+    "atBound": 0
+   }
+  ]
+ },
+ {
+  "target": "0.2",
+  "speed": 0.05,
+  "beta": 0.3,
+  "runs": [
+   {
+    "settled": 0.20160481770833333,
+    "afterWipe": 0.21049560546875,
+    "afterFlood": 0.205885009765625,
+    "steadiness": 0.005066267728157772,
+    "patches": 65,
+    "patchSize": 12.753846153846155,
+    "wavelength": 6.4,
+    "prominence": 5.258724251850794,
+    "offsetSpread": 0.8936313914821672,
+    "above": 0.14794921875,
+    "below": 0.113525390625,
+    "atBound": 0
+   },
+   {
+    "settled": 0.20065185546875,
+    "afterWipe": 0.213984375,
+    "afterFlood": 0.208631591796875,
+    "steadiness": 0.008335938801358665,
+    "patches": 58,
+    "patchSize": 12.637931034482758,
+    "wavelength": 8,
+    "prominence": 4.626396455335098,
+    "offsetSpread": 0.8612655427798953,
+    "above": 0.1337890625,
+    "below": 0.121826171875,
+    "atBound": 0
+   }
+  ]
+ },
+ {
+  "target": "0.2",
+  "speed": 0.05,
+  "beta": 0.35,
+  "runs": [
+   {
+    "settled": 0.19891682942708333,
+    "afterWipe": 0.209261474609375,
+    "afterFlood": 0.202884521484375,
+    "steadiness": 0.005693001260576349,
+    "patches": 78,
+    "patchSize": 10.717948717948717,
+    "wavelength": 7.111111111111111,
+    "prominence": 5.077389085404669,
+    "offsetSpread": 0.9242621956569231,
+    "above": 0.148193359375,
+    "below": 0.138427734375,
+    "atBound": 0
+   },
+   {
+    "settled": 0.20218587239583333,
+    "afterWipe": 0.209105224609375,
+    "afterFlood": 0.200521240234375,
+    "steadiness": 0.007463851102389371,
+    "patches": 76,
+    "patchSize": 10.907894736842104,
+    "wavelength": 6.4,
+    "prominence": 5.752712656164233,
+    "offsetSpread": 0.9258298704741719,
+    "above": 0.14697265625,
+    "below": 0.137451171875,
+    "atBound": 0
+   }
+  ]
+ },
+ {
+  "target": "0.2",
+  "speed": 0.05,
+  "beta": 0.4,
+  "runs": [
+   {
+    "settled": 0.20163004557291667,
+    "afterWipe": 0.202022705078125,
+    "afterFlood": 0.20659912109375,
+    "steadiness": 0.004714937161574907,
+    "patches": 79,
+    "patchSize": 10.430379746835444,
+    "wavelength": 6.4,
+    "prominence": 6.120150055818543,
+    "offsetSpread": 0.9617114278547095,
+    "above": 0.16552734375,
+    "below": 0.1455078125,
+    "atBound": 0
+   },
+   {
+    "settled": 0.20066650390625,
+    "afterWipe": 0.204903564453125,
+    "afterFlood": 0.2023486328125,
+    "steadiness": 0.004248690618504265,
+    "patches": 79,
+    "patchSize": 10.417721518987342,
+    "wavelength": 6.4,
+    "prominence": 5.40475297832818,
+    "offsetSpread": 0.9827045880877034,
+    "above": 0.167724609375,
+    "below": 0.1484375,
+    "atBound": 0
+   }
+  ]
+ },
+ {
+  "target": "0.2",
+  "speed": 0.05,
+  "beta": 0.45,
+  "runs": [
+   {
+    "settled": 0.19924479166666667,
+    "afterWipe": 0.207713623046875,
+    "afterFlood": 0.198441162109375,
+    "steadiness": 0.003168897244729391,
+    "patches": 90,
+    "patchSize": 9.133333333333333,
+    "wavelength": 6.4,
+    "prominence": 6.130566572957928,
+    "offsetSpread": 0.9872154845588386,
+    "above": 0.163818359375,
+    "below": 0.1513671875,
+    "atBound": 0
+   },
+   {
+    "settled": 0.19496500651041668,
+    "afterWipe": 0.205579833984375,
+    "afterFlood": 0.2049365234375,
+    "steadiness": 0.0032807400221341507,
+    "patches": 84,
+    "patchSize": 9.821428571428571,
+    "wavelength": 6.4,
+    "prominence": 5.827875455464239,
+    "offsetSpread": 1.0006309004052722,
+    "above": 0.173095703125,
+    "below": 0.156982421875,
+    "atBound": 0
+   }
+  ]
+ }
+]

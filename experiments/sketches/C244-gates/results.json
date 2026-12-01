@@ -1,0 +1,463 @@
+{
+ "A": [
+  {
+   "K": 1,
+   "s": 1,
+   "arm": "pooled",
+   "right": 0.24545454545454545,
+   "wrong": 0.753030303030303,
+   "blurred": 0,
+   "nothing": 0.0015151515151515152
+  },
+  {
+   "K": 1,
+   "s": 1,
+   "arm": "gates t 0.25",
+   "right": 0.1393939393939394,
+   "wrong": 0.8590909090909091,
+   "blurred": 0,
+   "nothing": 0.0015151515151515152
+  },
+  {
+   "K": 1,
+   "s": 1,
+   "arm": "gates t 0.5",
+   "right": 0.996969696969697,
+   "wrong": 0.0030303030303030303,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 1,
+   "s": 1,
+   "arm": "gates t 0.75",
+   "right": 0.9924242424242424,
+   "wrong": 0,
+   "blurred": 0,
+   "nothing": 0.007575757575757576
+  },
+  {
+   "K": 1,
+   "s": 1,
+   "arm": "gates of 8, t 0.5",
+   "right": 0.9954545454545455,
+   "wrong": 0.0030303030303030303,
+   "blurred": 0,
+   "nothing": 0.0015151515151515152
+  },
+  {
+   "K": 4,
+   "s": 4,
+   "arm": "pooled",
+   "right": 0.23030303030303031,
+   "wrong": 0.7696969696969697,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 4,
+   "s": 4,
+   "arm": "gates t 0.25",
+   "right": 0.6378787878787879,
+   "wrong": 0.3621212121212121,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 4,
+   "s": 4,
+   "arm": "gates t 0.5",
+   "right": 0.9984848484848485,
+   "wrong": 0.0015151515151515152,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 4,
+   "s": 4,
+   "arm": "gates t 0.75",
+   "right": 1,
+   "wrong": 0,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 4,
+   "s": 4,
+   "arm": "gates of 8, t 0.5",
+   "right": 0.7742424242424243,
+   "wrong": 0.22424242424242424,
+   "blurred": 0.0015151515151515152,
+   "nothing": 0
+  },
+  {
+   "K": 8,
+   "s": 4,
+   "arm": "pooled",
+   "right": 0.42272727272727273,
+   "wrong": 0.5772727272727273,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 8,
+   "s": 4,
+   "arm": "gates t 0.25",
+   "right": 0.5696969696969697,
+   "wrong": 0.4303030303030303,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 8,
+   "s": 4,
+   "arm": "gates t 0.5",
+   "right": 0.9681818181818181,
+   "wrong": 0.031818181818181815,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 8,
+   "s": 4,
+   "arm": "gates t 0.75",
+   "right": 1,
+   "wrong": 0,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 8,
+   "s": 4,
+   "arm": "gates of 8, t 0.5",
+   "right": 0.7651515151515151,
+   "wrong": 0.23484848484848486,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 16,
+   "s": 4,
+   "arm": "pooled",
+   "right": 0.6621212121212121,
+   "wrong": 0.3378787878787879,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 16,
+   "s": 4,
+   "arm": "gates t 0.25",
+   "right": 0.5333333333333333,
+   "wrong": 0.4666666666666667,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 16,
+   "s": 4,
+   "arm": "gates t 0.5",
+   "right": 0.9712121212121212,
+   "wrong": 0.02878787878787879,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 16,
+   "s": 4,
+   "arm": "gates t 0.75",
+   "right": 1,
+   "wrong": 0,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 16,
+   "s": 4,
+   "arm": "gates of 8, t 0.5",
+   "right": 0.7712121212121212,
+   "wrong": 0.2287878787878788,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 64,
+   "s": 4,
+   "arm": "pooled",
+   "right": 0.9545454545454546,
+   "wrong": 0.045454545454545456,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 64,
+   "s": 4,
+   "arm": "gates t 0.25",
+   "right": 0.48484848484848486,
+   "wrong": 0.5151515151515151,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 64,
+   "s": 4,
+   "arm": "gates t 0.5",
+   "right": 0.9757575757575757,
+   "wrong": 0.024242424242424242,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 64,
+   "s": 4,
+   "arm": "gates t 0.75",
+   "right": 1,
+   "wrong": 0,
+   "blurred": 0,
+   "nothing": 0
+  },
+  {
+   "K": 64,
+   "s": 4,
+   "arm": "gates of 8, t 0.5",
+   "right": 0.7712121212121212,
+   "wrong": 0.22575757575757577,
+   "blurred": 0,
+   "nothing": 0.0030303030303030303
+  }
+ ],
+ "B": [
+  {
+   "A": 12,
+   "M": 80,
+   "arm": "pooled",
+   "completionColumn": 0.79,
+   "completionOwn": 0.95,
+   "falseRecall": 1,
+   "misfit": 1,
+   "woken": 0.73,
+   "chain": 0.01,
+   "endClean": 0.93
+  },
+  {
+   "A": 12,
+   "M": 80,
+   "arm": "gates t 0.25",
+   "completionColumn": 0.89,
+   "completionOwn": 1,
+   "falseRecall": 1,
+   "misfit": 1,
+   "woken": 0.9,
+   "chain": 0,
+   "endClean": 0.92
+  },
+  {
+   "A": 12,
+   "M": 80,
+   "arm": "gates t 0.5",
+   "completionColumn": 0.97,
+   "completionOwn": 1,
+   "falseRecall": 0,
+   "misfit": 1,
+   "woken": 0.14,
+   "chain": 0,
+   "endClean": 1
+  },
+  {
+   "A": 12,
+   "M": 80,
+   "arm": "gates t 0.75",
+   "completionColumn": 0,
+   "completionOwn": 0,
+   "falseRecall": 0,
+   "misfit": 1,
+   "woken": 0.09,
+   "chain": 0,
+   "endClean": 1
+  },
+  {
+   "A": 12,
+   "M": 80,
+   "arm": "gates of 8, t 0.5",
+   "completionColumn": 0.81,
+   "completionOwn": 1,
+   "falseRecall": 0.97,
+   "misfit": 1,
+   "woken": 0.08,
+   "chain": 0,
+   "endClean": 1
+  },
+  {
+   "A": 12,
+   "M": 320,
+   "arm": "pooled",
+   "completionColumn": 0.25,
+   "completionOwn": 0.81,
+   "falseRecall": 1,
+   "misfit": 1,
+   "woken": 3.38,
+   "chain": 0.01,
+   "endClean": 0.82
+  },
+  {
+   "A": 12,
+   "M": 320,
+   "arm": "gates t 0.25",
+   "completionColumn": 0.54,
+   "completionOwn": 0.84,
+   "falseRecall": 1,
+   "misfit": 1,
+   "woken": 3.38,
+   "chain": 0,
+   "endClean": 0.96
+  },
+  {
+   "A": 12,
+   "M": 320,
+   "arm": "gates t 0.5",
+   "completionColumn": 0.92,
+   "completionOwn": 0.99,
+   "falseRecall": 0,
+   "misfit": 1,
+   "woken": 0.25,
+   "chain": 0,
+   "endClean": 1
+  },
+  {
+   "A": 12,
+   "M": 320,
+   "arm": "gates t 0.75",
+   "completionColumn": 0,
+   "completionOwn": 0,
+   "falseRecall": 0,
+   "misfit": 1,
+   "woken": 0.21,
+   "chain": 0,
+   "endClean": 1
+  },
+  {
+   "A": 12,
+   "M": 320,
+   "arm": "gates of 8, t 0.5",
+   "completionColumn": 0.49,
+   "completionOwn": 0.94,
+   "falseRecall": 1,
+   "misfit": 1,
+   "woken": 0.28,
+   "chain": 0,
+   "endClean": 1
+  },
+  {
+   "A": 6,
+   "M": 320,
+   "arm": "pooled",
+   "completionColumn": 0.02,
+   "completionOwn": 0.23,
+   "falseRecall": 1,
+   "misfit": 1,
+   "woken": 19.28,
+   "chain": 0,
+   "endClean": 1
+  },
+  {
+   "A": 6,
+   "M": 320,
+   "arm": "gates t 0.25",
+   "completionColumn": 0.02,
+   "completionOwn": 0.47,
+   "falseRecall": 1,
+   "misfit": 1,
+   "woken": 19.28,
+   "chain": 0,
+   "endClean": 1
+  },
+  {
+   "A": 6,
+   "M": 320,
+   "arm": "gates t 0.5",
+   "completionColumn": 0.42,
+   "completionOwn": 0.92,
+   "falseRecall": 0.03,
+   "misfit": 1,
+   "woken": 2.89,
+   "chain": 0,
+   "endClean": 1
+  },
+  {
+   "A": 6,
+   "M": 320,
+   "arm": "gates t 0.75",
+   "completionColumn": 0,
+   "completionOwn": 0,
+   "falseRecall": 0,
+   "misfit": 1,
+   "woken": 0.87,
+   "chain": 0,
+   "endClean": 1
+  },
+  {
+   "A": 6,
+   "M": 320,
+   "arm": "gates of 8, t 0.5",
+   "completionColumn": 0.05,
+   "completionOwn": 0.73,
+   "falseRecall": 1,
+   "misfit": 1,
+   "woken": 2.48,
+   "chain": 0,
+   "endClean": 1
+  }
+ ],
+ "C": [
+  {
+   "arm": "pooled",
+   "byWritten": [
+    0.92,
+    0.92,
+    0.97,
+    0.97,
+    0.98
+   ]
+  },
+  {
+   "arm": "gates t 0.25",
+   "byWritten": [
+    0.88,
+    0.91,
+    0.94,
+    0.95,
+    0.97
+   ]
+  },
+  {
+   "arm": "gates t 0.5",
+   "byWritten": [
+    0,
+    0,
+    0.97,
+    0.99,
+    1
+   ]
+  },
+  {
+   "arm": "gates t 0.75",
+   "byWritten": [
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "arm": "gates of 8, t 0.5",
+   "byWritten": [
+    0.24,
+    0.97,
+    0.99,
+    0.98,
+    0.99
+   ]
+  }
+ ]
+}

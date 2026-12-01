@@ -1,0 +1,290 @@
+[
+ {
+  "A": 24,
+  "M": 5,
+  "reuse": 0,
+  "completion": {
+   "clean": 1,
+   "blurred": 0,
+   "other": 0,
+   "nothing": 0,
+   "activity": 0.022135416666666678
+  },
+  "ownClean": 1,
+  "falseRecall": 0.39,
+  "misfit": {
+   "located": 1,
+   "total": 1.36
+  }
+ },
+ {
+  "A": 24,
+  "M": 20,
+  "reuse": 0,
+  "completion": {
+   "clean": 1,
+   "blurred": 0,
+   "other": 0,
+   "nothing": 0,
+   "activity": 0.022135416666666678
+  },
+  "ownClean": 1,
+  "falseRecall": 0.84,
+  "misfit": {
+   "located": 1,
+   "total": 3.11
+  }
+ },
+ {
+  "A": 24,
+  "M": 80,
+  "reuse": 0,
+  "completion": {
+   "clean": 0.97,
+   "blurred": 0,
+   "other": 0.03,
+   "nothing": 0,
+   "activity": 0.022197265625000007
+  },
+  "ownClean": 1,
+  "falseRecall": 1,
+  "misfit": {
+   "located": 1,
+   "total": 9.19
+  }
+ },
+ {
+  "A": 24,
+  "M": 320,
+  "reuse": 0.07890625,
+  "completion": {
+   "clean": 0.9,
+   "blurred": 0.01,
+   "other": 0.09,
+   "nothing": 0,
+   "activity": 0.022468532986111126
+  },
+  "ownClean": 1,
+  "falseRecall": 1,
+  "misfit": {
+   "located": 1,
+   "total": 32.6275
+  }
+ },
+ {
+  "A": 12,
+  "M": 5,
+  "reuse": 0,
+  "completion": {
+   "clean": 0.98,
+   "blurred": 0.02,
+   "other": 0,
+   "nothing": 0,
+   "activity": 0.04455078125000002
+  },
+  "ownClean": 1,
+  "falseRecall": 0.62,
+  "misfit": {
+   "located": 1,
+   "total": 2.87
+  }
+ },
+ {
+  "A": 12,
+  "M": 20,
+  "reuse": 0,
+  "completion": {
+   "clean": 0.94,
+   "blurred": 0.01,
+   "other": 0.05,
+   "nothing": 0,
+   "activity": 0.04441406250000002
+  },
+  "ownClean": 1,
+  "falseRecall": 1,
+  "misfit": {
+   "located": 1,
+   "total": 8.61
+  }
+ },
+ {
+  "A": 12,
+  "M": 80,
+  "reuse": 0.0875,
+  "completion": {
+   "clean": 0.88,
+   "blurred": 0.03,
+   "other": 0.09,
+   "nothing": 0,
+   "activity": 0.04527994791666669
+  },
+  "ownClean": 0.91,
+  "falseRecall": 1,
+  "misfit": {
+   "located": 1,
+   "total": 27.06
+  }
+ },
+ {
+  "A": 12,
+  "M": 320,
+  "reuse": 0.762109375,
+  "completion": {
+   "clean": 0.33,
+   "blurred": 0.17,
+   "other": 0.5,
+   "nothing": 0,
+   "activity": 0.05182508680555555
+  },
+  "ownClean": 0.82,
+  "falseRecall": 1,
+  "misfit": {
+   "located": 1,
+   "total": 148.33
+  }
+ },
+ {
+  "A": 6,
+  "M": 5,
+  "reuse": 0,
+  "completion": {
+   "clean": 1,
+   "blurred": 0,
+   "other": 0,
+   "nothing": 0,
+   "activity": 0.08911458333333339
+  },
+  "ownClean": 1,
+  "falseRecall": 0.86,
+  "misfit": {
+   "located": 1,
+   "total": 4.05
+  }
+ },
+ {
+  "A": 6,
+  "M": 20,
+  "reuse": 0,
+  "completion": {
+   "clean": 0.84,
+   "blurred": 0.05,
+   "other": 0.11,
+   "nothing": 0,
+   "activity": 0.09104600694444448
+  },
+  "ownClean": 1,
+  "falseRecall": 1,
+  "misfit": {
+   "located": 1,
+   "total": 18.6
+  }
+ },
+ {
+  "A": 6,
+  "M": 80,
+  "reuse": 0.2520833333333333,
+  "completion": {
+   "clean": 0.4,
+   "blurred": 0.08,
+   "other": 0.52,
+   "nothing": 0,
+   "activity": 0.09619791666666665
+  },
+  "ownClean": 0.82,
+  "falseRecall": 1,
+  "misfit": {
+   "located": 1,
+   "total": 76.025
+  }
+ },
+ {
+  "A": 6,
+  "M": 320,
+  "reuse": 0.9986979166666666,
+  "completion": {
+   "clean": 0.04,
+   "blurred": 0.08,
+   "other": 0.88,
+   "nothing": 0,
+   "activity": 0.14811631944444445
+  },
+  "ownClean": 0.4,
+  "falseRecall": 1,
+  "misfit": {
+   "located": 1,
+   "total": 296.91
+  }
+ },
+ {
+  "A": 3,
+  "M": 5,
+  "reuse": 0,
+  "completion": {
+   "clean": 0.85,
+   "blurred": 0.04,
+   "other": 0.11,
+   "nothing": 0,
+   "activity": 0.18373263888888908
+  },
+  "ownClean": 1,
+  "falseRecall": 0.99,
+  "misfit": {
+   "located": 1,
+   "total": 10.08
+  }
+ },
+ {
+  "A": 3,
+  "M": 20,
+  "reuse": 0.5625,
+  "completion": {
+   "clean": 0.18,
+   "blurred": 0.33,
+   "other": 0.49,
+   "nothing": 0,
+   "activity": 0.1992708333333333
+  },
+  "ownClean": 0.37,
+  "falseRecall": 1,
+  "misfit": {
+   "located": 1,
+   "total": 36.635
+  }
+ },
+ {
+  "A": 3,
+  "M": 80,
+  "reuse": 0.9572916666666667,
+  "completion": {
+   "clean": 0.07,
+   "blurred": 0.27,
+   "other": 0.66,
+   "nothing": 0,
+   "activity": 0.2364930555555555
+  },
+  "ownClean": 0.28,
+  "falseRecall": 1,
+  "misfit": {
+   "located": 1,
+   "total": 77.3525
+  }
+ },
+ {
+  "A": 3,
+  "M": 320,
+  "reuse": 0.9966145833333333,
+  "completion": {
+   "clean": 0.06,
+   "blurred": 0,
+   "other": 0.94,
+   "nothing": 0,
+   "activity": 0.28570312499999995
+  },
+  "ownClean": 0.36,
+  "falseRecall": null,
+  "misfit": {
+   "located": 1,
+   "total": 135.6325
+  }
+ }
+]

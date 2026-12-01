@@ -1,0 +1,12 @@
+C254 · content and phase · C253's condition (memories apart, tiring 0.25, rhythm A 1, P 60, r 8); four memories A–D cued; at sweep 800 the content changes; preferred point in the cycle before (200–800) and after (1000–1600); 16 trials
+moves are distances in the cycle (0 to 0.5), read for memories locked (≥ 0.3) before and after · spread after: average gap between locked memories, and pairs > 0.1 apart
+
+  condition        | unchanged memories move (n) | the changed memory                        | spread after: gap · pairs apart
+  control          | 0.040 (40)                 | D (unchanged) moves 0.025 (n 16)          | 0.139 ·  61%
+  swap             | 0.040 (41)                 | E after vs D before: 0.147 (n 15)         | 0.170 ·  63%
+  add              | 0.038 (42)                 | –                                         | 0.140 ·  60%
+  remove           | 0.032 (40)                 | –                                         | 0.130 ·  53%
+  re-cue           | 0.024 (40)                 | D, re-cued, moves 0.134 (n 15)            | 0.136 ·  55%
+  add a neighbour  | 0.045 (26)                 | A moves 0.129; neighbour to A 0.056 (n 15) | 0.126 ·  50%
+
+(40 s)

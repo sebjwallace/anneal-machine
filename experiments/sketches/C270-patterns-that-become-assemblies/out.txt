@@ -1,0 +1,52 @@
+C270 · patterns that become assemblies · 64 × 64 sheet, no memories: each cell starts with one gate of its neighbours within 2 (t 0.25); rivalry: inhibition from non-partners within R, β 0.5; temperature 0.3; 20% on at random to start, nothing held
+stages: pattern (sweeps 1–300) · bonding (to 900; every 20 sweeps each on cell gets a gate of the on cells within 4, unless 80% explained) · test (grown assemblies of 8+ cued by a third, 60 sweeps, no learning, no tiring); 4 runs per setting
+
+R none, tiring 0:
+  pattern (300): on 4096 · patches   1 of 4096.0 · spacing 64.0/64.0/64.0/64.0 (prominence 0.0)
+  bonding (900): on 4096 · patches   1 of 4096.0 · spacing 64.0/64.0/64.0/64.0 (prominence 0.0) · stayed 100% · gates formed 0
+  assemblies (8+): 0, 0, 0, 0 per run · largest – | – | – | –
+  test: 0 cued: completion   0% · spill 0.00 × its size | 0 pairs: both complete   0% · one only   0% · mean completion   0%
+
+R none, tiring 0.25:
+  pattern (300): on    1 · patches   1 of   0.3 · spacing 64.0/64.0/64.0/16.0 (prominence 0.3)
+  bonding (900): on    0 · patches   0 of   0.0 · spacing 64.0/64.0/64.0/64.0 (prominence 0.0) · stayed   0% · gates formed 0
+  assemblies (8+): 0, 0, 0, 0 per run · largest – | – | – | –
+  test: 0 cued: completion   0% · spill 0.00 × its size | 0 pairs: both complete   0% · one only   0% · mean completion   0%
+
+R 4, tiring 0:
+  pattern (300): on    1 · patches   1 of   0.3 · spacing 64.0/64.0/64.0/16.0 (prominence 0.3)
+  bonding (900): on    0 · patches   0 of   0.0 · spacing 64.0/64.0/64.0/64.0 (prominence 0.0) · stayed   0% · gates formed 0
+  assemblies (8+): 0, 0, 0, 0 per run · largest – | – | – | –
+  test: 0 cued: completion   0% · spill 0.00 × its size | 0 pairs: both complete   0% · one only   0% · mean completion   0%
+
+R 4, tiring 0.25:
+  pattern (300): on    1 · patches   1 of   0.3 · spacing 64.0/64.0/64.0/16.0 (prominence 0.3)
+  bonding (900): on    0 · patches   0 of   0.0 · spacing 64.0/64.0/64.0/64.0 (prominence 0.0) · stayed   0% · gates formed 0
+  assemblies (8+): 0, 0, 0, 0 per run · largest – | – | – | –
+  test: 0 cued: completion   0% · spill 0.00 × its size | 0 pairs: both complete   0% · one only   0% · mean completion   0%
+
+R 6, tiring 0:
+  pattern (300): on    1 · patches   1 of   0.3 · spacing 64.0/64.0/64.0/16.0 (prominence 0.3)
+  bonding (900): on    0 · patches   0 of   0.0 · spacing 64.0/64.0/64.0/64.0 (prominence 0.0) · stayed   0% · gates formed 0
+  assemblies (8+): 0, 0, 0, 0 per run · largest – | – | – | –
+  test: 0 cued: completion   0% · spill 0.00 × its size | 0 pairs: both complete   0% · one only   0% · mean completion   0%
+
+R 6, tiring 0.25:
+  pattern (300): on    1 · patches   1 of   0.3 · spacing 64.0/64.0/64.0/16.0 (prominence 0.3)
+  bonding (900): on    0 · patches   0 of   0.0 · spacing 64.0/64.0/64.0/64.0 (prominence 0.0) · stayed   0% · gates formed 0
+  assemblies (8+): 0, 0, 0, 0 per run · largest – | – | – | –
+  test: 0 cued: completion   0% · spill 0.00 × its size | 0 pairs: both complete   0% · one only   0% · mean completion   0%
+
+R 8, tiring 0:
+  pattern (300): on    1 · patches   1 of   0.3 · spacing 64.0/64.0/64.0/16.0 (prominence 0.3)
+  bonding (900): on    0 · patches   0 of   0.0 · spacing 64.0/64.0/64.0/64.0 (prominence 0.0) · stayed   0% · gates formed 0
+  assemblies (8+): 0, 0, 0, 0 per run · largest – | – | – | –
+  test: 0 cued: completion   0% · spill 0.00 × its size | 0 pairs: both complete   0% · one only   0% · mean completion   0%
+
+R 8, tiring 0.25:
+  pattern (300): on    1 · patches   1 of   0.3 · spacing 64.0/64.0/64.0/16.0 (prominence 0.3)
+  bonding (900): on    0 · patches   0 of   0.0 · spacing 64.0/64.0/64.0/64.0 (prominence 0.0) · stayed   0% · gates formed 0
+  assemblies (8+): 0, 0, 0, 0 per run · largest – | – | – | –
+  test: 0 cued: completion   0% · spill 0.00 × its size | 0 pairs: both complete   0% · one only   0% · mean completion   0%
+
+(79 s)

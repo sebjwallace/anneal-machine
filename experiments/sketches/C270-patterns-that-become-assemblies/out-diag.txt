@@ -1,0 +1,2 @@
+R 4: cells on at sweeps 1, 2, 5, 10, 50, 100, 150, 200, 250, 300: 2251, 3558, 4096, 4096, 4096, 4096, 554, 298, 79, 6; first under 40 on at sweep 259 (rivalry β 0.432); sweeps it took from 4000+ to under 40: 141
+R 8: cells on at sweeps 1, 2, 5, 10, 50, 100, 150, 200, 250, 300: 2144, 3320, 4077, 4096, 729, 366, 247, 177, 33, 0; first under 40 on at sweep 245 (rivalry β 0.408); sweeps it took from 4000+ to under 40: 221

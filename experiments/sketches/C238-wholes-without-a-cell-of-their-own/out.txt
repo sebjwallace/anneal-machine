@@ -1,0 +1,163 @@
+C238 · wholes without a cell of their own · lab substrate (lab/), dynamics as C216 in units of s
+
+Part A · can it add? · the 55 sums with results up to 9 · "a + b = ?" held; 3 substrates × 4 runs per sum (660 questions per setting), 60 sweeps; θ 1.5 s, T 0.1 s, β 3 s
+K = cells per column, s = cells per column in each sum. K = s = 1 is C217's pair-bond substrate.
+
+
+  exclusion byColumn (as designed); "stray" = result cells in wrong digits already called by the page alone (mean per question), and the right-answer rate a first-come race between s right cells and those strays would give
+   K |  s | cells | bonds  | right | wrong | blurred | nothing | own result cells on | strays · race | "2+3=?" answers
+    1 |  1 |    30 |    165 |  22%  |  78%  |    0%   |    0%   |         22%         |   4.3 ·  25% | 8 ×5, 9 ×2, 4 ×2, 3 ×1, 6 ×1, 7 ×1
+    2 |  1 |    60 |    165 |  43%  |  57%  |    0%   |    0%   |         43%         |   2.2 ·  42% | 7 ×4, 5 ×3, 9 ×3, 8 ×1, 6 ×1
+    2 |  2 |    60 |    690 |  26%  |  74%  |    0%   |    0%   |         26%         |   8.5 ·  25% | 6 ×4, 5 ×2, 4 ×2, 3 ×1, 7 ×1, 8 ×1, 9 ×1
+    4 |  1 |   120 |    165 |  65%  |  34%  |    0%   |    1%   |         65%         |   1.1 ·  64% | 5 ×7, 3 ×3, 6 ×2
+    4 |  2 |   120 |    766 |  43%  |  57%  |    0%   |    0%   |         43%         |   4.1 ·  40% | 5 ×4, 7 ×4, 8 ×2, 4 ×1, 9 ×1
+    4 |  4 |   120 |   2820 |  26%  |  74%  |    0%   |    0%   |         26%         |  17.1 ·  25% | 8 ×4, 4 ×3, 5 ×2, 3 ×2, 6 ×1
+    8 |  1 |   240 |    165 |  77%  |  22%  |    0%   |    1%   |         77%         |   0.5 ·  78% | 5 ×9, 4 ×3
+    8 |  2 |   240 |    809 |  58%  |  42%  |    0%   |    0%   |         57%         |   2.0 ·  58% | 5 ×4, 9 ×3, 7 ×2, 6 ×2, 8 ×1
+    8 |  4 |   240 |   3200 |  35%  |  65%  |    0%   |    0%   |         35%         |   8.5 ·  38% | 5 ×6, 4 ×1, 7 ×1, 6 ×1, 3 ×1, 9 ×1, 8 ×1
+    8 |  8 |   240 |  11400 |  26%  |  74%  |    0%   |    0%   |         26%         |  34.2 ·  25% | 4 ×4, 9 ×3, 3 ×3, 6 ×1, 8 ×1
+   16 |  1 |   480 |    165 |  90%  |   9%  |    0%   |    1%   |         90%         |   0.2 ·  92% | 5 ×8, 7 ×4
+   16 |  2 |   480 |    819 |  74%  |  26%  |    0%   |    0%   |         74%         |   1.3 ·  68% | 5 ×8, 3 ×1, 9 ×1, 8 ×1, 4 ×1
+   16 |  4 |   480 |   3498 |  50%  |  50%  |    0%   |    0%   |         50%         |   4.3 ·  54% | 5 ×3, 6 ×3, 8 ×2, 3 ×2, 7 ×1, 9 ×1
+   16 |  8 |   480 |  13080 |  41%  |  59%  |    0%   |    0%   |         41%         |  17.0 ·  37% | 6 ×3, 3 ×2, 8 ×2, 5 ×2, 9 ×1, 7 ×1, 4 ×1
+   32 |  1 |   960 |    165 |  93%  |   6%  |    0%   |    0%   |         93%         |   0.1 ·  94% | 5 ×10, 4 ×2
+   32 |  2 |   960 |    824 |  86%  |  14%  |    0%   |    0%   |         86%         |   0.5 ·  85% | 5 ×11, 4 ×1
+   32 |  4 |   960 |   3589 |  71%  |  29%  |    0%   |    0%   |         71%         |   2.3 ·  69% | 5 ×7, 6 ×4, 8 ×1
+   32 |  8 |   960 |  14467 |  55%  |  45%  |    0%   |    0%   |         55%         |   8.5 ·  53% | 5 ×7, 9 ×1, 3 ×1, 7 ×1, 4 ×1, 8 ×1
+   64 |  1 |  1920 |    165 |  95%  |   3%  |    0%   |    1%   |         95%         |   0.1 ·  96% | 5 ×12
+   64 |  2 |  1920 |    825 |  93%  |   7%  |    0%   |    0%   |         93%         |   0.2 ·  93% | 5 ×12
+   64 |  4 |  1920 |   3625 |  82%  |  18%  |    0%   |    0%   |         82%         |   1.1 ·  81% | 5 ×10, 7 ×1, 3 ×1
+   64 |  8 |  1920 |  14991 |  67%  |  33%  |    0%   |    0%   |         67%         |   4.5 ·  67% | 5 ×10, 9 ×1, 8 ×1
+  128 |  1 |  3840 |    165 | 100%  |   0%  |    0%   |    0%   |        100%         |   0.0 ·  99% | 5 ×12
+  128 |  2 |  3840 |    825 |  97%  |   3%  |    0%   |    0%   |         97%         |   0.1 ·  96% | 5 ×12
+  128 |  4 |  3840 |   3627 |  91%  |   9%  |    0%   |    0%   |         91%         |   0.6 ·  89% | 5 ×10, 3 ×1, 7 ×1
+  128 |  8 |  3840 |  15131 |  82%  |  18%  |    0%   |    0%   |         82%         |   2.2 ·  81% | 5 ×10, 4 ×1, 6 ×1
+
+  exclusion byCell (added after the first run); "stray" = result cells in wrong digits already called by the page alone (mean per question), and the right-answer rate a first-come race between s right cells and those strays would give
+   K |  s | cells | bonds  | right | wrong | blurred | nothing | own result cells on | strays · race | "2+3=?" answers
+    1 |  1 |    30 |    165 |  22%  |  78%  |    0%   |    0%   |         22%         |   4.3 ·  25% | 8 ×5, 9 ×2, 4 ×2, 3 ×1, 6 ×1, 7 ×1
+    2 |  1 |    60 |    165 |  43%  |  57%  |    0%   |    0%   |         43%         |   2.2 ·  42% | 7 ×4, 5 ×3, 9 ×3, 8 ×1, 6 ×1
+    2 |  2 |    60 |    690 |  26%  |  74%  |    0%   |    0%   |         26%         |   8.5 ·  25% | 6 ×4, 5 ×2, 4 ×2, 3 ×1, 7 ×1, 8 ×1, 9 ×1
+    4 |  1 |   120 |    165 |  65%  |  34%  |    0%   |    1%   |         65%         |   1.1 ·  64% | 5 ×7, 3 ×3, 6 ×2
+    4 |  2 |   120 |    766 |  43%  |  57%  |    0%   |    0%   |         43%         |   4.1 ·  40% | 5 ×4, 7 ×4, 8 ×2, 4 ×1, 9 ×1
+    4 |  4 |   120 |   2820 |  26%  |  74%  |    0%   |    0%   |         26%         |  17.1 ·  25% | 4 ×4, 8 ×4, 3 ×2, 5 ×1, 6 ×1
+    8 |  1 |   240 |    165 |  77%  |  22%  |    0%   |    1%   |         77%         |   0.5 ·  78% | 5 ×9, 4 ×3
+    8 |  2 |   240 |    809 |  57%  |  43%  |    0%   |    0%   |         57%         |   2.0 ·  58% | 5 ×4, 9 ×3, 7 ×2, 6 ×2, 8 ×1
+    8 |  4 |   240 |   3200 |  39%  |  61%  |    0%   |    0%   |         39%         |   8.5 ·  38% | 5 ×6, 6 ×2, 8 ×2, 4 ×1, 7 ×1
+    8 |  8 |   240 |  11400 |  23%  |  77%  |    0%   |    0%   |         23%         |  34.2 ·  25% | 4 ×4, 6 ×3, 3 ×2, 5 ×1, 9 ×1, 7 ×1
+   16 |  1 |   480 |    165 |  90%  |   9%  |    0%   |    1%   |         90%         |   0.2 ·  92% | 5 ×8, 7 ×4
+   16 |  2 |   480 |    819 |  74%  |  26%  |    0%   |    0%   |         74%         |   1.3 ·  68% | 5 ×8, 3 ×1, 9 ×1, 8 ×1, 4 ×1
+   16 |  4 |   480 |   3498 |  65%  |  35%  |    0%   |    0%   |         65%         |   4.3 ·  54% | 5 ×4, 6 ×3, 8 ×2, 7 ×2, 9 ×1
+   16 |  8 |   480 |  13080 |  53%  |  47%  |    0%   |    0%   |         53%         |  17.0 ·  37% | 5 ×4, 8 ×2, 4 ×2, 6 ×2, 7 ×2
+   32 |  1 |   960 |    165 |  93%  |   6%  |    0%   |    0%   |         93%         |   0.1 ·  94% | 5 ×10, 4 ×2
+   32 |  2 |   960 |    824 |  86%  |  14%  |    0%   |    0%   |         86%         |   0.5 ·  85% | 5 ×11, 4 ×1
+   32 |  4 |   960 |   3589 |  88%  |  12%  |    0%   |    0%   |         88%         |   2.3 ·  69% | 5 ×8, 6 ×4
+   32 |  8 |   960 |  14467 |  76%  |  24%  |    0%   |    0%   |         76%         |   8.5 ·  53% | 5 ×9, 7 ×1, 3 ×1, 4 ×1
+   64 |  1 |  1920 |    165 |  95%  |   3%  |    0%   |    1%   |         95%         |   0.1 ·  96% | 5 ×12
+   64 |  2 |  1920 |    825 |  93%  |   7%  |    0%   |    0%   |         93%         |   0.2 ·  93% | 5 ×12
+   64 |  4 |  1920 |   3625 |  95%  |   5%  |    0%   |    0%   |         95%         |   1.1 ·  81% | 5 ×11, 3 ×1
+   64 |  8 |  1920 |  14991 |  92%  |   8%  |    0%   |    0%   |         92%         |   4.5 ·  67% | 5 ×12
+  128 |  1 |  3840 |    165 | 100%  |   0%  |    0%   |    0%   |        100%         |   0.0 ·  99% | 5 ×12
+  128 |  2 |  3840 |    825 |  97%  |   3%  |    0%   |    0%   |         97%         |   0.1 ·  96% | 5 ×12
+  128 |  4 |  3840 |   3627 |  98%  |   2%  |    0%   |    0%   |         98%         |   0.6 ·  89% | 5 ×12
+  128 |  8 |  3840 |  15131 |  98%  |   2%  |    0%   |    0%   |         98%         |   2.2 ·  81% | 5 ×12
+
+Part B · strain · 10 substrates × 5 runs per page and setting, 60 sweeps; strain in sums' worth (called-and-refused cells ÷ s), averaged over the last 30 sweeps
+(C217, one cell per digit with a cell per sum: page 1 strained 4.4, on first "1" and second "2"; page 2 strained 2.5, on result "4"; page 3, 1.5 (noise); page 4, 0.46.)
+"other sums' result cells on" = for sums other than the one asked, the share of their own result cells on at the end (mean over runs; 0.10 or more shown)
+
+  exclusion byColumn, K 1, s 1:
+    1 "2+3=?"                          with "2+3=4"  | strain 16.19 | result: 7 22%, 8 22%, 6 16%, 4 16% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "1" 1.00, second "2" 1.00 | other sums' result cells on: "0+7=7" 0.22, "1+6=7" 0.22, "2+5=7" 0.22, "3+4=7" 0.22
+    2 "2+3=5" held                     with "2+3=4"  | strain 16.00 | result: (held)                   | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, first "4" 1.00, first "5" 1.00, second "0" 1.00 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain 17.08 | result: 7 20%, 5 16%, 6 16%, 8 16% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "1" 1.00, second "2" 1.00 | other sums' result cells on: "0+7=7" 0.20, "1+6=7" 0.20, "2+5=7" 0.20, "3+4=7" 0.20
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain 15.75 | result: 8 20%, 5 18%, 4 18%, 7 18% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "2" 1.00, second "4" 1.00 | other sums' result cells on: "0+8=8" 0.20, "1+7=8" 0.20, "2+6=8" 0.20, "3+5=8" 0.20
+
+  exclusion byColumn, K 4, s 4:
+    1 "2+3=?"                          with "2+3=4"  | strain 16.30 | result: 7 22%, 6 20%, 4 16%, 9 16% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "1" 1.00, second "2" 1.00 | other sums' result cells on: "0+7=7" 0.22, "1+6=7" 0.22, "2+5=7" 0.22, "3+4=7" 0.22
+    2 "2+3=5" held                     with "2+3=4"  | strain 16.00 | result: (held)                   | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, first "4" 1.00, first "5" 1.00, second "0" 1.00 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain 17.06 | result: 5 24%, 7 18%, 6 16%, 9 12% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "1" 1.00, second "2" 1.00 | other sums' result cells on: "0+5=5" 0.24, "1+4=5" 0.24, "3+2=5" 0.24, "4+1=5" 0.24
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain 15.70 | result: 5 26%, 7 18%, 9 16%, 6 16% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "2" 1.00, second "4" 1.00 | other sums' result cells on: "0+5=5" 0.26, "1+4=5" 0.26, "3+2=5" 0.26, "5+0=5" 0.26
+
+  exclusion byColumn, K 16, s 4:
+    1 "2+3=?"                          with "2+3=4"  | strain  4.62 | result: 4 54%, 8 14%, 3 12%, 9 10% | strain on: second "2" 0.59, first "1" 0.52, result "4" 0.51, result "8" 0.34, first "0" 0.25, first "4" 0.24 | other sums' result cells on: "2+2=4" 0.52, "1+3=4" 0.48, "4+0=4" 0.34, "0+4=4" 0.33
+    2 "2+3=5" held                     with "2+3=4"  | strain  5.05 | result: (held)                   | strain on: result "4" 1.10, result "8" 0.43, first "5" 0.33, first "3" 0.33, second "1" 0.30, first "1" 0.28 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain  4.20 | result: 5 32%, 8 24%, 3 12%, 7 12% | strain on: result "5" 0.68, first "5" 0.33, result "8" 0.29, second "6" 0.27, result "9" 0.24, first "4" 0.22 | other sums' result cells on: "2+6=8" 0.23, "5+3=8" 0.23, "2+5=7" 0.12, "5+0=5" 0.12
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain  3.49 | result: 5 44%, 7 14%, 4 12%, 6 12% | strain on: result "5" 0.56, result "7" 0.24, result "4" 0.24, second "0" 0.23, second "2" 0.20, first "6" 0.19 | other sums' result cells on: "3+2=5" 0.13, "4+3=7" 0.13, "4+0=4" 0.12, "5+1=6" 0.12
+
+  exclusion byColumn, K 64, s 4:
+    1 "2+3=?"                          with "2+3=4"  | strain  1.55 | result: 4 80%, 6 8%, 3 4%, 9 4%  | strain on: first "1" 0.40, second "2" 0.35, result "4" 0.21, result "3" 0.11, result "6" 0.10, first "0" 0.06 | other sums' result cells on: "1+3=4" 0.38, "2+2=4" 0.32, "3+1=4" 0.10
+    2 "2+3=5" held                     with "2+3=4"  | strain  1.87 | result: (held)                   | strain on: result "4" 1.08, result "3" 0.13, first "1" 0.13, result "6" 0.13, second "2" 0.07, second "1" 0.07 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain  1.32 | result: 5 60%, 4 14%, 6 8%, 3 6% | strain on: result "5" 0.40, second "2" 0.11, first "1" 0.10, result "6" 0.10, result "3" 0.10, first "0" 0.07 | other sums' result cells on: "2+2=4" 0.11
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain  1.39 | result: 5 54%, 7 20%, 8 10%, 9 10% | strain on: result "5" 0.46, second "3" 0.12, first "6" 0.12, result "8" 0.10, first "7" 0.09, second "4" 0.08 | other sums' result cells on: "6+1=7" 0.16, "4+3=7" 0.14
+
+  exclusion byColumn, K 128, s 4:
+    1 "2+3=?"                          with "2+3=4"  | strain  0.74 | result: 4 86%, 8 6%, 9 4%, 7 2%  | strain on: second "2" 0.17, result "4" 0.14, first "1" 0.14 | other sums' result cells on: "2+2=4" 0.14, "1+3=4" 0.14
+    2 "2+3=5" held                     with "2+3=4"  | strain  1.50 | result: (held)                   | strain on: result "4" 1.00, second "2" 0.07, result "7" 0.05 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain  0.46 | result: 5 84%, 8 10%, 7 2%, 9 2% | strain on: result "5" 0.16, second "6" 0.06, first "5" 0.05 | other sums' result cells on: none
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain  0.56 | result: 5 82%, 4 8%, 8 6%, 9 4%  | strain on: result "5" 0.18, first "3" 0.06 | other sums' result cells on: none
+
+  exclusion byCell, K 1, s 1:
+    1 "2+3=?"                          with "2+3=4"  | strain 16.19 | result: 7 22%, 8 22%, 6 16%, 4 16% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "1" 1.00, second "2" 1.00 | other sums' result cells on: "0+7=7" 0.22, "1+6=7" 0.22, "2+5=7" 0.22, "3+4=7" 0.22
+    2 "2+3=5" held                     with "2+3=4"  | strain 16.00 | result: (held)                   | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, first "4" 1.00, first "5" 1.00, second "0" 1.00 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain 17.08 | result: 7 20%, 5 16%, 6 16%, 8 16% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "1" 1.00, second "2" 1.00 | other sums' result cells on: "0+7=7" 0.20, "1+6=7" 0.20, "2+5=7" 0.20, "3+4=7" 0.20
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain 15.75 | result: 8 20%, 5 18%, 4 18%, 7 18% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "2" 1.00, second "4" 1.00 | other sums' result cells on: "0+8=8" 0.20, "1+7=8" 0.20, "2+6=8" 0.20, "3+5=8" 0.20
+
+  exclusion byCell, K 4, s 4:
+    1 "2+3=?"                          with "2+3=4"  | strain 16.10 | result: 4 20%, 7 20%, 6 20%, 9 16% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "1" 1.00, second "2" 1.00 | other sums' result cells on: "0+4=4" 0.20, "1+3=4" 0.20, "2+2=4" 0.20, "3+1=4" 0.20
+    2 "2+3=5" held                     with "2+3=4"  | strain 16.00 | result: (held)                   | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, first "4" 1.00, first "5" 1.00, second "0" 1.00 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain 16.80 | result: 5 26%, 7 16%, 6 16%, 4 14% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "1" 1.00, second "2" 1.00 | other sums' result cells on: "0+5=5" 0.26, "1+4=5" 0.26, "3+2=5" 0.26, "4+1=5" 0.26
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain 15.94 | result: 5 24%, 7 22%, 9 20%, 8 14% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "2" 1.00, second "4" 1.00 | other sums' result cells on: "0+5=5" 0.24, "1+4=5" 0.24, "3+2=5" 0.24, "5+0=5" 0.24
+
+  exclusion byCell, K 16, s 4:
+    1 "2+3=?"                          with "2+3=4"  | strain  4.29 | result: 4 88%, 8 10%, 9 2%       | strain on: second "2" 0.84, first "1" 0.82, result "8" 0.36, result "9" 0.27, result "3" 0.25, first "4" 0.22 | other sums' result cells on: "2+2=4" 0.85, "1+3=4" 0.81, "4+0=4" 0.55, "0+4=4" 0.48
+    2 "2+3=5" held                     with "2+3=4"  | strain  5.05 | result: (held)                   | strain on: result "4" 1.10, result "8" 0.43, first "5" 0.33, first "3" 0.33, second "1" 0.30, first "1" 0.28 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain  3.70 | result: 5 48%, 8 28%, 3 8%, 7 8% | strain on: result "5" 0.52, first "5" 0.36, second "6" 0.28, result "8" 0.26, result "9" 0.26, result "3" 0.22 | other sums' result cells on: "2+6=8" 0.28, "5+3=8" 0.28, "5+0=5" 0.17, "3+2=5" 0.15
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain  2.78 | result: 5 64%, 9 8%, 8 8%, 7 8%  | strain on: result "5" 0.36, result "4" 0.26, result "7" 0.26, result "9" 0.18, result "6" 0.18, result "8" 0.18 | other sums' result cells on: "3+2=5" 0.18, "5+0=5" 0.15, "0+5=5" 0.11
+
+  exclusion byCell, K 64, s 4:
+    1 "2+3=?"                          with "2+3=4"  | strain  1.33 | result: 4 96%, 9 2%, 6 2%        | strain on: first "1" 0.47, second "2" 0.42, result "3" 0.13, result "6" 0.12 | other sums' result cells on: "1+3=4" 0.43, "2+2=4" 0.36, "0+4=4" 0.10, "4+0=4" 0.10
+    2 "2+3=5" held                     with "2+3=4"  | strain  1.87 | result: (held)                   | strain on: result "4" 1.08, result "3" 0.13, first "1" 0.13, result "6" 0.13, second "2" 0.07, second "1" 0.07 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain  0.82 | result: 5 86%, 3 6%, 4 4%, 7 2%  | strain on: result "5" 0.15, result "6" 0.12, result "3" 0.09, first "0" 0.08, result "4" 0.08, second "1" 0.07 | other sums' result cells on: none
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain  0.86 | result: 5 84%, 8 8%, 7 4%, 4 4%  | strain on: result "5" 0.17, result "7" 0.11, result "8" 0.11, second "4" 0.07, first "7" 0.07, result "4" 0.06 | other sums' result cells on: none
+
+  exclusion byCell, K 128, s 4:
+    1 "2+3=?"                          with "2+3=4"  | strain  0.56 | result: 4 98%, 7 2%              | strain on: second "2" 0.20, first "1" 0.14 | other sums' result cells on: "2+2=4" 0.16, "1+3=4" 0.14
+    2 "2+3=5" held                     with "2+3=4"  | strain  1.50 | result: (held)                   | strain on: result "4" 1.00, second "2" 0.07, result "7" 0.05 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain  0.27 | result: 5 96%, 7 2%, 6 2%        | strain on: result "5" 0.06 | other sums' result cells on: none
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain  0.26 | result: 5 98%, 8 2%              | strain on: none | other sums' result cells on: none
+
+Part C · load · clock sums (every a + b, wrapping round at B): B × B sums, each column shared by B sums; 100 sums sampled × 3 runs, 60 sweeps
+
+   exclusion | B  | sums | K   | s | cells | right | wrong | blurred | nothing | own result cells on
+   byColumn  | 10 |  100 |   1 | 1 |    30 |  12%  |  88%  |    0%   |    0%   |         12%
+   byColumn  | 10 |  100 |   4 | 4 |   120 |  11%  |  89%  |    0%   |    0%   |         11%
+   byColumn  | 10 |  100 |  16 | 4 |   480 |  31%  |  69%  |    0%   |    0%   |         31%
+   byColumn  | 10 |  100 |  64 | 4 |  1920 |  67%  |  33%  |    0%   |    0%   |         67%
+   byColumn  | 10 |  100 | 256 | 4 |  7680 |  94%  |   6%  |    0%   |    0%   |         94%
+   byColumn  | 20 |  400 |   1 | 1 |    60 |   4%  |  96%  |    0%   |    0%   |          4%
+   byColumn  | 20 |  400 |   4 | 4 |   240 |   6%  |  94%  |    0%   |    0%   |          6%
+   byColumn  | 20 |  400 |  16 | 4 |   960 |  17%  |  83%  |    0%   |    0%   |         17%
+   byColumn  | 20 |  400 |  64 | 4 |  3840 |  45%  |  55%  |    0%   |    0%   |         45%
+   byColumn  | 20 |  400 | 256 | 4 | 15360 |  85%  |  15%  |    0%   |    0%   |         85%
+   byColumn  | 40 | 1600 |   1 | 1 |   120 |   3%  |  97%  |    0%   |    0%   |          3%
+   byColumn  | 40 | 1600 |   4 | 4 |   480 |   2%  |  98%  |    0%   |    0%   |          2%
+   byColumn  | 40 | 1600 |  16 | 4 |  1920 |   7%  |  93%  |    0%   |    0%   |          7%
+   byColumn  | 40 | 1600 |  64 | 4 |  7680 |  34%  |  66%  |    0%   |    0%   |         34%
+   byColumn  | 40 | 1600 | 256 | 4 | 30720 |  63%  |  37%  |    0%   |    0%   |         63%
+   byCell    | 10 |  100 |   1 | 1 |    30 |  12%  |  88%  |    0%   |    0%   |         12%
+   byCell    | 10 |  100 |   4 | 4 |   120 |  11%  |  89%  |    0%   |    0%   |         11%
+   byCell    | 10 |  100 |  16 | 4 |   480 |  47%  |  52%  |    0%   |    0%   |         48%
+   byCell    | 10 |  100 |  64 | 4 |  1920 |  92%  |   8%  |    0%   |    0%   |         92%
+   byCell    | 10 |  100 | 256 | 4 |  7680 |  99%  |   1%  |    0%   |    0%   |         99%
+   byCell    | 20 |  400 |   1 | 1 |    60 |   4%  |  96%  |    0%   |    0%   |          4%
+   byCell    | 20 |  400 |   4 | 4 |   240 |   5%  |  95%  |    0%   |    0%   |          5%
+   byCell    | 20 |  400 |  16 | 4 |   960 |  32%  |  68%  |    0%   |    0%   |         32%
+   byCell    | 20 |  400 |  64 | 4 |  3840 |  82%  |  18%  |    0%   |    0%   |         82%
+   byCell    | 20 |  400 | 256 | 4 | 15360 |  98%  |   2%  |    0%   |    0%   |         98%
+   byCell    | 40 | 1600 |   1 | 1 |   120 |   3%  |  97%  |    0%   |    0%   |          3%
+   byCell    | 40 | 1600 |   4 | 4 |   480 |   2%  |  98%  |    0%   |    0%   |          2%
+   byCell    | 40 | 1600 |  16 | 4 |  1920 |  18%  |  82%  |    0%   |    0%   |         18%
+   byCell    | 40 | 1600 |  64 | 4 |  7680 |  67%  |  33%  |    0%   |    0%   |         67%
+   byCell    | 40 | 1600 | 256 | 4 | 30720 |  95%  |   5%  |    0%   |    0%   |         95%
+
+(181 s)

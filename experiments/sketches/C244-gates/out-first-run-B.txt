@@ -1,0 +1,31 @@
+C244 · gates · pooled support against gates (one per memory, opening at a fraction t of their members on); the same memories, cells, exclusion (3 per rival cell) and temperature (0.1 s)
+
+
+Part B · items formed with strain felt (C239) on a pooled substrate; the gated twins use the same cells; 100 trials per measure
+completion: clean, from half an item (whole-column page · own-cells page) · false recall: three symbols from no item · misfit: strain on the item's own cells at the changed place · waking: one sweep of a whole item then let go 100 sweeps: items woken (half their cells on for 10+ sweeps), of them through chains · end: first item clean
+
+  12 symbols, 80 items:
+    arm                 | completion: column · own | false recall | misfit located | woken · chain | end clean
+    pooled              |  79% ·  95%              | 100%         | 100%           |   0.7 ·  0.0  |  93%
+    gates t 0.25        |  89% · 100%              | 100%         | 100%           |   0.9 ·  0.0  |  92%
+    gates t 0.5         |  97% · 100%              |   0%         | 100%           |   0.1 ·  0.0  | 100%
+    gates t 0.75        |   0% ·   0%              |   0%         | 100%           |   0.1 ·  0.0  | 100%
+    gates of 8, t 0.5   |  81% · 100%              |  97%         | 100%           |   0.1 ·  0.0  | 100%
+
+  12 symbols, 320 items:
+    arm                 | completion: column · own | false recall | misfit located | woken · chain | end clean
+    pooled              |  25% ·  81%              | 100%         | 100%           |   3.4 ·  0.0  |  82%
+    gates t 0.25        |  54% ·  84%              | 100%         | 100%           |   3.4 ·  0.0  |  96%
+    gates t 0.5         |  92% ·  99%              |   0%         | 100%           |   0.3 ·  0.0  | 100%
+    gates t 0.75        |   0% ·   0%              |   0%         | 100%           |   0.2 ·  0.0  | 100%
+    gates of 8, t 0.5   |  49% ·  94%              | 100%         | 100%           |   0.3 ·  0.0  | 100%
+
+  6 symbols, 320 items:
+    arm                 | completion: column · own | false recall | misfit located | woken · chain | end clean
+    pooled              |   2% ·  23%              | 100%         | 100%           |  19.3 ·  0.0  | 100%
+    gates t 0.25        |   2% ·  47%              | 100%         | 100%           |  19.3 ·  0.0  | 100%
+    gates t 0.5         |  42% ·  92%              |   3%         | 100%           |   2.9 ·  0.0  | 100%
+    gates t 0.75        |   0% ·   0%              |   0%         | 100%           |   0.9 ·  0.0  | 100%
+    gates of 8, t 0.5   |   5% ·  73%              | 100%         | 100%           |   2.5 ·  0.0  | 100%
+
+(100 s)

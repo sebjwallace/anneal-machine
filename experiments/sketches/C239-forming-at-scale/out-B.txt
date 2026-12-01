@@ -1,0 +1,15 @@
+C239 · forming at scale · lab substrate (lab/, C238's with bonds addable after seal); arms: random, plain, felt, fewest
+
+
+Part B · similar experiences · 6 places × 12 symbols, columns of 64 cells, s 4; pairs sharing p places, shown one after the other in a fresh substrate, 300 pairs per p and arm
+overlap = in the shared columns, the share of the second's cells that are the first's (chance 6%); merged = share of pairs where all of them are
+
+  shared places | random: overlap (merged)   | plain: overlap (merged)    | felt: overlap (merged)     | fewest: overlap (merged)  
+  0 of 6         |   (nothing shared)         |   (nothing shared)         |   (nothing shared)         |   (nothing shared)        
+  1 of 6         |   6% (0%)                  | 100% (100%)                |   0% (0%)                  |   0% (0%)                 
+  2 of 6         |   6% (0%)                  | 100% (100%)                |   0% (0%)                  |   0% (0%)                 
+  3 of 6         |   6% (0%)                  | 100% (100%)                |   0% (0%)                  |   0% (0%)                 
+  4 of 6         |   6% (0%)                  | 100% (100%)                | 100% (100%)                |   0% (0%)                 
+  5 of 6         |   6% (0%)                  | 100% (100%)                | 100% (100%)                |   0% (0%)                 
+
+(7 s)

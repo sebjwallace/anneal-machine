@@ -1,0 +1,19 @@
+C262 · avalanches · 64 × 64 sheet, local memories of 48 (patch 8), gates r 4 (t 0.5), inhibition β 1, temperature 0.1; a poke: 8 cells of one memory held 3 sweeps on a quiet sheet, then let go; run until 3 sweeps without a switch or 300 sweeps; 4 sheets × 32 pokes per density
+
+── 100 memories (128 pokes) ──
+  fizzled (size under 8):  71% · mean size 5.7 · largest 34 · memories reached 0.4 · left something on  58% (mean 7 cells) · hit the limit   1% · mean length 21 sweeps
+  sizes:   0  13  1–1  11  2–3  37  4–7  30  8–15  28  16–31   8  32–63   1  64–127   0  128–255   0  256–511   0  512–1023   0  1024–2047   0  2048–4095   0  4096–8191   0
+
+── 200 memories (128 pokes) ──
+  fizzled (size under 8):  59% · mean size 7.4 · largest 40 · memories reached 0.4 · left something on  55% (mean 7 cells) · hit the limit   2% · mean length 25 sweeps
+  sizes:   0   7  1–1   9  2–3  30  4–7  29  8–15  43  16–31   7  32–63   3  64–127   0  128–255   0  256–511   0  512–1023   0  1024–2047   0  2048–4095   0  4096–8191   0
+
+── 300 memories (128 pokes) ──
+  fizzled (size under 8):  52% · mean size 15.9 · largest 118 · memories reached 0.8 · left something on  59% (mean 10 cells) · hit the limit   7% · mean length 50 sweeps
+  sizes:   0   1  1–1   6  2–3  23  4–7  37  8–15  23  16–31  14  32–63  19  64–127   5  128–255   0  256–511   0  512–1023   0  1024–2047   0  2048–4095   0  4096–8191   0
+
+── 400 memories (128 pokes) ──
+  fizzled (size under 8):  39% · mean size 24.3 · largest 255 · memories reached 1.9 · left something on  51% (mean 13 cells) · hit the limit  12% · mean length 59 sweeps
+  sizes:   0   3  1–1   7  2–3  13  4–7  27  8–15  36  16–31  14  32–63  14  64–127  11  128–255   3  256–511   0  512–1023   0  1024–2047   0  2048–4095   0  4096–8191   0
+
+(46 s)

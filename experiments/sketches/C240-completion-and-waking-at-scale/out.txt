@@ -1,0 +1,23 @@
+C240 · completion and waking at scale · 6 places, columns of 64 cells, items formed with strain felt (C239), s 4; exclusion by cell; 100 trials per measure, setting and page
+page "column": a written symbol switches its whole column on · page "own": only the cued item's cells in it (declared crutch)
+
+completion: 3 of 6 places written and held 40 sweeps; free places right / wrong / blurred / none; item completed cleanly
+waking: the whole item written for one sweep, let go 100 sweeps; items woken (half their cells on for 10+ sweeps), of them through a chain (sharing < 3 places); the first item at the end
+
+reuse (added after the first run) = the share of item cells also used by another item
+
+   A |   M | waking count | reuse | page   | completion: clean · right / wrong / blurred / none | waking: woken · chain | end: clean / blurred / other / missing
+  12 |  20 |         0.10 |   7%  | column |  95% ·  97% /   1% /   2% /   0%            |    0.1 ·   0.0 |  93% /   7% /   0% /   0%
+  12 |  20 |         0.10 |   7%  | own    |  98% ·  99% /   0% /   1% /   0%            |    0.1 ·   0.0 |  96% /   4% /   0% /   0%
+  12 |  80 |         0.53 |   3%  | column |  88% ·  90% /   8% /   2% /   0%            |    0.4 ·   0.0 |  99% /   1% /   0% /   0%
+  12 |  80 |         0.53 |   3%  | own    |  93% ·  98% /   0% /   2% /   0%            |    0.0 ·   0.0 |  97% /   3% /   0% /   0%
+  12 | 320 |         3.11 |  76%  | column |  31% ·  53% /  38% /   9% /   0%            |    3.5 ·   0.1 |  80% /  20% /   0% /   0%
+  12 | 320 |         3.11 |  76%  | own    |  81% ·  90% /   0% /  10% /   0%            |    1.9 ·   0.0 |  77% /  23% /   0% /   0%
+   6 |  20 |         1.50 |  17%  | column |  81% ·  88% /   6% /   6% /   0%            |    1.4 ·   0.1 |  92% /   8% /   0% /   0%
+   6 |  20 |         1.50 |  17%  | own    |  86% ·  94% /   0% /   6% /   0%            |    0.6 ·   0.1 |  79% /  21% /   0% /   0%
+   6 |  80 |         4.95 |  32%  | column |  37% ·  57% /  36% /   7% /   0%            |    4.9 ·   0.0 |  98% /   2% /   0% /   0%
+   6 |  80 |         4.95 |  32%  | own    |  74% ·  90% /   0% /  10% /   0%            |    0.8 ·   0.1 |  55% /  45% /   0% /   0%
+   6 | 320 |        19.62 | 100%  | column |   3% ·  26% /  71% /   2% /   0%            |   20.2 ·   0.0 | 100% /   0% /   0% /   0%
+   6 | 320 |        19.62 | 100%  | own    |  39% ·  68% /   7% /  25% /   0%            |   15.6 ·   4.3 |  24% /  47% /  29% /   0%
+
+(27 s)

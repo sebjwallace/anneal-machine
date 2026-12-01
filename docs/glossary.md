@@ -54,3 +54,16 @@ Use these words, with these meanings, and no others.
 | **change (in the bill)** (to confirm) | The cost of describing what moved between pictures in a sequence. Part of energy alongside structure and flow. |
 | **engine / machine** (owner) | Engine: the inner mechanism (fitting, consolidation, cells, completion, change). Machine: the engine acting in a world (to come). |
 | **crutch** (owner) | Anything that makes the machine work without coming from its own principles: a fixed number, a filter, a hand-written rule. Not allowed in `src/`. |
+
+## Experiment categories (owner, agreed 2026-12-01)
+
+The six directions an exploratory experiment can change the substrate in. An experiment can touch more than one.
+
+| Word | Meaning |
+|---|---|
+| **dynamical** (owner) | The rules for how activity changes from moment to moment: tiring, inhibition, heat, rhythm, conserved activity, cues held or let go. |
+| **structural** (owner) | The wiring of the substrate itself: columns, gates, a sheet with local reach, how memories are shaped and overlap. (Not the older "structure" above, which is what the machine keeps.) |
+| **parametrical** (owner) | The settings: how strong, how fast, how much (sparsity level, temperature, rivalry strength, density, tiring rate). |
+| **architectural** (owner) | Arranging regions that each have their own structure and settings, and connecting them (for example a fast-learning region beside a slow one). Structural, at a higher level. |
+| **developmental** (owner) | How the substrate grows and changes its own structure over time: forming, bonding, growth, pruning, plasticity that changes with age. |
+| **environmental** (owner) | What the substrate is exposed to, and how that's patterned: the world it's fed. |

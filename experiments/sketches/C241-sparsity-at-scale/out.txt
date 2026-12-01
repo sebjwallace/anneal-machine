@@ -1,0 +1,30 @@
+C241 · sparsity and load at scale · 6 places, A symbols, columns of 64 cells; M items formed with strain felt (C239), s 4; exclusion by cell; 100 trials per measure; 40 sweeps
+page: whole columns (C222's, no context), and for completion also the own-cells page (C240)
+completion: clean / blurred / another item / nothing · false recall: three symbols from no item held, anything at the free places · misfit: strain on the item's own cells at the changed place, total strain (items' worth) · activity: share of all cells on
+
+   A |   M | reuse | completion (column): clean / blurred / other / nothing | activity | own cells: clean | false recall | misfit: located · total
+  24 |   5 |   0%  | 100% /   0% /   0% /   0%                         |   2%     | 100%             |  39%         | 100% ·   1.4
+  24 |  20 |   0%  | 100% /   0% /   0% /   0%                         |   2%     | 100%             |  84%         | 100% ·   3.1
+  24 |  80 |   0%  |  97% /   0% /   3% /   0%                         |   2%     | 100%             | 100%         | 100% ·   9.2
+  24 | 320 |   8%  |  90% /   1% /   9% /   0%                         |   2%     | 100%             | 100%         | 100% ·  32.6
+  12 |   5 |   0%  |  98% /   2% /   0% /   0%                         |   4%     | 100%             |  62%         | 100% ·   2.9
+  12 |  20 |   0%  |  94% /   1% /   5% /   0%                         |   4%     | 100%             | 100%         | 100% ·   8.6
+  12 |  80 |   9%  |  88% /   3% /   9% /   0%                         |   5%     |  91%             | 100%         | 100% ·  27.1
+  12 | 320 |  76%  |  33% /  17% /  50% /   0%                         |   5%     |  82%             | 100%         | 100% · 148.3
+   6 |   5 |   0%  | 100% /   0% /   0% /   0%                         |   9%     | 100%             |  86%         | 100% ·   4.0
+   6 |  20 |   0%  |  84% /   5% /  11% /   0%                         |   9%     | 100%             | 100%         | 100% ·  18.6
+   6 |  80 |  25%  |  40% /   8% /  52% /   0%                         |  10%     |  82%             | 100%         | 100% ·  76.0
+   6 | 320 | 100%  |   4% /   8% /  88% /   0%                         |  15%     |  40%             | 100%         | 100% · 296.9
+   3 |   5 |   0%  |  85% /   4% /  11% /   0%                         |  18%     | 100%             |  99%         | 100% ·  10.1
+   3 |  20 |  56%  |  18% /  33% /  49% /   0%                         |  20%     |  37%             | 100%         | 100% ·  36.6
+   3 |  80 |  96%  |   7% /  27% /  66% /   0%                         |  24%     |  28%             | 100%         | 100% ·  77.4
+   3 | 320 | 100%  |   6% /   0% /  94% /   0%                         |  29%     |  36%             |    –         | 100% · 135.6
+
+check (added after the first run): false recall at three temperatures, and how many cue symbols the completed item shares
+   A |   M | T 0.1 s (as above) | T 0.05 s | T 0.025 s | items completed at T 0.1 s, by cue symbols shared (0 / 1 / 2)
+  24 |   5 |  44%               |   2%     |   0%      | 0 / 26 / 7
+  24 |  20 |  83%               |  13%     |  10%      | 0 / 75 / 10
+  12 |   5 |  68%               |  10%     |   9%      | 0 / 56 / 8
+  12 |  20 |  97%               |  31%     |  33%      | 1 / 65 / 28
+
+(58 s)

@@ -1,0 +1,68 @@
+C238 · wholes without a cell of their own · lab substrate (lab/), dynamics as C216 in units of s
+
+
+Part B · strain · 10 substrates × 5 runs per page and setting, 600 sweeps; strain in sums' worth (called-and-refused cells ÷ s), averaged over the last 300 sweeps
+(C217, one cell per digit with a cell per sum: page 1 strained 4.4, on first "1" and second "2"; page 2 strained 2.5, on result "4"; page 3, 1.5 (noise); page 4, 0.46.)
+"other sums' result cells on" = for sums other than the one asked, the share of their own result cells on at the end (mean over runs; 0.10 or more shown)
+
+  exclusion byColumn, K 1, s 1:
+    1 "2+3=?"                          with "2+3=4"  | strain 15.86 | result: 6 24%, 4 20%, 9 16%, 7 14% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "1" 1.00, second "2" 1.00 | other sums' result cells on: "0+6=6" 0.24, "1+5=6" 0.24, "2+4=6" 0.24, "3+3=6" 0.24
+    2 "2+3=5" held                     with "2+3=4"  | strain 16.00 | result: (held)                   | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, first "4" 1.00, first "5" 1.00, second "0" 1.00 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain 16.36 | result: 4 24%, 6 18%, 3 16%, 7 14% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "1" 1.00, second "2" 1.00 | other sums' result cells on: "0+4=4" 0.24, "1+3=4" 0.24, "2+2=4" 0.24, "3+1=4" 0.24
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain 15.73 | result: 6 24%, 4 22%, 9 18%, 7 14% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "2" 1.00, second "4" 1.00 | other sums' result cells on: "0+6=6" 0.24, "1+5=6" 0.24, "2+4=6" 0.24, "3+3=6" 0.24
+
+  exclusion byColumn, K 4, s 4:
+    1 "2+3=?"                          with "2+3=4"  | strain 15.42 | result: 3 24%, 6 20%, 7 16%, 4 14% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "1" 1.00, second "2" 1.00 | other sums' result cells on: "0+3=3" 0.24, "1+2=3" 0.24, "2+1=3" 0.24, "3+0=3" 0.24
+    2 "2+3=5" held                     with "2+3=4"  | strain 16.00 | result: (held)                   | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, first "4" 1.00, first "5" 1.00, second "0" 1.00 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain 16.12 | result: 3 24%, 5 18%, 6 16%, 9 14% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "1" 1.00, second "2" 1.00 | other sums' result cells on: "0+3=3" 0.24, "1+2=3" 0.24, "2+1=3" 0.24, "3+0=3" 0.24
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain 15.80 | result: 5 20%, 9 18%, 6 18%, 8 16% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "2" 1.00, second "4" 1.00 | other sums' result cells on: "0+5=5" 0.20, "1+4=5" 0.20, "3+2=5" 0.20, "5+0=5" 0.20
+
+  exclusion byColumn, K 16, s 4:
+    1 "2+3=?"                          with "2+3=4"  | strain  4.59 | result: 4 50%, 6 12%, 8 12%, 3 10% | strain on: result "4" 0.56, second "2" 0.56, first "1" 0.52, result "8" 0.37, second "4" 0.30, first "4" 0.26 | other sums' result cells on: "2+2=4" 0.47, "1+3=4" 0.45, "4+0=4" 0.30, "0+4=4" 0.28
+    2 "2+3=5" held                     with "2+3=4"  | strain  5.05 | result: (held)                   | strain on: result "4" 1.10, result "8" 0.43, first "5" 0.33, first "3" 0.33, second "1" 0.30, first "1" 0.28 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain  4.09 | result: 5 30%, 3 14%, 6 14%, 7 12% | strain on: result "5" 0.70, result "8" 0.36, result "9" 0.24, second "4" 0.23, first "4" 0.21, first "0" 0.21 | other sums' result cells on: "2+1=3" 0.14, "2+5=7" 0.12, "4+3=7" 0.12, "2+4=6" 0.12
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain  3.11 | result: 5 54%, 7 14%, 9 10%, 6 10% | strain on: result "5" 0.46, result "4" 0.27, result "7" 0.25, second "3" 0.20, result "8" 0.19, first "6" 0.18 | other sums' result cells on: "3+2=5" 0.14, "5+0=5" 0.13, "4+3=7" 0.11, "6+1=7" 0.11
+
+  exclusion byColumn, K 64, s 4:
+    1 "2+3=?"                          with "2+3=4"  | strain  1.57 | result: 4 82%, 6 6%, 8 6%, 9 4%  | strain on: first "1" 0.45, second "2" 0.35, result "4" 0.18, result "3" 0.12, result "6" 0.11, second "6" 0.05 | other sums' result cells on: "1+3=4" 0.47, "2+2=4" 0.40, "4+0=4" 0.10, "3+1=4" 0.10
+    2 "2+3=5" held                     with "2+3=4"  | strain  1.87 | result: (held)                   | strain on: result "4" 1.07, result "3" 0.13, first "1" 0.13, result "6" 0.13, second "2" 0.07, second "1" 0.07 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain  1.12 | result: 5 70%, 6 10%, 9 8%, 4 8% | strain on: result "5" 0.31, result "3" 0.12, result "6" 0.09, first "3" 0.08, second "4" 0.08, result "4" 0.07 | other sums' result cells on: none
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain  0.93 | result: 5 80%, 8 8%, 7 6%, 4 4%  | strain on: result "5" 0.21, result "7" 0.11, result "8" 0.09, first "7" 0.09, second "4" 0.09, result "4" 0.06 | other sums' result cells on: none
+
+  exclusion byColumn, K 128, s 4:
+    1 "2+3=?"                          with "2+3=4"  | strain  0.58 | result: 4 94%, 7 2%, 9 2%, 6 2%  | strain on: second "2" 0.18, first "1" 0.13, result "4" 0.06 | other sums' result cells on: "2+2=4" 0.17, "1+3=4" 0.14
+    2 "2+3=5" held                     with "2+3=4"  | strain  1.50 | result: (held)                   | strain on: result "4" 1.00, second "2" 0.07, result "7" 0.05 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain  0.37 | result: 5 90%, 7 4%, 9 2%, 8 2%  | strain on: result "5" 0.10 | other sums' result cells on: none
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain  0.41 | result: 5 90%, 4 4%, 7 4%, 8 2%  | strain on: result "5" 0.12 | other sums' result cells on: none
+
+  exclusion byCell, K 1, s 1:
+    1 "2+3=?"                          with "2+3=4"  | strain 15.86 | result: 6 24%, 4 20%, 9 16%, 7 14% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "1" 1.00, second "2" 1.00 | other sums' result cells on: "0+6=6" 0.24, "1+5=6" 0.24, "2+4=6" 0.24, "3+3=6" 0.24
+    2 "2+3=5" held                     with "2+3=4"  | strain 16.00 | result: (held)                   | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, first "4" 1.00, first "5" 1.00, second "0" 1.00 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain 16.36 | result: 4 24%, 6 18%, 3 16%, 7 14% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "1" 1.00, second "2" 1.00 | other sums' result cells on: "0+4=4" 0.24, "1+3=4" 0.24, "2+2=4" 0.24, "3+1=4" 0.24
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain 15.73 | result: 6 24%, 4 22%, 9 18%, 7 14% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "2" 1.00, second "4" 1.00 | other sums' result cells on: "0+6=6" 0.24, "1+5=6" 0.24, "2+4=6" 0.24, "3+3=6" 0.24
+
+  exclusion byCell, K 4, s 4:
+    1 "2+3=?"                          with "2+3=4"  | strain 15.34 | result: 6 22%, 3 22%, 4 18%, 7 16% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "1" 1.00, second "2" 1.00 | other sums' result cells on: "0+6=6" 0.22, "1+5=6" 0.22, "2+4=6" 0.22, "3+3=6" 0.22
+    2 "2+3=5" held                     with "2+3=4"  | strain 16.00 | result: (held)                   | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, first "4" 1.00, first "5" 1.00, second "0" 1.00 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain 16.10 | result: 3 22%, 6 18%, 5 16%, 4 14% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "1" 1.00, second "2" 1.00 | other sums' result cells on: "0+3=3" 0.22, "1+2=3" 0.22, "2+1=3" 0.22, "3+0=3" 0.22
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain 15.72 | result: 9 20%, 4 18%, 6 18%, 5 18% | strain on: first "0" 1.00, first "1" 1.00, first "3" 1.00, second "0" 1.00, second "2" 1.00, second "4" 1.00 | other sums' result cells on: "0+9=9" 0.20, "1+8=9" 0.20, "2+7=9" 0.20, "3+6=9" 0.20
+
+  exclusion byCell, K 16, s 4:
+    1 "2+3=?"                          with "2+3=4"  | strain  4.29 | result: 4 84%, 8 8%, 7 2%, 6 2%  | strain on: second "2" 0.82, first "1" 0.80, result "8" 0.38, result "9" 0.27, result "3" 0.25, first "4" 0.21 | other sums' result cells on: "2+2=4" 0.80, "1+3=4" 0.77, "4+0=4" 0.53, "0+4=4" 0.46
+    2 "2+3=5" held                     with "2+3=4"  | strain  5.05 | result: (held)                   | strain on: result "4" 1.10, result "8" 0.43, first "5" 0.33, first "3" 0.33, second "1" 0.30, first "1" 0.28 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain  3.31 | result: 5 58%, 8 16%, 7 8%, 9 6% | strain on: result "5" 0.42, result "8" 0.33, first "5" 0.26, result "9" 0.25, result "3" 0.23, second "6" 0.17 | other sums' result cells on: "5+0=5" 0.20, "3+2=5" 0.19, "2+6=8" 0.16, "5+3=8" 0.15
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain  2.51 | result: 5 70%, 4 12%, 9 8%, 7 6% | strain on: result "5" 0.32, result "7" 0.27, result "4" 0.22, result "8" 0.20, second "0" 0.20, result "6" 0.18 | other sums' result cells on: "3+2=5" 0.18, "5+0=5" 0.17, "4+0=4" 0.12, "3+1=4" 0.11
+
+  exclusion byCell, K 64, s 4:
+    1 "2+3=?"                          with "2+3=4"  | strain  1.23 | result: 4 100%                   | strain on: first "1" 0.48, second "2" 0.40, result "3" 0.13, result "6" 0.13 | other sums' result cells on: "1+3=4" 0.49, "2+2=4" 0.44, "4+0=4" 0.13, "0+4=4" 0.10
+    2 "2+3=5" held                     with "2+3=4"  | strain  1.87 | result: (held)                   | strain on: result "4" 1.08, result "3" 0.13, first "1" 0.13, result "6" 0.13, second "2" 0.07, second "1" 0.07 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain  0.58 | result: 5 94%, 4 4%, 6 2%        | strain on: result "3" 0.13, result "6" 0.12, result "4" 0.08, result "5" 0.06 | other sums' result cells on: "4+1=5" 0.10
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain  0.64 | result: 5 94%, 8 4%, 4 2%        | strain on: result "7" 0.13, result "8" 0.10, result "5" 0.07, result "4" 0.07, first "7" 0.05, second "4" 0.05 | other sums' result cells on: none
+
+  exclusion byCell, K 128, s 4:
+    1 "2+3=?"                          with "2+3=4"  | strain  0.52 | result: 4 98%, 7 2%              | strain on: second "2" 0.19, first "1" 0.13 | other sums' result cells on: "2+2=4" 0.18, "1+3=4" 0.14
+    2 "2+3=5" held                     with "2+3=4"  | strain  1.50 | result: (held)                   | strain on: result "4" 1.00, second "2" 0.07, result "7" 0.05 | other sums' result cells on: "0+5=5" 1.00, "1+4=5" 1.00, "3+2=5" 1.00, "4+1=5" 1.00
+    3 "2+3=?"                          correct       | strain  0.25 | result: 5 96%, 7 4%              | strain on: none | other sums' result cells on: none
+    4 "4+1=?" (never uses the fault)   with "2+3=4"  | strain  0.18 | result: 5 100%                   | strain on: none | other sums' result cells on: none
+
+(54 s)

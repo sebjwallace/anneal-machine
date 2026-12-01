@@ -1,0 +1,12 @@
+C278 · diversity of set points · C269 Part 3's sheet (100 memories of 48, patch 8, gates r 8, t 0.5; recovery 0.95; temperature 0.35); 40 memories flashed 20 sweeps each at staggered times; 3000 sweeps after the last release; rivalry within 4 at 0; self-balancing on every cell with gates, each cell's target and speed drawn once from the spread; 3 sheets
+per row: per sheet, memories lit at the end (switched on / off in the last 1,000 sweeps; different memories lit in that time) → label · lit memories every 500 sweeps (sheet 0) · how often a memory is lit (from sweep 1,000) against its cells' mean target: correlation
+  none           · tiring 0    |   0 (+0 −100; 100) swinging |   1 (+1 −99; 100) swinging |   0 (+0 −100; 100) swinging | sheet 0: 1, 0, 0, 100, 0, 0 | lit-often vs target: 1.00/1.00/1.00 · always lit 0/0/0 · never 0/0/0
+  none           · tiring 0.02 |   0 (+100 −100; 100) swinging | 100 (+100 −0; 100) swinging | 100 (+100 −0; 100) swinging | sheet 0: 0, 1, 99, 0, 1, 0 | lit-often vs target: 0.00/1.00/1.00 · always lit 0/0/0 · never 0/0/0
+  narrow targets · tiring 0    |   0 (+0 −99; 0) swinging |   0 (+1 −100; 3) swinging |   0 (+0 −100; 0) swinging | sheet 0: 0, 1, 0, 99, 0, 0 | lit-often vs target: -0.10/0.16/-0.00 · always lit 0/0/0 · never 0/0/0
+  narrow targets · tiring 0.02 |   0 (+100 −100; 100) swinging |   0 (+100 −100; 100) swinging |   0 (+100 −100; 100) swinging | sheet 0: 0, 1, 91, 0, 100, 0 | lit-often vs target: -0.14/0.00/-0.00 · always lit 0/0/0 · never 0/0/0
+  wide targets   · tiring 0    |   2 (+100 −98; 100) swinging |  45 (+100 −55; 100) swinging | 100 (+100 −0; 100) swinging | sheet 0: 1, 0, 100, 0, 0, 2 | lit-often vs target: -0.01/-0.02/0.34 · always lit 0/0/0 · never 0/0/0
+  wide targets   · tiring 0.02 |  24 (+124 −100; 100) swinging |   0 (+156 −156; 97) swinging |  81 (+115 −34; 96) circulating | sheet 0: 0, 100, 0, 0, 100, 24 | lit-often vs target: 0.23/0.27/0.17 · always lit 0/0/0 · never 0/0/1
+  wide speeds    · tiring 0    |   0 (+0 −0; 0) dark |   0 (+0 −0; 0) dark |   0 (+0 −0; 0) dark | sheet 0: 1, 0, 100, 0, 0, 0 | lit-often vs target: 1.00/1.00/1.00 · always lit 0/0/0 · never 0/0/0
+  wide speeds    · tiring 0.02 |   0 (+100 −100; 100) swinging |   0 (+99 −100; 99) swinging | 100 (+100 −0; 100) swinging | sheet 0: 0, 0, 85, 0, 0, 0 | lit-often vs target: 0.00/0.00/1.00 · always lit 0/0/0 · never 0/0/0
+
+(19 s)

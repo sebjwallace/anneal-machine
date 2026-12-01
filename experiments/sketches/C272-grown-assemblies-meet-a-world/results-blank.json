@@ -1,0 +1,74 @@
+[
+ {
+  "arm": "blank",
+  "trial": 0,
+  "after": 50,
+  "worldGates": 478,
+  "outside": 0,
+  "own": 0.7916666666666667,
+  "partner": 0.8561177248677249,
+  "other": 0.712005070546737,
+  "outsideOn": 0,
+  "pulled": null
+ },
+ {
+  "arm": "blank",
+  "trial": 0,
+  "after": 300,
+  "worldGates": 689,
+  "outside": 0,
+  "own": 0.85515873015873,
+  "partner": 0.8766699735449734,
+  "other": 0.8203218694885362,
+  "outsideOn": 0,
+  "pulled": null
+ },
+ {
+  "arm": "blank",
+  "trial": 1,
+  "after": 50,
+  "worldGates": 476,
+  "outside": 0,
+  "own": 0.8373015873015872,
+  "partner": 0.5882175925925929,
+  "other": 0.698138778659612,
+  "outsideOn": 0,
+  "pulled": null
+ },
+ {
+  "arm": "blank",
+  "trial": 1,
+  "after": 300,
+  "worldGates": 657,
+  "outside": 0,
+  "own": 0.8511904761904758,
+  "partner": 0.7712037037037038,
+  "other": 0.7983228615520284,
+  "outsideOn": 0,
+  "pulled": null
+ },
+ {
+  "arm": "blank",
+  "trial": 2,
+  "after": 50,
+  "worldGates": 470,
+  "outside": 0,
+  "own": 0.738095238095238,
+  "partner": 0.6892824074074073,
+  "other": 0.6380660273368606,
+  "outsideOn": 0,
+  "pulled": null
+ },
+ {
+  "arm": "blank",
+  "trial": 2,
+  "after": 300,
+  "worldGates": 732,
+  "outside": 0,
+  "own": 0.7857142857142859,
+  "partner": 0.7878472222222223,
+  "other": 0.7647701719576723,
+  "outsideOn": 0,
+  "pulled": null
+ }
+]

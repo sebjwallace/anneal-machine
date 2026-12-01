@@ -1,0 +1,39 @@
+C257 · tiring connections · gates carry a factor: a used gate (owner on, gate open) depresses (loses rate of it) or facilitates (moves rate towards max); unused gates recover towards 1; gates t 0.5; temperature 1.6
+
+Part A · one memory of 6 places × 16 cells, 3 places held; depression, recovery 0.05; 1000 sweeps, read after 200; 10 trials (C249's cell tiring, gated, for comparison: rate 0.5 → on 65%, period 107, rhythm 0.82, together 0.99)
+  rate | on   | period | rhythm | together | all on / none on
+     0 | 100% |      – |   0.00 |     0.00 | 100% /   0%
+  0.02 |  50% |     48 |   0.83 |     0.97 |  47% /  47%
+  0.05 |  29% |     35 |   0.79 |     0.96 |  26% /  68%
+   0.1 |  17% |     30 |   0.68 |     0.94 |  14% /  79%
+
+Part B · two memories cued together (C250's layout, gated), depression 0.05, recovery 0.05, gates starting at random factors 0.3 to 1; 10 trials
+  setting        | each on   | correlation | strongest: lag · value | both / one / neither
+  sharing 1/8    |  29%  29% |        0.97 |     0 · 0.97          |  28% /   3% /  69%
+  sharing none   |  29%  29% |        0.24 |    56 · 0.58          |  13% /  32% /  55%
+  rivals, β 3    |  29%  28% |       -0.43 |    23 · 0.76          |   0% /  57% /  43%
+
+Part C · 20 memories on columns (6 places, 12 symbols, columns of 64 cells, 16 cells per place, no shared cells), exclusion β 3 per rival cell; a memory used (held whole 20 sweeps), everything off for a delay, then cued with part of itself for 30 sweeps; recall of the rest; the same for a memory never used; 20 trials
+  connections                          | cue (places) | delay: 0 · 20 · 50 · 100 · 200 (used memory)       | never used
+  facilitation, max 2                  |            1 |   0% ·   0% ·   0% ·   0% ·   0%       |   0%
+    (highest at any sweep; check)      |              |   0% ·   0% ·   0% ·   0% ·   0%       |   0%
+  facilitation, max 2                  |            2 | 100% · 100% · 100% ·   0% ·   0%       |   0%
+    (highest at any sweep; check)      |              | 100% · 100% · 100% ·   1% ·   0%       |   0%
+  facilitation, max 3                  |            1 | 100% ·   5% ·   0% ·   0% ·   0%       |   0%
+    (highest at any sweep; check)      |              | 100% ·   5% ·   0% ·   0% ·   0%       |   0%
+  facilitation, max 3                  |            2 | 100% · 100% · 100% ·  85% ·   0%       |   0%
+    (highest at any sweep; check)      |              | 100% · 100% · 100% ·  86% ·   0%       |   0%
+  depression                           |            3 |   0% ·   0% ·  10% ·   0% ·   0%       |   0%
+    (highest at any sweep; check)      |              |   0% ·   2% · 100% · 100% · 100%       | 100%
+  depression                           |            4 |  20% ·  59% ·  70% ·  55% ·  42%       |  19%
+    (highest at any sweep; check)      |              | 100% · 100% · 100% · 100% · 100%       | 100%
+  none                                 |            1 |   0% ·   0% ·   0% ·   0% ·   0%       |   0%
+    (highest at any sweep; check)      |              |   0% ·   0% ·   0% ·   0% ·   0%       |   0%
+  none                                 |            2 |   0% ·   0% ·   0% ·   0% ·   0%       |   0%
+    (highest at any sweep; check)      |              |   0% ·   0% ·   0% ·   0% ·   0%       |   0%
+  none                                 |            3 | 100% · 100% · 100% · 100% · 100%       | 100%
+    (highest at any sweep; check)      |              | 100% · 100% · 100% · 100% · 100%       | 100%
+  none                                 |            4 | 100% · 100% · 100% · 100% · 100%       | 100%
+    (highest at any sweep; check)      |              | 100% · 100% · 100% · 100% · 100%       | 100%
+
+(41 s)
