@@ -1,0 +1,6 @@
+C346 · w0.05-r0.35 · cross-kind pull 0.05 from 0.1 to 0.35 · own-kind pull 1 to 0.1 · personal space 5 inside 0.035 · 400 particles
+w0.05-r0.35  seed 1: settled  593 · @50 own 0.64 kinds/body 4.0 (1) · @150 own 0.71 kinds/body 3.7 (3) · @400 own 0.79 kinds/body 4.0 (1) · END own 0.85 kinds/body 4.0 (1) · clumps 6 (mean 66.0) · empty 0.72
+w0.05-r0.35  seed 2: settled  612 · @50 own 0.59 kinds/body 4.0 (1) · @150 own 0.59 kinds/body 3.5 (4) · @400 own 0.79 kinds/body 4.0 (2) · END own 0.80 kinds/body 4.0 (2) · clumps 13 (mean 30.6) · empty 0.68
+w0.05-r0.35  seed 3: settled  475 · @50 own 0.65 kinds/body 4.0 (1) · @150 own 0.62 kinds/body 4.0 (1) · @400 own 0.81 kinds/body 4.0 (2) · END own 0.81 kinds/body 4.0 (2) · clumps 14 (mean 28.3) · empty 0.72
+w0.05-r0.35  seed 4: settled  683 · @50 own 0.60 kinds/body 4.0 (1) · @150 own 0.69 kinds/body 2.3 (3) · @400 own 0.81 kinds/body 3.0 (3) · END own 0.79 kinds/body 2.5 (2) · clumps 10 (mean 39.8) · empty 0.80
+time 29 s

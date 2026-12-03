@@ -1,0 +1,1 @@
+C363 · flag2 · table 2 · core kind 1 · cap kind 0 (offset 0.69) · outside 0 · separation (high B − low B) 1.59 · kinds 6/54/189/151 · cluster size by signal A 3.1 148.2 163.3 161.3 163 77.6 4  54 52.1 · 71 + 90 s

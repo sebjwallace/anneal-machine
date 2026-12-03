@@ -1,0 +1,32 @@
+{
+ "arm": "rings",
+ "table": 2,
+ "placement": 0.7675,
+ "spacing": 0.010281871687989918,
+ "texture": [
+  {
+   "clusters": 3,
+   "mean": 31.666666666666668,
+   "roundness": 0.9038867502174476
+  },
+  {
+   "clusters": 8,
+   "mean": 11.125,
+   "roundness": 0.972536569584029
+  },
+  {
+   "clusters": 2,
+   "mean": 38.5,
+   "roundness": 0.6206204093470841
+  },
+  {
+   "clusters": 4,
+   "mean": 21.5,
+   "roundness": 0.9840622706131865
+  }
+ ],
+ "seconds": [
+  55.893,
+  46.806
+ ]
+}

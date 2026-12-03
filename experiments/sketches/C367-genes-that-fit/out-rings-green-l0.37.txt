@@ -1,0 +1,1 @@
+C367 · rings · green · scale 0.37 · coverage 0.88 · placement 0.90 · clusters 4 (mean 24.3) · roundness 0.99 · 105 s

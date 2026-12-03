@@ -1,0 +1,6 @@
+C341 · capacity inf · 800 particles, 4 kinds, bias 0.3, range 0.1
+capacity inf seed 1: CAP     3000 · blob share 0.85 · coordination 17.11 · bonds per particle 0.00 · in clusters 0.98 · largest 184
+capacity inf seed 2: settled  540 · blob share 0.97 · coordination 39.11 · bonds per particle 0.00 · in clusters 0.98 · largest 99
+capacity inf seed 3: settled  779 · blob share 0.99 · coordination 21.08 · bonds per particle 0.00 · in clusters 0.99 · largest 86
+capacity inf seed 4: settled  427 · blob share 0.98 · coordination 41.96 · bonds per particle 0.00 · in clusters 0.99 · largest 76
+time 23 s

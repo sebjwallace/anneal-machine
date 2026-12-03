@@ -1,0 +1,33 @@
+C286 · learning with self-balancing (runs b) · 64 things of 4 scattered modules (all 256); episodes show two things (held 3 sweeps on a cleared sheet, then up to 60); pruning: wither 0.1 if the source lit and the receiver didn't; growth: an empty slot of a lit module sprouts with chance s from a module lit in the same episode; bare start; self-balancing: rate 0.01, speed 0.05, bound ±10; temperature 0.2; 2400 episodes
+
+pairs · s 0.02 · self-balancing on, target 0.03: slots full 0.07 0.14 0.18 0.20 0.23 0.24 0.27 0.28 0.28 0.29 0.30 0.32
+  modules lit per episode, every 200: 8.1 9.8 9.9 9.8 10.1 9.8 10.0 10.2 10.0 9.6 10.2 9.6
+  mean offset -0.11 1.56 1.99 2.20 2.58 2.43 2.73 3.00 2.90 3.04 3.07 3.03 · share of cells on 0.030 0.033 0.031 0.030 0.031 0.030 0.031 0.030 0.030 0.030 0.030 0.030
+  at 1200: partner 100 (×15.5) · same thing 114 (×22.4) · other 36 (×0.15) · recall partner 10.9% (21 of 64) / others 0.1%
+  at 2400: partner 143 (×13.5) · same thing 157 (×21.5) · other 28 (×0.09) · recall partner 20.7% (27 of 64) / others 0.4%
+
+none · s 0.02 · self-balancing on, target 0.03: slots full 0.06 0.11 0.13 0.14 0.17 0.20 0.21 0.21 0.22 0.23 0.22 0.24
+  modules lit per episode, every 200: 8.5 9.2 10.0 9.5 9.7 10.1 9.7 9.9 9.9 9.8 9.6 9.7
+  mean offset 0.08 0.90 1.75 2.07 1.95 2.53 2.53 2.78 2.82 3.11 2.69 3.14 · share of cells on 0.032 0.032 0.032 0.031 0.030 0.031 0.030 0.030 0.030 0.031 0.029 0.031
+  at 1200: partner 3 (×0.9) · same thing 114 (×23.6) · other 89 (×0.45) · recall partner 1.2% (2 of 64) / others 0.9%
+  at 2400: partner 0 (×0.0) · same thing 163 (×27.9) · other 79 (×0.34) · recall partner 1.2% (1 of 64) / others 1.2%
+
+pairs · s 0.1 · self-balancing on, target 0.03: slots full 0.31 0.40 0.45 0.46 0.49 0.52 0.52 0.53 0.54 0.54 0.52 0.53
+  modules lit per episode, every 200: 9.8 10.3 10.0 9.6 9.7 9.7 9.7 9.9 9.6 9.7 9.5 9.2
+  mean offset 2.27 3.47 4.00 3.64 4.18 3.85 3.88 4.01 3.96 4.18 3.86 3.68 · share of cells on 0.039 0.032 0.031 0.029 0.031 0.029 0.030 0.030 0.030 0.031 0.029 0.029
+  at 1200: partner 212 (×14.5) · same thing 223 (×19.9) · other 95 (×0.19) · recall partner 15.6% (21 of 64) / others 0.2%
+  at 2400: partner 217 (×14.4) · same thing 276 (×23.1) · other 54 (×0.10) · recall partner 27.7% (31 of 64) / others 0.3%
+
+none · s 0.1 · self-balancing on, target 0.03: slots full 0.30 0.38 0.37 0.42 0.43 0.46 0.46 0.47 0.47 0.46 0.48 0.48
+  modules lit per episode, every 200: 10.5 10.5 9.8 9.6 9.8 9.9 9.5 9.7 9.5 9.3 9.5 9.2
+  mean offset 2.38 3.76 4.09 3.92 4.16 4.36 4.13 4.24 4.32 4.22 4.39 4.41 · share of cells on 0.037 0.033 0.031 0.030 0.030 0.030 0.029 0.030 0.030 0.030 0.030 0.030
+  at 1200: partner 4 (×0.5) · same thing 251 (×23.6) · other 219 (×0.48) · recall partner 0.4% (1 of 64) / others 0.2%
+  at 2400: partner 2 (×0.3) · same thing 315 (×29.1) · other 174 (×0.37) · recall partner 0.0% (0 of 64) / others 0.4%
+
+pairs · s 0.1 · self-balancing on, target 0.06: slots full 0.42 0.47 0.46 0.49 0.47 0.50 0.46 0.49 0.50 0.49 0.53 0.49
+  modules lit per episode, every 200: 17.8 18.0 17.1 17.3 17.4 17.3 17.3 17.4 16.9 17.4 17.0 16.9
+  mean offset 2.29 3.13 2.93 2.85 3.14 2.97 2.80 2.86 2.75 3.13 2.98 2.78 · share of cells on 0.065 0.061 0.060 0.060 0.060 0.060 0.060 0.060 0.060 0.061 0.060 0.059
+  at 1200: partner 87 (×7.3) · same thing 96 (×11.7) · other 329 (×0.67) · recall partner 11.3% (17 of 64) / others 4.2%
+  at 2400: partner 112 (×9.4) · same thing 109 (×11.4) · other 282 (×0.59) · recall partner 19.1% (34 of 64) / others 2.9%
+
+(1923 s)

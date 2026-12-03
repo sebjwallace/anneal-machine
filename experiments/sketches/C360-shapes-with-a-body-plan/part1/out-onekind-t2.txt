@@ -1,0 +1,5 @@
+C360 · onekind · table 2 · 60×2, 40×3, 30×4, 24×5
+onekind table 2 start 1: settled  769 · main body 100 % · overlap 0.99 · kind radii 0.117 0.045 0.103 0.145 · shape radii (stick tri sq pent) 0.116 0.038 0.100 0.142
+onekind table 2 start 2: settled  457 · main body 97 % · overlap 0.97 · kind radii 0.118 0.044 0.106 0.136 · shape radii (stick tri sq pent) 0.117 0.036 0.103 0.132
+  repeatability: kinds 1.00 · shapes 1.00 · species {"2":[0,0],"3":[1,1,1],"4":[2,2,2,2],"5":[3,3,3,3,3]}
+time 31 s

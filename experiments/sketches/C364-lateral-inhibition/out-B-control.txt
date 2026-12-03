@@ -1,0 +1,6 @@
+C364 · B-control · L 0.075
+B-control seed 1: A 20 % · regularity ratio 0.93 (A CV 0.56) · mean A–A 0.056 · clusters 17 · A per cluster 31,4,3,8,6,3,1,3,4,3,4,1,1,2,2,2,1
+B-control seed 2: A 19 % · regularity ratio 0.92 (A CV 0.57) · mean A–A 0.057 · clusters 13 · A per cluster 14,10,3,5,15,4,4,3,2,8,4,1,1
+B-control seed 3: A 20 % · regularity ratio 0.96 (A CV 0.53) · mean A–A 0.058 · clusters 11 · A per cluster 42,7,5,7,5,2,6,2,2,1,1
+B-control seed 4: A 21 % · regularity ratio 1.01 (A CV 0.49) · mean A–A 0.058 · clusters 12 · A per cluster 16,3,17,11,13,2,10,2,3,2,1,2
+time 36 s

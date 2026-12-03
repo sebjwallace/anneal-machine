@@ -1,0 +1,16 @@
+{
+ "gene": "spots",
+ "env": "cap",
+ "elongation": 2.2671109342624405,
+ "radii": [
+  0.04638058716799597
+ ],
+ "offsets": [
+  0.0032714375755551217
+ ],
+ "cap": null,
+ "clusters": 5,
+ "clusterSize": 19.6,
+ "roundness": 0.15057602430064432,
+ "seconds": 64.335
+}

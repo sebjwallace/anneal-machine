@@ -1,0 +1,5 @@
+C316 Part A · C315's closed loop (Schnakenberg), grown to its stop, cut (cells beyond 0.3 of the furthest reach to the right of the centre removed), then 400000 more steps
+  γ 1: area before / after the cut / at the end: 1332/1051/1061, 772/536/761, 711/496/602, 672/492/505, 848/611/688 · back within 20% in 3 of 5 · spots before → end: 9→7, 5→5, 5→4, 4→3, 6→5
+  γ 2: area before / after the cut / at the end: 338/253/308, 805/583/622, 366/249/280, 289/224/309, 481/388/399 · back within 20% in 3 of 5 · spots before → end: 5→5, 13→10, 5→4, 4→5, 7→6
+
+(210 s)

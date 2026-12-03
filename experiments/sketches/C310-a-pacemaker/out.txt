@@ -1,0 +1,12 @@
+C310 · a pacemaker · C309's clocks (period 200, ±5%), random start · pacemaker: the right-edge column at 1.1× the mean frequency, exact, not pulled · warm-up 3000 steps, then a front left to right at 0.05 cells a step · 5 seeds
+
+Part A
+  coupled, no pacemaker           : stripes per row 13.7 · width 4.8 (CV 0.34) · straightness 0.68 (thirds, left → pacemaker: 0.69, 0.69, 0.68) · agreement between seeds 48.6% · phase map straightness when the front starts 0.66 (thirds 0.64, 0.67, 0.67)
+  pacemaker, K 0.02               : stripes per row 14.5 · width 4.6 (CV 0.35) · straightness 0.68 (thirds, left → pacemaker: 0.69, 0.69, 0.66) · agreement between seeds 48.7% · phase map straightness when the front starts 0.66 (thirds 0.64, 0.67, 0.67)
+  pacemaker, K 0.05               : stripes per row 14.3 · width 4.6 (CV 0.29) · straightness 0.71 (thirds, left → pacemaker: 0.70, 0.73, 0.70) · agreement between seeds 49.0% · phase map straightness when the front starts 0.66 (thirds 0.67, 0.71, 0.61)
+  pacemaker, K 0.02, exact clocks : stripes per row 14.3 · width 4.6 (CV 0.32) · straightness 0.69 (thirds, left → pacemaker: 0.70, 0.72, 0.66) · agreement between seeds 49.7% · phase map straightness when the front starts 0.68 (thirds 0.69, 0.71, 0.65)
+
+Part B · clocks only in the trunk (band 1 of B), pacemaker at the trunk's right edge, K 0.02 (by the rule set beforehand), clocks ±5%
+  identities (regions, and stripe halves in the trunk) agree between seeds 80.0% · in the trunk, stripe halves agree 49.9% · trunk stripes per row 14.6, width 4.5, straightness 0.84 (thirds 0.80, 0.88, 0.85)
+
+(19 s)

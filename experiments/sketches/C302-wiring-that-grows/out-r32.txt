@@ -1,0 +1,18 @@
+C302 · wiring that grows link by link · arm r32: reach 32, no input · modules (block gates) given; 2 long gates per cell of up to 6 links, opening at 3; growth 0.01 per sweep per on cell; pruning 0.1 after 8 unanswered sweeps · self-balancing target 0.03, tiring 0.05/0.9 · 50000 sweeps
+   5000: links 4847 · activity 0.0321 · working bundles 1 · gate purity 0.85 · mean offset 0.42
+  10000: links 4836 · activity 0.0275 · working bundles 7 · gate purity 0.86 · mean offset -0.16
+  15000: links 6048 · activity 0.0299 · working bundles 7 · gate purity 0.84 · mean offset -0.26
+  20000: links 7276 · activity 0.0303 · working bundles 26 · gate purity 0.81 · mean offset -0.29
+  25000: links 8343 · activity 0.0300 · working bundles 34 · gate purity 0.79 · mean offset -0.08
+  30000: links 11197 · activity 0.0365 · working bundles 52 · gate purity 0.73 · mean offset 1.42
+  35000: links 12685 · activity 0.0276 · working bundles 71 · gate purity 0.70 · mean offset 0.86
+  40000: links 14787 · activity 0.0295 · working bundles 114 · gate purity 0.66 · mean offset 0.79
+  45000: links 17224 · activity 0.0294 · working bundles 169 · gate purity 0.62 · mean offset 0.66
+  50000: links 18260 · activity 0.0318 · working bundles 177 · gate purity 0.60 · mean offset 0.52
+
+links 18260 (of 49152 slots) · mean length 20.4 cells · gates by number of links (0–6): 1094 1881 1970 1553 939 506 249
+bundling: gate purity 0.60 · working bundles (3+ links from one module) 177 · at growth, a link joining a gate went to its main module 9.6% of the time (39755 of 62192 growth events)
+between modules: pairs linked 3327 · source modules per module: mean 13.0, spread (CV) 0.40, largest 25 · tracts (6+ links) 1339, both ways 840 · compressed size of the module wiring 2422 bytes (same density at random 3078, as a lattice 396)
+pokes: cells lit beyond the poked module, mean 471, largest 730 · doubling bins (0, 1, 2–3, 4–7, …): 0 0 0 0 0 0 0 0 0 55 9 0 0 0 · occupied 2 with 0 gaps · control (no poke) mean 455, largest 546 · in the band: no
+
+(161 s)

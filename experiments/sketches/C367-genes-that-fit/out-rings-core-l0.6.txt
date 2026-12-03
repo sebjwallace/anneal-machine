@@ -1,0 +1,1 @@
+C367 · rings · core · scale 0.6 · coverage 0.99 · placement 0.96 · clusters 1 (mean 96.0) · roundness 0.94 · 108 s

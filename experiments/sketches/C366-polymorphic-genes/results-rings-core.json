@@ -1,0 +1,16 @@
+{
+ "gene": "rings",
+ "env": "core",
+ "elongation": 1.2448475625790936,
+ "radii": [
+  0.010786004692715916
+ ],
+ "offsets": [
+  0.0008043736280875742
+ ],
+ "cap": null,
+ "clusters": 1,
+ "clusterSize": 99,
+ "roundness": 0.9999999724012439,
+ "seconds": 72.877
+}

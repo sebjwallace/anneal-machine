@@ -1,0 +1,6 @@
+C310 Part C · clocks ±5%, K 0.02, warm-up 3000, front 0.05 cells a step · 5 seeds
+  started together, coupled                               : stripes per row 14.0 · width 4.8 (CV 0.17) · straightness 0.96 (thirds 0.95, 0.97, 0.97) · agreement between seeds 93.7%
+  started together, coupled, pacemaker (4 columns, 1.1×)  : stripes per row 16.0 · width 4.1 (CV 0.27) · straightness 0.96 (thirds 0.95, 0.97, 0.96) · agreement between seeds 93.8%
+  random start, broad pacemaker (8 columns, 1.2×)         : stripes per row 16.5 · width 4.0 (CV 0.48) · straightness 0.67 (thirds 0.69, 0.69, 0.63) · agreement between seeds 50.0%
+
+Part B again, with "started together, coupled": identities agree between seeds 94.1% · trunk stripe halves agree 92.7% · trunk stripes per row 14.0, width 4.7, straightness 0.97

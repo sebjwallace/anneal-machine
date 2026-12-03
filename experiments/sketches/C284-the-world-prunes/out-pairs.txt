@@ -1,0 +1,13 @@
+C284 · the world prunes · arm pairs (80% usual pairs) · 64 things of 4 scattered modules (all 256); episodes show two things (held 3 sweeps on a cleared sheet, then up to 60); C283's rules: wither 0.1 if the source lit and the receiver didn't, sprout 0.005 per empty slot; temperature 0.2; 1200 episodes
+
+start over: share of slots full 0.49 0.45 0.44 0.45 0.45 0.47 0.48 0.48 0.46 0.46 0.45 0.45
+  modules lit per episode (last 100) 42.7 · failed share of tried 0.43
+  routes: same thing 5 (chance 4.4, ×1.1) · partner 5 (chance 7.2, ×0.7) · other 452 (chance 450.4, ×1.00)
+  recall (one thing held): partner's modules lit 13.7% (some lit in 29 of 64) · other things' modules lit 13.4%
+
+start bare: share of slots full 0.32 0.43 0.45 0.44 0.45 0.46 0.48 0.47 0.47 0.48 0.46 0.46
+  modules lit per episode (last 100) 42.6 · failed share of tried 0.39
+  routes: same thing 8 (chance 5.5, ×1.5) · partner 12 (chance 8.0, ×1.5) · other 456 (chance 462.5, ×0.99)
+  recall (one thing held): partner's modules lit 15.2% (some lit in 35 of 64) · other things' modules lit 12.7%
+
+(672 s)

@@ -1,0 +1,6 @@
+C351 · own lobes 1 · polar-front · own-kind angle 0 · cross-kind angle none · C346 world (w 0.05, R 0.2)
+polar-front        seed 1: settled 1520 · clumps 29 · inwardness 1.00 · roundness 0.00 · order -0.17 · bodies 4 · empty 0.28 · energy @300 -4.6313 → end -8.8879
+polar-front        seed 2: settled 1540 · clumps 27 · inwardness 1.00 · roundness 0.00 · order -0.13 · bodies 3 · empty 0.52 · energy @300 -4.5134 → end -11.8943
+polar-front        seed 3: settled 1469 · clumps 23 · inwardness 1.00 · roundness -0.00 · order -0.12 · bodies 3 · empty 0.40 · energy @300 -3.5389 → end -14.0111
+polar-front        seed 4: settled 1509 · clumps 30 · inwardness 1.00 · roundness 0.00 · order -0.16 · bodies 4 · empty 0.32 · energy @300 -4.199 → end -8.8184
+time 59 s

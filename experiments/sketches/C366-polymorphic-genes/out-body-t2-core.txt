@@ -1,0 +1,1 @@
+C366 · body-t2 · core · elongation 1.03 · radii 0.0299 0.0093 0.0228 0.0205 · cap null · 71 s

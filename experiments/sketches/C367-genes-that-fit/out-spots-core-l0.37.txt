@@ -1,0 +1,1 @@
+C367 · spots · core · scale 0.37 · coverage 0.88 · placement 0.97 · clusters 1 (mean 97.0) · roundness 0.12 · 99 s

@@ -1,6 +1,9 @@
 # B-29 · Pruning as the counterforce
 
-Status: **parked**. Parked by: the owner, after C280 (1 December 2026), as the first experiment of frontier F-03.
+Status: **partly done** (C283, 2 December 2026, on C282's modules and bundles rather than C280's world: random growth
+against pruning of routes whose sender lit and receiver didn't settled the number of routes at the same value from
+overgrown and bare, at the edge of C282's band. Still open: pruning on C280's world and forming, and going cold instead of
+deleting). Parked by: the owner, after C280 (1 December 2026), as the first experiment of frontier F-03.
 
 ## The question
 

@@ -1,0 +1,6 @@
+C351 · own lobes 2 · two-lobed-ends · own-kind angle 0 · cross-kind angle none · C346 world (w 0.05, R 0.2)
+two-lobed-ends     seed 1: CAP     3000 · clumps 21 · inwardness 0.07 · roundness -0.00 · order 0.75 · bodies 4 · empty 0.36 · energy @300 -4.7618 → end -10.7829
+two-lobed-ends     seed 2: CAP     3000 · clumps 17 · inwardness -0.07 · roundness -0.03 · order 0.75 · bodies 3 · empty 0.48 · energy @300 -4.8224 → end -11.6123
+two-lobed-ends     seed 3: CAP     3000 · clumps 17 · inwardness -0.04 · roundness -0.01 · order 0.78 · bodies 3 · empty 0.60 · energy @300 -3.6056 → end -11.9546
+two-lobed-ends     seed 4: CAP     3000 · clumps 21 · inwardness 0.04 · roundness -0.03 · order 0.72 · bodies 4 · empty 0.44 · energy @300 -4.4895 → end -9.3658
+time 89 s

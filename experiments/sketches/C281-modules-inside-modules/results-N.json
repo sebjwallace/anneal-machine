@@ -1,0 +1,7052 @@
+[
+ {
+  "arm": "N",
+  "temp": 0.2,
+  "n": 48,
+  "fizzled": 1,
+  "zero": 48,
+  "bins": [
+   {
+    "from": 1,
+    "count": 0
+   },
+   {
+    "from": 2,
+    "count": 0
+   },
+   {
+    "from": 4,
+    "count": 0
+   },
+   {
+    "from": 8,
+    "count": 0
+   },
+   {
+    "from": 16,
+    "count": 0
+   },
+   {
+    "from": 32,
+    "count": 0
+   },
+   {
+    "from": 64,
+    "count": 0
+   },
+   {
+    "from": 128,
+    "count": 0
+   },
+   {
+    "from": 256,
+    "count": 0
+   },
+   {
+    "from": 512,
+    "count": 0
+   },
+   {
+    "from": 1024,
+    "count": 0
+   },
+   {
+    "from": 2048,
+    "count": 0
+   },
+   {
+    "from": 4096,
+    "count": 0
+   }
+  ],
+  "mean": 0,
+  "largest": 0,
+  "quarter": 0,
+  "limit": 0,
+  "length": 7,
+  "left": 0,
+  "blocks": 0,
+  "levels": [
+   48,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "control": [
+   0,
+   0
+  ],
+  "controlLeft": [
+   0,
+   0
+  ],
+  "avalanches": [
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "arm": "N",
+  "temp": 0.4,
+  "n": 48,
+  "fizzled": 1,
+  "zero": 48,
+  "bins": [
+   {
+    "from": 1,
+    "count": 0
+   },
+   {
+    "from": 2,
+    "count": 0
+   },
+   {
+    "from": 4,
+    "count": 0
+   },
+   {
+    "from": 8,
+    "count": 0
+   },
+   {
+    "from": 16,
+    "count": 0
+   },
+   {
+    "from": 32,
+    "count": 0
+   },
+   {
+    "from": 64,
+    "count": 0
+   },
+   {
+    "from": 128,
+    "count": 0
+   },
+   {
+    "from": 256,
+    "count": 0
+   },
+   {
+    "from": 512,
+    "count": 0
+   },
+   {
+    "from": 1024,
+    "count": 0
+   },
+   {
+    "from": 2048,
+    "count": 0
+   },
+   {
+    "from": 4096,
+    "count": 0
+   }
+  ],
+  "mean": 0,
+  "largest": 0,
+  "quarter": 0,
+  "limit": 0,
+  "length": 7,
+  "left": 0,
+  "blocks": 0,
+  "levels": [
+   48,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "control": [
+   0,
+   0
+  ],
+  "controlLeft": [
+   0,
+   0
+  ],
+  "avalanches": [
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "arm": "N",
+  "temp": 0.6,
+  "n": 48,
+  "fizzled": 1,
+  "zero": 48,
+  "bins": [
+   {
+    "from": 1,
+    "count": 0
+   },
+   {
+    "from": 2,
+    "count": 0
+   },
+   {
+    "from": 4,
+    "count": 0
+   },
+   {
+    "from": 8,
+    "count": 0
+   },
+   {
+    "from": 16,
+    "count": 0
+   },
+   {
+    "from": 32,
+    "count": 0
+   },
+   {
+    "from": 64,
+    "count": 0
+   },
+   {
+    "from": 128,
+    "count": 0
+   },
+   {
+    "from": 256,
+    "count": 0
+   },
+   {
+    "from": 512,
+    "count": 0
+   },
+   {
+    "from": 1024,
+    "count": 0
+   },
+   {
+    "from": 2048,
+    "count": 0
+   },
+   {
+    "from": 4096,
+    "count": 0
+   }
+  ],
+  "mean": 0,
+  "largest": 0,
+  "quarter": 0,
+  "limit": 0,
+  "length": 7,
+  "left": 0,
+  "blocks": 0,
+  "levels": [
+   48,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "control": [
+   0,
+   0
+  ],
+  "controlLeft": [
+   0,
+   0
+  ],
+  "avalanches": [
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "arm": "N",
+  "temp": 0.8,
+  "n": 48,
+  "fizzled": 1,
+  "zero": 48,
+  "bins": [
+   {
+    "from": 1,
+    "count": 0
+   },
+   {
+    "from": 2,
+    "count": 0
+   },
+   {
+    "from": 4,
+    "count": 0
+   },
+   {
+    "from": 8,
+    "count": 0
+   },
+   {
+    "from": 16,
+    "count": 0
+   },
+   {
+    "from": 32,
+    "count": 0
+   },
+   {
+    "from": 64,
+    "count": 0
+   },
+   {
+    "from": 128,
+    "count": 0
+   },
+   {
+    "from": 256,
+    "count": 0
+   },
+   {
+    "from": 512,
+    "count": 0
+   },
+   {
+    "from": 1024,
+    "count": 0
+   },
+   {
+    "from": 2048,
+    "count": 0
+   },
+   {
+    "from": 4096,
+    "count": 0
+   }
+  ],
+  "mean": 0,
+  "largest": 0,
+  "quarter": 0,
+  "limit": 0,
+  "length": 7.0625,
+  "left": 0,
+  "blocks": 0,
+  "levels": [
+   48,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "control": [
+   0,
+   0
+  ],
+  "controlLeft": [
+   0,
+   0
+  ],
+  "avalanches": [
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 10,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "arm": "N",
+  "temp": 1,
+  "n": 48,
+  "fizzled": 1,
+  "zero": 48,
+  "bins": [
+   {
+    "from": 1,
+    "count": 0
+   },
+   {
+    "from": 2,
+    "count": 0
+   },
+   {
+    "from": 4,
+    "count": 0
+   },
+   {
+    "from": 8,
+    "count": 0
+   },
+   {
+    "from": 16,
+    "count": 0
+   },
+   {
+    "from": 32,
+    "count": 0
+   },
+   {
+    "from": 64,
+    "count": 0
+   },
+   {
+    "from": 128,
+    "count": 0
+   },
+   {
+    "from": 256,
+    "count": 0
+   },
+   {
+    "from": 512,
+    "count": 0
+   },
+   {
+    "from": 1024,
+    "count": 0
+   },
+   {
+    "from": 2048,
+    "count": 0
+   },
+   {
+    "from": 4096,
+    "count": 0
+   }
+  ],
+  "mean": 0,
+  "largest": 0,
+  "quarter": 0,
+  "limit": 0,
+  "length": 7.354166666666667,
+  "left": 0,
+  "blocks": 0,
+  "levels": [
+   48,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "control": [
+   0,
+   0
+  ],
+  "controlLeft": [
+   0,
+   0
+  ],
+  "avalanches": [
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 9,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 8,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 11,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 14,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 10,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "arm": "N",
+  "temp": 1.2,
+  "n": 48,
+  "fizzled": 1,
+  "zero": 48,
+  "bins": [
+   {
+    "from": 1,
+    "count": 0
+   },
+   {
+    "from": 2,
+    "count": 0
+   },
+   {
+    "from": 4,
+    "count": 0
+   },
+   {
+    "from": 8,
+    "count": 0
+   },
+   {
+    "from": 16,
+    "count": 0
+   },
+   {
+    "from": 32,
+    "count": 0
+   },
+   {
+    "from": 64,
+    "count": 0
+   },
+   {
+    "from": 128,
+    "count": 0
+   },
+   {
+    "from": 256,
+    "count": 0
+   },
+   {
+    "from": 512,
+    "count": 0
+   },
+   {
+    "from": 1024,
+    "count": 0
+   },
+   {
+    "from": 2048,
+    "count": 0
+   },
+   {
+    "from": 4096,
+    "count": 0
+   }
+  ],
+  "mean": 0,
+  "largest": 0,
+  "quarter": 0,
+  "limit": 0,
+  "length": 10.833333333333334,
+  "left": 0,
+  "blocks": 0,
+  "levels": [
+   48,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "control": [
+   0,
+   0
+  ],
+  "controlLeft": [
+   0,
+   0
+  ],
+  "avalanches": [
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 8,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 11,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 10,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 16,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 8,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 19,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 12,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 8,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 10,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 14,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 17,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 15,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 18,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 19,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 20,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 9,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 11,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 14,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 9,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 9,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 14,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 10,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 19,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 13,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 8,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 18,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 20,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 12,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 16,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 7,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "arm": "N",
+  "temp": 1.4,
+  "n": 48,
+  "fizzled": 1,
+  "zero": 47,
+  "bins": [
+   {
+    "from": 1,
+    "count": 1
+   },
+   {
+    "from": 2,
+    "count": 0
+   },
+   {
+    "from": 4,
+    "count": 0
+   },
+   {
+    "from": 8,
+    "count": 0
+   },
+   {
+    "from": 16,
+    "count": 0
+   },
+   {
+    "from": 32,
+    "count": 0
+   },
+   {
+    "from": 64,
+    "count": 0
+   },
+   {
+    "from": 128,
+    "count": 0
+   },
+   {
+    "from": 256,
+    "count": 0
+   },
+   {
+    "from": 512,
+    "count": 0
+   },
+   {
+    "from": 1024,
+    "count": 0
+   },
+   {
+    "from": 2048,
+    "count": 0
+   },
+   {
+    "from": 4096,
+    "count": 0
+   }
+  ],
+  "mean": 0.020833333333333332,
+  "largest": 1,
+  "quarter": 0,
+  "limit": 0.0625,
+  "length": 80,
+  "left": 0.10416666666666667,
+  "blocks": 0.020833333333333332,
+  "levels": [
+   47,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "control": [
+   0,
+   0
+  ],
+  "controlLeft": [
+   0,
+   0
+  ],
+  "avalanches": [
+   {
+    "size": 0,
+    "left": 0,
+    "length": 61,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 78,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 15,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 88,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 75,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 98,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 122,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 29,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 0,
+    "length": 132,
+    "limit": false,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 21,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 134,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 9,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 75,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 108,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 85,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 55,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 103,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 58,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 48,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 166,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 1,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 169,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 66,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 129,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 19,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 185,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 86,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 20,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 87,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 54,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 45,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 22,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 72,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 49,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 3,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 1,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 16,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 144,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 62,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 43,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 50,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 100,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 26,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 46,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 46,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 117,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 9,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 18,
+    "limit": false,
+    "blocks": 0,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "arm": "N",
+  "temp": 1.6,
+  "n": 48,
+  "fizzled": 1,
+  "zero": 46,
+  "bins": [
+   {
+    "from": 1,
+    "count": 1
+   },
+   {
+    "from": 2,
+    "count": 0
+   },
+   {
+    "from": 4,
+    "count": 1
+   },
+   {
+    "from": 8,
+    "count": 0
+   },
+   {
+    "from": 16,
+    "count": 0
+   },
+   {
+    "from": 32,
+    "count": 0
+   },
+   {
+    "from": 64,
+    "count": 0
+   },
+   {
+    "from": 128,
+    "count": 0
+   },
+   {
+    "from": 256,
+    "count": 0
+   },
+   {
+    "from": 512,
+    "count": 0
+   },
+   {
+    "from": 1024,
+    "count": 0
+   },
+   {
+    "from": 2048,
+    "count": 0
+   },
+   {
+    "from": 4096,
+    "count": 0
+   }
+  ],
+  "mean": 0.14583333333333334,
+  "largest": 6,
+  "quarter": 0,
+  "limit": 1,
+  "length": 200,
+  "left": 2.8333333333333335,
+  "blocks": 0.041666666666666664,
+  "levels": [
+   46,
+   2,
+   0,
+   0,
+   0,
+   0
+  ],
+  "control": [
+   0,
+   0
+  ],
+  "controlLeft": [
+   1,
+   2
+  ],
+  "avalanches": [
+   {
+    "size": 0,
+    "left": 1,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 1,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 4,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 3,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 2,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 3,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 5,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 3,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 1,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 4,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 4,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 5,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 3,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 3,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 2,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 4,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 2,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 6,
+    "left": 0,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 1,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 2,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 2,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 6,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 2,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 4,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 3,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 1,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 3,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 1,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 2,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 4,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 1,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 5,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 1,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 4,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 4,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 2,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 6,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 3,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 3,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 3,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 2,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 3,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 4,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 2,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 2,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 5,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 0,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 5,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "arm": "N",
+  "temp": 1.8,
+  "n": 48,
+  "fizzled": 0.9791666666666666,
+  "zero": 44,
+  "bins": [
+   {
+    "from": 1,
+    "count": 0
+   },
+   {
+    "from": 2,
+    "count": 1
+   },
+   {
+    "from": 4,
+    "count": 2
+   },
+   {
+    "from": 8,
+    "count": 1
+   },
+   {
+    "from": 16,
+    "count": 0
+   },
+   {
+    "from": 32,
+    "count": 0
+   },
+   {
+    "from": 64,
+    "count": 0
+   },
+   {
+    "from": 128,
+    "count": 0
+   },
+   {
+    "from": 256,
+    "count": 0
+   },
+   {
+    "from": 512,
+    "count": 0
+   },
+   {
+    "from": 1024,
+    "count": 0
+   },
+   {
+    "from": 2048,
+    "count": 0
+   },
+   {
+    "from": 4096,
+    "count": 0
+   }
+  ],
+  "mean": 0.375,
+  "largest": 8,
+  "quarter": 0,
+  "limit": 1,
+  "length": 200,
+  "left": 7.645833333333333,
+  "blocks": 0.10416666666666667,
+  "levels": [
+   44,
+   3,
+   0,
+   0,
+   1,
+   0
+  ],
+  "control": [
+   0,
+   0
+  ],
+  "controlLeft": [
+   6,
+   5
+  ],
+  "avalanches": [
+   {
+    "size": 0,
+    "left": 3,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 7,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 5,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 8,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 4,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 10,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 8,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 14,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 7,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 9,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 13,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 4,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 2,
+    "left": 9,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 4
+   },
+   {
+    "size": 0,
+    "left": 10,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 5,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 7,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 9,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 7,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 8,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 9,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 7,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 8,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 4,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 3,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 3,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 13,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 8,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 6,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 15,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 8,
+    "left": 6,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 5,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 7,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 4,
+    "left": 12,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 7,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 4,
+    "left": 8,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 10,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 9,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 7,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 4,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 6,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 3,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 10,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 6,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 7,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 8,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 15,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 7,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 7,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "arm": "N",
+  "temp": 2,
+  "n": 48,
+  "fizzled": 1,
+  "zero": 43,
+  "bins": [
+   {
+    "from": 1,
+    "count": 2
+   },
+   {
+    "from": 2,
+    "count": 0
+   },
+   {
+    "from": 4,
+    "count": 3
+   },
+   {
+    "from": 8,
+    "count": 0
+   },
+   {
+    "from": 16,
+    "count": 0
+   },
+   {
+    "from": 32,
+    "count": 0
+   },
+   {
+    "from": 64,
+    "count": 0
+   },
+   {
+    "from": 128,
+    "count": 0
+   },
+   {
+    "from": 256,
+    "count": 0
+   },
+   {
+    "from": 512,
+    "count": 0
+   },
+   {
+    "from": 1024,
+    "count": 0
+   },
+   {
+    "from": 2048,
+    "count": 0
+   },
+   {
+    "from": 4096,
+    "count": 0
+   }
+  ],
+  "mean": 0.4166666666666667,
+  "largest": 7,
+  "quarter": 0,
+  "limit": 1,
+  "length": 200,
+  "left": 13.645833333333334,
+  "blocks": 0.10416666666666667,
+  "levels": [
+   43,
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "control": [
+   0,
+   0
+  ],
+  "controlLeft": [
+   15,
+   19
+  ],
+  "avalanches": [
+   {
+    "size": 0,
+    "left": 11,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 10,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 17,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 9,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 14,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 15,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 19,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 14,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 7,
+    "left": 9,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 10,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 14,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 20,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 16,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 16,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 17,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 16,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 7,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 15,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 14,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 11,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 15,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 8,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 16,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 17,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 12,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 18,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 15,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 12,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 11,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 5,
+    "left": 19,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 10,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 6,
+    "left": 15,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 13,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 14,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 13,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 8,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 19,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 12,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 13,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 16,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 11,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 13,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 12,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 10,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 15,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 15,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 16,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 13,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "arm": "N",
+  "temp": 2.2,
+  "n": 48,
+  "fizzled": 1,
+  "zero": 39,
+  "bins": [
+   {
+    "from": 1,
+    "count": 5
+   },
+   {
+    "from": 2,
+    "count": 3
+   },
+   {
+    "from": 4,
+    "count": 1
+   },
+   {
+    "from": 8,
+    "count": 0
+   },
+   {
+    "from": 16,
+    "count": 0
+   },
+   {
+    "from": 32,
+    "count": 0
+   },
+   {
+    "from": 64,
+    "count": 0
+   },
+   {
+    "from": 128,
+    "count": 0
+   },
+   {
+    "from": 256,
+    "count": 0
+   },
+   {
+    "from": 512,
+    "count": 0
+   },
+   {
+    "from": 1024,
+    "count": 0
+   },
+   {
+    "from": 2048,
+    "count": 0
+   },
+   {
+    "from": 4096,
+    "count": 0
+   }
+  ],
+  "mean": 0.3958333333333333,
+  "largest": 6,
+  "quarter": 0,
+  "limit": 1,
+  "length": 200,
+  "left": 22.6875,
+  "blocks": 0.25,
+  "levels": [
+   39,
+   7,
+   0,
+   0,
+   0,
+   2
+  ],
+  "control": [
+   2,
+   0
+  ],
+  "controlLeft": [
+   19,
+   39
+  ],
+  "avalanches": [
+   {
+    "size": 0,
+    "left": 24,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 25,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 21,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 35,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 23,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 26,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 21,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 25,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 3,
+    "left": 17,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 28,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 28,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 21,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 26,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 26,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 25,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 3,
+    "left": 17,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 0,
+    "left": 14,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 31,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 24,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 20,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 12,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 22,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 17,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 20,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 18,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 21,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 27,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 29,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 22,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 2,
+    "left": 25,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 22,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 19,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 6,
+    "left": 17,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 5
+   },
+   {
+    "size": 0,
+    "left": 24,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 21,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 17,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 38,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 24,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 21,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 20,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 21,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 20,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 27,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 29,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 21,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 20,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 23,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 15,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "arm": "N",
+  "temp": 2.4,
+  "n": 48,
+  "fizzled": 1,
+  "zero": 24,
+  "bins": [
+   {
+    "from": 1,
+    "count": 15
+   },
+   {
+    "from": 2,
+    "count": 9
+   },
+   {
+    "from": 4,
+    "count": 0
+   },
+   {
+    "from": 8,
+    "count": 0
+   },
+   {
+    "from": 16,
+    "count": 0
+   },
+   {
+    "from": 32,
+    "count": 0
+   },
+   {
+    "from": 64,
+    "count": 0
+   },
+   {
+    "from": 128,
+    "count": 0
+   },
+   {
+    "from": 256,
+    "count": 0
+   },
+   {
+    "from": 512,
+    "count": 0
+   },
+   {
+    "from": 1024,
+    "count": 0
+   },
+   {
+    "from": 2048,
+    "count": 0
+   },
+   {
+    "from": 4096,
+    "count": 0
+   }
+  ],
+  "mean": 0.75,
+  "largest": 3,
+  "quarter": 0,
+  "limit": 1,
+  "length": 200,
+  "left": 34.833333333333336,
+  "blocks": 0.6875,
+  "levels": [
+   24,
+   17,
+   0,
+   0,
+   1,
+   6
+  ],
+  "control": [
+   0,
+   1
+  ],
+  "controlLeft": [
+   35,
+   45
+  ],
+  "avalanches": [
+   {
+    "size": 1,
+    "left": 42,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 28,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 37,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 32,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 33,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 32,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 36,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 30,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 29,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 31,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 38,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 37,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 3,
+    "left": 39,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 27,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 34,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 27,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 25,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 2,
+    "left": 27,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 5
+   },
+   {
+    "size": 1,
+    "left": 40,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 2,
+    "left": 33,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 4
+   },
+   {
+    "size": 0,
+    "left": 34,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 2,
+    "left": 41,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 5
+   },
+   {
+    "size": 1,
+    "left": 29,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 42,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 51,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 39,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 34,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 29,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 2,
+    "left": 36,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 5
+   },
+   {
+    "size": 3,
+    "left": 48,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 0,
+    "left": 37,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 29,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 2,
+    "left": 43,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 1,
+    "left": 41,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 2,
+    "left": 37,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 5
+   },
+   {
+    "size": 0,
+    "left": 37,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 42,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 1,
+    "left": 30,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 26,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 33,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 1,
+    "left": 37,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 3,
+    "left": 39,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 0,
+    "left": 32,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 31,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 22,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 31,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 41,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 1,
+    "left": 44,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   }
+  ]
+ },
+ {
+  "arm": "N",
+  "temp": 2.6,
+  "n": 48,
+  "fizzled": 1,
+  "zero": 8,
+  "bins": [
+   {
+    "from": 1,
+    "count": 17
+   },
+   {
+    "from": 2,
+    "count": 17
+   },
+   {
+    "from": 4,
+    "count": 6
+   },
+   {
+    "from": 8,
+    "count": 0
+   },
+   {
+    "from": 16,
+    "count": 0
+   },
+   {
+    "from": 32,
+    "count": 0
+   },
+   {
+    "from": 64,
+    "count": 0
+   },
+   {
+    "from": 128,
+    "count": 0
+   },
+   {
+    "from": 256,
+    "count": 0
+   },
+   {
+    "from": 512,
+    "count": 0
+   },
+   {
+    "from": 1024,
+    "count": 0
+   },
+   {
+    "from": 2048,
+    "count": 0
+   },
+   {
+    "from": 4096,
+    "count": 0
+   }
+  ],
+  "mean": 1.8541666666666667,
+  "largest": 7,
+  "quarter": 0,
+  "limit": 1,
+  "length": 200,
+  "left": 48.5625,
+  "blocks": 1.6041666666666667,
+  "levels": [
+   8,
+   18,
+   0,
+   2,
+   4,
+   16
+  ],
+  "control": [
+   1,
+   1
+  ],
+  "controlLeft": [
+   56,
+   47
+  ],
+  "avalanches": [
+   {
+    "size": 0,
+    "left": 46,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 56,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 1,
+    "left": 52,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 1,
+    "left": 46,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 4,
+    "left": 44,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 1,
+    "left": 39,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 2,
+    "left": 51,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 5
+   },
+   {
+    "size": 1,
+    "left": 40,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 1,
+    "left": 46,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 2,
+    "left": 53,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 3
+   },
+   {
+    "size": 2,
+    "left": 47,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 4
+   },
+   {
+    "size": 2,
+    "left": 46,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 5
+   },
+   {
+    "size": 5,
+    "left": 44,
+    "length": 200,
+    "limit": true,
+    "blocks": 4,
+    "level": 5
+   },
+   {
+    "size": 0,
+    "left": 41,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 0,
+    "left": 41,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 2,
+    "left": 43,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 4
+   },
+   {
+    "size": 3,
+    "left": 43,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 4,
+    "left": 46,
+    "length": 200,
+    "limit": true,
+    "blocks": 4,
+    "level": 5
+   },
+   {
+    "size": 1,
+    "left": 53,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 1,
+    "left": 49,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 3,
+    "left": 42,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 1,
+    "left": 45,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 57,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 2,
+    "left": 51,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 4
+   },
+   {
+    "size": 0,
+    "left": 47,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 3,
+    "left": 37,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 0,
+    "left": 50,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 1,
+    "left": 61,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 1,
+    "left": 45,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 7,
+    "left": 48,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 5
+   },
+   {
+    "size": 1,
+    "left": 58,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 6,
+    "left": 45,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 3,
+    "left": 58,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 1,
+    "left": 56,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 4,
+    "left": 51,
+    "length": 200,
+    "limit": true,
+    "blocks": 4,
+    "level": 5
+   },
+   {
+    "size": 3,
+    "left": 49,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 1,
+    "left": 53,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 0,
+    "left": 51,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 3,
+    "left": 48,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 1,
+    "left": 54,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 2,
+    "left": 52,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 5
+   },
+   {
+    "size": 1,
+    "left": 58,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 3,
+    "left": 50,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 0,
+    "left": 41,
+    "length": 200,
+    "limit": true,
+    "blocks": 0,
+    "level": 0
+   },
+   {
+    "size": 3,
+    "left": 59,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 1,
+    "left": 47,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 2,
+    "left": 43,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 4
+   },
+   {
+    "size": 2,
+    "left": 49,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 3
+   }
+  ]
+ },
+ {
+  "arm": "N",
+  "temp": 2.8,
+  "n": 48,
+  "fizzled": 0.8541666666666666,
+  "zero": 0,
+  "bins": [
+   {
+    "from": 1,
+    "count": 2
+   },
+   {
+    "from": 2,
+    "count": 14
+   },
+   {
+    "from": 4,
+    "count": 25
+   },
+   {
+    "from": 8,
+    "count": 7
+   },
+   {
+    "from": 16,
+    "count": 0
+   },
+   {
+    "from": 32,
+    "count": 0
+   },
+   {
+    "from": 64,
+    "count": 0
+   },
+   {
+    "from": 128,
+    "count": 0
+   },
+   {
+    "from": 256,
+    "count": 0
+   },
+   {
+    "from": 512,
+    "count": 0
+   },
+   {
+    "from": 1024,
+    "count": 0
+   },
+   {
+    "from": 2048,
+    "count": 0
+   },
+   {
+    "from": 4096,
+    "count": 0
+   }
+  ],
+  "mean": 4.958333333333333,
+  "largest": 11,
+  "quarter": 0,
+  "limit": 1,
+  "length": 200,
+  "left": 67.58333333333333,
+  "blocks": 4.666666666666667,
+  "levels": [
+   0,
+   2,
+   0,
+   0,
+   0,
+   46
+  ],
+  "control": [
+   6,
+   1
+  ],
+  "controlLeft": [
+   72,
+   74
+  ],
+  "avalanches": [
+   {
+    "size": 1,
+    "left": 60,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 1,
+    "left": 69,
+    "length": 200,
+    "limit": true,
+    "blocks": 1,
+    "level": 1
+   },
+   {
+    "size": 3,
+    "left": 61,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 2,
+    "left": 80,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 5
+   },
+   {
+    "size": 5,
+    "left": 64,
+    "length": 200,
+    "limit": true,
+    "blocks": 4,
+    "level": 5
+   },
+   {
+    "size": 3,
+    "left": 73,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 3,
+    "left": 69,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 5,
+    "left": 63,
+    "length": 200,
+    "limit": true,
+    "blocks": 4,
+    "level": 5
+   },
+   {
+    "size": 3,
+    "left": 54,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 5
+   },
+   {
+    "size": 2,
+    "left": 80,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 5
+   },
+   {
+    "size": 5,
+    "left": 71,
+    "length": 200,
+    "limit": true,
+    "blocks": 5,
+    "level": 5
+   },
+   {
+    "size": 7,
+    "left": 76,
+    "length": 200,
+    "limit": true,
+    "blocks": 7,
+    "level": 5
+   },
+   {
+    "size": 3,
+    "left": 82,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 7,
+    "left": 69,
+    "length": 200,
+    "limit": true,
+    "blocks": 7,
+    "level": 5
+   },
+   {
+    "size": 3,
+    "left": 65,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 5,
+    "left": 80,
+    "length": 200,
+    "limit": true,
+    "blocks": 5,
+    "level": 5
+   },
+   {
+    "size": 6,
+    "left": 69,
+    "length": 200,
+    "limit": true,
+    "blocks": 6,
+    "level": 5
+   },
+   {
+    "size": 10,
+    "left": 65,
+    "length": 200,
+    "limit": true,
+    "blocks": 8,
+    "level": 5
+   },
+   {
+    "size": 8,
+    "left": 69,
+    "length": 200,
+    "limit": true,
+    "blocks": 7,
+    "level": 5
+   },
+   {
+    "size": 6,
+    "left": 68,
+    "length": 200,
+    "limit": true,
+    "blocks": 6,
+    "level": 5
+   },
+   {
+    "size": 5,
+    "left": 85,
+    "length": 200,
+    "limit": true,
+    "blocks": 5,
+    "level": 5
+   },
+   {
+    "size": 8,
+    "left": 66,
+    "length": 200,
+    "limit": true,
+    "blocks": 8,
+    "level": 5
+   },
+   {
+    "size": 5,
+    "left": 66,
+    "length": 200,
+    "limit": true,
+    "blocks": 5,
+    "level": 5
+   },
+   {
+    "size": 10,
+    "left": 58,
+    "length": 200,
+    "limit": true,
+    "blocks": 10,
+    "level": 5
+   },
+   {
+    "size": 4,
+    "left": 52,
+    "length": 200,
+    "limit": true,
+    "blocks": 4,
+    "level": 5
+   },
+   {
+    "size": 2,
+    "left": 64,
+    "length": 200,
+    "limit": true,
+    "blocks": 2,
+    "level": 5
+   },
+   {
+    "size": 4,
+    "left": 71,
+    "length": 200,
+    "limit": true,
+    "blocks": 4,
+    "level": 5
+   },
+   {
+    "size": 3,
+    "left": 51,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 7,
+    "left": 67,
+    "length": 200,
+    "limit": true,
+    "blocks": 7,
+    "level": 5
+   },
+   {
+    "size": 4,
+    "left": 65,
+    "length": 200,
+    "limit": true,
+    "blocks": 4,
+    "level": 5
+   },
+   {
+    "size": 7,
+    "left": 59,
+    "length": 200,
+    "limit": true,
+    "blocks": 7,
+    "level": 5
+   },
+   {
+    "size": 11,
+    "left": 67,
+    "length": 200,
+    "limit": true,
+    "blocks": 7,
+    "level": 5
+   },
+   {
+    "size": 7,
+    "left": 63,
+    "length": 200,
+    "limit": true,
+    "blocks": 5,
+    "level": 5
+   },
+   {
+    "size": 7,
+    "left": 73,
+    "length": 200,
+    "limit": true,
+    "blocks": 7,
+    "level": 5
+   },
+   {
+    "size": 5,
+    "left": 72,
+    "length": 200,
+    "limit": true,
+    "blocks": 5,
+    "level": 5
+   },
+   {
+    "size": 3,
+    "left": 76,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 5,
+    "left": 70,
+    "length": 200,
+    "limit": true,
+    "blocks": 4,
+    "level": 5
+   },
+   {
+    "size": 5,
+    "left": 67,
+    "length": 200,
+    "limit": true,
+    "blocks": 5,
+    "level": 5
+   },
+   {
+    "size": 4,
+    "left": 57,
+    "length": 200,
+    "limit": true,
+    "blocks": 4,
+    "level": 5
+   },
+   {
+    "size": 4,
+    "left": 82,
+    "length": 200,
+    "limit": true,
+    "blocks": 4,
+    "level": 5
+   },
+   {
+    "size": 5,
+    "left": 74,
+    "length": 200,
+    "limit": true,
+    "blocks": 5,
+    "level": 5
+   },
+   {
+    "size": 8,
+    "left": 61,
+    "length": 200,
+    "limit": true,
+    "blocks": 8,
+    "level": 5
+   },
+   {
+    "size": 3,
+    "left": 64,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 4,
+    "left": 68,
+    "length": 200,
+    "limit": true,
+    "blocks": 4,
+    "level": 5
+   },
+   {
+    "size": 6,
+    "left": 54,
+    "length": 200,
+    "limit": true,
+    "blocks": 6,
+    "level": 5
+   },
+   {
+    "size": 8,
+    "left": 83,
+    "length": 200,
+    "limit": true,
+    "blocks": 7,
+    "level": 5
+   },
+   {
+    "size": 3,
+    "left": 65,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   },
+   {
+    "size": 3,
+    "left": 57,
+    "length": 200,
+    "limit": true,
+    "blocks": 3,
+    "level": 5
+   }
+  ]
+ },
+ {
+  "arm": "N",
+  "temp": 3,
+  "n": 48,
+  "fizzled": 0.16666666666666666,
+  "zero": 0,
+  "bins": [
+   {
+    "from": 1,
+    "count": 0
+   },
+   {
+    "from": 2,
+    "count": 0
+   },
+   {
+    "from": 4,
+    "count": 8
+   },
+   {
+    "from": 8,
+    "count": 36
+   },
+   {
+    "from": 16,
+    "count": 4
+   },
+   {
+    "from": 32,
+    "count": 0
+   },
+   {
+    "from": 64,
+    "count": 0
+   },
+   {
+    "from": 128,
+    "count": 0
+   },
+   {
+    "from": 256,
+    "count": 0
+   },
+   {
+    "from": 512,
+    "count": 0
+   },
+   {
+    "from": 1024,
+    "count": 0
+   },
+   {
+    "from": 2048,
+    "count": 0
+   },
+   {
+    "from": 4096,
+    "count": 0
+   }
+  ],
+  "mean": 10.520833333333334,
+  "largest": 19,
+  "quarter": 0,
+  "limit": 1,
+  "length": 200,
+  "left": 89.29166666666667,
+  "blocks": 10.145833333333334,
+  "levels": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   48
+  ],
+  "control": [
+   15,
+   5
+  ],
+  "controlLeft": [
+   85,
+   92
+  ],
+  "avalanches": [
+   {
+    "size": 8,
+    "left": 101,
+    "length": 200,
+    "limit": true,
+    "blocks": 8,
+    "level": 5
+   },
+   {
+    "size": 14,
+    "left": 86,
+    "length": 200,
+    "limit": true,
+    "blocks": 14,
+    "level": 5
+   },
+   {
+    "size": 7,
+    "left": 73,
+    "length": 200,
+    "limit": true,
+    "blocks": 7,
+    "level": 5
+   },
+   {
+    "size": 8,
+    "left": 92,
+    "length": 200,
+    "limit": true,
+    "blocks": 8,
+    "level": 5
+   },
+   {
+    "size": 7,
+    "left": 86,
+    "length": 200,
+    "limit": true,
+    "blocks": 7,
+    "level": 5
+   },
+   {
+    "size": 10,
+    "left": 86,
+    "length": 200,
+    "limit": true,
+    "blocks": 10,
+    "level": 5
+   },
+   {
+    "size": 12,
+    "left": 84,
+    "length": 200,
+    "limit": true,
+    "blocks": 11,
+    "level": 5
+   },
+   {
+    "size": 11,
+    "left": 94,
+    "length": 200,
+    "limit": true,
+    "blocks": 11,
+    "level": 5
+   },
+   {
+    "size": 11,
+    "left": 85,
+    "length": 200,
+    "limit": true,
+    "blocks": 9,
+    "level": 5
+   },
+   {
+    "size": 10,
+    "left": 100,
+    "length": 200,
+    "limit": true,
+    "blocks": 10,
+    "level": 5
+   },
+   {
+    "size": 10,
+    "left": 87,
+    "length": 200,
+    "limit": true,
+    "blocks": 10,
+    "level": 5
+   },
+   {
+    "size": 5,
+    "left": 93,
+    "length": 200,
+    "limit": true,
+    "blocks": 5,
+    "level": 5
+   },
+   {
+    "size": 13,
+    "left": 69,
+    "length": 200,
+    "limit": true,
+    "blocks": 13,
+    "level": 5
+   },
+   {
+    "size": 8,
+    "left": 102,
+    "length": 200,
+    "limit": true,
+    "blocks": 8,
+    "level": 5
+   },
+   {
+    "size": 18,
+    "left": 101,
+    "length": 200,
+    "limit": true,
+    "blocks": 17,
+    "level": 5
+   },
+   {
+    "size": 11,
+    "left": 91,
+    "length": 200,
+    "limit": true,
+    "blocks": 11,
+    "level": 5
+   },
+   {
+    "size": 6,
+    "left": 82,
+    "length": 200,
+    "limit": true,
+    "blocks": 6,
+    "level": 5
+   },
+   {
+    "size": 7,
+    "left": 90,
+    "length": 200,
+    "limit": true,
+    "blocks": 7,
+    "level": 5
+   },
+   {
+    "size": 7,
+    "left": 106,
+    "length": 200,
+    "limit": true,
+    "blocks": 7,
+    "level": 5
+   },
+   {
+    "size": 12,
+    "left": 80,
+    "length": 200,
+    "limit": true,
+    "blocks": 12,
+    "level": 5
+   },
+   {
+    "size": 10,
+    "left": 94,
+    "length": 200,
+    "limit": true,
+    "blocks": 9,
+    "level": 5
+   },
+   {
+    "size": 12,
+    "left": 96,
+    "length": 200,
+    "limit": true,
+    "blocks": 11,
+    "level": 5
+   },
+   {
+    "size": 11,
+    "left": 97,
+    "length": 200,
+    "limit": true,
+    "blocks": 10,
+    "level": 5
+   },
+   {
+    "size": 13,
+    "left": 88,
+    "length": 200,
+    "limit": true,
+    "blocks": 13,
+    "level": 5
+   },
+   {
+    "size": 12,
+    "left": 100,
+    "length": 200,
+    "limit": true,
+    "blocks": 12,
+    "level": 5
+   },
+   {
+    "size": 15,
+    "left": 89,
+    "length": 200,
+    "limit": true,
+    "blocks": 15,
+    "level": 5
+   },
+   {
+    "size": 9,
+    "left": 75,
+    "length": 200,
+    "limit": true,
+    "blocks": 9,
+    "level": 5
+   },
+   {
+    "size": 19,
+    "left": 96,
+    "length": 200,
+    "limit": true,
+    "blocks": 17,
+    "level": 5
+   },
+   {
+    "size": 10,
+    "left": 73,
+    "length": 200,
+    "limit": true,
+    "blocks": 10,
+    "level": 5
+   },
+   {
+    "size": 10,
+    "left": 95,
+    "length": 200,
+    "limit": true,
+    "blocks": 9,
+    "level": 5
+   },
+   {
+    "size": 17,
+    "left": 90,
+    "length": 200,
+    "limit": true,
+    "blocks": 17,
+    "level": 5
+   },
+   {
+    "size": 10,
+    "left": 80,
+    "length": 200,
+    "limit": true,
+    "blocks": 9,
+    "level": 5
+   },
+   {
+    "size": 12,
+    "left": 89,
+    "length": 200,
+    "limit": true,
+    "blocks": 12,
+    "level": 5
+   },
+   {
+    "size": 9,
+    "left": 77,
+    "length": 200,
+    "limit": true,
+    "blocks": 9,
+    "level": 5
+   },
+   {
+    "size": 6,
+    "left": 91,
+    "length": 200,
+    "limit": true,
+    "blocks": 6,
+    "level": 5
+   },
+   {
+    "size": 11,
+    "left": 96,
+    "length": 200,
+    "limit": true,
+    "blocks": 11,
+    "level": 5
+   },
+   {
+    "size": 8,
+    "left": 91,
+    "length": 200,
+    "limit": true,
+    "blocks": 8,
+    "level": 5
+   },
+   {
+    "size": 9,
+    "left": 81,
+    "length": 200,
+    "limit": true,
+    "blocks": 8,
+    "level": 5
+   },
+   {
+    "size": 14,
+    "left": 94,
+    "length": 200,
+    "limit": true,
+    "blocks": 13,
+    "level": 5
+   },
+   {
+    "size": 5,
+    "left": 86,
+    "length": 200,
+    "limit": true,
+    "blocks": 5,
+    "level": 5
+   },
+   {
+    "size": 11,
+    "left": 89,
+    "length": 200,
+    "limit": true,
+    "blocks": 10,
+    "level": 5
+   },
+   {
+    "size": 16,
+    "left": 81,
+    "length": 200,
+    "limit": true,
+    "blocks": 13,
+    "level": 5
+   },
+   {
+    "size": 10,
+    "left": 85,
+    "length": 200,
+    "limit": true,
+    "blocks": 10,
+    "level": 5
+   },
+   {
+    "size": 9,
+    "left": 87,
+    "length": 200,
+    "limit": true,
+    "blocks": 9,
+    "level": 5
+   },
+   {
+    "size": 11,
+    "left": 102,
+    "length": 200,
+    "limit": true,
+    "blocks": 11,
+    "level": 5
+   },
+   {
+    "size": 9,
+    "left": 95,
+    "length": 200,
+    "limit": true,
+    "blocks": 9,
+    "level": 5
+   },
+   {
+    "size": 11,
+    "left": 99,
+    "length": 200,
+    "limit": true,
+    "blocks": 10,
+    "level": 5
+   },
+   {
+    "size": 11,
+    "left": 82,
+    "length": 200,
+    "limit": true,
+    "blocks": 11,
+    "level": 5
+   }
+  ]
+ }
+]

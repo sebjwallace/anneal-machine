@@ -1,0 +1,18 @@
+C308 · breaking and grafting · C307's cascade (5 seeds) · Part A: cut x, y 22–41 (400 cells), regrow 20000 steps · Part B1: A made at the right edge too · Part B2: cells x 10, y 4–16 make C
+
+Part A · cut and regrow
+  organisers: identities in the square back as before 100.0%, 100.0%, 100.0%, 100.0%, 100.0% · repeats in the square, correlation with before 0.99, 0.99, 0.91, 0.97, 0.96 (mean 0.97) · whole sheet 0.91 · spots in the square before / after 0/0, 2/2, 0/1, 0/0, 2/2, back in the same place 40.0%
+  free: identities in the square back as before 100.0%, 100.0%, 100.0%, 100.0%, 100.0% · repeats in the square, correlation with before -0.25, 0.60, 0.58, 0.28, 0.03 (mean 0.25) · whole sheet 0.80 · spots in the square before / after 3/1, 2/2, 3/3, 3/3, 2/3, back in the same place 40.0%
+
+the normal sheet (C307)
+  A bands along the middle row (band@from x), seed 1: 0@0 1@21 2@43 · identities agree between seeds 90.6% · repeats: correlation between seeds 0.83 · mirror symmetry (field against its left–right mirror) 0.83, 0.77, 0.85, 0.81, 0.78 (mean 0.81) · spots per seed 24, 22, 24, 24, 23
+
+Part B1 · A made at both edges
+  A bands along the middle row (band@from x), seed 1: 0@0 · identities agree between seeds 94.7% · repeats: correlation between seeds 0.20 · mirror symmetry (field against its left–right mirror) 0.26, 0.44, 0.23, 0.43, 0.27 (mean 0.33) · spots per seed 20, 24, 26, 23, 20
+
+Part B2 · an organiser grafted into the top-left core
+  A bands along the middle row (band@from x), seed 1: 0@0 1@21 2@43 · identities agree between seeds 90.7% · repeats: correlation between seeds 0.83 · mirror symmetry (field against its left–right mirror) 0.82, 0.79, 0.81, 0.74, 0.78 (mean 0.79) · spots per seed 24, 22, 24, 23, 23
+
+Part B2 against the normal sheet (same seed): field correlation inside the grafted region 0.86, 0.92, 0.80, 0.95, 0.95 (mean 0.90), outside it 0.97 · spots on the graft line 0, 0, 1, 0, 0 · spots not in a normal position 1, 4, 0, 1, 0 · spots 24→24, 22→22, 24→24, 24→23, 23→23
+
+(58 s)

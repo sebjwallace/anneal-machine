@@ -1,0 +1,433 @@
+[
+ {
+  "temp": 0.2,
+  "mode": "none",
+  "trace": [
+   {
+    "sweep": 300,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 600,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 900,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 1200,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 1500,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 1800,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 2100,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 2400,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 2700,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 3000,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   }
+  ],
+  "activations": 0,
+  "everActive": 0,
+  "activeShare": 0,
+  "replay": null,
+  "succession": null,
+  "label": "dark",
+  "firstActivation": null
+ },
+ {
+  "temp": 0.3,
+  "mode": "none",
+  "trace": [
+   {
+    "sweep": 300,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 600,
+    "on": 1,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 900,
+    "on": 1,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 1200,
+    "on": 1,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 1500,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 1800,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 2100,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 2400,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 2700,
+    "on": 1,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 3000,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   }
+  ],
+  "activations": 0,
+  "everActive": 0,
+  "activeShare": 0,
+  "replay": null,
+  "succession": null,
+  "label": "dark",
+  "firstActivation": null
+ },
+ {
+  "temp": 0.4,
+  "mode": "none",
+  "trace": [
+   {
+    "sweep": 300,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 600,
+    "on": 3,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 900,
+    "on": 1,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 1200,
+    "on": 2,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 1500,
+    "on": 2,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 1800,
+    "on": 2,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 2100,
+    "on": 3,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 2400,
+    "on": 3,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 2700,
+    "on": 6,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 3000,
+    "on": 1,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   }
+  ],
+  "activations": 0,
+  "everActive": 0,
+  "activeShare": 0,
+  "replay": null,
+  "succession": null,
+  "label": "dark",
+  "firstActivation": null
+ },
+ {
+  "temp": 0.5,
+  "mode": "none",
+  "trace": [
+   {
+    "sweep": 300,
+    "on": 11,
+    "modules": 0,
+    "things": 0,
+    "offset": 0
+   },
+   {
+    "sweep": 600,
+    "on": 879,
+    "modules": 48,
+    "things": 12,
+    "offset": 0
+   },
+   {
+    "sweep": 900,
+    "on": 885,
+    "modules": 48,
+    "things": 13,
+    "offset": 0
+   },
+   {
+    "sweep": 1200,
+    "on": 876,
+    "modules": 47,
+    "things": 12,
+    "offset": 0
+   },
+   {
+    "sweep": 1500,
+    "on": 878,
+    "modules": 49,
+    "things": 12,
+    "offset": 0
+   },
+   {
+    "sweep": 1800,
+    "on": 872,
+    "modules": 47,
+    "things": 12,
+    "offset": 0
+   },
+   {
+    "sweep": 2100,
+    "on": 893,
+    "modules": 49,
+    "things": 13,
+    "offset": 0
+   },
+   {
+    "sweep": 2400,
+    "on": 872,
+    "modules": 47,
+    "things": 12,
+    "offset": 0
+   },
+   {
+    "sweep": 2700,
+    "on": 896,
+    "modules": 50,
+    "things": 13,
+    "offset": 0
+   },
+   {
+    "sweep": 3000,
+    "on": 880,
+    "modules": 48,
+    "things": 13,
+    "offset": 0
+   }
+  ],
+  "activations": 47,
+  "everActive": 14,
+  "activeShare": 0.16088541666666667,
+  "replay": {
+   "partner": 0.0425531914893617,
+   "others": 0.1935483870967741,
+   "ratio": 0.2198581560283689
+  },
+  "succession": {
+   "partner": 0,
+   "chance": 0.015873015873015872,
+   "n": 31
+  },
+  "label": "circulating",
+  "firstActivation": 520
+ },
+ {
+  "temp": 0.6,
+  "mode": "none",
+  "trace": [
+   {
+    "sweep": 300,
+    "on": 859,
+    "modules": 49,
+    "things": 9,
+    "offset": 0
+   },
+   {
+    "sweep": 600,
+    "on": 844,
+    "modules": 48,
+    "things": 9,
+    "offset": 0
+   },
+   {
+    "sweep": 900,
+    "on": 845,
+    "modules": 48,
+    "things": 9,
+    "offset": 0
+   },
+   {
+    "sweep": 1200,
+    "on": 861,
+    "modules": 49,
+    "things": 9,
+    "offset": 0
+   },
+   {
+    "sweep": 1500,
+    "on": 873,
+    "modules": 49,
+    "things": 9,
+    "offset": 0
+   },
+   {
+    "sweep": 1800,
+    "on": 872,
+    "modules": 49,
+    "things": 9,
+    "offset": 0
+   },
+   {
+    "sweep": 2100,
+    "on": 856,
+    "modules": 49,
+    "things": 10,
+    "offset": 0
+   },
+   {
+    "sweep": 2400,
+    "on": 876,
+    "modules": 48,
+    "things": 9,
+    "offset": 0
+   },
+   {
+    "sweep": 2700,
+    "on": 880,
+    "modules": 48,
+    "things": 9,
+    "offset": 0
+   },
+   {
+    "sweep": 3000,
+    "on": 894,
+    "modules": 50,
+    "things": 10,
+    "offset": 0
+   }
+  ],
+  "activations": 64,
+  "everActive": 13,
+  "activeShare": 0.14494791666666668,
+  "replay": {
+   "partner": 0.171875,
+   "others": 0.14717741935483872,
+   "ratio": 1.167808219178082
+  },
+  "succession": {
+   "partner": 0.3442622950819672,
+   "chance": 0.02055685662243035,
+   "n": 61
+  },
+  "label": "circulating",
+  "firstActivation": 20
+ }
+]

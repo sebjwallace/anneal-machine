@@ -1,0 +1,1 @@
+C367 · body-t2 · red · scale 0.37 · coverage 0.76 · placement 1.00 · radii 0.0469 0.0382 0.0430 0.0478 · cap null · 96 s

@@ -1,0 +1,10 @@
+C330 · assemblies · side 0.05 · 3 kinds · cap 3000 steps
+2      seed 1: settled  379 steps · 300 assemblies · clusters  15, largest  44, in clusters 0.99 · contacts 23.13 · regularity 0.04 · species [0,0]
+2      seed 2: settled 2377 steps · 300 assemblies · clusters  24, largest  30, in clusters 0.99 · contacts 12.36 · regularity 0.14 · species [2,1]
+2      seed 3: settled 2264 steps · 300 assemblies · clusters   2, largest 283, in clusters 0.99 · contacts 9.12 · regularity 0.26 · species [0,1]
+2      seed 4: CAP     3000 steps · 300 assemblies · clusters   1, largest 300, in clusters 1.00 · contacts 4.21 · regularity 0.09 · species [1,1]
+3      seed 1: settled 2384 steps · 200 assemblies · clusters  18, largest  29, in clusters 1.00 · contacts 5.83 · regularity 0.24 · species [1,1,0]
+3      seed 2: settled 1984 steps · 200 assemblies · clusters   1, largest 200, in clusters 1.00 · contacts 6.52 · regularity 0.28 · species [1,0,2]
+3      seed 3: settled 2746 steps · 200 assemblies · clusters   5, largest  56, in clusters 1.00 · contacts 32.01 · regularity 0.31 · species [0,1,2]
+3      seed 4: settled  464 steps · 200 assemblies · clusters  13, largest  22, in clusters 0.96 · contacts 15.43 · regularity 0.06 · species [0,1,0]
+time 29 s

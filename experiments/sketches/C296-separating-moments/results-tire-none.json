@@ -1,0 +1,25 @@
+{
+ "RUN": "tire-none",
+ "offset": 2.2833826508118684,
+ "leftover": {
+  "before": 0.017211100260416667,
+  "beforeModules": 3.845833333333333,
+  "after": 0.015876871744791667,
+  "afterModules": 2.8216666666666668
+ },
+ "routes": {
+  "same": 1796,
+  "partner": 16,
+  "other": 1481
+ },
+ "evenness": {
+  "pairs": 1861,
+  "mean": 1.76947877485223,
+  "atLeast4": 174,
+  "atLeast8": 41
+ },
+ "recall": {
+  "partner": 0,
+  "other": 0.0006930443548387097
+ }
+}

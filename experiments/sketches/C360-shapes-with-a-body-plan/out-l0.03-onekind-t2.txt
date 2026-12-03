@@ -1,0 +1,5 @@
+C360 · l0.03-onekind · λ 0.03 · table 2 · 60×2, 40×3, 30×4, 24×5
+l0.03-onekind table 2 start 1: CAP     3000 · main body 99 % · overlap 0.01 · kind radii 0.348 0.388 0.354 0.344 · shape radii (stick tri sq pent) 0.349 0.388 0.353 0.343
+l0.03-onekind table 2 start 2: CAP     3000 · main body 99 % · overlap 0.00 · kind radii 0.334 0.357 0.343 0.369 · shape radii (stick tri sq pent) 0.334 0.357 0.343 0.368
+  repeatability: kinds -0.20 · shapes -0.20 · species {"2":[0,0],"3":[1,1,1],"4":[2,2,2,2],"5":[3,3,3,3,3]}
+time 328 s

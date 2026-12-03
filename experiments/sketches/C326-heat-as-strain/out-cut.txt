@@ -1,0 +1,14 @@
+C326 · heat as strain · 60 to start, 4 kinds, cool < 0.3 for 100 → spawn (wait 200); hot > H (1.5,3) for 150 → die; cap 1500; cut at 2500
+H1.5-b0-s1-cut     population   53 @500  207 @1500  442 @2500  586 end · births 967 deaths 228 (24%, young 51%) · edge births 55% · last-500 growth 28.8% · cut 442→229, end 586 (recovery 1.33)
+H1.5-b0-s2-cut     population   32 @500  100 @1500  144 @2500  135 end · births 257 deaths 111 (43%, young 53%) · edge births 55% · last-500 growth 42.1% · cut 144→73, end 135 (recovery 0.94)
+H1.5-b0-s3-cut     population   38 @500  140 @1500  275 @2500  329 end · births 624 deaths 219 (35%, young 41%) · edge births 54% · last-500 growth 34.8% · cut 275→139, end 329 (recovery 1.20)
+H1.5-b0.3-s1-cut   population   43 @500   95 @1500  169 @2500  128 end · births 283 deaths 129 (46%, young 44%) · edge births 55% · last-500 growth 10.3% · cut 169→83, end 128 (recovery 0.76)
+H1.5-b0.3-s2-cut   population    7 @500    8 @1500    8 @2500    5 end · births 6 deaths 58 (967%, young 98%) · edge births 67% · last-500 growth 0.0% · cut 8→5, end 5 (recovery 0.63)
+H1.5-b0.3-s3-cut   population   15 @500   24 @1500   25 @2500   19 end · births 35 deaths 64 (183%, young 91%) · edge births 43% · last-500 growth 0.0% · cut 25→13, end 19 (recovery 0.76)
+H3-b0-s1-cut       population   51 @500  218 @1500  521 @2500  708 end · births 1000 deaths 95 (10%, young 48%) · edge births 62% · last-500 growth 31.6% · cut 521→264, end 708 (recovery 1.36)
+H3-b0-s2-cut       population   40 @500   90 @1500  167 @2500  285 end · births 368 deaths 54 (15%, young 81%) · edge births 64% · last-500 growth 50.8% · cut 167→78, end 285 (recovery 1.71)
+H3-b0-s3-cut       population   48 @500  133 @1500  323 @2500  447 end · births 719 deaths 165 (23%, young 36%) · edge births 60% · last-500 growth 36.3% · cut 323→156, end 447 (recovery 1.38)
+H3-b0.3-s1-cut     population   41 @500  125 @1500  184 @2500  150 end · births 245 deaths 72 (29%, young 64%) · edge births 53% · last-500 growth 19.0% · cut 184→101, end 150 (recovery 0.82)
+H3-b0.3-s2-cut     population    7 @500    9 @1500   10 @2500    5 end · births 7 deaths 57 (814%, young 100%) · edge births 71% · last-500 growth 0.0% · cut 10→5, end 5 (recovery 0.50)
+H3-b0.3-s3-cut     population   15 @500   31 @1500   35 @2500   18 end · births 33 deaths 56 (170%, young 100%) · edge births 61% · last-500 growth 0.0% · cut 35→16, end 18 (recovery 0.51)
+time 10 s

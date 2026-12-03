@@ -1,0 +1,19 @@
+{
+ "lam": 0.6,
+ "coverage": 0.77,
+ "placement": 1,
+ "gene": "rings",
+ "env": "cap",
+ "elongation": 1.264769852376533,
+ "radii": [
+  0.015082624119062377
+ ],
+ "offsets": [
+  0.000032217021586000484
+ ],
+ "cap": null,
+ "clusters": 1,
+ "clusterSize": 100,
+ "roundness": 0.9986456329859386,
+ "seconds": 104.033
+}

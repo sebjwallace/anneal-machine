@@ -1,0 +1,1 @@
+s2 reach 3 sp · units 26 · tips 78 · connected 1 · target rank 1/2/3/4+ 28/11/14/25 · median tortuosity 1.04 · pairs 55 (both ways 11) · units touched 26/26 · crossings 63 of 314 nearby thread pairs

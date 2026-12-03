@@ -1,0 +1,1 @@
+w1 s2 · sp 0.0081 · core cells 80 (inner half 0.3, all cells 0.399) · modules at commit 9 · at end 13 (core clusters 28) · size CV 0.435 · layered 0.923 · sorting 0.714 · roles 80/263/457

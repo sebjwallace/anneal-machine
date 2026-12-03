@@ -1,0 +1,40 @@
+C287 · none-on left alone (learned: partner 2, same 315, other 174) · cleared, nothing held, 3000 sweeps; a thing active when 2+ of its 4 modules are lit (12+ of 16 cells); read every 10 sweeps; replay = partner active within 20 sweeps of an activation, against other things
+
+temperature 0.2 · regulating: circulating · activations 32 (first at sweep 870) · things ever active 29 · mean share active 2.8%
+  every 300 sweeps, cells on / modules lit / things active / mean offset: 0/0/0/4.1  1/0/0/3.6  80/5/1/3.2  1/0/0/2.9  55/3/1/2.7  260/16/4/2.6  81/5/1/2.9  1/0/0/2.7  376/21/6/2.7  487/29/8/3.4
+  replay: partner active 6.3% · each other thing 8.4% · ratio 0.7 · next to activate is the partner 3.3% (chance 2.4%, n 30)
+
+temperature 0.2 · frozen: dark · activations 0 (first at sweep –) · things ever active 0 · mean share active 0.0%
+  every 300 sweeps, cells on / modules lit / things active / mean offset: 0/0/0/4.4  0/0/0/4.4  0/0/0/4.4  0/0/0/4.4  0/0/0/4.4  0/0/0/4.4  0/0/0/4.4  0/0/0/4.4  0/0/0/4.4  0/0/0/4.4
+
+temperature 0.3 · regulating: circulating · activations 40 (first at sweep 740) · things ever active 38 · mean share active 3.5%
+  every 300 sweeps, cells on / modules lit / things active / mean offset: 1/0/0/4.1  1/0/0/3.6  149/9/2/3.3  36/2/1/3.2  84/5/2/3.0  147/9/3/2.8  65/4/1/2.8  471/26/9/2.8  364/21/7/3.6  356/21/7/4.3
+  replay: partner active 10.0% · each other thing 9.3% · ratio 1.1 · next to activate is the partner 5.3% (chance 2.6%, n 38)
+
+temperature 0.3 · frozen: dark · activations 0 (first at sweep –) · things ever active 0 · mean share active 0.0%
+  every 300 sweeps, cells on / modules lit / things active / mean offset: 0/0/0/4.4  0/0/0/4.4  1/0/0/4.4  1/0/0/4.4  0/0/0/4.4  1/0/0/4.4  0/0/0/4.4  0/0/0/4.4  1/0/0/4.4  0/0/0/4.4
+
+temperature 0.4 · regulating: circulating · activations 38 (first at sweep 420) · things ever active 35 · mean share active 3.2%
+  every 300 sweeps, cells on / modules lit / things active / mean offset: 1/0/0/4.1  52/3/1/3.7  48/3/1/3.4  1/0/0/3.1  166/10/3/3.1  86/5/1/3.1  18/1/0/3.0  384/21/7/3.2  378/22/7/3.9  131/8/2/4.5
+  replay: partner active 0.0% · each other thing 6.0% · ratio 0.0 · next to activate is the partner 2.7% (chance 2.2%, n 37)
+
+temperature 0.4 · frozen: dark · activations 0 (first at sweep –) · things ever active 0 · mean share active 0.0%
+  every 300 sweeps, cells on / modules lit / things active / mean offset: 1/0/0/4.4  0/0/0/4.4  2/0/0/4.4  1/0/0/4.4  2/0/0/4.4  0/0/0/4.4  1/0/0/4.4  1/0/0/4.4  1/0/0/4.4  0/0/0/4.4
+
+temperature 0.5 · regulating: circulating · activations 42 (first at sweep 360) · things ever active 36 · mean share active 3.3%
+  every 300 sweeps, cells on / modules lit / things active / mean offset: 0/0/0/4.1  66/4/1/3.8  149/9/2/3.6  128/8/2/3.5  25/1/0/3.3  5/0/0/3.1  84/4/2/2.8  183/11/3/2.7  385/22/6/3.5  152/9/2/4.3
+  replay: partner active 2.4% · each other thing 8.5% · ratio 0.3 · next to activate is the partner 0.0% (chance 2.7%, n 40)
+
+temperature 0.5 · frozen: latched · activations 1 (first at sweep 490) · things ever active 1 · mean share active 1.3%
+  every 300 sweeps, cells on / modules lit / things active / mean offset: 2/0/0/4.4  77/5/1/4.4  79/5/1/4.4  80/5/1/4.4  95/6/1/4.4  94/6/1/4.4  95/6/1/4.4  91/5/1/4.4  95/6/1/4.4  92/6/1/4.4
+  replay: partner active 0.0% · each other thing 0.0% · ratio – · next to activate is the partner – (no later activation)
+
+temperature 0.6 · regulating: circulating · activations 37 (first at sweep 260) · things ever active 35 · mean share active 3.0%
+  every 300 sweeps, cells on / modules lit / things active / mean offset: 84/5/1/4.1  69/4/1/3.8  7/0/0/3.5  209/12/2/3.2  190/11/3/3.3  10/0/0/3.2  103/5/1/3.1  180/10/4/3.4  371/21/7/3.8  132/8/2/4.3
+  replay: partner active 2.7% · each other thing 5.1% · ratio 0.5 · next to activate is the partner 2.8% (chance 2.1%, n 36)
+
+temperature 0.6 · frozen: latched · activations 2 (first at sweep 40) · things ever active 2 · mean share active 2.8%
+  every 300 sweeps, cells on / modules lit / things active / mean offset: 83/5/1/4.4  145/9/2/4.4  145/9/2/4.4  146/9/2/4.4  143/9/2/4.4  144/9/2/4.4  145/9/2/4.4  143/8/2/4.4  143/9/2/4.4  147/9/2/4.4
+  replay: partner active 0.0% · each other thing 0.8% · ratio 0.0 · next to activate is the partner 0.0% (chance 1.6%, n 1)
+
+(72 s)

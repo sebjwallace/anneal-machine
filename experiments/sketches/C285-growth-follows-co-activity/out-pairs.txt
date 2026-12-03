@@ -1,0 +1,15 @@
+C285 · growth follows co-activity · arm pairs (80% usual pairs) · 64 things of 4 scattered modules (all 256); episodes show two things (held 3 sweeps on a cleared sheet, then up to 60); pruning: wither 0.1 if the source lit and the receiver didn't; growth: an empty slot of a lit module sprouts with chance s from a module lit in the same episode; bare start; temperature 0.2; 1200 episodes
+
+s 0.02 (bare start): share of slots full 0.03 0.07 0.10 0.13 0.16 0.19 0.21 0.24 0.26 0.29 0.31 0.32
+  modules lit per episode, every 100: 8.0 8.4 9.1 9.3 9.6 10.1 11.2 11.9 13.1 14.4 17.4 19.9
+  last 100: modules lit 19.9 · failed share of tried 0.08
+  routes: same thing 89 (chance 6.1, ×14.6) · partner 102 (chance 8.4, ×12.1) · other 135 (chance 311.5, ×0.43)
+  recall (one thing held): partner's modules lit 48.0% (some lit in 55 of 64) · other things' modules lit 3.6%
+
+s 0.1 (bare start): share of slots full 0.16 0.30 0.43 0.49 0.53 0.53 0.52 0.54 0.53 0.53 0.53 0.53
+  modules lit per episode, every 100: 8.5 12.3 29.2 38.4 46.8 48.0 52.9 50.2 52.0 53.2 50.6 50.8
+  last 100: modules lit 50.8 · failed share of tried 0.37
+  routes: same thing 24 (chance 6.7, ×3.6) · partner 19 (chance 9.6, ×2.0) · other 496 (chance 522.7, ×0.95)
+  recall (one thing held): partner's modules lit 29.3% (some lit in 45 of 64) · other things' modules lit 17.3%
+
+(394 s)

@@ -1,0 +1,10 @@
+C354 · layered · 1414 steps · 420 particles · overlap true · 3 s
+  g0: born 20 · frozen 20 · freezes from 157 to 952 · spacing 0.162
+  g1: born 80 · frozen 80 · freezes from 260 to 1105 · spacing 0.046
+  g2: born 320 · frozen 320 · freezes from 320 to 1412 · spacing 0.029
+  g0–g0: −0.30 0.030–0.300
+  g0–g1: +0.50 0.030–0.150
+  g0–g2: −0.30 0.030–0.075
+  g1–g1: −0.30 0.030–0.100
+  g1–g2: +0.50 0.030–0.075
+  g2–g2: −0.30 0.030–0.060

@@ -1,0 +1,14 @@
+C296 · separating moments · mechanism signal (drive −1 for free cells while a new pair is held) · no wipe · world no pairs (control) · per-cell bundle gates (6 cells of one source module): pruned (0.1) when open (3 of 6) and their cell doesn't come on within 8 sweeps; sprouted (0.002 per sweep per empty slot of a cell that is on) from a source cell that is on with its block gate open (8 of 15); self-balancing target 0.03; temperature 0.2; 1200 episodes of 60 sweeps
+  200: gates 2152 · modules lit per episode 14.3 · mean offset 4.40 · routes (gates) partner 33, same 607, other 1512 · leftover as a pair arrives: 3.2% of cells, 8.1 modules active; after the hold, outside the pair: 2.3%, 5.5 modules
+  400: gates 2228 · modules lit per episode 12.2 · mean offset 4.27 · routes (gates) partner 39, same 736, other 1453 · leftover as a pair arrives: 2.4% of cells, 5.9 modules active; after the hold, outside the pair: 1.5%, 3.3 modules
+  600: gates 2354 · modules lit per episode 12.4 · mean offset 4.34 · routes (gates) partner 13, same 841, other 1500 · leftover as a pair arrives: 2.5% of cells, 6.0 modules active; after the hold, outside the pair: 1.6%, 3.4 modules
+  800: gates 2384 · modules lit per episode 12.1 · mean offset 3.83 · routes (gates) partner 19, same 908, other 1457 · leftover as a pair arrives: 2.4% of cells, 5.6 modules active; after the hold, outside the pair: 1.5%, 3.0 modules
+  1000: gates 2379 · modules lit per episode 12.5 · mean offset 3.80 · routes (gates) partner 22, same 969, other 1388 · leftover as a pair arrives: 2.5% of cells, 5.9 modules active; after the hold, outside the pair: 1.6%, 3.5 modules
+  1200: gates 2496 · modules lit per episode 12.6 · mean offset 4.21 · routes (gates) partner 32, same 1016, other 1448 · leftover as a pair arrives: 2.5% of cells, 6.0 modules active; after the hold, outside the pair: 1.6%, 3.4 modules
+
+routes at the end (gates; ÷16 for module equivalents): partner 32 (2.0) · same thing 1016 (63.5) · other 1448 (90.5)
+how a module's cells listen to a source: 1602 module–source pairs, mean 1.6 of 16 cells; 4+ cells in 95, 8+ in 18
+leftover over the whole run: as a pair arrives 2.6% of cells on, 6.2 modules active; after the hold, outside the pair, 1.7%, 3.7 modules · final mean offset 4.21
+recall (one thing held): partner's modules lit 0.0% (some in 0 of 64) · other things' 0.0%
+
+(196 s)

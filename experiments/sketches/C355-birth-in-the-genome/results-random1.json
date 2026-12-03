@@ -1,0 +1,119 @@
+{
+ "genome": "random1",
+ "steps": 2005,
+ "total": 12,
+ "overlap": false,
+ "meanSpread": 0,
+ "ringShare": 0,
+ "filledShare": 0,
+ "lineages": [
+  {
+   "size": 1,
+   "walls": 0,
+   "spread": 0,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 1,
+   "walls": 0,
+   "spread": 0,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 1,
+   "walls": 0,
+   "spread": 0,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 1,
+   "walls": 0,
+   "spread": 0,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 1,
+   "walls": 0,
+   "spread": 0,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 1,
+   "walls": 0,
+   "spread": 0,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 1,
+   "walls": 0,
+   "spread": 0,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 1,
+   "walls": 0,
+   "spread": 0,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 1,
+   "walls": 0,
+   "spread": 0,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 1,
+   "walls": 0,
+   "spread": 0,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 1,
+   "walls": 0,
+   "spread": 0,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 1,
+   "walls": 0,
+   "spread": 0,
+   "round": 0,
+   "filled": false
+  }
+ ],
+ "birth": [
+  {
+   "kids": 0,
+   "beta": 281,
+   "spread": 75,
+   "turn": 345,
+   "child": 1
+  },
+  {
+   "kids": 4,
+   "beta": 3,
+   "spread": 12,
+   "turn": 232,
+   "child": 2
+  },
+  {
+   "kids": 4,
+   "beta": 44,
+   "spread": 43,
+   "turn": 92,
+   "child": 2
+  }
+ ],
+ "seconds": 0.224
+}

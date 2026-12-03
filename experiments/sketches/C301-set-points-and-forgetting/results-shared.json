@@ -1,0 +1,57 @@
+{
+ "ARM": "shared",
+ "learning": {
+  "recall": {
+   "kept": 0.1171875,
+   "neglected": 0.359375,
+   "keptAny": 8,
+   "neglectedAny": 17,
+   "others": 0.0052293346774193545
+  },
+  "routes": {
+   "partnerKept": 719,
+   "partnerNeglected": 772,
+   "same": 1355,
+   "other": 1438
+  },
+  "target": {
+   "kept": 0.04100233195697491,
+   "neglected": 0.03992352810374424
+  },
+  "offset": {
+   "kept": 1.9798808938484018,
+   "neglected": 1.5012852626722726
+  },
+  "sealed": {
+   "kept": 0,
+   "neglected": 0
+  }
+ },
+ "neglect": {
+  "recall": {
+   "kept": 0.125,
+   "neglected": 0.3359375,
+   "keptAny": 9,
+   "neglectedAny": 20,
+   "others": 0.021169354838709683
+  },
+  "routes": {
+   "partnerKept": 544,
+   "partnerNeglected": 324,
+   "same": 872,
+   "other": 2598
+  },
+  "target": {
+   "kept": 0.04251939771008388,
+   "neglected": 0.042214037135093634
+  },
+  "offset": {
+   "kept": 3.0665079462688567,
+   "neglected": 1.0710264834405043
+  },
+  "sealed": {
+   "kept": 0,
+   "neglected": 0
+  }
+ }
+}

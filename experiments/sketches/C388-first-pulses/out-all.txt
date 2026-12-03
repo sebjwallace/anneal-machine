@@ -1,0 +1,12 @@
+s1 local θ1 · ever fired 1 · steps to 90% 27 · arrival at other red units 13,4,11,7,18,20 · cells firing in last 50 steps 0
+s1 fibres θ1 · ever fired 1 · steps to 90% 22 · arrival at other red units 13,4,11,7,18,10 · cells firing in last 50 steps 1600
+s1 fast θ1 · ever fired 1 · steps to 90% 15 · arrival at other red units 13,4,6,7,11,2 · cells firing in last 50 steps 0
+s1 local θ2 · ever fired 0.051 · steps to 90% 5 · arrival at other red units -,-,-,-,-,- · cells firing in last 50 steps 0
+s1 fibres θ2 · ever fired 0.052 · steps to 90% 5 · arrival at other red units -,-,-,-,-,- · cells firing in last 50 steps 0
+s1 fast θ2 · ever fired 0.052 · steps to 90% 5 · arrival at other red units -,-,-,-,-,- · cells firing in last 50 steps 0
+s2 local θ1 · ever fired 1 · steps to 90% 23 · arrival at other red units 17,15,10,8,3,19 · cells firing in last 50 steps 0
+s2 fibres θ1 · ever fired 1 · steps to 90% 21 · arrival at other red units 17,14,10,8,3,18 · cells firing in last 50 steps 1600
+s2 fast θ1 · ever fired 1 · steps to 90% 15 · arrival at other red units 13,2,10,5,3,7 · cells firing in last 50 steps 1600
+s2 local θ2 · ever fired 0.056 · steps to 90% 5 · arrival at other red units -,-,-,-,-,- · cells firing in last 50 steps 0
+s2 fibres θ2 · ever fired 0.072 · steps to 90% 16 · arrival at other red units -,14,-,-,-,- · cells firing in last 50 steps 0
+s2 fast θ2 · ever fired 0.072 · steps to 90% 6 · arrival at other red units -,2,-,-,-,- · cells firing in last 50 steps 0

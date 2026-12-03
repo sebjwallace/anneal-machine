@@ -1,0 +1,6 @@
+C348 · own-par-cross-perp · own-kind angle 0 · cross-kind angle 90 · C346 world (w 0.05, R 0.2)
+own-par-cross-perp seed 1: settled 2560 · own contacts 21.99 · order 1.00 · cross relation -0.40 (2806 pairs) · bodies 3 · empty 0.56 · energy @300 -4.7796 → end -18.4604
+own-par-cross-perp seed 2: settled 2626 · own contacts 21.30 · order 0.98 · cross relation -0.41 (2788 pairs) · bodies 3 · empty 0.48 · energy @300 -4.3263 → end -17.838
+own-par-cross-perp seed 3: CAP     3000 · own contacts 18.77 · order 1.00 · cross relation -0.29 (2866 pairs) · bodies 3 · empty 0.60 · energy @300 -4.2798 → end -15.9795
+own-par-cross-perp seed 4: settled 1756 · own contacts 13.75 · order 1.00 · cross relation -0.48 (1898 pairs) · bodies 4 · empty 0.28 · energy @300 -4.2251 → end -12.1188
+time 77 s

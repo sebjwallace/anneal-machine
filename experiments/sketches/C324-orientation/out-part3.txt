@@ -1,0 +1,18 @@
+C324 · 400 particles, 3 kinds, sites 1,2,3,4 (1 = isotropic) · cap 2000 steps
+sites 1  seed 1: CAP     2000 steps  speed late/peak 0.040  coordination 3.98  chain-like 0.16  3+ 0.83  clusters  39  largest  24  in clusters 0.67  bond 0.033  energy start 17.138 end 0.418 worst 100-step rise 0.00%
+sites 1  seed 2: CAP     2000 steps  speed late/peak 0.046  coordination 3.79  chain-like 0.16  3+ 0.73  clusters  33  largest  21  in clusters 0.71  bond 0.018  energy start -5.627 end -31.693 worst 100-step rise 0.00%
+sites 1  seed 3: CAP     2000 steps  speed late/peak 0.033  coordination 3.97  chain-like 0.17  3+ 0.76  clusters  17  largest  23  in clusters 0.58  bond 0.020  energy start -6.746 end -39.699 worst 100-step rise 0.00%
+sites 1  seed 4: CAP     2000 steps  speed late/peak 0.087  coordination 2.64  chain-like 0.31  3+ 0.63  clusters  18  largest   5  in clusters 0.19  bond 0.028  energy start 1.999 end -8.089 worst 100-step rise 0.00%
+sites 2  seed 1: CAP     2000 steps  speed late/peak 0.418  coordination 2.97  chain-like 0.28  3+ 0.52  clusters  33  largest  19  in clusters 0.63  bond 0.025  energy start 2.646 end -8.779 worst 100-step rise 6.57%
+sites 2  seed 2: CAP     2000 steps  speed late/peak 0.504  coordination 2.77  chain-like 0.35  3+ 0.51  clusters  28  largest  14  in clusters 0.48  bond 0.009  energy start -2.184 end -24.127 worst 100-step rise 14.19%
+sites 2  seed 3: CAP     2000 steps  speed late/peak 0.534  coordination 2.68  chain-like 0.38  3+ 0.50  clusters  25  largest  18  in clusters 0.50  bond 0.010  energy start -1.277 end -20.932 worst 100-step rise 12.65%
+sites 2  seed 4: CAP     2000 steps  speed late/peak 0.135  coordination 2.46  chain-like 0.41  3+ 0.43  clusters  22  largest  12  in clusters 0.36  bond 0.013  energy start 0.104 end -15.739 worst 100-step rise 5.70%
+sites 3  seed 1: CAP     2000 steps  speed late/peak 0.505  coordination 2.32  chain-like 0.36  3+ 0.42  clusters  30  largest  11  in clusters 0.47  bond 0.020  energy start 3.632 end -8.517 worst 100-step rise 7.12%
+sites 3  seed 2: CAP     2000 steps  speed late/peak 0.247  coordination 2.71  chain-like 0.36  3+ 0.52  clusters  26  largest  18  in clusters 0.59  bond 0.011  energy start -2.910 end -25.460 worst 100-step rise 20.39%
+sites 3  seed 3: CAP     2000 steps  speed late/peak 0.440  coordination 3.22  chain-like 0.21  3+ 0.66  clusters  28  largest  10  in clusters 0.42  bond 0.010  energy start -2.297 end -26.145 worst 100-step rise 10.80%
+sites 3  seed 4: CAP     2000 steps  speed late/peak 0.456  coordination 2.29  chain-like 0.44  3+ 0.34  clusters  29  largest  14  in clusters 0.41  bond 0.014  energy start -0.079 end -16.447 worst 100-step rise 14.32%
+sites 4  seed 1: CAP     2000 steps  speed late/peak 0.494  coordination 2.36  chain-like 0.35  3+ 0.42  clusters  31  largest  10  in clusters 0.46  bond 0.022  energy start 4.771 end -7.812 worst 100-step rise 1.92%
+sites 4  seed 2: CAP     2000 steps  speed late/peak 0.392  coordination 2.25  chain-like 0.35  3+ 0.42  clusters  30  largest  11  in clusters 0.46  bond 0.011  energy start -3.303 end -24.426 worst 100-step rise 14.10%
+sites 4  seed 3: CAP     2000 steps  speed late/peak 0.619  coordination 3.00  chain-like 0.28  3+ 0.60  clusters  28  largest  11  in clusters 0.40  bond 0.010  energy start -1.753 end -28.549 worst 100-step rise 9.36%
+sites 4  seed 4: CAP     2000 steps  speed late/peak 0.322  coordination 2.23  chain-like 0.40  3+ 0.37  clusters  28  largest   8  in clusters 0.33  bond 0.013  energy start -0.251 end -20.322 worst 100-step rise 15.21%
+time 127 s

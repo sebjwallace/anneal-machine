@@ -1,0 +1,16 @@
+C299 · two speeds · offset speed 0.05 · set-point drift 0.003 · plain substrate (block gates only), no input, tiring 0.05/0.9 · settle 3000 (no drift), then 30000 sweeps
+   3000: activity (last 50) 0.0000 · mean target 0.0000 · mean offset -5.00
+   6000: activity (last 50) 0.0000 · mean target 0.0000 · mean offset -5.00
+   9000: activity (last 50) 0.0000 · mean target 0.0000 · mean offset -5.00
+  12000: activity (last 50) 0.0000 · mean target 0.0000 · mean offset -5.00
+  15000: activity (last 50) 0.0000 · mean target 0.0000 · mean offset -5.00
+  18000: activity (last 50) 0.0000 · mean target 0.0000 · mean offset -5.00
+  21000: activity (last 50) 0.0000 · mean target 0.0000 · mean offset -5.00
+  24000: activity (last 50) 0.0000 · mean target 0.0000 · mean offset -5.00
+  27000: activity (last 50) 0.0000 · mean target 0.0000 · mean offset -5.00
+  30000: activity (last 50) 0.0000 · mean target 0.0000 · mean offset -5.00
+
+bursts: 0 · interval between starts: mean – sweeps, spread (CV) – · silence mean – · burst length mean – · peak activity mean –
+intervals: 
+quarters: mean pairwise correlation of window activity 0.01 · bursts with all four quarters taking part 0 of 0
+activity: whole run 0.0000, last 5000 sweeps 0.0000 · sealing: cells with target below 0.001 4089 of 4096; cells never on in the last 5000 sweeps 4039 of 4096 · mean target at the end 0.0000

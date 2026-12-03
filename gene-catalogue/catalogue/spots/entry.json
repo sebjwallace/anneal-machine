@@ -1,0 +1,93 @@
+{
+ "gene": "spots",
+ "from": "C337 reference (own pulls close, others push far)",
+ "type": "material",
+ "repeatability": 0.98,
+ "composability": 0.96,
+ "settled": "3 of 3",
+ "settleSteps": [
+  2868,
+  1830,
+  1365
+ ],
+ "discSettled": 2218,
+ "descriptors": {
+  "box": [
+   {
+    "layering": 0,
+    "regularity": 0.5060049287111021,
+    "clusters": 21,
+    "largestShare": 0.1125,
+    "meanCluster": 19,
+    "ownShare": 1,
+    "nematic": 0.0032574933405937626,
+    "polar": -0.009891022983465872,
+    "roundness": 0.14106941595700123,
+    "radial": [
+     0.017262500426596175,
+     9,
+     9,
+     9
+    ],
+    "fateA": null
+   },
+   {
+    "layering": 0,
+    "regularity": 0.5789150916976481,
+    "clusters": 23,
+    "largestShare": 0.095,
+    "meanCluster": 17.391304347826086,
+    "ownShare": 1,
+    "nematic": 0.009582421653045192,
+    "polar": -0.0011928898934678179,
+    "roundness": 0.1270279575369943,
+    "radial": [
+     9,
+     0.017201248915955477,
+     9,
+     9
+    ],
+    "fateA": null
+   },
+   {
+    "layering": 0,
+    "regularity": 0.4316031316060934,
+    "clusters": 23,
+    "largestShare": 0.1175,
+    "meanCluster": 17.391304347826086,
+    "ownShare": 1,
+    "nematic": -0.008241104403723243,
+    "polar": 0.006394196819357406,
+    "roundness": 0.1539639261892798,
+    "radial": [
+     9,
+     0.017263990829816597,
+     9,
+     9
+    ],
+    "fateA": null
+   }
+  ],
+  "disc": {
+   "layering": 0,
+   "regularity": 0.3758619994494655,
+   "clusters": 33,
+   "largestShare": 0.07,
+   "meanCluster": 12.06060606060606,
+   "ownShare": 0.986442866365397,
+   "nematic": -0.003170377010416873,
+   "polar": -0.009556176258772144,
+   "roundness": 0.1538691085833842,
+   "radial": [
+    0.017010336355724832,
+    9,
+    9,
+    9
+   ],
+   "fateA": null
+  }
+ },
+ "seconds": 141,
+ "tested": "2026-12-03",
+ "battery": "v0 (3 starts in a wrapped unit box; 1 in a disc of equal area with a smooth soft wall)"
+}

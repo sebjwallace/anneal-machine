@@ -1,0 +1,1 @@
+C367 · spots · cap · scale 0.37 · coverage 0.72 · placement 1.00 · clusters 1 (mean 98.0) · roundness 0.09 · 87 s

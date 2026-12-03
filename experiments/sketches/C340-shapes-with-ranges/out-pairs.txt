@@ -1,0 +1,18 @@
+C340 · shapes with ranges · pairs · core 10 · side 0.05 · 3 kinds · cap 3000 steps
+pairs     2     seed 1: CAP     3000 steps · 300 assemblies · clusters   2, largest 161, in clusters 1.00 · spacing 0.667 (variation 0.00) · overlap 0.86 · contacts 42.05 · regularity 0.37 
+pairs     2     seed 2: settled  733 steps · 300 assemblies · clusters   9, largest  51, in clusters 1.00 · spacing 0.298 (variation 0.07) · overlap 0.58 · contacts 19.26 · regularity 0.35 
+pairs     2     seed 3: settled  332 steps · 300 assemblies · clusters   7, largest  69, in clusters 1.00 · spacing 0.327 (variation 0.09) · overlap 0.52 · contacts 15.61 · regularity 0.57 
+pairs     2     seed 4: CAP     3000 steps · 300 assemblies · clusters   1, largest 300, in clusters 1.00 · spacing 0.000 (variation 0.00) · overlap 0.00 · contacts 4.89 · regularity 0.12 
+pairs     3     seed 1: CAP     3000 steps · 200 assemblies · clusters   1, largest 200, in clusters 1.00 · spacing 0.000 (variation 0.00) · overlap 0.00 · contacts 4.84 · regularity 0.36 
+pairs     3     seed 2: settled 2561 steps · 200 assemblies · clusters   9, largest  32, in clusters 1.00 · spacing 0.323 (variation 0.04) · overlap 0.48 · contacts 8.46 · regularity 0.52 
+pairs     3     seed 3: settled  641 steps · 200 assemblies · clusters   4, largest  70, in clusters 1.00 · spacing 0.483 (variation 0.02) · overlap 0.97 · contacts 28.73 · regularity 0.43 
+pairs     3     seed 4: settled  406 steps · 200 assemblies · clusters   7, largest  45, in clusters 0.99 · spacing 0.318 (variation 0.12) · overlap 0.98 · contacts 27.53 · regularity 0.11 
+pairs     4     seed 1: settled 2959 steps · 150 assemblies · clusters   1, largest 150, in clusters 1.00 · spacing 0.000 (variation 0.00) · overlap 0.00 · contacts 4.89 · regularity 0.08 
+pairs     4     seed 2: settled  591 steps · 150 assemblies · clusters   5, largest  45, in clusters 0.99 · spacing 0.364 (variation 0.15) · overlap 0.99 · contacts 28.67 · regularity 0.18 
+pairs     4     seed 3: settled  300 steps · 150 assemblies · clusters   4, largest  41, in clusters 1.00 · spacing 0.460 (variation 0.03) · overlap 1.00 · contacts 29.15 · regularity 0.23 
+pairs     4     seed 4: settled  300 steps · 150 assemblies · clusters   6, largest  46, in clusters 1.00 · spacing 0.336 (variation 0.05) · overlap 0.99 · contacts 28.23 · regularity 0.21 
+pairs     mixed seed 1: CAP     3000 steps · 154 assemblies · clusters   7, largest  57, in clusters 0.95 · spacing 0.288 (variation 0.21) · overlap 0.11 · contacts 7.61 · regularity 0.50 
+pairs     mixed seed 2: settled 1226 steps · 154 assemblies · clusters   6, largest  43, in clusters 0.97 · spacing 0.325 (variation 0.18) · overlap 0.49 · contacts 9.77 · regularity 0.55 
+pairs     mixed seed 3: settled  623 steps · 154 assemblies · clusters   4, largest  46, in clusters 1.00 · spacing 0.472 (variation 0.04) · overlap 0.88 · contacts 23.18 · regularity 0.43 
+pairs     mixed seed 4: settled  969 steps · 154 assemblies · clusters   9, largest  40, in clusters 0.90 · spacing 0.218 (variation 0.32) · overlap 0.53 · contacts 12.13 · regularity 0.41 
+time 181 s

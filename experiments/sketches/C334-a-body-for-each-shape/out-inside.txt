@@ -1,0 +1,12 @@
+core 0 side 0.05 shape 2: inside overlap 0.97 · 0.33 · 0.04 · 0.06
+core 0 side 0.05 shape 3: inside overlap 0.28 · 0.70 · 0.93 · 0.96
+core 0 side 0.05 shape 4: inside overlap 0.93 · 0.95 · 0.99 · 0.98
+core 0 side 0.05 shape 5: inside overlap 0.99 · 0.93 · 0.98 · 0.69
+core 0.5 side 0.05 shape 2: inside overlap 0.99 · 0.18 · 0.10 · 0.02
+core 0.5 side 0.05 shape 3: inside overlap 0.28 · 0.62 · 0.76 · 0.96
+core 0.5 side 0.05 shape 4: inside overlap 0.91 · 0.93 · 0.99 · 0.99
+core 0.5 side 0.05 shape 5: inside overlap 0.99 · 0.88 · 0.97 · 0.68
+core 1 side 0.05 shape 2: inside overlap 0.98 · 0.17 · 0.06 · 0.00
+core 1 side 0.05 shape 3: inside overlap 0.14 · 0.56 · 0.66 · 0.97
+core 1 side 0.05 shape 4: inside overlap 0.90 · 0.96 · 0.99 · 0.99
+core 1 side 0.05 shape 5: inside overlap 0.99 · 0.86 · 0.98 · 0.67

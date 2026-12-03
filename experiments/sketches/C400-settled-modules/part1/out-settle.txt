@@ -1,0 +1,2 @@
+{"arm":"settle","pieces":77,"cores":81,"separateShare":1,"movedLast1000":0.024}
+done 3595 cells

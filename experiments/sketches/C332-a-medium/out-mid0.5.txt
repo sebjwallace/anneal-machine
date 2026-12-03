@@ -1,0 +1,14 @@
+C332 · a medium · mid0.5 · solvent 300 · sticks spaced 0.04 · 4 kinds · cap 3000 steps
+L 2 mid0.5 seed 1: settled 1404 steps · 450 assemblies · clusters   1, largest 450, in clusters 1.00 · contacts 17.20 · tails buried 1.00 · heads wet 0.92 · tail contacts 0.95 · neighbours head 20.8 / tail 13.1 · alignment 0.66
+L 2 mid0.5 seed 2: CAP     3000 steps · 450 assemblies · clusters   1, largest 450, in clusters 1.00 · contacts 16.87 · tails buried 1.00 · heads wet 0.99 · tail contacts 0.93 · neighbours head 22.7 / tail 13.4 · alignment 0.78
+L 2 mid0.5 seed 3: CAP     3000 steps · 450 assemblies · clusters   1, largest 449, in clusters 1.00 · contacts 14.39 · tails buried 1.00 · heads wet 0.96 · tail contacts 0.97 · neighbours head 19.6 / tail 13.1 · alignment 0.68
+L 2 mid0.5 seed 4: settled 2801 steps · 450 assemblies · clusters   1, largest 450, in clusters 1.00 · contacts 16.20 · tails buried 1.00 · heads wet 0.96 · tail contacts 0.96 · neighbours head 20.3 / tail 12.2 · alignment 0.75
+L 3 mid0.5 seed 1: CAP     3000 steps · 400 assemblies · clusters   4, largest 373, in clusters 0.99 · contacts 31.32 · tails buried 1.00 · heads wet 1.00 · tail contacts 0.98 · neighbours head 44.2 / tail 18.6 · alignment 0.79
+L 3 mid0.5 seed 2: CAP     3000 steps · 400 assemblies · clusters   5, largest 191, in clusters 0.99 · contacts 33.38 · tails buried 1.00 · heads wet 0.99 · tail contacts 0.97 · neighbours head 46.8 / tail 17.7 · alignment 0.93
+L 3 mid0.5 seed 3: settled 2701 steps · 400 assemblies · clusters   5, largest 303, in clusters 0.99 · contacts 50.57 · tails buried 1.00 · heads wet 1.00 · tail contacts 1.00 · neighbours head 71.6 / tail 25.6 · alignment 0.98
+L 3 mid0.5 seed 4: CAP     3000 steps · 400 assemblies · clusters   4, largest 288, in clusters 1.00 · contacts 25.44 · tails buried 1.00 · heads wet 0.99 · tail contacts 0.98 · neighbours head 37.0 / tail 16.8 · alignment 0.86
+L 4 mid0.5 seed 1: CAP     3000 steps · 375 assemblies · clusters   4, largest 182, in clusters 1.00 · contacts 26.54 · tails buried 1.00 · heads wet 0.99 · tail contacts 0.96 · neighbours head 38.8 / tail 20.3 · alignment 0.73
+L 4 mid0.5 seed 2: CAP     3000 steps · 375 assemblies · clusters   4, largest 205, in clusters 1.00 · contacts 27.26 · tails buried 1.00 · heads wet 1.00 · tail contacts 0.99 · neighbours head 35.6 / tail 18.4 · alignment 0.64
+L 4 mid0.5 seed 3: CAP     3000 steps · 375 assemblies · clusters   3, largest 343, in clusters 1.00 · contacts 21.23 · tails buried 1.00 · heads wet 0.97 · tail contacts 1.00 · neighbours head 29.5 / tail 16.3 · alignment 0.70
+L 4 mid0.5 seed 4: CAP     3000 steps · 375 assemblies · clusters   2, largest 363, in clusters 0.99 · contacts 23.14 · tails buried 1.00 · heads wet 0.99 · tail contacts 1.00 · neighbours head 30.5 / tail 16.7 · alignment 0.68
+time 50 s

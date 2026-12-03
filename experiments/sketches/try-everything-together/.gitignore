@@ -1,0 +1,4 @@
+out/frames-*.ndjson
+video-*.mp4
+video-*.part.mp4
+still-*.png

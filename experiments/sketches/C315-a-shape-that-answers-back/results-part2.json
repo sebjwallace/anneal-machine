@@ -1,0 +1,86 @@
+{
+ "leak-g1": [
+  {
+   "area": 113,
+   "compact": 23.92920353982301,
+   "arms": 1,
+   "tips": 0,
+   "spots": 1,
+   "rmax": 6
+  },
+  {
+   "area": 113,
+   "compact": 23.92920353982301,
+   "arms": 1,
+   "tips": 0,
+   "spots": 1,
+   "rmax": 6
+  },
+  {
+   "area": 118,
+   "compact": 30.508474576271187,
+   "arms": 1,
+   "tips": 1,
+   "spots": 1,
+   "rmax": 7.04478430639187
+  },
+  {
+   "area": 115,
+   "compact": 23.51304347826087,
+   "arms": 1,
+   "tips": 0,
+   "spots": 1,
+   "rmax": 6.217318333411865
+  },
+  {
+   "area": 113,
+   "compact": 23.92920353982301,
+   "arms": 1,
+   "tips": 0,
+   "spots": 1,
+   "rmax": 6
+  }
+ ],
+ "leak-g2": [
+  {
+   "area": 113,
+   "compact": 23.92920353982301,
+   "arms": 1,
+   "tips": 0,
+   "spots": 1,
+   "rmax": 6
+  },
+  {
+   "area": 113,
+   "compact": 23.92920353982301,
+   "arms": 1,
+   "tips": 0,
+   "spots": 1,
+   "rmax": 6
+  },
+  {
+   "area": 113,
+   "compact": 23.92920353982301,
+   "arms": 1,
+   "tips": 0,
+   "spots": 1,
+   "rmax": 6
+  },
+  {
+   "area": 113,
+   "compact": 23.92920353982301,
+   "arms": 1,
+   "tips": 0,
+   "spots": 1,
+   "rmax": 6
+  },
+  {
+   "area": 113,
+   "compact": 23.92920353982301,
+   "arms": 1,
+   "tips": 0,
+   "spots": 1,
+   "rmax": 6
+  }
+ ]
+}

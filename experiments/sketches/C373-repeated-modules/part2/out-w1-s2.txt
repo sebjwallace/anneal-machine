@@ -1,0 +1,1 @@
+w1 s2 · sp 0.0082 · centres 17 (spacing 5.85 sp, CV 0.015) · modules 0 (core clusters 17) · size CV NaN · layered NaN · sorting 0.903 · roles 17/79/704

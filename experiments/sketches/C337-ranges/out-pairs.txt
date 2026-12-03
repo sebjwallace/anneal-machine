@@ -1,0 +1,6 @@
+C337 · ranges · arm pairs · 1000 particles, 4 kinds · cap 3000
+pairs     seed 1: settled 2539 · clusters  28 (in clusters 0.93, one kind 0.29) · mean size 33.1 (variation 1.17) · spacing 0.117 (variation 0.30)
+pairs     seed 2: CAP     3000 · clusters  35 (in clusters 0.99, one kind 0.37) · mean size 28.2 (variation 0.56) · spacing 0.139 (variation 0.11)
+pairs     seed 3: settled 1293 · clusters  24 (in clusters 0.90, one kind 0.63) · mean size 37.4 (variation 1.31) · spacing 0.154 (variation 0.14)
+pairs     seed 4: settled  333 · clusters  12 (in clusters 1.00, one kind 0.00) · mean size 83.3 (variation 0.35) · spacing 0.212 (variation 0.32)
+time 83 s

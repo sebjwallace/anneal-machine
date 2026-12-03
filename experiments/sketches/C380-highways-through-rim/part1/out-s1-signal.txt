@@ -1,0 +1,1 @@
+s1 signal · edge 0.609 · rim 0.793 · median path 19.5 sp · specificity 1 (chance 0.737) · top two 0.193 · units 19 · tips 57 · connected 1 · target rank 1/2/3/4+ 7/7/6/37 · median tortuosity 1.19 · pairs 44 (both ways 9) · units touched 19/19 · crossings 159 of 378 nearby thread pairs

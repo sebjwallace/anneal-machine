@@ -1,0 +1,110 @@
+{
+ "ARM": "pairs",
+ "routes": {
+  "same": 1983,
+  "partner": 2018,
+  "other": 642
+ },
+ "results": [
+  {
+   "gain": 0,
+   "single": {
+    "partner": 0.203125,
+    "other": 0.0005670362903225806,
+    "any": 24
+   },
+   "two": {
+    "both": 2,
+    "one": 12,
+    "none": 18,
+    "others": 0
+   },
+   "rest": {
+    "activations": 44,
+    "atOnce": 2.473333333333333,
+    "replayPartner": 0.8409090909090909,
+    "replayOthers": 0.05608504398826975
+   }
+  },
+  {
+   "gain": 0.05,
+   "single": {
+    "partner": 0.1875,
+    "other": 0.0003780241935483871,
+    "any": 22
+   },
+   "two": {
+    "both": 1,
+    "one": 11,
+    "none": 20,
+    "others": 0
+   },
+   "rest": {
+    "activations": 49,
+    "atOnce": 1.69,
+    "replayPartner": 0.8979591836734694,
+    "replayOthers": 0.040157998683344284
+   }
+  },
+  {
+   "gain": 0.1,
+   "single": {
+    "partner": 0.203125,
+    "other": 0.0036542338709677413,
+    "any": 24
+   },
+   "two": {
+    "both": 1,
+    "one": 11,
+    "none": 20,
+    "others": 0.1875
+   },
+   "rest": {
+    "activations": 57,
+    "atOnce": 1.1866666666666668,
+    "replayPartner": 0.8771929824561403,
+    "replayOthers": 0.035936615732880574
+   }
+  },
+  {
+   "gain": 0.2,
+   "single": {
+    "partner": 0.22265625,
+    "other": 0.029989919354838718,
+    "any": 27
+   },
+   "two": {
+    "both": 1,
+    "one": 12,
+    "none": 19,
+    "others": 1.46875
+   },
+   "rest": {
+    "activations": 72,
+    "atOnce": 0.7066666666666667,
+    "replayPartner": 0.8333333333333334,
+    "replayOthers": 0.014112903225806443
+   }
+  },
+  {
+   "gain": 0.4,
+   "single": {
+    "partner": 0.2734375,
+    "other": 0.04460685483870968,
+    "any": 32
+   },
+   "two": {
+    "both": 4,
+    "one": 13,
+    "none": 15,
+    "others": 1.78125
+   },
+   "rest": {
+    "activations": 95,
+    "atOnce": 0.6666666666666666,
+    "replayPartner": 0.6842105263157895,
+    "replayOthers": 0.0229202037351443
+   }
+  }
+ ]
+}

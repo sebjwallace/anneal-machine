@@ -1,0 +1,1 @@
+s2 highways · units 24 core + 7 layer · local: connected 1, nearest-3 0.778 · long-range: connected 1, on a layer unit 0.714, median angle error 13.6°, edge 0.03, through core 0.535, median path 36.5 sp

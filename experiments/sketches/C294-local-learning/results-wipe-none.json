@@ -1,0 +1,18 @@
+{
+ "RUN": "wipe-none",
+ "routes": {
+  "same": 2386,
+  "partner": 11,
+  "other": 1307
+ },
+ "evenness": {
+  "pairs": 1677,
+  "mean": 2.208706022659511,
+  "atLeast4": 273,
+  "atLeast8": 75
+ },
+ "recall": {
+  "partner": 0,
+  "other": 0.003780241935483871
+ }
+}

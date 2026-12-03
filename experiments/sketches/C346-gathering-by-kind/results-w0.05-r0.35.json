@@ -1,0 +1,146 @@
+[
+ {
+  "seed": 1,
+  "steps": 593,
+  "settled": true,
+  "snaps": {
+   "50": {
+    "ownShare": 0.6415094339622641,
+    "clumps": 54,
+    "meanClump": 5.814814814814815,
+    "bodies": 1,
+    "kindsPerBody": 4
+   },
+   "150": {
+    "ownShare": 0.7124444444444444,
+    "clumps": 37,
+    "meanClump": 10.216216216216216,
+    "bodies": 3,
+    "kindsPerBody": 3.6666666666666665
+   },
+   "400": {
+    "ownShare": 0.7901569304083477,
+    "clumps": 7,
+    "meanClump": 55.714285714285715,
+    "bodies": 1,
+    "kindsPerBody": 4
+   }
+  },
+  "end": {
+   "ownShare": 0.8458711467786695,
+   "clumps": 6,
+   "meanClump": 66,
+   "bodies": 1,
+   "kindsPerBody": 4
+  },
+  "empty": 0.72
+ },
+ {
+  "seed": 2,
+  "steps": 612,
+  "settled": true,
+  "snaps": {
+   "50": {
+    "ownShare": 0.5883084577114428,
+    "clumps": 54,
+    "meanClump": 5.833333333333333,
+    "bodies": 1,
+    "kindsPerBody": 4
+   },
+   "150": {
+    "ownShare": 0.587917042380523,
+    "clumps": 32,
+    "meanClump": 11.75,
+    "bodies": 4,
+    "kindsPerBody": 3.5
+   },
+   "400": {
+    "ownShare": 0.7944100273735772,
+    "clumps": 16,
+    "meanClump": 24.75,
+    "bodies": 2,
+    "kindsPerBody": 4
+   }
+  },
+  "end": {
+   "ownShare": 0.8016177680285166,
+   "clumps": 13,
+   "meanClump": 30.615384615384617,
+   "bodies": 2,
+   "kindsPerBody": 4
+  },
+  "empty": 0.6799999999999999
+ },
+ {
+  "seed": 3,
+  "steps": 475,
+  "settled": true,
+  "snaps": {
+   "50": {
+    "ownShare": 0.6500711237553343,
+    "clumps": 55,
+    "meanClump": 5.290909090909091,
+    "bodies": 1,
+    "kindsPerBody": 4
+   },
+   "150": {
+    "ownShare": 0.6240601503759399,
+    "clumps": 43,
+    "meanClump": 8.418604651162791,
+    "bodies": 1,
+    "kindsPerBody": 4
+   },
+   "400": {
+    "ownShare": 0.8085501858736059,
+    "clumps": 14,
+    "meanClump": 28.142857142857142,
+    "bodies": 2,
+    "kindsPerBody": 4
+   }
+  },
+  "end": {
+   "ownShare": 0.811010302937106,
+   "clumps": 14,
+   "meanClump": 28.285714285714285,
+   "bodies": 2,
+   "kindsPerBody": 4
+  },
+  "empty": 0.72
+ },
+ {
+  "seed": 4,
+  "steps": 683,
+  "settled": true,
+  "snaps": {
+   "50": {
+    "ownShare": 0.6026666666666667,
+    "clumps": 60,
+    "meanClump": 5.05,
+    "bodies": 1,
+    "kindsPerBody": 4
+   },
+   "150": {
+    "ownShare": 0.6893704850361198,
+    "clumps": 41,
+    "meanClump": 8.829268292682928,
+    "bodies": 3,
+    "kindsPerBody": 2.3333333333333335
+   },
+   "400": {
+    "ownShare": 0.8112371499468274,
+    "clumps": 17,
+    "meanClump": 23.058823529411764,
+    "bodies": 3,
+    "kindsPerBody": 3
+   }
+  },
+  "end": {
+   "ownShare": 0.792196089033072,
+   "clumps": 10,
+   "meanClump": 39.8,
+   "bodies": 2,
+   "kindsPerBody": 2.5
+  },
+  "empty": 0.8
+ }
+]

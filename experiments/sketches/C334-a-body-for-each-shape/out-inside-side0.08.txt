@@ -1,0 +1,4 @@
+core 10 side 0.08 shape 2: inside overlap 0.68 · 0.12 · 0.11 · 0.46
+core 10 side 0.08 shape 3: inside overlap 0.25 · 0.17 · 0.18 · 0.15
+core 10 side 0.08 shape 4: inside overlap 0.90 · 0.94 · 0.87 · 0.91
+core 10 side 0.08 shape 5: inside overlap 0.97 · 1.00 · 1.00 · 0.98

@@ -1,0 +1,87 @@
+[
+ {
+  "seed": 1,
+  "steps": 646,
+  "settled": true,
+  "cells": 14,
+  "filledShare": 0.7857142857142857,
+  "inTissues": 0,
+  "tissues": 0,
+  "largest": 1,
+  "empty": 0.07999999999999996,
+  "energyRose": false,
+  "energies": [
+   -1.0946,
+   -4.6907,
+   -5.4497,
+   -5.9586,
+   -6.7819,
+   -6.7984,
+   -6.8125
+  ]
+ },
+ {
+  "seed": 2,
+  "steps": 569,
+  "settled": true,
+  "cells": 11,
+  "filledShare": 0.8181818181818182,
+  "inTissues": 0,
+  "tissues": 0,
+  "largest": 1,
+  "empty": 0.07999999999999996,
+  "energyRose": false,
+  "energies": [
+   -0.9799,
+   -5.0724,
+   -6.5808,
+   -7.0566,
+   -7.1147,
+   -7.1176
+  ]
+ },
+ {
+  "seed": 3,
+  "steps": 656,
+  "settled": true,
+  "cells": 11,
+  "filledShare": 0.9090909090909091,
+  "inTissues": 0,
+  "tissues": 0,
+  "largest": 1,
+  "empty": 0.16000000000000003,
+  "energyRose": false,
+  "energies": [
+   -1.0597,
+   -4.6599,
+   -5.8485,
+   -8.2043,
+   -8.3304,
+   -8.3474,
+   -8.3624
+  ]
+ },
+ {
+  "seed": 4,
+  "steps": 824,
+  "settled": true,
+  "cells": 12,
+  "filledShare": 0.8333333333333334,
+  "inTissues": 0,
+  "tissues": 0,
+  "largest": 1,
+  "empty": 0.07999999999999996,
+  "energyRose": false,
+  "energies": [
+   -0.9544,
+   -4.7398,
+   -6.1836,
+   -6.8796,
+   -7.2508,
+   -7.5128,
+   -7.5583,
+   -7.5639,
+   -7.9037
+  ]
+ }
+]

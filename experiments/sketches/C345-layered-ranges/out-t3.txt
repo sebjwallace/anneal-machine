@@ -1,0 +1,6 @@
+C345 · t3 · tiers 3 · far push 0.03 · personal space 5 inside 0.035 · 400 particles, 4 kinds
+t3       seed 1: settled 2317 · final speed 2.0 % · units 20 (mean 19.9, largest 63) · close 6.9 (max 15) · empty 0.00 · bodies 1 [61]
+t3       seed 2: settled 2242 · final speed 2.0 % · units 22 (mean 18.2, largest 27) · close 10.0 (max 22) · empty 0.04 · bodies 1 [56]
+t3       seed 3: settled 2383 · final speed 2.0 % · units 23 (mean 17.4, largest 24) · close 8.4 (max 18) · empty 0.00 · bodies 1 [58]
+t3       seed 4: settled 1511 · final speed 2.0 % · units 23 (mean 17.4, largest 26) · close 9.8 (max 20) · empty 0.00 · bodies 1 [55]
+time 101 s

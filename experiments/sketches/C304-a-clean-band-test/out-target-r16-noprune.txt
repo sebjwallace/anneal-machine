@@ -1,0 +1,19 @@
+C303 · energy as the anchor · arm target-r16-noprune: reach 16 · self-balancing target 0.03 (C302's reach-8 run) · modules given; 2 long gates of up to 6 links, opening at 3; growth 0.01; pruning 0.1 after 8 unanswered sweeps · tiring 0.05/0.9 · no input · 50000 sweeps
+   5000: links 6490 · activity 0.0325 · working bundles 15 · gate purity 0.83 · mean offset 0.50
+  10000: links 11711 · activity 0.0266 · working bundles 82 · gate purity 0.73 · mean offset -0.24
+  15000: links 17867 · activity 0.0307 · working bundles 273 · gate purity 0.63 · mean offset -0.30
+  20000: links 25420 · activity 0.0377 · working bundles 687 · gate purity 0.54 · mean offset 1.82
+  25000: links 30478 · activity 0.0260 · working bundles 1013 · gate purity 0.49 · mean offset 0.85
+  30000: links 35826 · activity 0.0310 · working bundles 1417 · gate purity 0.45 · mean offset 0.91
+  35000: links 40325 · activity 0.0310 · working bundles 1760 · gate purity 0.42 · mean offset 1.37
+  40000: links 43362 · activity 0.0277 · working bundles 2047 · gate purity 0.40 · mean offset 0.53
+  45000: links 45998 · activity 0.0344 · working bundles 2286 · gate purity 0.39 · mean offset 1.85
+  50000: links 47374 · activity 0.0278 · working bundles 2427 · gate purity 0.39 · mean offset 1.31
+
+links 47374 (of 49152 slots) · mean length 11.3 cells · gates by number of links (0–6): 3 12 39 156 290 496 7196
+bundling: gate purity 0.39 · working bundles (3+ links from one module) 2427 · at growth, a link joining a gate went to its main module 14.0% of the time (39185 of 47374 growth events)
+between modules: pairs linked 5933 · source modules per module: mean 23.2, spread (CV) 0.31, largest 49 · tracts (6+ links) 2004, both ways 1668 · compressed size of the module wiring 3062 bytes (same density at random 4308, as a lattice 578)
+damage spreading at temperature 0 (64 trials, 4 moments), grown wiring: damage mean 25, median 2, largest 215 · none in 12 of 64, over 1,000 cells in 0 · doubling bins (0, 1, 2–3, 4–7, …): 12 13 10 7 3 7 6 1 5 0 0 0 0 0 · occupied 8 with 0 gaps · in the band: yes
+the same trials with every long link removed (modules and inhibition only): damage mean 1, median 0, largest 18 · none in 44 of 64, over 1,000 cells in 0 · doubling bins (0, 1, 2–3, 4–7, …): 44 4 12 1 0 3 0 0 0 0 0 0 0 0 · occupied 4 with 1 gaps · in the band: no
+
+(142 s)

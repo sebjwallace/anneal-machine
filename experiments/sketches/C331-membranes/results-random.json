@@ -1,0 +1,614 @@
+[
+ {
+  "world": 2,
+  "seed": 1,
+  "tables": "random",
+  "tailContacts": 0.9466666666666667,
+  "headNeighbours": 20.186666666666667,
+  "tailNeighbours": 11.646666666666667,
+  "alignment": 0.48533067916338724,
+  "M": [
+   [
+    0.93,
+    -0.31,
+    -0.35
+   ],
+   [
+    -0.31,
+    -0.56,
+    -0.45
+   ],
+   [
+    -0.35,
+    -0.45,
+    -0.41
+   ]
+  ],
+  "species": {
+   "2": [
+    0,
+    2
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 2741,
+  "settled": true,
+  "assemblies": 300,
+  "clusters": 24,
+  "largest": 25,
+  "inClusters": 0.9666666666666667,
+  "contacts": 9.493333333333334,
+  "regularity": 0.25160692470467355
+ },
+ {
+  "world": 2,
+  "seed": 2,
+  "tables": "random",
+  "tailContacts": 0.96,
+  "headNeighbours": 14.576666666666666,
+  "tailNeighbours": 8.103333333333333,
+  "alignment": 0.5376104078378505,
+  "M": [
+   [
+    0.82,
+    -0.14,
+    -0.89
+   ],
+   [
+    -0.14,
+    0.92,
+    -0.36
+   ],
+   [
+    -0.89,
+    -0.36,
+    -0.26
+   ]
+  ],
+  "species": {
+   "2": [
+    0,
+    2
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 3000,
+  "settled": false,
+  "assemblies": 300,
+  "clusters": 28,
+  "largest": 18,
+  "inClusters": 1,
+  "contacts": 5.286666666666667,
+  "regularity": 0.3631618579452413
+ },
+ {
+  "world": 2,
+  "seed": 3,
+  "tables": "random",
+  "tailContacts": 0.99,
+  "headNeighbours": 49.21333333333333,
+  "tailNeighbours": 49.21333333333333,
+  "alignment": 0.6314540848046951,
+  "M": [
+   [
+    0,
+    -0.61,
+    0.56
+   ],
+   [
+    -0.61,
+    0.84,
+    0.15
+   ],
+   [
+    0.56,
+    0.15,
+    -0.15
+   ]
+  ],
+  "species": {
+   "2": [
+    0,
+    2
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 349,
+  "settled": true,
+  "assemblies": 300,
+  "clusters": 14,
+  "largest": 43,
+  "inClusters": 0.99,
+  "contacts": 24.606666666666666,
+  "regularity": 0.04031735439419438
+ },
+ {
+  "world": 2,
+  "seed": 4,
+  "tables": "random",
+  "tailContacts": 1,
+  "headNeighbours": 49.38666666666666,
+  "tailNeighbours": 49.38666666666666,
+  "alignment": 0.9403489980629124,
+  "M": [
+   [
+    0.97,
+    -0.74,
+    0.05
+   ],
+   [
+    -0.74,
+    -0.06,
+    -0.57
+   ],
+   [
+    0.05,
+    -0.57,
+    0.72
+   ]
+  ],
+  "species": {
+   "2": [
+    0,
+    2
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 426,
+  "settled": true,
+  "assemblies": 300,
+  "clusters": 16,
+  "largest": 47,
+  "inClusters": 1,
+  "contacts": 24.69333333333333,
+  "regularity": 0.9402594461016018
+ },
+ {
+  "world": 3,
+  "seed": 1,
+  "tables": "random",
+  "tailContacts": 0.96,
+  "headNeighbours": 14.85,
+  "tailNeighbours": 5.795,
+  "alignment": 0.5374653878953575,
+  "M": [
+   [
+    0.93,
+    -0.31,
+    -0.35
+   ],
+   [
+    -0.31,
+    -0.56,
+    -0.45
+   ],
+   [
+    -0.35,
+    -0.45,
+    -0.41
+   ]
+  ],
+  "species": {
+   "2": [
+    0,
+    2
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 1070,
+  "settled": true,
+  "assemblies": 200,
+  "clusters": 1,
+  "largest": 200,
+  "inClusters": 1,
+  "contacts": 7.58,
+  "regularity": 0.23730328103651852
+ },
+ {
+  "world": 3,
+  "seed": 2,
+  "tables": "random",
+  "tailContacts": 0.87,
+  "headNeighbours": 19.655,
+  "tailNeighbours": 6.22,
+  "alignment": 0.6169631865957121,
+  "M": [
+   [
+    0.82,
+    -0.14,
+    -0.89
+   ],
+   [
+    -0.14,
+    0.92,
+    -0.36
+   ],
+   [
+    -0.89,
+    -0.36,
+    -0.26
+   ]
+  ],
+  "species": {
+   "2": [
+    0,
+    2
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 1623,
+  "settled": true,
+  "assemblies": 200,
+  "clusters": 13,
+  "largest": 39,
+  "inClusters": 0.99,
+  "contacts": 10.57,
+  "regularity": 0.07263778433430126
+ },
+ {
+  "world": 3,
+  "seed": 3,
+  "tables": "random",
+  "tailContacts": 0.98,
+  "headNeighbours": 34.91,
+  "tailNeighbours": 49.06,
+  "alignment": 0.6949184804552062,
+  "M": [
+   [
+    0,
+    -0.61,
+    0.56
+   ],
+   [
+    -0.61,
+    0.84,
+    0.15
+   ],
+   [
+    0.56,
+    0.15,
+    -0.15
+   ]
+  ],
+  "species": {
+   "2": [
+    0,
+    2
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 2420,
+  "settled": true,
+  "assemblies": 200,
+  "clusters": 8,
+  "largest": 41,
+  "inClusters": 1,
+  "contacts": 17.98,
+  "regularity": 0.1243221583261023
+ },
+ {
+  "world": 3,
+  "seed": 4,
+  "tables": "random",
+  "tailContacts": 0.985,
+  "headNeighbours": 11.465,
+  "tailNeighbours": 13.63,
+  "alignment": 0.595032218926894,
+  "M": [
+   [
+    0.97,
+    -0.74,
+    0.05
+   ],
+   [
+    -0.74,
+    -0.06,
+    -0.57
+   ],
+   [
+    0.05,
+    -0.57,
+    0.72
+   ]
+  ],
+  "species": {
+   "2": [
+    0,
+    2
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 1822,
+  "settled": true,
+  "assemblies": 200,
+  "clusters": 1,
+  "largest": 200,
+  "inClusters": 1,
+  "contacts": 7.13,
+  "regularity": 0.1290382270369831
+ },
+ {
+  "world": 4,
+  "seed": 1,
+  "tables": "random",
+  "tailContacts": 0.9266666666666666,
+  "headNeighbours": 14.12,
+  "tailNeighbours": 6.173333333333333,
+  "alignment": 0.5614736619383466,
+  "M": [
+   [
+    0.93,
+    -0.31,
+    -0.35
+   ],
+   [
+    -0.31,
+    -0.56,
+    -0.45
+   ],
+   [
+    -0.35,
+    -0.45,
+    -0.41
+   ]
+  ],
+  "species": {
+   "2": [
+    0,
+    2
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 3000,
+  "settled": false,
+  "assemblies": 150,
+  "clusters": 1,
+  "largest": 150,
+  "inClusters": 1,
+  "contacts": 7.76,
+  "regularity": 0.17362744844497274
+ },
+ {
+  "world": 4,
+  "seed": 2,
+  "tables": "random",
+  "tailContacts": 0.9333333333333333,
+  "headNeighbours": 27.253333333333334,
+  "tailNeighbours": 16.133333333333333,
+  "alignment": 0.7289938772670338,
+  "M": [
+   [
+    0.82,
+    -0.14,
+    -0.89
+   ],
+   [
+    -0.14,
+    0.92,
+    -0.36
+   ],
+   [
+    -0.89,
+    -0.36,
+    -0.26
+   ]
+  ],
+  "species": {
+   "2": [
+    0,
+    2
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 637,
+  "settled": true,
+  "assemblies": 150,
+  "clusters": 14,
+  "largest": 20,
+  "inClusters": 0.96,
+  "contacts": 10.826666666666666,
+  "regularity": 0.4399920547491477
+ },
+ {
+  "world": 4,
+  "seed": 3,
+  "tables": "random",
+  "tailContacts": 0.9666666666666667,
+  "headNeighbours": 27.26,
+  "tailNeighbours": 38.74666666666667,
+  "alignment": 0.7414141575049679,
+  "M": [
+   [
+    0,
+    -0.61,
+    0.56
+   ],
+   [
+    -0.61,
+    0.84,
+    0.15
+   ],
+   [
+    0.56,
+    0.15,
+    -0.15
+   ]
+  ],
+  "species": {
+   "2": [
+    0,
+    2
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 1689,
+  "settled": true,
+  "assemblies": 150,
+  "clusters": 7,
+  "largest": 60,
+  "inClusters": 0.98,
+  "contacts": 13.053333333333333,
+  "regularity": 0.23672499011587847
+ },
+ {
+  "world": 4,
+  "seed": 4,
+  "tables": "random",
+  "tailContacts": 0.92,
+  "headNeighbours": 12.926666666666666,
+  "tailNeighbours": 12.286666666666667,
+  "alignment": 0.546464702980063,
+  "M": [
+   [
+    0.97,
+    -0.74,
+    0.05
+   ],
+   [
+    -0.74,
+    -0.06,
+    -0.57
+   ],
+   [
+    0.05,
+    -0.57,
+    0.72
+   ]
+  ],
+  "species": {
+   "2": [
+    0,
+    2
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 3000,
+  "settled": false,
+  "assemblies": 150,
+  "clusters": 1,
+  "largest": 150,
+  "inClusters": 1,
+  "contacts": 7.8133333333333335,
+  "regularity": 0.18630971853159267
+ }
+]

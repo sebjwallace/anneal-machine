@@ -1,0 +1,21 @@
+C289 · sequences · rule succession · world shuffled · 16 sequences of 4 things (each 4 scattered modules); an episode shows one sequence, a thing every 6 sweeps (held), 40 sweeps; succession: a module turning on may sprout (s 0.1) from a module that turned on within the 8 sweeps before; a source turning on whose receiver doesn't turn on within 8 withers (0.1); self-balancing target 0.05; temperature 0.2; bare start; 2400 episodes
+
+every 200 episodes: slots full / modules lit per episode / mean offset / routes forward, backward, skip, same, unrelated
+  200: 0.22 / 19.5 / 1.72 / 41, 45, 79, 3, 62
+  400: 0.26 / 20.1 / 2.72 / 43, 50, 83, 9, 78
+  600: 0.26 / 18.4 / 2.29 / 50, 58, 111, 10, 38
+  800: 0.26 / 19.1 / 2.37 / 48, 53, 87, 12, 62
+  1000: 0.26 / 18.9 / 2.53 / 51, 58, 90, 8, 63
+  1200: 0.24 / 18.8 / 2.50 / 43, 47, 96, 10, 54
+  1400: 0.25 / 19.1 / 2.71 / 45, 45, 93, 14, 62
+  1600: 0.26 / 18.8 / 2.39 / 61, 42, 99, 15, 52
+  1800: 0.27 / 19.1 / 2.58 / 57, 51, 110, 14, 45
+  2000: 0.27 / 18.9 / 2.43 / 53, 43, 126, 11, 43
+  2200: 0.26 / 19.3 / 2.75 / 54, 58, 91, 10, 58
+  2400: 0.28 / 19.6 / 2.72 / 48, 48, 99, 15, 72
+
+recall from A (16 sequences): B on 13% · C after B 0% · D after C 0% · things outside the sequence lit, mean 0.4
+recall from B: C on 25% · A on 19% · first to come on: forward (C) 3, backward (A) 2, together 0, none 11
+rest (3000 sweeps): activations 48 · next activation forward 2, backward 2, skip 3, unrelated 40 (of 47) · longest run of forward steps 1
+
+(348 s)

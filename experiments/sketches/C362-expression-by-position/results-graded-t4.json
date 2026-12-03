@@ -1,0 +1,26 @@
+{
+ "arm": "graded",
+ "table": 4,
+ "coreKind": 1,
+ "refused": 146012,
+ "outside": 0,
+ "R2": 0.8421305418831011,
+ "binMeans": [
+  56.2,
+  55.5,
+  51.6,
+  37.7,
+  32.1,
+  37,
+  null,
+  21.2,
+  21.1,
+  20.9
+ ],
+ "bandMatch": null,
+ "clusters": 12,
+ "seconds": [
+  73.58,
+  56.575
+ ]
+}

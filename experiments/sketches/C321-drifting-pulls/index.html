@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Particle groups</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a lab bench at night, quiet and exact; the particles are the only colour.
+   IDEA: an oscilloscope: a dark screen with live matter, a speed trace under it, knobs beside it.
+   PICTURE: the running world itself, large, with the table of pulls next to it.
+   COLOUR and TYPE: near-black glass #0c0d12, white ink, six group colours; Space Grotesk titles, Inter body.
+   LAYOUT: title, then world + controls side by side (stacked on phones), then the walkthrough. */
+:root{color-scheme:light dark;--bg:light-dark(#f2f3f6,#0b0c10);--panel:light-dark(#ffffff,#14161d);--ink:light-dark(#14161d,#eceef3);--mute:light-dark(#5b6070,#9aa0b2);--line:light-dark(#dde0e8,#262935);--acc:#ff4f00}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1{font:600 clamp(28px,4vw,44px)/1.05 'Space Grotesk',sans-serif;margin:0 0 6px;text-wrap:balance}
+h2{font:600 22px/1.2 'Space Grotesk',sans-serif;margin:0 0 10px}
+.band{padding:clamp(20px,3vw,44px) max(4vw,16px);max-width:1240px;margin:auto}
+.lede{color:var(--mute);max-width:70ch;margin:0}
+.bench{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:760px){.bench{grid-template-columns:minmax(0,1fr)}}
+.screen{background:#0c0d12;border-radius:14px;padding:10px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+#world{width:100%;aspect-ratio:1;display:block;border-radius:8px;background:#0c0d12;touch-action:none}
+#trace{width:100%;height:56px;display:block;margin-top:8px}
+.readout{display:flex;justify-content:space-between;color:#9aa0b2;font-size:13px;margin-top:4px;gap:8px;flex-wrap:wrap}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+button{font:500 15px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+label{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3.2em;align-items:center;gap:8px;font-size:14px;color:var(--mute);margin:6px 0}
+label output{text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--acc);height:32px}
+#table{display:grid;gap:3px;margin:8px 0 6px}
+#table div{aspect-ratio:1;border-radius:5px;display:grid;place-items:center;font-size:12px;cursor:pointer;user-select:none;font-variant-numeric:tabular-nums}
+#table .hd{cursor:default}
+.dot{width:14px;height:14px;border-radius:50%}
+.note{font-size:13px;color:var(--mute);margin:4px 0 0}
+ol{padding-left:1.3em;max-width:75ch}li{margin:0 0 10px}
+b{font-weight:600}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style></head><body>
+<div class="band">
+  <h1>Charges, weights, then groups</h1>
+  <p class="lede">A rebuild of the owner's particle experiment: plus and minus charges, then charges of different strengths, then groups with a weighted table of attraction and repulsion between them, whose pulls can drift. The trace under the world is the particles' mean speed: watch whether it falls to nothing or keeps going.</p>
+</div>
+<div class="band bench" style="padding-top:0">
+  <div class="screen">
+    <canvas id="world" width="900" height="900" aria-label="Particle world"></canvas>
+    <canvas id="trace" width="900" height="112" aria-label="Mean speed over time"></canvas>
+    <div class="readout"><span id="rd-speed">mean speed</span><span id="rd-recip">reciprocity</span></div>
+  </div>
+  <div class="panel">
+    <h2>Stage</h2>
+    <div class="row" id="stages">
+      <button data-s="A">Charges</button><button data-s="B">Weighted charges</button><button data-s="CM">Groups, mutual</button><button data-s="CL">Groups, lopsided</button>
+    </div>
+    <div class="row"><button id="pause">Pause</button><button id="restart">Scatter again</button><button id="rand">New table</button><button id="sym">Make mutual</button></div>
+    <h2 style="margin-top:14px">Table of pulls</h2>
+    <div id="table"></div>
+    <p class="note">Row group's pull towards column group. Tap a square to step it through −1, −0.5, 0, 0.5, 1 (orange pulls in, blue pushes away). In the charge stages the table is set by the charges.</p>
+    <h2 style="margin-top:14px">Settings</h2>
+    <label>Groups<input id="g" type="range" min="2" max="8" step="1" value="6"><output id="go">6</output></label>
+    <label>Particles<input id="n" type="range" min="300" max="2500" step="100" value="1500"><output id="no">1500</output></label>
+    <label>Friction<input id="fr" type="range" min="0.01" max="0.2" step="0.01" value="0.04"><output id="fro">0.04</output></label>
+    <label>Range<input id="rm" type="range" min="0.05" max="0.2" step="0.01" value="0.1"><output id="rmo">0.1</output></label>
+    <label>Magnetic field<input id="bf" type="range" min="0" max="20" step="1" value="0"><output id="bfo">0</output></label>
+    <label>Drift<input id="dr" type="range" min="0" max="0.06" step="0.002" value="0"><output id="dro">0</output></label>
+    <p class="note">Friction is the time for a particle's speed to halve. The magnetic field turns each charged particle's path (charge stages only), like charges in a cyclotron. Drift makes every pull in the table wander at random between −1 and 1 (a mutual table stays mutual), so relationships between groups shift over time.</p>
+  </div>
+</div>
+<div class="band">
+  <h2>Walkthrough</h2>
+  <ol>
+    <li><b>Press Charges.</b> Red is plus, blue is minus. Opposites pull together, likes push apart. Watch the speed trace: it rises as they rush together, then falls flat to zero. They lock into a frozen mesh of alternating charges.</li>
+    <li><b>Press Weighted charges.</b> Dot size is charge strength. The strong ones gather the weak round them, and it still freezes. The reciprocity readout says <b>mutual</b>: every pull is matched by an equal pull back, so there is one energy that friction drains away.</li>
+    <li><b>Press Groups, mutual.</b> Six groups with a random table that is the same both ways. This is where it gets organic: cells with rings round them, membranes, chains, nuclei. But the speed trace still falls to zero. Beautiful, and final.</li>
+    <li><b>Press Groups, lopsided.</b> The same kind of table, but each group decides its own pull, so A can chase B while B runs. The trace never settles. Look for clusters that crawl, pairs that chase, rings that spin.</li>
+    <li><b>Tap squares in the table</b> while it runs to change one pull. Then press <b>Make mutual</b>: the table is averaged with its mirror, and within seconds everything that moved comes to rest. That one button is the whole difference between settling and chasing.</li>
+    <li><b>Turn up Drift</b> on Groups, mutual: the frozen world wakes up, because the shared energy itself keeps changing. Around 0.008 structures have time to form before the table moves on; watch the table's squares change colour as it wanders. On Groups, lopsided, slow drift carries the world through eras: bands, gas, membranes, compact bodies.</li>
+    <li><b>Try New table</b> a few times on lopsided, and play with Range and Friction. Back on Charges, turn up the <b>Magnetic field</b> to set the charges circling.</li>
+  </ol>
+</div>
+<script>
+{
+const C = document.getElementById('world'), X = C.getContext('2d'), TR = document.getElementById('trace'), TX = TR.getContext('2d');
+const COLS = ['#f05a50', '#50aaeb', '#f5c846', '#78d278', '#be78e6', '#f096c8', '#ff9a3c', '#6ee0d8'];
+const DT = 0.02, BETA = 0.3, FORCE = 10, VALS = [-1, -0.5, 0, 0.5, 1];
+let st = { stage: 'CL', G: 6, n: 1500, half: 0.04, rmax: 0.1, B: 0, drift: 0, paused: false }, tick = 0;
+let x, y, vx, vy, grp, q, M = [], hist = [];
+const $ = (id) => document.getElementById(id);
+function randTable(mutual) {
+  M = Array.from({ length: st.G }, () => Array.from({ length: st.G }, () => +(2 * Math.random() - 1).toFixed(2)));
+  if (mutual) symmetrise();
+}
+function symmetrise() { for (let a = 0; a < st.G; a++) for (let b = a + 1; b < st.G; b++) { const v = +((M[a][b] + M[b][a]) / 2).toFixed(2); M[a][b] = M[b][a] = v; } }
+function charged() { return st.stage === 'A' || st.stage === 'B'; }
+function scatter() {
+  const n = st.n; x = new Float64Array(n); y = new Float64Array(n); vx = new Float64Array(n); vy = new Float64Array(n); grp = new Uint8Array(n); q = new Float64Array(n);
+  for (let i = 0; i < n; i++) {
+    x[i] = Math.random(); y[i] = Math.random();
+    if (charged()) { grp[i] = i % 2; q[i] = (i % 2 ? -1 : 1) * (st.stage === 'B' ? 0.3 + 1.2 * Math.random() : 1); }
+    else grp[i] = i % st.G;
+  }
+  hist = [];
+}
+function gauss() { let u = 0; while (u === 0) u = Math.random(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(6.2832 * Math.random()); }
+const reflect = (v) => { while (v > 1 || v < -1) v = v > 1 ? 2 - v : -2 - v; return v; };
+function drift() {
+  if (!st.drift || charged()) return; const mutual = st.stage === 'CM';
+  for (let a = 0; a < st.G; a++) for (let b = mutual ? a : 0; b < st.G; b++) { const v = reflect(M[a][b] + st.drift * gauss()); M[a][b] = v; if (mutual) M[b][a] = v; }
+}
+function pull(i, j) { return charged() ? -q[i] * q[j] : M[grp[i]][grp[j]]; }
+function profile(d, a) { return d < BETA ? d / BETA - 1 : d < 1 ? a * (1 - Math.abs(2 * d - 1 - BETA) / (1 - BETA)) : 0; }
+function step() {
+  const n = st.n, R = st.rmax, G = Math.max(1, Math.floor(1 / R)), head = new Int32Array(G * G).fill(-1), next = new Int32Array(n), fric = Math.pow(0.5, DT / st.half);
+  for (let i = 0; i < n; i++) { const c = (Math.floor(y[i] * G) % G) * G + Math.floor(x[i] * G) % G; next[i] = head[c]; head[c] = i; }
+  for (let i = 0; i < n; i++) {
+    let fx = 0, fy = 0; const cx = Math.floor(x[i] * G) % G, cy = Math.floor(y[i] * G) % G;
+    for (let oy = -1; oy <= 1; oy++) for (let ox = -1; ox <= 1; ox++) for (let j = head[((cy + oy + G) % G) * G + (cx + ox + G) % G]; j !== -1; j = next[j]) {
+      if (j === i) continue; let dx = x[j] - x[i], dy = y[j] - y[i]; dx -= Math.round(dx); dy -= Math.round(dy);
+      const r = Math.hypot(dx, dy); if (r > 0 && r < R) { const f = profile(r / R, pull(i, j)); fx += dx / r * f; fy += dy / r * f; }
+    }
+    vx[i] = vx[i] * fric + fx * R * FORCE * DT; vy[i] = vy[i] * fric + fy * R * FORCE * DT;
+    if (st.B && charged()) { const a = st.B * q[i] * DT, c = Math.cos(a), s = Math.sin(a), u = vx[i]; vx[i] = c * u - s * vy[i]; vy[i] = s * u + c * vy[i]; }
+  }
+  let sp = 0;
+  for (let i = 0; i < n; i++) { x[i] = ((x[i] + vx[i] * DT) % 1 + 1) % 1; y[i] = ((y[i] + vy[i] * DT) % 1 + 1) % 1; sp += Math.hypot(vx[i], vy[i]); }
+  hist.push(sp / n); if (hist.length > 600) hist.shift();
+}
+function render() {
+  const S = C.width; X.fillStyle = '#0c0d12'; X.fillRect(0, 0, S, S);
+  for (let i = 0; i < st.n; i++) {
+    X.fillStyle = COLS[grp[i] % 8]; const r = charged() && st.stage === 'B' ? 1.5 + 2.2 * Math.abs(q[i]) : 2.6;
+    X.beginPath(); X.arc(x[i] * S, y[i] * S, r, 0, 6.2832); X.fill();
+  }
+  const W = TR.width, H = TR.height; TX.fillStyle = '#0c0d12'; TX.fillRect(0, 0, W, H);
+  const mx = Math.max(1e-6, ...hist); TX.strokeStyle = '#ff4f00'; TX.lineWidth = 3; TX.beginPath();
+  hist.forEach((v, k) => { const px = k / 599 * W, py = H - 6 - v / mx * (H - 12); k ? TX.lineTo(px, py) : TX.moveTo(px, py); }); TX.stroke();
+  const last = hist[hist.length - 1] || 0;
+  $('rd-speed').textContent = `mean speed ${last.toExponential(1)} (${(100 * last / mx).toFixed(1)}% of its peak on screen)`;
+  let mutual = true; if (!charged()) for (let a = 0; a < st.G; a++) for (let b = 0; b < st.G; b++) if (Math.abs(M[a][b] - M[b][a]) > 1e-9) mutual = false;
+  $('rd-recip').textContent = `reciprocity: ${mutual ? 'mutual (one shared energy)' : 'lopsided (no shared energy)'}`;
+}
+function drawTable() {
+  const T = $('table'), G = charged() ? 2 : st.G; T.style.gridTemplateColumns = `repeat(${G + 1}, minmax(0,1fr))`;
+  const val = (a, b) => charged() ? (a === b ? -1 : 1) : M[a][b];
+  let h = '<div class="hd"></div>';
+  for (let b = 0; b < G; b++) h += `<div class="hd"><span class="dot" style="background:${COLS[b]}"></span></div>`;
+  for (let a = 0; a < G; a++) {
+    h += `<div class="hd"><span class="dot" style="background:${COLS[a]}"></span></div>`;
+    for (let b = 0; b < G; b++) { const v = val(a, b), c = v >= 0 ? `rgba(255,79,0,${0.15 + 0.85 * v})` : `rgba(80,170,235,${0.15 - 0.85 * v})`;
+      h += `<div data-a="${a}" data-b="${b}" style="background:${c};color:${Math.abs(v) > 0.55 ? '#fff' : 'inherit'}">${v.toFixed(1)}</div>`; }
+  }
+  T.innerHTML = h;
+}
+function setStage(s) {
+  st.stage = s; document.querySelectorAll('#stages button').forEach((b) => b.classList.toggle('on', b.dataset.s === s));
+  if (s === 'CM') randTable(true); if (s === 'CL') randTable(false); scatter(); drawTable();
+}
+document.querySelectorAll('#stages button').forEach((b) => b.addEventListener('click', () => setStage(b.dataset.s)));
+$('table').addEventListener('click', (e) => {
+  const d = e.target.closest('[data-a]'); if (!d || charged()) return; const a = +d.dataset.a, b = +d.dataset.b;
+  const k = VALS.findIndex((v) => v >= M[a][b] - 1e-9); M[a][b] = VALS[(k + 1) % VALS.length]; drawTable();
+});
+$('pause').addEventListener('click', () => { st.paused = !st.paused; $('pause').textContent = st.paused ? 'Play' : 'Pause'; });
+$('restart').addEventListener('click', scatter);
+$('rand').addEventListener('click', () => { if (charged()) setStage('CL'); else { randTable(st.stage === 'CM'); drawTable(); } });
+$('sym').addEventListener('click', () => { if (charged()) return; symmetrise(); st.stage = 'CM'; document.querySelectorAll('#stages button').forEach((b) => b.classList.toggle('on', b.dataset.s === 'CM')); drawTable(); });
+const slide = (id, key, f, re) => $(id).addEventListener('input', (e) => { st[key] = f(e.target.value); $(id + 'o').textContent = e.target.value; if (re) re(); });
+slide('g', 'G', Number, () => { if (!charged()) { randTable(st.stage === 'CM'); scatter(); drawTable(); } });
+slide('n', 'n', Number, scatter); slide('fr', 'half', Number); slide('rm', 'rmax', Number); slide('bf', 'B', Number); slide('dr', 'drift', Number);
+setStage('CL');
+function loop() { if (!st.paused) { drift(); step(); drift(); step(); if (st.drift && ++tick % 10 === 0) drawTable(); } render(); requestAnimationFrame(loop); }
+requestAnimationFrame(loop);
+}
+</script>
+</body></html>

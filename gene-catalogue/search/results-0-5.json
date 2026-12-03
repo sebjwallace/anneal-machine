@@ -1,0 +1,127 @@
+[
+ {
+  "name": "cand-00",
+  "family": "search: smooth ladder family",
+  "kinds": 4,
+  "type": "object",
+  "repeatability": 0.99,
+  "composability": 0.91,
+  "settled": 0,
+  "settleSteps": [
+   null,
+   null,
+   null
+  ],
+  "structure": 0.37,
+  "structureKind": "layered",
+  "parts": {
+   "sorted": 0.34906744453283833,
+   "layered": 0.38425982526491353,
+   "round": 0.06122078847614376,
+   "aligned": 0.01757444564940063,
+   "regular": 0
+  },
+  "seconds": 50,
+  "overall": 0.167
+ },
+ {
+  "name": "cand-01",
+  "family": "search: hard-edged oriented family",
+  "kinds": 5,
+  "type": "material",
+  "repeatability": 0.92,
+  "composability": 0.93,
+  "settled": 3,
+  "settleSteps": [
+   1512,
+   1605,
+   1622
+  ],
+  "structure": 0.56,
+  "structureKind": "sorted",
+  "parts": {
+   "sorted": 0.5357142857142857,
+   "layered": 0.35151979464302846,
+   "round": 0.14626521963659234,
+   "aligned": 0.21461415521356564,
+   "regular": 0.16571399042738622
+  },
+  "seconds": 26,
+  "overall": 0.479
+ },
+ {
+  "name": "cand-02",
+  "family": "search: smooth ladder family",
+  "kinds": 3,
+  "type": "object",
+  "repeatability": 0.97,
+  "composability": 0.97,
+  "settled": 1,
+  "settleSteps": [
+   null,
+   590,
+   null
+  ],
+  "structure": 0.39,
+  "structureKind": "sorted",
+  "parts": {
+   "sorted": 0.38679245283018865,
+   "layered": 0.3620264780276892,
+   "round": 0.12123853525763549,
+   "aligned": 0.007817633886044385,
+   "regular": 0
+  },
+  "seconds": 45,
+  "overall": 0.245
+ },
+ {
+  "name": "cand-03",
+  "family": "search: hard-edged oriented family",
+  "kinds": 4,
+  "type": "material",
+  "repeatability": 0.99,
+  "composability": 0.93,
+  "settled": 0,
+  "settleSteps": [
+   null,
+   null,
+   null
+  ],
+  "structure": 0.49,
+  "structureKind": "sorted",
+  "parts": {
+   "sorted": 0.4825628548256285,
+   "layered": 0.427270939245943,
+   "round": 0.21571884814360642,
+   "aligned": 0.1939087408239329,
+   "regular": 0.36796059349318533
+  },
+  "seconds": 33,
+  "overall": 0.226
+ },
+ {
+  "name": "cand-04",
+  "family": "search: smooth ladder family",
+  "kinds": 3,
+  "type": "object",
+  "repeatability": 1,
+  "composability": 0.99,
+  "settled": 2,
+  "settleSteps": [
+   null,
+   1140,
+   1530
+  ],
+  "structure": 0.2,
+  "structureKind": "layered",
+  "parts": {
+   "sorted": 0,
+   "layered": 0.19726715109781312,
+   "round": 0.041555021045521744,
+   "aligned": 0.005818657386364875,
+   "regular": 0
+  },
+  "seconds": 42,
+  "overall": 0.165
+ }
+]

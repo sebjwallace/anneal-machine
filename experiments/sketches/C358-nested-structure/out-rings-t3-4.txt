@@ -1,0 +1,8 @@
+C358 · rings · reaches 0.3, 0.2, 0.15, 0.08, 0.06, 0.04 · personal space 30
+rings  table 3 start 1: CAP     3000 · spacing 0.015 · main 100 % · long radii 0.084 0.095 0.088 · short clumps 2×30 r0.44 · 8×7 r0.11 · 5×11 r0.20
+rings  table 3 start 2: CAP     3000 · spacing 0.015 · main 100 % · long radii 0.086 0.092 0.087 · short clumps 2×29 r0.52 · 6×9 r0.05 · 8×7 r0.07
+  TABLE 3: plan repeatability (long kinds, Spearman) 1.00
+rings  table 4 start 1: CAP     3000 · spacing 0.031 · main 32 % · long radii — — 0.103 · short clumps 0×0 · 3×18 r0.24 · 0×0
+rings  table 4 start 2: settled 2458 · spacing 0.033 · main 28 % · long radii — 0.181 — · short clumps 1×24 r0.38 · 0×0 · 2×4 r0.34
+  TABLE 4: plan repeatability (long kinds, Spearman) -1.00
+time 187 s

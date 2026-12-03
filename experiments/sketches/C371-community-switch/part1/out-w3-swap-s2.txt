@@ -1,0 +1,1 @@
+w3 swap s2 · N 800 · lam 0.358 · integrity 0.76 · layout 0.1339 0.0562 0.2114 0.1278 · sorting  0.532 0.554  · end/peak speed 0.012 · switched 0.5 · border switched 0.25 · by region 0 1 1 0 · spread  12 17  · first 1680

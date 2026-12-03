@@ -1,0 +1,65 @@
+C281 · Part 1 · arm O (one level of modules) · 64 × 64 wrapping, 23 inputs per cell, one gate each (t 0.5); inhibition between non-partners within 4, β 1; a poke: the 8 cells nearest an anchor held 3 sweeps on a cleared sheet, then let go; run until 3 quiet sweeps or 200; size = cells on 3+ sweeps in a row (not the poked); control: unpoked for 200 sweeps; 2 wirings × 24 pokes
+  wiring 0: two-way links 66.0% · mean length 5.11 · fallbacks 0
+  wiring 1: two-way links 65.9% · mean length 5.11 · fallbacks 0
+
+temperature 0.2: fizzled 100% · mean 0 · largest 0 · a quarter   0% · limit   0% · length 7 · on at end 0 | control: size 0, 0 (on at end 0, 0)
+  sizes: 0 48  1+  0  2+  0  4+  0  8+  0  16+  0  32+  0  64+  0  128+  0  256+  0  512+  0  1024+  0  2048+  0
+  where: level-1 blocks touched 0.0 · smallest level holding it (none, 1 to 5): 48, 0, 0, 0, 0, 0
+
+temperature 0.4: fizzled 100% · mean 0 · largest 0 · a quarter   0% · limit   0% · length 7 · on at end 0 | control: size 0, 0 (on at end 0, 0)
+  sizes: 0 48  1+  0  2+  0  4+  0  8+  0  16+  0  32+  0  64+  0  128+  0  256+  0  512+  0  1024+  0  2048+  0
+  where: level-1 blocks touched 0.0 · smallest level holding it (none, 1 to 5): 48, 0, 0, 0, 0, 0
+
+temperature 0.6: fizzled 100% · mean 0 · largest 0 · a quarter   0% · limit   0% · length 7 · on at end 0 | control: size 0, 0 (on at end 0, 0)
+  sizes: 0 48  1+  0  2+  0  4+  0  8+  0  16+  0  32+  0  64+  0  128+  0  256+  0  512+  0  1024+  0  2048+  0
+  where: level-1 blocks touched 0.0 · smallest level holding it (none, 1 to 5): 48, 0, 0, 0, 0, 0
+
+temperature 0.8: fizzled 100% · mean 0 · largest 0 · a quarter   0% · limit   0% · length 7 · on at end 0 | control: size 0, 0 (on at end 0, 0)
+  sizes: 0 48  1+  0  2+  0  4+  0  8+  0  16+  0  32+  0  64+  0  128+  0  256+  0  512+  0  1024+  0  2048+  0
+  where: level-1 blocks touched 0.0 · smallest level holding it (none, 1 to 5): 48, 0, 0, 0, 0, 0
+
+temperature 1.0: fizzled 100% · mean 0 · largest 0 · a quarter   0% · limit   0% · length 7 · on at end 0 | control: size 0, 0 (on at end 0, 0)
+  sizes: 0 48  1+  0  2+  0  4+  0  8+  0  16+  0  32+  0  64+  0  128+  0  256+  0  512+  0  1024+  0  2048+  0
+  where: level-1 blocks touched 0.0 · smallest level holding it (none, 1 to 5): 48, 0, 0, 0, 0, 0
+
+temperature 1.2: fizzled 100% · mean 0 · largest 3 · a quarter   0% · limit   0% · length 11 · on at end 0 | control: size 0, 0 (on at end 0, 0)
+  sizes: 0 46  1+  0  2+  2  4+  0  8+  0  16+  0  32+  0  64+  0  128+  0  256+  0  512+  0  1024+  0  2048+  0
+  where: level-1 blocks touched 0.0 · smallest level holding it (none, 1 to 5): 46, 2, 0, 0, 0, 0
+
+temperature 1.4: fizzled 100% · mean 0 · largest 1 · a quarter   0% · limit   6% · length 80 · on at end 0 | control: size 0, 0 (on at end 0, 0)
+  sizes: 0 47  1+  1  2+  0  4+  0  8+  0  16+  0  32+  0  64+  0  128+  0  256+  0  512+  0  1024+  0  2048+  0
+  where: level-1 blocks touched 0.0 · smallest level holding it (none, 1 to 5): 47, 1, 0, 0, 0, 0
+
+temperature 1.6: fizzled 100% · mean 0 · largest 6 · a quarter   0% · limit 100% · length 200 · on at end 3 | control: size 0, 0 (on at end 1, 2)
+  sizes: 0 46  1+  1  2+  0  4+  1  8+  0  16+  0  32+  0  64+  0  128+  0  256+  0  512+  0  1024+  0  2048+  0
+  where: level-1 blocks touched 0.0 · smallest level holding it (none, 1 to 5): 46, 2, 0, 0, 0, 0
+
+temperature 1.8: fizzled  98% · mean 0 · largest 8 · a quarter   0% · limit 100% · length 200 · on at end 8 | control: size 0, 0 (on at end 6, 5)
+  sizes: 0 43  1+  0  2+  1  4+  3  8+  1  16+  0  32+  0  64+  0  128+  0  256+  0  512+  0  1024+  0  2048+  0
+  where: level-1 blocks touched 0.1 · smallest level holding it (none, 1 to 5): 43, 4, 0, 0, 1, 0
+
+temperature 2.0: fizzled 100% · mean 0 · largest 7 · a quarter   0% · limit 100% · length 200 · on at end 14 | control: size 0, 0 (on at end 15, 19)
+  sizes: 0 43  1+  2  2+  0  4+  3  8+  0  16+  0  32+  0  64+  0  128+  0  256+  0  512+  0  1024+  0  2048+  0
+  where: level-1 blocks touched 0.1 · smallest level holding it (none, 1 to 5): 43, 5, 0, 0, 0, 0
+
+temperature 2.2: fizzled 100% · mean 0 · largest 6 · a quarter   0% · limit 100% · length 200 · on at end 23 | control: size 2, 0 (on at end 19, 39)
+  sizes: 0 38  1+  6  2+  3  4+  1  8+  0  16+  0  32+  0  64+  0  128+  0  256+  0  512+  0  1024+  0  2048+  0
+  where: level-1 blocks touched 0.3 · smallest level holding it (none, 1 to 5): 38, 8, 0, 0, 0, 2
+
+temperature 2.4: fizzled 100% · mean 1 · largest 3 · a quarter   0% · limit 100% · length 200 · on at end 35 | control: size 0, 1 (on at end 34, 45)
+  sizes: 0 25  1+ 14  2+  9  4+  0  8+  0  16+  0  32+  0  64+  0  128+  0  256+  0  512+  0  1024+  0  2048+  0
+  where: level-1 blocks touched 0.7 · smallest level holding it (none, 1 to 5): 25, 15, 0, 0, 2, 6
+
+temperature 2.6: fizzled 100% · mean 2 · largest 6 · a quarter   0% · limit 100% · length 200 · on at end 49 | control: size 0, 1 (on at end 60, 49)
+  sizes: 0  9  1+ 16  2+ 17  4+  6  8+  0  16+  0  32+  0  64+  0  128+  0  256+  0  512+  0  1024+  0  2048+  0
+  where: level-1 blocks touched 1.6 · smallest level holding it (none, 1 to 5): 9, 17, 0, 0, 4, 18
+
+temperature 2.8: fizzled  88% · mean 5 · largest 9 · a quarter   0% · limit 100% · length 200 · on at end 67 | control: size 5, 1 (on at end 75, 77)
+  sizes: 0  0  1+  2  2+ 15  4+ 25  8+  6  16+  0  32+  0  64+  0  128+  0  256+  0  512+  0  1024+  0  2048+  0
+  where: level-1 blocks touched 4.4 · smallest level holding it (none, 1 to 5): 0, 2, 0, 0, 0, 46
+
+temperature 3.0: fizzled  13% · mean 11 · largest 21 · a quarter   0% · limit 100% · length 200 · on at end 89 | control: size 15, 6 (on at end 83, 89)
+  sizes: 0  0  1+  0  2+  0  4+  6  8+ 38  16+  4  32+  0  64+  0  128+  0  256+  0  512+  0  1024+  0  2048+  0
+  where: level-1 blocks touched 10.4 · smallest level holding it (none, 1 to 5): 0, 0, 0, 0, 0, 48
+
+(297 s)

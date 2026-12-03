@@ -1,0 +1,35 @@
+{
+ "name": "cand-06",
+ "from": "search: smooth ladder family",
+ "kinds": 3,
+ "count": 200,
+ "steps": 2000,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "exp": {
+  "reach": [
+   0.3,
+   0.1095,
+   0.04
+  ],
+  "table": [
+   [
+    -0.699,
+    0.998,
+    -0.026
+   ],
+   [
+    0.998,
+    0.539,
+    0.285
+   ],
+   [
+    -0.026,
+    0.285,
+    1
+   ]
+  ]
+ }
+}

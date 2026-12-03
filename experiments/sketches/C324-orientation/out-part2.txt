@@ -1,0 +1,18 @@
+C324 · 400 particles, 3 kinds, sites 1,2,3,4 (1 = isotropic) · cap 2000 steps
+sites 1  seed 1: CAP     2000 steps  speed late/peak 0.040  coordination 3.98  chain-like 0.16  3+ 0.83  clusters  39  largest  24  in clusters 0.67  bond 0.033
+sites 1  seed 2: CAP     2000 steps  speed late/peak 0.046  coordination 3.79  chain-like 0.16  3+ 0.73  clusters  33  largest  21  in clusters 0.71  bond 0.018
+sites 1  seed 3: CAP     2000 steps  speed late/peak 0.033  coordination 3.97  chain-like 0.17  3+ 0.76  clusters  17  largest  23  in clusters 0.58  bond 0.020
+sites 1  seed 4: CAP     2000 steps  speed late/peak 0.087  coordination 2.64  chain-like 0.31  3+ 0.63  clusters  18  largest   5  in clusters 0.19  bond 0.028
+sites 2  seed 1: CAP     2000 steps  speed late/peak 0.332  coordination 2.86  chain-like 0.25  3+ 0.52  clusters  37  largest  19  in clusters 0.71  bond 0.027
+sites 2  seed 2: CAP     2000 steps  speed late/peak 0.500  coordination 3.24  chain-like 0.27  3+ 0.60  clusters  28  largest  12  in clusters 0.44  bond 0.009
+sites 2  seed 3: CAP     2000 steps  speed late/peak 0.493  coordination 3.08  chain-like 0.29  3+ 0.55  clusters  27  largest  22  in clusters 0.49  bond 0.010
+sites 2  seed 4: CAP     2000 steps  speed late/peak 0.573  coordination 2.95  chain-like 0.26  3+ 0.63  clusters  22  largest  19  in clusters 0.42  bond 0.018
+sites 3  seed 1: CAP     2000 steps  speed late/peak 0.116  coordination 2.83  chain-like 0.25  3+ 0.55  clusters  27  largest  15  in clusters 0.54  bond 0.023
+sites 3  seed 2: CAP     2000 steps  speed late/peak 0.321  coordination 2.37  chain-like 0.44  3+ 0.36  clusters  35  largest  16  in clusters 0.58  bond 0.011
+sites 3  seed 3: CAP     2000 steps  speed late/peak 0.238  coordination 3.21  chain-like 0.27  3+ 0.57  clusters  31  largest  18  in clusters 0.48  bond 0.010
+sites 3  seed 4: CAP     2000 steps  speed late/peak 0.163  coordination 2.41  chain-like 0.42  3+ 0.37  clusters  22  largest  16  in clusters 0.32  bond 0.015
+sites 4  seed 1: CAP     2000 steps  speed late/peak 0.492  coordination 2.65  chain-like 0.34  3+ 0.47  clusters  34  largest  18  in clusters 0.58  bond 0.025
+sites 4  seed 2: CAP     2000 steps  speed late/peak 0.334  coordination 2.33  chain-like 0.43  3+ 0.38  clusters  28  largest  20  in clusters 0.46  bond 0.012
+sites 4  seed 3: CAP     2000 steps  speed late/peak 0.279  coordination 2.80  chain-like 0.30  3+ 0.53  clusters  30  largest  19  in clusters 0.50  bond 0.012
+sites 4  seed 4: CAP     2000 steps  speed late/peak 0.553  coordination 2.68  chain-like 0.30  3+ 0.49  clusters  29  largest  19  in clusters 0.42  bond 0.014
+time 125 s

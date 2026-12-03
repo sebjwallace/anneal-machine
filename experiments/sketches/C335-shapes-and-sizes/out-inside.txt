@@ -1,0 +1,12 @@
+sticks side 0.03: inside overlap 0.96 · 0.18 · 0.02 · 0.00
+sticks side 0.05: inside overlap 0.99 · 0.16 · 0.01 · 0.00
+sticks side 0.08: inside overlap 0.68 · 0.12 · 0.11 · 0.46
+triangles side 0.03: inside overlap 0.00 · 0.00 · 0.40 · 0.12
+triangles side 0.05: inside overlap 0.00 · 0.01 · 0.07 · 0.56
+triangles side 0.08: inside overlap 0.25 · 0.17 · 0.18 · 0.15
+squares side 0.03: inside overlap 0.26 · 0.93 · 0.86 · 0.92
+squares side 0.05: inside overlap 0.39 · 0.97 · 0.14 · 0.96
+squares side 0.08: inside overlap 0.90 · 0.94 · 0.87 · 0.91
+pentagons side 0.03: inside overlap 0.97 · 0.00 · 0.95 · 0.00
+pentagons side 0.05: inside overlap 0.99 · 0.31 · 0.27 · 0.04
+pentagons side 0.08: inside overlap 0.97 · 1.00 · 1.00 · 0.98

@@ -1,0 +1,18 @@
+C334/C335 · assemblies with cores · core 0 · side 0.05 · 3 kinds · cap 3000 steps
+k 0 side 0.05 2  seed 1: settled  379 steps · 300 assemblies · clusters  15, largest  44, in clusters 0.99 · overlap 0.90 · contacts 23.13 · regularity 0.04 · species [0,0]
+k 0 side 0.05 2  seed 2: settled 2377 steps · 300 assemblies · clusters  24, largest  30, in clusters 0.99 · overlap 0.22 · contacts 12.36 · regularity 0.14 · species [2,1]
+k 0 side 0.05 2  seed 3: settled 2264 steps · 300 assemblies · clusters   2, largest 283, in clusters 0.99 · overlap 0.01 · contacts 9.12 · regularity 0.26 · species [0,1]
+k 0 side 0.05 2  seed 4: CAP     3000 steps · 300 assemblies · clusters   1, largest 300, in clusters 1.00 · overlap 0.69 · contacts 4.21 · regularity 0.09 · species [1,1]
+k 0 side 0.05 3  seed 1: settled 2384 steps · 200 assemblies · clusters  18, largest  29, in clusters 1.00 · overlap 0.63 · contacts 5.83 · regularity 0.24 · species [1,1,0]
+k 0 side 0.05 3  seed 2: settled 1984 steps · 200 assemblies · clusters   1, largest 200, in clusters 1.00 · overlap 0.85 · contacts 6.52 · regularity 0.28 · species [1,0,2]
+k 0 side 0.05 3  seed 3: settled 2746 steps · 200 assemblies · clusters   5, largest  56, in clusters 1.00 · overlap 0.94 · contacts 32.01 · regularity 0.31 · species [0,1,2]
+k 0 side 0.05 3  seed 4: settled  464 steps · 200 assemblies · clusters  13, largest  22, in clusters 0.96 · overlap 0.96 · contacts 15.43 · regularity 0.06 · species [0,1,0]
+k 0 side 0.05 4  seed 1: settled 1337 steps · 150 assemblies · clusters  18, largest  13, in clusters 0.95 · overlap 0.93 · contacts 8.11 · regularity 0.12 · species [1,0,0,2]
+k 0 side 0.05 4  seed 2: settled  300 steps · 150 assemblies · clusters  11, largest  22, in clusters 0.95 · overlap 0.95 · contacts 13.55 · regularity 0.76 · species [1,0,0,1]
+k 0 side 0.05 4  seed 3: settled  508 steps · 150 assemblies · clusters   8, largest  34, in clusters 0.97 · overlap 0.99 · contacts 22.64 · regularity 0.93 · species [1,0,1,2]
+k 0 side 0.05 4  seed 4: settled  313 steps · 150 assemblies · clusters  12, largest  26, in clusters 1.00 · overlap 0.98 · contacts 15.32 · regularity 0.89 · species [0,0,2,2]
+k 0 side 0.05 5  seed 1: settled  403 steps · 120 assemblies · clusters  11, largest  18, in clusters 0.99 · overlap 0.99 · contacts 11.63 · regularity 0.08 · species [1,0,0,0,0]
+k 0 side 0.05 5  seed 2: settled 1805 steps · 120 assemblies · clusters   7, largest  45, in clusters 1.00 · overlap 0.93 · contacts 6.22 · regularity 0.57 · species [0,0,1,2,2]
+k 0 side 0.05 5  seed 3: settled  604 steps · 120 assemblies · clusters   8, largest  25, in clusters 0.98 · overlap 0.98 · contacts 15.87 · regularity 0.68 · species [2,1,2,0,1]
+k 0 side 0.05 5  seed 4: settled 1817 steps · 120 assemblies · clusters   1, largest 120, in clusters 1.00 · overlap 0.68 · contacts 5.03 · regularity 0.08 · species [1,1,0,1,0]
+time 44 s

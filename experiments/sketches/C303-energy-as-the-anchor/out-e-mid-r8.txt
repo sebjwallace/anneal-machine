@@ -1,0 +1,18 @@
+C303 · energy as the anchor · arm e-mid-r8: reach 8 · energy: supply 0.0015, firing 0.02, upkeep 0.00005 per link, growth 0.05; offset 10 × (0.5 − energy); no target · modules given; 2 long gates of up to 6 links, opening at 3; growth 0.01; pruning 0.1 after 8 unanswered sweeps · tiring 0.05/0.9 · no input · 50000 sweeps
+   5000: links 0 · activity 0.0000 · working bundles 0 · gate purity 0.00 · mean energy 1.000 · mean offset -5.00
+  10000: links 0 · activity 0.0000 · working bundles 0 · gate purity 0.00 · mean energy 1.000 · mean offset -5.00
+  15000: links 0 · activity 0.0000 · working bundles 0 · gate purity 0.00 · mean energy 1.000 · mean offset -5.00
+  20000: links 0 · activity 0.0000 · working bundles 0 · gate purity 0.00 · mean energy 1.000 · mean offset -5.00
+  25000: links 0 · activity 0.0000 · working bundles 0 · gate purity 0.00 · mean energy 1.000 · mean offset -5.00
+  30000: links 0 · activity 0.0000 · working bundles 0 · gate purity 0.00 · mean energy 1.000 · mean offset -5.00
+  35000: links 0 · activity 0.0000 · working bundles 0 · gate purity 0.00 · mean energy 1.000 · mean offset -5.00
+  40000: links 0 · activity 0.0000 · working bundles 0 · gate purity 0.00 · mean energy 1.000 · mean offset -5.00
+  45000: links 0 · activity 0.0000 · working bundles 0 · gate purity 0.00 · mean energy 1.000 · mean offset -5.00
+  50000: links 0 · activity 0.0000 · working bundles 0 · gate purity 0.00 · mean energy 1.000 · mean offset -5.00
+
+links 0 (of 49152 slots) · mean length 0.0 cells · gates by number of links (0–6): 8192 0 0 0 0 0 0
+bundling: gate purity 0.00 · working bundles (3+ links from one module) 0 · at growth, a link joining a gate went to its main module –% of the time (0 of 0 growth events)
+between modules: pairs linked 0 · source modules per module: mean 0.0, spread (CV) NaN, largest 0 · tracts (6+ links) 0, both ways 0 · compressed size of the module wiring 31 bytes (same density at random 31, as a lattice 88)
+damage spreading (64 trials from the running state; activity at the end 0.0000, 256 modules off): cells differing at any sweep, mean 1, median 0, largest 19; at the end, mean 0; none in 40 · doubling bins (0, 1, 2–3, 4–7, …): 40 0 17 5 1 1 0 0 0 0 0 0 0 0 · occupied 4 with 0 gaps · in the band: no
+
+(106 s)

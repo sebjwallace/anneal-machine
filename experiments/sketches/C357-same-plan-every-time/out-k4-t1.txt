@@ -1,0 +1,7 @@
+C357 · 4 kinds · exponential · reaches 0.3, 0.15, 0.075, 0.04 · 400 particles
+table 1 start 1: CAP     3000 · main body 52 % · close 46.7 · order (centre → edge) 1 3 2 · radii — 0.028 0.109 0.075 · offsets — 0.02 0.75 0.03 · cap 2
+table 1 start 2: CAP     3000 · main body 53 % · close 44.9 · order (centre → edge) 1 3 2 · radii — 0.028 0.110 0.074 · offsets — 0.02 0.46 0.03 · cap none
+table 1 start 3: CAP     3000 · main body 52 % · close 45.8 · order (centre → edge) 1 3 2 · radii — 0.028 0.109 0.075 · offsets — 0.02 0.32 0.01 · cap none
+table 1 start 4: CAP     3000 · main body 52 % · close 45.0 · order (centre → edge) 1 3 2 · radii — 0.028 0.110 0.075 · offsets — 0.01 0.66 0.04 · cap 2
+  TABLE 1: repeatability (mean Spearman) 1.00 · same order in 4 of 4 starts · caps 2,2
+time 316 s

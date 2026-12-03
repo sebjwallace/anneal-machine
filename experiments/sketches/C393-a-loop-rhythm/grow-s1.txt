@@ -1,0 +1,1 @@
+s1 control · connected 0.914 · steps per success, connections only null · reached opposite 0 · steps per success null · connections on a layer unit 0.914 · angle error 141.51° · median path 12.5 sp · median steps 26 · edge 0.377 · on trace null · bundling 1.37 sp · total steps 12018 · scout success null

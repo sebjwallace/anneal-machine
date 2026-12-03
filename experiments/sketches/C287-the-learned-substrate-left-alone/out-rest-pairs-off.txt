@@ -1,0 +1,20 @@
+C287 · pairs-off left alone (learned: partner 16, same 23, other 511) · cleared, nothing held, 3000 sweeps; a thing active when 2+ of its 4 modules are lit (12+ of 16 cells); read every 10 sweeps; replay = partner active within 20 sweeps of an activation, against other things
+
+temperature 0.2 · none: dark · activations 0 (first at sweep –) · things ever active 0 · mean share active 0.0%
+  every 300 sweeps, cells on / modules lit / things active / mean offset: 0/0/0/0.0  0/0/0/0.0  0/0/0/0.0  0/0/0/0.0  0/0/0/0.0  0/0/0/0.0  0/0/0/0.0  0/0/0/0.0  0/0/0/0.0  0/0/0/0.0
+
+temperature 0.3 · none: dark · activations 0 (first at sweep –) · things ever active 0 · mean share active 0.0%
+  every 300 sweeps, cells on / modules lit / things active / mean offset: 0/0/0/0.0  1/0/0/0.0  1/0/0/0.0  1/0/0/0.0  0/0/0/0.0  0/0/0/0.0  0/0/0/0.0  0/0/0/0.0  1/0/0/0.0  0/0/0/0.0
+
+temperature 0.4 · none: dark · activations 0 (first at sweep –) · things ever active 0 · mean share active 0.0%
+  every 300 sweeps, cells on / modules lit / things active / mean offset: 0/0/0/0.0  3/0/0/0.0  1/0/0/0.0  2/0/0/0.0  2/0/0/0.0  2/0/0/0.0  3/0/0/0.0  3/0/0/0.0  6/0/0/0.0  1/0/0/0.0
+
+temperature 0.5 · none: circulating · activations 47 (first at sweep 520) · things ever active 14 · mean share active 16.1%
+  every 300 sweeps, cells on / modules lit / things active / mean offset: 11/0/0/0.0  879/48/12/0.0  885/48/13/0.0  876/47/12/0.0  878/49/12/0.0  872/47/12/0.0  893/49/13/0.0  872/47/12/0.0  896/50/13/0.0  880/48/13/0.0
+  replay: partner active 4.3% · each other thing 19.4% · ratio 0.2 · next to activate is the partner 0.0% (chance 1.6%, n 31)
+
+temperature 0.6 · none: circulating · activations 64 (first at sweep 20) · things ever active 13 · mean share active 14.5%
+  every 300 sweeps, cells on / modules lit / things active / mean offset: 859/49/9/0.0  844/48/9/0.0  845/48/9/0.0  861/49/9/0.0  873/49/9/0.0  872/49/9/0.0  856/49/10/0.0  876/48/9/0.0  880/48/9/0.0  894/50/10/0.0
+  replay: partner active 17.2% · each other thing 14.7% · ratio 1.2 · next to activate is the partner 34.4% (chance 2.1%, n 61)
+
+(48 s)

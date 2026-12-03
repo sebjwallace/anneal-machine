@@ -1,0 +1,10 @@
+C321 · mutual · 1000 particles, 6 kinds · 5000 steps · drift σ 0, 0.008, 0.024, 0.064 per step, reflected at ±1
+mutual-s1-sig0           late/peak speed 0.0036  late: in clusters 0.87  clusters 15.6  largest 107
+mutual-s1-sig0.008       late/peak speed 0.0802  late: in clusters 0.79  clusters 20.7  largest 96
+mutual-s1-sig0.024       late/peak speed 0.2134  late: in clusters 0.79  clusters 27.6  largest 71
+mutual-s1-sig0.064       late/peak speed 0.5251  late: in clusters 0.87  clusters 28.3  largest 81
+mutual-s2-sig0           late/peak speed 0.0025  late: in clusters 0.82  clusters 26.1  largest 76
+mutual-s2-sig0.008       late/peak speed 0.0471  late: in clusters 0.81  clusters 29.8  largest 68
+mutual-s2-sig0.024       late/peak speed 0.1353  late: in clusters 0.92  clusters 26.6  largest 85
+mutual-s2-sig0.064       late/peak speed 0.3502  late: in clusters 0.85  clusters 24.2  largest 95
+time 211 s

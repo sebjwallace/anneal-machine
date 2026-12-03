@@ -1,0 +1,5 @@
+γ 0.1: u range 0.95–1.06 · patches 3 · spacing about 37.0 cells
+γ 0.2: u range 0.20–4.36 · patches 7 · spacing about 24.2 cells
+γ 0.5: u range 0.12–4.54 · patches 15 · spacing about 16.5 cells
+γ 1: u range 0.14–4.52 · patches 29 · spacing about 11.9 cells
+γ 2: u range 0.13–4.60 · patches 60 · spacing about 8.3 cells

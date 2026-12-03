@@ -1,0 +1,1 @@
+C359 · spots · table 4 · placement 84 % · child spacing 0.005 · texture by region kind k0: 7×13 r0.17 · k1: 8×11 r0.22 · k2: 7×14 r0.28 · k3: 5×19 r0.17 · 54 + 49 s

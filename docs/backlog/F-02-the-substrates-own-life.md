@@ -15,6 +15,18 @@ With rivalry and fast self-balancing, a sheet of memories kept a changing, parti
 all 18 runs at moderate and strong rivalry, visiting 50 to 88 different memories in 1,000 sweeps: the substrate's own
 life, now robust across tiring. What circulates, and in what order, is still open (B-26).
 
+## Update (C288)
+
+Rest primes the substrate: quiet cells lower their thresholds and recently replayed ones raise theirs, so recall after
+rest was half again as strong (28% to 41% to 51%) and still specific. Learning left on during rest blurred rather than
+consolidated (pairs that woke together got linked).
+
+## Update (C287)
+
+A substrate that learned a world's pairings, with self-balancing, left alone: it lowered its own thresholds in the quiet,
+woke by itself, and wandered across most of what it had learned, replaying pairs (a thing's partner active with it 70%
+to 84% of the time against 3% to 5% for others). The regulator makes rest alive; learning gives it content.
+
 ## The question
 
 What ongoing activity can a substrate sustain by itself, what is circulating (which assemblies, in what order, does it

@@ -1,0 +1,89 @@
+[
+ {
+  "seed": 1,
+  "steps": 493,
+  "settled": true,
+  "rings": 15,
+  "filledShare": 0,
+  "corePerFilled": 0,
+  "coreInside": 0,
+  "radiusFilled": 0,
+  "radiusEmpty": 0.025957778713613006,
+  "sizeFilled": 0,
+  "sizeEmpty": 19.133333333333333,
+  "energyFell": true,
+  "energies": [
+   -1.3072,
+   -5.5332,
+   -6.9293,
+   -7.9244,
+   -7.997
+  ]
+ },
+ {
+  "seed": 2,
+  "steps": 729,
+  "settled": true,
+  "rings": 11,
+  "filledShare": 0,
+  "corePerFilled": 0,
+  "coreInside": 0,
+  "radiusFilled": 0,
+  "radiusEmpty": 0.026616720658908685,
+  "sizeFilled": 0,
+  "sizeEmpty": 24.636363636363637,
+  "energyFell": true,
+  "energies": [
+   -1.2229,
+   -5.9429,
+   -7.1431,
+   -8.3619,
+   -8.7678,
+   -8.8737,
+   -9.0243,
+   -9.6072
+  ]
+ },
+ {
+  "seed": 3,
+  "steps": 519,
+  "settled": true,
+  "rings": 12,
+  "filledShare": 0,
+  "corePerFilled": 0,
+  "coreInside": 0,
+  "radiusFilled": 0,
+  "radiusEmpty": 0.02635449495132013,
+  "sizeFilled": 0,
+  "sizeEmpty": 22.833333333333332,
+  "energyFell": true,
+  "energies": [
+   -1.2832,
+   -5.2217,
+   -6.9692,
+   -7.7844,
+   -8.6529,
+   -8.8648
+  ]
+ },
+ {
+  "seed": 4,
+  "steps": 333,
+  "settled": true,
+  "rings": 14,
+  "filledShare": 0,
+  "corePerFilled": 0,
+  "coreInside": 0,
+  "radiusFilled": 0,
+  "radiusEmpty": 0.02578114402145951,
+  "sizeFilled": 0,
+  "sizeEmpty": 17.214285714285715,
+  "energyFell": false,
+  "energies": [
+   -1.1975,
+   -6.1863,
+   -7.4168,
+   -7.7409
+  ]
+ }
+]

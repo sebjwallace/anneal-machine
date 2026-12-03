@@ -1,0 +1,1 @@
+C367 · body-t4 · red · scale 0.6 · coverage 0.82 · placement 0.92 · radii 0.0414 0.0343 0.0509 0.0447 · cap null · 97 s

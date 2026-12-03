@@ -1,0 +1,69 @@
+// C369 · The balance of levels (C368's run; adds w 2 and a swap: rings in the core, spots in the cap). C368 header: One population, no freezing: cells divide in place on a clock, always feel the body gene by region (pull shared out by 100 / N),
+// and at the last division switch to body plus their region's texture gene (same-region pairs only). See hypothesis.md.
+// node run.js <arm: control | w1 | w2 | w3> <seed 1|2> [swap]  → out/<arm>-s<seed>.json
+'use strict';
+const fs = require('fs'), path = require('path');
+const { makeRandom } = require('./lab/random.js');
+const CAT = path.join(__dirname, '../../../gene-catalogue');
+const { compile, scaleGene } = require(path.join(CAT, 'engine.js'));
+const DT = 0.02, FRICTION = Math.pow(0.5, DT / 0.04), FORCE = 10, SCALE = 0.1, ROT = 25;
+const START = 50, CAP = 800, EVERY = 400, STEPS = 4000, BODY_N0 = 100, S = 5, RS = 0.035;
+const SWAP = (process.argv[4] || '') === 'swap', TEX = SWAP ? ['filled-cells', 'rings', 'spots', 'polar-grains'] : ['filled-cells', 'spots', 'rings', 'polar-grains'];
+const [arm, seedArg] = process.argv.slice(2), seed = Number(seedArg || 1), W = arm === 'control' ? 0 : Number(arm.slice(1));
+const rng = makeRandom(36800001 + seed * 1000 + ['control', 'w1', 'w3', 'w2'].indexOf(arm) * 100 + (SWAP ? 50 : 0));
+const body = JSON.parse(fs.readFileSync(path.join(__dirname, '../C365-genes-as-modules/modules/body-t4.json')));
+const BR = body.reach.map((p) => body.reach.map((q) => Math.sqrt(p * q)));
+const expF = (d, R, a) => { if (d <= RS) return 0; const c = (R - RS) / 2 / (R * Math.exp(-RS / R)); return a * c * Math.exp(-d / R); };
+const tri = (d, lo, hi, a) => { if (d <= lo || d >= hi) return 0; const u = (d - lo) / (hi - lo); return a * (1 - Math.abs(2 * u - 1)); };
+const triU = (d, lo, hi, a) => { if (d >= hi) return 0; const L = hi - lo, u = Math.max(0, (d - lo) / L); return -a * L * (u < 0.5 ? 0.5 - u * u : (1 - u) * (1 - u)); };
+const G = (a, l) => (l === 2 ? Math.cos(a) ** 2 : (1 + Math.cos(a)) / 2), Gd = (a, l) => (l === 2 ? -Math.sin(2 * a) : -Math.sin(a) / 2);
+const wrap = (d) => d - Math.round(d);
+// state (grows by division)
+let N = START; const x = [], y = [], vx = [], vy = [], th = [], reg = [], sub = [], on = [];
+for (let i = 0; i < N; i++) { const a = 2 * Math.PI * rng.next(), r = 0.1 * Math.sqrt(rng.next()); x.push(0.5 + r * Math.cos(a)); y.push(0.5 + r * Math.sin(a)); vx.push(0); vy.push(0); th.push(2 * Math.PI * rng.next()); reg.push(i % 4); sub.push(-1); on.push(false); }
+let tex = null, lam = null; const log = [];
+function spacing() { let s = 0; for (let i = 0; i < N; i++) { let m = Infinity; for (let j = 0; j < N; j++) if (j !== i) { const d = Math.hypot(wrap(x[j] - x[i]), wrap(y[j] - y[i])); if (d < m) m = d; } s += m; } return s / N; }
+function divide(switching) {
+  const n0 = N;
+  for (let i = 0; i < n0 && N < CAP; i++) { const a = 2 * Math.PI * rng.next();
+    x.push((x[i] + 0.5 * RS * Math.cos(a) + 1) % 1); y.push((y[i] + 0.5 * RS * Math.sin(a) + 1) % 1); vx.push(0); vy.push(0); th.push(th[i]); reg.push(reg[i]); sub.push(-1); on.push(false); N++;
+    if (switching) { const K = tex[reg[i]].K, s0 = Math.floor(rng.next() * K); sub[i] = s0; sub[N - 1] = (s0 + 1) % K; on[i] = on[N - 1] = true; } }
+}
+let peakAfter = 0, speed = 0;
+for (let n = 0; n < STEPS; n++) { // bounded by STEPS
+  if (n > 0 && n % EVERY === 0 && N < CAP) {
+    const last = N * 2 >= CAP;
+    if (last && W > 0) { const sp = spacing(); lam = sp / 0.035; tex = TEX.map((name) => { const g = scaleGene(JSON.parse(fs.readFileSync(path.join(CAT, 'genes', name + '.json'))), lam); return { name, K: g.kinds, T: compile(g).T }; }); log.push({ step: n, spacing: +sp.toFixed(4), lam: +lam.toFixed(3) }); }
+    divide(last && W > 0); log.push({ step: n, N });
+  }
+  const fx = new Float64Array(N), fy = new Float64Array(N), tq = new Float64Array(N), share = BODY_N0 / N;
+  for (let i = 0; i < N; i++) for (let j = i + 1; j < N; j++) {
+    const dx = wrap(x[j] - x[i]), dy = wrap(y[j] - y[i]), d = Math.hypot(dx, dy); if (d === 0) continue;
+    let fr = (d < RS ? -S * (1 - d / RS) : 0) + share * expF(d, BR[reg[i]][reg[j]], body.table[reg[i]][reg[j]]);
+    if (on[i] && on[j] && reg[i] === reg[j]) for (const t of tex[reg[i]].T[sub[i]][sub[j]]) { // texture program: same region, both switched
+      if (d >= t.hi) continue; const F0 = tri(d, t.lo, t.hi, t.a) * W, U0 = triU(d, t.lo, t.hi, t.a) * W; let fac = 1;
+      if (t.faceA !== null || t.faceB !== null) { const b = Math.atan2(dy, dx), ai = b - th[i] - (t.faceA ?? 0), aj = b + Math.PI - th[j] - (t.faceB ?? 0), m = (t.faceA !== null) + (t.faceB !== null), lb = t.lobes || 1;
+        fac = ((t.faceA !== null ? G(ai, lb) : 0) + (t.faceB !== null ? G(aj, lb) : 0)) / m; const facD = ((t.faceA !== null ? Gd(ai, lb) : 0) + (t.faceB !== null ? Gd(aj, lb) : 0)) / m;
+        const sx = -U0 * facD * dy / (d * d) * SCALE, sy = U0 * facD * dx / (d * d) * SCALE; fx[i] += sx; fy[i] += sy; fx[j] -= sx; fy[j] -= sy;
+        if (t.faceA !== null) tq[i] -= U0 * Gd(ai, lb) / m * SCALE; if (t.faceB !== null) tq[j] -= U0 * Gd(aj, lb) / m * SCALE; }
+      if (t.align !== null) { const D = th[i] - th[j], lb = t.alobes || 2, A = (G(D - t.align, lb) + G(-D - t.align, lb)) / 2, Ad = (Gd(D - t.align, lb) - Gd(-D - t.align, lb)) / 2; tq[i] += U0 * fac * Ad * SCALE; tq[j] -= U0 * fac * Ad * SCALE; fac *= A; }
+      fr += F0 * fac;
+    }
+    const F = fr * SCALE, ux = dx / d * F, uy = dy / d * F; fx[i] += ux; fy[i] += uy; fx[j] -= ux; fy[j] -= uy;
+  }
+  let s = 0;
+  for (let i = 0; i < N; i++) { vx[i] = vx[i] * FRICTION + fx[i] * FORCE * DT; vy[i] = vy[i] * FRICTION + fy[i] * FORCE * DT; if (lam) th[i] -= ROT * DT * tq[i] * FORCE / (lam * lam);
+    x[i] = (((x[i] + vx[i] * DT) % 1) + 1) % 1; y[i] = (((y[i] + vy[i] * DT) % 1) + 1) % 1; s += Math.hypot(vx[i], vy[i]); }
+  speed = s / N; if (n > 1700) peakAfter = Math.max(peakAfter, speed);
+  if (n % 500 === 499) log.push({ step: n + 1, speed: +speed.toExponential(2) });
+}
+// readings
+const knn = (i, k, same) => { const c = []; for (let j = 0; j < N; j++) if (j !== i && (!same || reg[j] === reg[i])) c.push([Math.hypot(wrap(x[j] - x[i]), wrap(y[j] - y[i])), j]); c.sort((a, b) => a[0] - b[0]); return c.slice(0, k).map((p) => p[1]); };
+let integ = 0; for (let i = 0; i < N; i++) integ += knn(i, 6, false).filter((j) => reg[j] === reg[i]).length >= 4; integ /= N;
+const T2 = 2 * Math.PI, cx = Math.atan2(x.reduce((t, v) => t + Math.sin(T2 * v), 0), x.reduce((t, v) => t + Math.cos(T2 * v), 0)) / T2, cy = Math.atan2(y.reduce((t, v) => t + Math.sin(T2 * v), 0), y.reduce((t, v) => t + Math.cos(T2 * v), 0)) / T2;
+const layout = [0, 1, 2, 3].map((r) => { const m = [...Array(N).keys()].filter((i) => reg[i] === r); return +(m.reduce((t, i) => t + Math.hypot(wrap(x[i] - cx), wrap(y[i] - cy)), 0) / m.length).toFixed(4); });
+const sorting = W > 0 ? [0, 1, 2, 3].map((r) => { const m = [...Array(N).keys()].filter((i) => reg[i] === r); let t = 0; for (const i of m) t += knn(i, 6, true).filter((j) => sub[j] === sub[i]).length / 6; return +(t / m.length - 1 / tex[r].K).toFixed(3); }) : null;
+const res = { arm, swap: SWAP, tex: TEX, seed, W, N, lam, integrity: +integ.toFixed(3), layout, sorting, endSpeedRatio: peakAfter ? +(speed / peakAfter).toFixed(3) : null, log,
+  cells: Array.from({ length: N }, (_, i) => [+x[i].toFixed(5), +y[i].toFixed(5), reg[i], sub[i], +th[i].toFixed(3)]) };
+fs.mkdirSync(path.join(__dirname, 'out'), { recursive: true }); fs.writeFileSync(path.join(__dirname, 'out', `${arm}${SWAP ? '-swap' : ''}-s${seed}.json`), JSON.stringify(res));
+console.log(`${arm}${SWAP ? ' swap' : ''} s${seed} · N ${N} · lam ${lam && lam.toFixed(3)} · integrity ${res.integrity} · layout ${layout.join(' ')} · sorting ${sorting && sorting.join(' ')} · end/peak speed ${res.endSpeedRatio}`);

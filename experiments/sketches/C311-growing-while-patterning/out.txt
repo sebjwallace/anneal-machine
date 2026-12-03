@@ -1,0 +1,13 @@
+C311 · growing while patterning · a sheet 64 tall growing at its right edge to 64 wide, new columns copying the edge
+
+Part A · clocks (period 200, ±5%, started together, K 0.02); the tip makes F (decay length 4); a clock stops for good where F < 0.37; start 4 wide
+  a column every 20 steps (0.05 a step; predicted stripe width 5 cells): frozen columns 0 to 58 · stripes per row 12.0 · width 5.1 (CV 0.06) · straightness 1.00 · agreement between seeds 99.9%
+  a column every 10 steps (0.10 a step; predicted stripe width 10 cells): frozen columns 0 to 58 · stripes per row 7.0 · width 8.9 (CV 0.39) · straightness 0.99 · agreement between seeds 98.2%
+
+Part B · Schnakenberg spots (γ 1, about 12 cells apart) on a sheet growing from 16 to 64 columns, then 20000 steps; 5 seeds
+  fixed sheet (C306)        : spots 30, 31, 31, 28, 29 · field correlation between seeds -0.04 (thirds, first-grown → last: -0.01, -0.07, -0.04) · spots in the same place 17.1%
+  a column every 100 steps  : spots 29, 27, 28, 28, 30 · field correlation between seeds 0.13 (thirds, first-grown → last: 0.09, 0.14, 0.15) · spots in the same place 28.1% · spots during growth (width:count), seed 1: 24:1 32:1 40:1 48:8 56:14
+  a column every 500 steps  : spots 25, 26, 25, 26, 25 · field correlation between seeds 0.24 (thirds, first-grown → last: 0.17, 0.17, 0.38) · spots in the same place 38.2% · spots during growth (width:count), seed 1: 24:6 32:9 40:12 48:15 56:18
+  a column every 2000 steps : spots 26, 27, 27, 26, 26 · field correlation between seeds 0.05 (thirds, first-grown → last: -0.05, 0.00, 0.20) · spots in the same place 22.5% · spots during growth (width:count), seed 1: 24:8 32:12 40:16 48:18 56:21
+
+(30 s)

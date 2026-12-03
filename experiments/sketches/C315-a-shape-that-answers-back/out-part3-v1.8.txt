@@ -1,0 +1,5 @@
+C315 · a shape that answers back · 128 × 128 space, tissue from a disc of radius 6, Schnakenberg on the tissue only, growth every 20 steps out of spots (loop) or anywhere at the edge (control), to 3000 cells · 5 seeds
+  feed-g1   : steps 400000, 400000, 400000, 400000, 400000 · area 129, 135, 142, 134, 138 · compactness 40, 45, 43, 41, 46 (mean 43, spread 2) · arms 1, 1, 1, 1, 1 · tips 1, 1, 1, 0, 3 · spots 129, 135, 142, 134, 138 · furthest reach 8, 8, 8, 8, 8
+  feed-g2   : steps 400000, 400000, 400000, 400000, 400000 · area 116, 123, 128, 124, 124 · compactness 27, 35, 34, 31, 35 (mean 33, spread 3) · arms 1, 1, 1, 1, 1 · tips 0, 1, 0, 0, 1 · spots 116, 123, 128, 124, 124 · furthest reach 7, 7, 7, 7, 8
+
+(16 s)

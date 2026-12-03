@@ -1,0 +1,6 @@
+C364 · A-L0.2
+A-L0.2 seed 1: A 0 % · regularity ratio — (A CV undefined) · mean A–A undefined · A with an A neighbour — · u values 0 undecided
+A-L0.2 seed 2: A 0 % · regularity ratio — (A CV undefined) · mean A–A undefined · A with an A neighbour — · u values 0 undecided
+A-L0.2 seed 3: A 0 % · regularity ratio — (A CV undefined) · mean A–A undefined · A with an A neighbour — · u values 0 undecided
+A-L0.2 seed 4: A 0 % · regularity ratio — (A CV undefined) · mean A–A undefined · A with an A neighbour — · u values 0 undecided
+time 10 s

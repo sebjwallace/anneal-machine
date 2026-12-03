@@ -1,0 +1,5 @@
+C360 · l0.1-mixed · λ 0.1 · table 2 · 60×2, 40×3, 30×4, 24×5
+l0.1-mixed   table 2 start 1: CAP     3000 · main body 100 % · overlap 0.01 · kind radii 0.299 0.292 0.308 0.310 · shape radii (stick tri sq pent) 0.292 0.329 0.276 0.307
+l0.1-mixed   table 2 start 2: CAP     3000 · main body 100 % · overlap 0.03 · kind radii 0.311 0.288 0.311 0.310 · shape radii (stick tri sq pent) 0.302 0.320 0.275 0.316
+  repeatability: kinds 0.20 · shapes 1.00 · species {"2":[0,3],"3":[1,2,3],"4":[1,1,1,2],"5":[2,2,3,0,0]}
+time 322 s

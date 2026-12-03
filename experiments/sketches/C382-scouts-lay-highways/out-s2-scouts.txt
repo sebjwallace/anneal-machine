@@ -1,0 +1,1 @@
+s2 scouts · connections on a layer unit 0.929 · angle error 13.83° · median path 33 sp · median steps 64 · edge 0.002 · on trace 0.846 · bundling 1.55 sp · total steps 16665 · scout success 0.774

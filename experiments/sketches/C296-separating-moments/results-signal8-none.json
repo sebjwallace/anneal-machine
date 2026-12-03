@@ -1,0 +1,25 @@
+{
+ "RUN": "signal8-none",
+ "offset": 2.6494577715629894,
+ "leftover": {
+  "before": 0.030358479817708332,
+  "beforeModules": 6.954166666666667,
+  "after": 0.004569905598958333,
+  "afterModules": 0.20833333333333334
+ },
+ "routes": {
+  "same": 2466,
+  "partner": 5,
+  "other": 1228
+ },
+ "evenness": {
+  "pairs": 1602,
+  "mean": 2.308988764044944,
+  "atLeast4": 280,
+  "atLeast8": 78
+ },
+ "recall": {
+  "partner": 0,
+  "other": 0.004158266129032257
+ }
+}

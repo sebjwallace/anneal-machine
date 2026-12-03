@@ -114,3 +114,38 @@ so it stays small and general.
 - **How frames are held** differs between C165 and C166 (by the clock) and everything before (as a state).
 - **The procedure never let go** when finished in C165 and C166. Letting go by competition was added in C167.
 - **Bindings outlive the run that made them** (C167). C168 added latches as held activity. Bindings formed during learning (the store) are still all lasting.
+
+
+## The substrate line (C281 onwards)
+
+Added 2 December 2026 at the owner's request, with a `disclosures.md` in each experiment. Running total of what the
+substrate experiments give rather than the substrate doing it.
+
+| Crutch | Kind | Where | Since | Status |
+|---|---|---|---|---|
+| **Module-level "lit" (12 of 16 cells on at once) computed by the code drives growth and pruning** | Doing the thinking | C283 to C288 | C283 | **removed in C294** (per-cell growth, per-gate pruning; results held) |
+| **Growth's choice of source among co-lit modules, made by the code** | Doing the thinking | C285 to C288 | C285 | **narrowed in C294** to a partner search: a random source cell that is on with its block gate open |
+| **The sheet wiped clean between episodes** | By hand | C283 to C286, C289, C294 | C283 | **in**: C294 showed it carries real weight (without it, recall fails); **C296: replaceable** by tiring (most of the result) or a strong broadcast restraint at input (all of it; itself a crutch); **replaced by tiring from C297** |
+| **The world encoder: things assigned to scattered modules, shown by holding** | Encoder | C284 to C288 | C284 | **in** |
+| **Fixed hierarchy of blocks and fully wired 4 × 4 modules** | Architecture | C281 to C288 | C281 | **in** |
+| **Bundles of 6 needing 3, one source module per slot** | Architecture | C281 Part 3 to C288 | C281 | **in** |
+| **Pruning deletes routes** (rather than letting them go cold) | By hand | C283 to C288 | C283 | **in**; against the owner's "nothing breaks" |
+| **Self-balancing's settings and target** | Architecture | C286 to C288 | C286 | **in**; target from arithmetic (the world's level); **C298: the fixed single target made optional** (each cell's own, drifting with its history) |
+| **Learning windows of 30 sweeps at rest** | By hand | C288 | C288 | **in** (that experiment) |
+| **Module onsets computed by the code drive the succession rule** | Doing the thinking | C289 | C289 | **in** |
+| **Succession decisions applied at the end of each episode** | By hand | C289 | C289 | **in** |
+| **Region-level discomfort signal computed by the code and broadcast (modulation)** | Doing the thinking | C291, C292 | C291 | **replaced in C293** by module-level signals along the wiring |
+| **Module-level discomfort computed by the code, sent along bundles (modulation)** | Doing the thinking | C293, C295 | C293 | **in** |
+| **Number of routes set by hand** | By hand | C282 | C282 | **removed in C283** (settled by growth and pruning) |
+| **Random growth** | By hand | C283, C284 | C283 | **removed in C285** (growth follows co-activity) |
+| **Partner search for growth: a random source cell that is on with its block gate open, picked by the code** | Doing the thinking | C294, C296 | C294 | **in** |
+| **Broadcast restraint on all free cells while a new input is held (the code knows when input arrives)** | By hand | C296 | C296 | **in** (that experiment's signal arm); a gentler wipe |
+| **Neighbourhood average of activity (5 × 5 modules) computed by the code, pulling set points (shared normals)** | Doing the thinking | C300 | C300 | **in** (stands for something diffusing through the sheet) |
+| **A region planted dead by hand (cells off, targets and averages 0, offsets left)** | By hand | C300 | C300 | **in** (that experiment's condition) |
+| **Bundles of 6 from one source module given by hand** | Architecture | C281 Part 3 to C301 | C281 | **removed in C302** (single links grow and gather into bundles by selection) |
+| **Silent padding cells so a long gate opens at 3 real sources** | By hand (implementation) | C302, C303 | C302 | **in** |
+| **Self-balancing's target (a chosen activity level)** | By hand | C275 to C302 | C275 | **replaced in C303** (energy arms) by an energy budget: activity follows supply |
+| **The energy rule's constants (costs, excitability scale)** | Architecture | C303 | C303 | **in** |
+| **Free movement for lopsided preferences (nothing pays for a move)** | By hand | C317, C318 | C317 | **in** |
+| **Cohesion set by hand (each kind's liking for its own kind)** | By hand | C318 | C318 | **in** (adaptive preferences proposed) |
+| **Wiring forces' terms and constants (distance profile, wire cost, crowding, cooperation weight) and the type table** | By hand | C320 | C320 | **in** |

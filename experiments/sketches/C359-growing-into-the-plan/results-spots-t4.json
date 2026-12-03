@@ -1,0 +1,32 @@
+{
+ "arm": "spots",
+ "table": 4,
+ "placement": 0.835,
+ "spacing": 0.0048286465164417355,
+ "texture": [
+  {
+   "clusters": 7,
+   "mean": 13,
+   "roundness": 0.16762951475088322
+  },
+  {
+   "clusters": 8,
+   "mean": 11.375,
+   "roundness": 0.22219512535734756
+  },
+  {
+   "clusters": 7,
+   "mean": 14.285714285714286,
+   "roundness": 0.2762448345298248
+  },
+  {
+   "clusters": 5,
+   "mean": 19,
+   "roundness": 0.1718395802579273
+  }
+ ],
+ "seconds": [
+  54.282,
+  48.632
+ ]
+}

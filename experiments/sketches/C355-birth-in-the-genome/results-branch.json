@@ -1,0 +1,63 @@
+{
+ "genome": "branch",
+ "steps": 1289,
+ "total": 378,
+ "overlap": false,
+ "meanSpread": 0.23788906231216256,
+ "ringShare": 0,
+ "filledShare": 0,
+ "lineages": [
+  {
+   "size": 63,
+   "walls": 62,
+   "spread": 0.2820465744000828,
+   "round": 0.10273417527483358,
+   "filled": true
+  },
+  {
+   "size": 63,
+   "walls": 62,
+   "spread": 0.21059724565469545,
+   "round": -0.08159715949724539,
+   "filled": true
+  },
+  {
+   "size": 63,
+   "walls": 62,
+   "spread": 0.21666852742869194,
+   "round": 0.05880003625442662,
+   "filled": true
+  },
+  {
+   "size": 63,
+   "walls": 62,
+   "spread": 0.19703685964155956,
+   "round": 0.14843828226919706,
+   "filled": true
+  },
+  {
+   "size": 63,
+   "walls": 62,
+   "spread": 0.27311930010087626,
+   "round": 0.11794077867252648,
+   "filled": true
+  },
+  {
+   "size": 63,
+   "walls": 62,
+   "spread": 0.24786586664706914,
+   "round": -0.09858836861969734,
+   "filled": true
+  }
+ ],
+ "birth": [
+  {
+   "kids": 2,
+   "beta": 0,
+   "spread": 60,
+   "turn": 0,
+   "child": 0
+  }
+ ],
+ "seconds": 1.813
+}

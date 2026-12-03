@@ -1,0 +1,6 @@
+C345 · t4-f0.06 · tiers 4 · far push 0.06 · personal space 5 inside 0.035 · 400 particles, 4 kinds
+t4-f0.06 seed 1: settled 1165 · final speed 2.0 % · units 21 (mean 19.0, largest 26) · close 7.8 (max 17) · empty 0.00 · bodies 1 [53]
+t4-f0.06 seed 2: settled 1715 · final speed 2.0 % · units 22 (mean 18.2, largest 26) · close 10.5 (max 21) · empty 0.00 · bodies 1 [52]
+t4-f0.06 seed 3: settled 1041 · final speed 2.0 % · units 23 (mean 17.4, largest 26) · close 9.2 (max 18) · empty 0.00 · bodies 1 [53]
+t4-f0.06 seed 4: settled 1234 · final speed 2.0 % · units 23 (mean 17.4, largest 26) · close 10.6 (max 21) · empty 0.00 · bodies 1 [50]
+time 81 s

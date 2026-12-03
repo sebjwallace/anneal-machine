@@ -1,0 +1,18 @@
+s2 QP-k2 β20 r3 · P order 1 period 39 (38,39,39) · Q order 0.684 period 29 (28,29,30,27) · lock 27>25 null 25>27 null · runaway false · events 51 · in order A 0.46 · B
+s2 PQ-k0 β20 r2 · P order 0.98 period 39 (38,40,39) · Q order 0.96 period 41 (41,41,41,41) · lock 27>25 0.656 25>27 0.787 · runaway false · events 153 · in order A 0.55
+s2 PQ-k0 β20 r1 · P order 0.939 period 43 (42,43,43) · Q order 0.768 period 40 (40,40,31,41) · lock 27>25 0.391 25>27 0.764 · runaway false · events 176 · in order A 0.
+s2 QP-k20 β20 r3 · P order 0.731 period 38 (39,38,38) · Q order 0.954 period 41 (41,41,41,41) · lock 27>25 0.611 25>27 0.765 · runaway false · events 119 · in order A 0
+s2 QP-k5 β20 r3 · P order 0.714 period 38 (24,38,38) · Q order 1 period null (,,,) · lock 27>25 null 25>27 null · runaway false · events 10 · in order A 0.444 · B 0 ·
+s2 QP-k5 β20 r2 · P order 0.816 period 39 (38,39,39) · Q order 0.99 period 41 (41,41,41,41) · lock 27>25 0.449 25>27 0.678 · runaway false · events 175 · in order A 0.5
+s2 QP-k5 β20 r1 · P order 0.81 period 40 (39,42,40) · Q order 0.969 period 41 (41,42,41,41) · lock 27>25 0.815 25>27 0.883 · runaway false · events 161 · in order A 0.4
+s2 QP-k10 β20 r1 · P order 0.818 period 37 (36,37,40) · Q order 0.989 period 41 (41,41,41,41) · lock 27>25 0.83 25>27 0.778 · runaway false · events 174 · in order A 0.
+s2 PQ-k0 β20 r3 · P order 0.729 period 39 (38,39,39) · Q order 0.299 period 21 (21,21,21,21) · lock 27>25 0.067 25>27 0.877 · runaway false · events 245 · in order A 0.
+s2 QP-k20 β20 r2 · P order 0.806 period 39 (38,39,39) · Q order 1 period 41 (41,41,41,41) · lock 27>25 0.866 25>27 0.863 · runaway false · events 170 · in order A 0.42 
+s2 QP-k2 β20 r1 · P order 0.96 period 42 (42,42,41) · Q order 0.882 period 41 (41,41,41,41) · lock 27>25 0.537 25>27 0.941 · runaway false · events 154 · in order A 0.5
+s2 PQ-k20 β20 r1 · P order 0.803 period 39 (38,39,39) · Q order 0.297 period 20 (21,20,20,20) · lock 27>25 0.127 25>27 0.831 · runaway false · events 263 · in order A 0
+s2 QP-k20 β20 r1 · P order 0.761 period 38 (38,38,39) · Q order 0.969 period 42 (42,42,41,41) · lock 27>25 0.707 25>27 0.835 · runaway false · events 169 · in order A 0
+s2 QP-k10 β20 r3 · P order 0.758 period 39 (39,39,39) · Q order 0.958 period 41 (41,41,41,41) · lock 27>25 0.627 25>27 0.795 · runaway false · events 163 · in order A 0
+s2 PQ-k20 β20 r2 · P order 0.717 period 38 (33,39,38) · Q order 0.585 period 13 (12,13,14,13) · lock 27>25 0.053 25>27 0.21 · runaway false · events 289 · in order A 0.
+s2 QP-k10 β20 r2 · P order 0.824 period 39 (38,39,39) · Q order 0.949 period 41 (41,41,41,41) · lock 27>25 0.754 25>27 0.801 · runaway false · events 175 · in order A 0
+s2 PQ-k20 β20 r3 · P order 0.658 period 39 (28,39,39) · Q order 0.402 period 20 (20,21,20,20) · lock 27>25 0.024 25>27 0.484 · runaway false · events 267 · in order A 0
+s2 QP-k2 β20 r2 · P order 0.877 period 39 (37,39,39) · Q order 0.611 period 23 (23,23,23,23) · lock 27>25 0.14 25>27 0.414 · runaway false · events 203 · in order A 0.3

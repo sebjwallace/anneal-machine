@@ -1,0 +1,10 @@
+C354 · shells · 1113 steps · 420 particles · overlap true · 2 s
+  g0: born 20 · frozen 20 · freezes from 157 to 901 · spacing 0.157
+  g1: born 80 · frozen 80 · freezes from 241 to 1041 · spacing 0.055
+  g2: born 320 · frozen 320 · freezes from 308 to 1111 · spacing 0.032
+  g0–g0: −0.30 0.030–0.300
+  g0–g1: −0.50 0.030–0.060, +0.50 0.060–0.150
+  g0–g2: none
+  g1–g1: −0.20 0.030–0.060
+  g1–g2: −0.50 0.030–0.040, +0.50 0.040–0.075
+  g2–g2: −0.20 0.030–0.050

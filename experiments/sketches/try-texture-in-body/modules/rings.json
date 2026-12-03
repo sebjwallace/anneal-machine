@@ -1,0 +1,1 @@
+{ "name": "rings", "found": "C351, side-sensing (one-sided facing at 90°)", "kinds": 1, "count": 100, "terms": [[[{"shape": "tri", "a": 1, "lo": 0.035, "hi": 0.1, "sense": 90}]]], "personal": { "strength": 5, "radius": 0.035 }, "steps": 3000 }

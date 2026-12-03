@@ -1,0 +1,15 @@
+C300 · shared normals · condition dead (offset speed 0.05, drift 0.0003) · share w 0.5 (target towards 0.5 × own average + 0.5 × the 5 × 5 modules' average) · plain substrate, no input · settle 8000 (fixed set points), then 30000 · top-left quarter planted dead at the end of the settle (cells off, targets 0)
+   3000: top-left quarter activity 0.0113 target 0.0080 | rest activity 0.0487 target 0.0421 | rings 1–8 activity 0.015 0.004 0.015 0.012 0.008 0.011 0.000 0.055
+   6000: top-left quarter activity 0.0017 target 0.0054 | rest activity 0.0227 target 0.0313 | rings 1–8 activity 0.000 0.000 0.000 0.006 0.000 0.000 0.019 0.000
+   9000: top-left quarter activity 0.0078 target 0.0081 | rest activity 0.0397 target 0.0348 | rings 1–8 activity 0.030 0.000 0.005 0.000 0.000 0.000 0.000 0.000
+  12000: top-left quarter activity 0.0061 target 0.0076 | rest activity 0.0333 target 0.0344 | rings 1–8 activity 0.011 0.017 0.000 0.000 0.000 0.000 0.000 0.000
+  15000: top-left quarter activity 0.0061 target 0.0080 | rest activity 0.0345 target 0.0336 | rings 1–8 activity 0.007 0.013 0.010 0.000 0.000 0.000 0.000 0.000
+  18000: top-left quarter activity 0.0069 target 0.0074 | rest activity 0.0356 target 0.0359 | rings 1–8 activity 0.015 0.013 0.005 0.000 0.000 0.000 0.000 0.000
+  21000: top-left quarter activity 0.0087 target 0.0086 | rest activity 0.0312 target 0.0329 | rings 1–8 activity 0.026 0.004 0.005 0.006 0.000 0.000 0.000 0.000
+  24000: top-left quarter activity 0.0080 target 0.0088 | rest activity 0.0344 target 0.0338 | rings 1–8 activity 0.015 0.008 0.016 0.000 0.000 0.000 0.000 0.000
+  27000: top-left quarter activity 0.0081 target 0.0087 | rest activity 0.0312 target 0.0321 | rings 1–8 activity 0.013 0.017 0.004 0.006 0.000 0.000 0.000 0.000
+  30000: top-left quarter activity 0.0130 target 0.0117 | rest activity 0.0356 target 0.0337 | rings 1–8 activity 0.032 0.018 0.006 0.006 0.000 0.000 0.000 0.000
+
+sealed at the end (target below 0.001, never on in the last 5000): 175 of 4096 · top-left quarter 175 of 1024 · rest 0 of 3072
+activity: whole run 0.0280, last 5000 0.0280 · quarters' mean pairwise correlation 0.17
+planted quarter, rings 1 (border) to 8 (corner): first window above 0.01 at 50, 1600, 50, 750, 350, 2800, 4650, 2150 sweeps

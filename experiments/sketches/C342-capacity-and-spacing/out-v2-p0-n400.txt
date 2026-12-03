@@ -1,0 +1,6 @@
+C342 · capacity 2 · long push 0 · 400 particles, 4 kinds, bias 0.3, range 0.1
+v 2 push 0 N 400 seed 1: CAP     3000 · components 31 (mean 8.9, largest 26) · rings 25 · cycles 25 · spacing 0.122 (variation 0.26) · bonds per particle 1.61
+v 2 push 0 N 400 seed 2: CAP     3000 · components 36 (mean 7.7, largest 22) · rings 24 · cycles 24 · spacing 0.110 (variation 0.27) · bonds per particle 1.63
+v 2 push 0 N 400 seed 3: CAP     3000 · components 24 (mean 13.1, largest 42) · rings 24 · cycles 24 · spacing 0.137 (variation 0.22) · bonds per particle 1.83
+v 2 push 0 N 400 seed 4: CAP     3000 · components 32 (mean 8.2, largest 27) · rings 38 · cycles 38 · spacing 0.122 (variation 0.27) · bonds per particle 1.72
+time 90 s

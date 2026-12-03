@@ -1,0 +1,490 @@
+[
+ {
+  "world": 3,
+  "seed": 1,
+  "tables": "sol800",
+  "tailContacts": 0.99,
+  "headNeighbours": 74.91,
+  "tailNeighbours": 18.54,
+  "alignment": 0.9389940623008824,
+  "tailsBuried": 1,
+  "headsWet": 1,
+  "M": [
+   [
+    -0.2,
+    0,
+    -0.6,
+    0.5
+   ],
+   [
+    0,
+    0,
+    0.5,
+    -0.4
+   ],
+   [
+    -0.6,
+    0.5,
+    1,
+    -0.8
+   ],
+   [
+    0.5,
+    -0.4,
+    -0.8,
+    0
+   ]
+  ],
+  "species": {
+   "1": [
+    3
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 3000,
+  "settled": false,
+  "assemblies": 900,
+  "clusters": 10,
+  "largest": 366,
+  "inClusters": 0.9966666666666667,
+  "contacts": 39.724444444444444,
+  "regularity": 0.025161955459365976
+ },
+ {
+  "world": 3,
+  "seed": 2,
+  "tables": "sol800",
+  "tailContacts": 0.98,
+  "headNeighbours": 78.66,
+  "tailNeighbours": 20.18,
+  "alignment": 0.8245325433632378,
+  "tailsBuried": 1,
+  "headsWet": 1,
+  "M": [
+   [
+    -0.2,
+    0,
+    -0.6,
+    0.5
+   ],
+   [
+    0,
+    0,
+    0.5,
+    -0.4
+   ],
+   [
+    -0.6,
+    0.5,
+    1,
+    -0.8
+   ],
+   [
+    0.5,
+    -0.4,
+    -0.8,
+    0
+   ]
+  ],
+  "species": {
+   "1": [
+    3
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 3000,
+  "settled": false,
+  "assemblies": 900,
+  "clusters": 7,
+  "largest": 824,
+  "inClusters": 0.9933333333333333,
+  "contacts": 41.34222222222222,
+  "regularity": 0.012392258715646365
+ },
+ {
+  "world": 3,
+  "seed": 3,
+  "tables": "sol800",
+  "tailContacts": 0.95,
+  "headNeighbours": 70.74,
+  "tailNeighbours": 20.44,
+  "alignment": 0.900564846119736,
+  "tailsBuried": 1,
+  "headsWet": 1,
+  "M": [
+   [
+    -0.2,
+    0,
+    -0.6,
+    0.5
+   ],
+   [
+    0,
+    0,
+    0.5,
+    -0.4
+   ],
+   [
+    -0.6,
+    0.5,
+    1,
+    -0.8
+   ],
+   [
+    0.5,
+    -0.4,
+    -0.8,
+    0
+   ]
+  ],
+  "species": {
+   "1": [
+    3
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 3000,
+  "settled": false,
+  "assemblies": 900,
+  "clusters": 10,
+  "largest": 790,
+  "inClusters": 0.9966666666666667,
+  "contacts": 37.117777777777775,
+  "regularity": 0.03223494469213617
+ },
+ {
+  "world": 3,
+  "seed": 4,
+  "tables": "sol800",
+  "tailContacts": 0.98,
+  "headNeighbours": 87.55,
+  "tailNeighbours": 20.95,
+  "alignment": 0.8762122191279784,
+  "tailsBuried": 1,
+  "headsWet": 1,
+  "M": [
+   [
+    -0.2,
+    0,
+    -0.6,
+    0.5
+   ],
+   [
+    0,
+    0,
+    0.5,
+    -0.4
+   ],
+   [
+    -0.6,
+    0.5,
+    1,
+    -0.8
+   ],
+   [
+    0.5,
+    -0.4,
+    -0.8,
+    0
+   ]
+  ],
+  "species": {
+   "1": [
+    3
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 3000,
+  "settled": false,
+  "assemblies": 900,
+  "clusters": 9,
+  "largest": 579,
+  "inClusters": 1,
+  "contacts": 44.528888888888886,
+  "regularity": 0.02503088892402174
+ },
+ {
+  "world": 4,
+  "seed": 1,
+  "tables": "sol800",
+  "tailContacts": 0.9733333333333334,
+  "headNeighbours": 63.78666666666667,
+  "tailNeighbours": 16.69333333333333,
+  "alignment": 0.7359256987557595,
+  "tailsBuried": 1,
+  "headsWet": 1,
+  "M": [
+   [
+    -0.2,
+    0,
+    -0.6,
+    0.5
+   ],
+   [
+    0,
+    0,
+    0.5,
+    -0.4
+   ],
+   [
+    -0.6,
+    0.5,
+    1,
+    -0.8
+   ],
+   [
+    0.5,
+    -0.4,
+    -0.8,
+    0
+   ]
+  ],
+  "species": {
+   "1": [
+    3
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 3000,
+  "settled": false,
+  "assemblies": 875,
+  "clusters": 3,
+  "largest": 848,
+  "inClusters": 0.9977142857142857,
+  "contacts": 32.67885714285714,
+  "regularity": 0.012056432665040192
+ },
+ {
+  "world": 4,
+  "seed": 2,
+  "tables": "sol800",
+  "tailContacts": 0.9733333333333334,
+  "headNeighbours": 65.26666666666667,
+  "tailNeighbours": 16.16,
+  "alignment": 0.8144997759760847,
+  "tailsBuried": 1,
+  "headsWet": 1,
+  "M": [
+   [
+    -0.2,
+    0,
+    -0.6,
+    0.5
+   ],
+   [
+    0,
+    0,
+    0.5,
+    -0.4
+   ],
+   [
+    -0.6,
+    0.5,
+    1,
+    -0.8
+   ],
+   [
+    0.5,
+    -0.4,
+    -0.8,
+    0
+   ]
+  ],
+  "species": {
+   "1": [
+    3
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 3000,
+  "settled": false,
+  "assemblies": 875,
+  "clusters": 7,
+  "largest": 844,
+  "inClusters": 0.9954285714285714,
+  "contacts": 34.304,
+  "regularity": 0.00996878317560888
+ },
+ {
+  "world": 4,
+  "seed": 3,
+  "tables": "sol800",
+  "tailContacts": 1,
+  "headNeighbours": 60.92,
+  "tailNeighbours": 16.626666666666665,
+  "alignment": 0.8211320013845359,
+  "tailsBuried": 1,
+  "headsWet": 1,
+  "M": [
+   [
+    -0.2,
+    0,
+    -0.6,
+    0.5
+   ],
+   [
+    0,
+    0,
+    0.5,
+    -0.4
+   ],
+   [
+    -0.6,
+    0.5,
+    1,
+    -0.8
+   ],
+   [
+    0.5,
+    -0.4,
+    -0.8,
+    0
+   ]
+  ],
+  "species": {
+   "1": [
+    3
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 3000,
+  "settled": false,
+  "assemblies": 875,
+  "clusters": 1,
+  "largest": 872,
+  "inClusters": 0.9965714285714286,
+  "contacts": 29.60457142857143,
+  "regularity": 0.01610783848190984
+ },
+ {
+  "world": 4,
+  "seed": 4,
+  "tables": "sol800",
+  "tailContacts": 1,
+  "headNeighbours": 62.333333333333336,
+  "tailNeighbours": 19.213333333333335,
+  "alignment": 0.6427805434643978,
+  "tailsBuried": 1,
+  "headsWet": 1,
+  "M": [
+   [
+    -0.2,
+    0,
+    -0.6,
+    0.5
+   ],
+   [
+    0,
+    0,
+    0.5,
+    -0.4
+   ],
+   [
+    -0.6,
+    0.5,
+    1,
+    -0.8
+   ],
+   [
+    0.5,
+    -0.4,
+    -0.8,
+    0
+   ]
+  ],
+  "species": {
+   "1": [
+    3
+   ],
+   "3": [
+    0,
+    1,
+    2
+   ],
+   "4": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "steps": 3000,
+  "settled": false,
+  "assemblies": 875,
+  "clusters": 6,
+  "largest": 838,
+  "inClusters": 0.9954285714285714,
+  "contacts": 31.739428571428572,
+  "regularity": 0.0019627344625028046
+ }
+]

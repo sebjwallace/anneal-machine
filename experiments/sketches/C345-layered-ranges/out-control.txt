@@ -1,0 +1,6 @@
+C345 · control · tiers 4 · far push 0.03 · personal space 1 inside 0.03 · 400 particles, 4 kinds
+control  seed 1: settled 1235 · final speed 2.0 % · units 23 (mean 17.4, largest 25) · close 13.1 (max 24) · empty 0.00 · bodies 1 [48]
+control  seed 2: settled 1043 · final speed 2.0 % · units 23 (mean 17.4, largest 26) · close 16.5 (max 25) · empty 0.00 · bodies 1 [38]
+control  seed 3: settled  793 · final speed 2.0 % · units 23 (mean 17.4, largest 24) · close 14.1 (max 23) · empty 0.00 · bodies 1 [45]
+control  seed 4: settled  515 · final speed 2.0 % · units 23 (mean 17.4, largest 25) · close 16.5 (max 24) · empty 0.00 · bodies 1 [40]
+time 60 s

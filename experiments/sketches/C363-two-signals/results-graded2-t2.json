@@ -1,0 +1,36 @@
+{
+ "capKind": 0,
+ "capOffset": 0.68862408848993,
+ "frontBack": 0.38870980443627773,
+ "separation": null,
+ "kindCounts": [
+  400,
+  0,
+  0,
+  0
+ ],
+ "arm": "graded2",
+ "table": 2,
+ "coreKind": 1,
+ "refused": 308142,
+ "outside": 0,
+ "R2": 0.42407650675480774,
+ "binMeans": [
+  99.6,
+  64.7,
+  47.9,
+  51.5,
+  null,
+  null,
+  23.6,
+  23.5,
+  15,
+  null
+ ],
+ "bandMatch": null,
+ "clusters": 14,
+ "seconds": [
+  71.478,
+  87.09
+ ]
+}

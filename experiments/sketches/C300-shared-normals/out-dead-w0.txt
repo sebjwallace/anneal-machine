@@ -1,0 +1,15 @@
+C300 · shared normals · condition dead (offset speed 0.05, drift 0.0003) · share w 0 (target towards 1 × own average + 0 × the 5 × 5 modules' average) · plain substrate, no input · settle 8000 (fixed set points), then 30000 · top-left quarter planted dead at the end of the settle (cells off, targets 0)
+   3000: top-left quarter activity 0.0061 target 0.0028 | rest activity 0.0408 target 0.0371 | rings 1–8 activity 0.011 0.000 0.005 0.006 0.008 0.000 0.000 0.055
+   6000: top-left quarter activity 0.0017 target 0.0020 | rest activity 0.0275 target 0.0299 | rings 1–8 activity 0.000 0.004 0.005 0.000 0.000 0.000 0.000 0.000
+   9000: top-left quarter activity 0.0017 target 0.0017 | rest activity 0.0438 target 0.0400 | rings 1–8 activity 0.000 0.000 0.000 0.006 0.000 0.011 0.000 0.000
+  12000: top-left quarter activity 0.0026 target 0.0021 | rest activity 0.0219 target 0.0294 | rings 1–8 activity 0.007 0.000 0.000 0.000 0.008 0.000 0.000 0.000
+  15000: top-left quarter activity 0.0023 target 0.0020 | rest activity 0.0437 target 0.0382 | rings 1–8 activity 0.006 0.000 0.005 0.000 0.000 0.000 0.000 0.000
+  18000: top-left quarter activity 0.0009 target 0.0013 | rest activity 0.0267 target 0.0325 | rings 1–8 activity 0.000 0.004 0.000 0.000 0.000 0.000 0.000 0.000
+  21000: top-left quarter activity 0.0032 target 0.0026 | rest activity 0.0336 target 0.0325 | rings 1–8 activity 0.004 0.000 0.005 0.006 0.000 0.000 0.014 0.000
+  24000: top-left quarter activity 0.0011 target 0.0017 | rest activity 0.0327 target 0.0326 | rings 1–8 activity 0.000 0.000 0.000 0.000 0.008 0.000 0.004 0.000
+  27000: top-left quarter activity 0.0034 target 0.0026 | rest activity 0.0346 target 0.0332 | rings 1–8 activity 0.007 0.000 0.005 0.000 0.000 0.000 0.000 0.054
+  30000: top-left quarter activity 0.0008 target 0.0015 | rest activity 0.0329 target 0.0325 | rings 1–8 activity 0.000 0.000 0.000 0.006 0.000 0.000 0.000 0.000
+
+sealed at the end (target below 0.001, never on in the last 5000): 1119 of 4096 · top-left quarter 849 of 1024 · rest 270 of 3072
+activity: whole run 0.0260, last 5000 0.0245 · quarters' mean pairwise correlation 0.24
+planted quarter, rings 1 (border) to 8 (corner): first window above 0.01 at 50, 3550, 50, 750, 350, 7000, 20900, 2150 sweeps

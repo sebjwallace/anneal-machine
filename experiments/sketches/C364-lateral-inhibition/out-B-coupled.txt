@@ -1,0 +1,6 @@
+C364 · B-coupled · L 0.075
+B-coupled seed 1: A 20 % · regularity ratio 2.66 (A CV 0.19) · mean A–A 0.079 · clusters 7 · A per cluster 6,18,24,23,2,1,2
+B-coupled seed 2: A 19 % · regularity ratio 2.70 (A CV 0.18) · mean A–A 0.080 · clusters 4 · A per cluster 31,3,18,21
+B-coupled seed 3: A 20 % · regularity ratio 2.86 (A CV 0.18) · mean A–A 0.079 · clusters 8 · A per cluster 23,4,30,5,6,5,2,2
+B-coupled seed 4: A 21 % · regularity ratio 3.21 (A CV 0.15) · mean A–A 0.075 · clusters 7 · A per cluster 34,2,5,7,13,16,5
+time 67 s

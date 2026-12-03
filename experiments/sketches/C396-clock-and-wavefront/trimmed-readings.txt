@@ -1,0 +1,9 @@
+Added after seeing results: stripes with mean position 20 to 85 cells only (start blob and end excluded)
+T150-K0.05-s1: stripes 42 · size CV 0.20 · full width 0.88
+T150-K0.05-s2: stripes 43 · size CV 0.39 · full width 0.88
+T300-K0.05-s1: stripes 22 · size CV 0.07 · full width 0.91
+T300-K0.05-s2: stripes 20 · size CV 0.05 · full width 1.00
+T600-K0.05-s1: stripes 10 · size CV 0.03 · full width 0.90
+T600-K0.05-s2: stripes 10 · size CV 0.03 · full width 1.00
+T300-K0-s1: stripes 18 · size CV 0.58 · full width 0.78
+T300-K0-s2: stripes 22 · size CV 0.95 · full width 0.36

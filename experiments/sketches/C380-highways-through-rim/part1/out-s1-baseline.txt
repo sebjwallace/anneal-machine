@@ -1,0 +1,1 @@
+s1 baseline · edge 0.015 · rim 0.487 · median path 9.5 sp · specificity 0.93 (chance 0.737) · top two 0.316 · units 19 · tips 57 · connected 1 · target rank 1/2/3/4+ 9/21/13/14 · median tortuosity 1.06 · pairs 33 (both ways 9) · units touched 19/19 · crossings 67 of 268 nearby thread pairs

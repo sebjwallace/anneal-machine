@@ -1,0 +1,1 @@
+C362 · graded · table 4 · core kind 1 · outside 0 · refused 146012 · coordination R² 0.84 · cluster size by signal (low → high) 56.2 55.5 51.6 37.7 32.1 37  21.2 21.1 20.9 · 74 + 57 s

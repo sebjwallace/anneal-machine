@@ -1,0 +1,1 @@
+{ "name": "spots", "found": "C359, spots rule (rescaled to personal space 0.035)", "kinds": 1, "count": 100, "terms": [[[{"shape": "tri", "a": 1, "lo": 0.035, "hi": 0.0875}, {"shape": "tri", "a": -0.5, "lo": 0.0875, "hi": 0.175}]]], "personal": { "strength": 5, "radius": 0.035 }, "steps": 3000 }

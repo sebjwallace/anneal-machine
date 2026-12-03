@@ -1,0 +1,11 @@
+C295 · modulation on a learned substrate · rebuilding C294's wipe-pairs (local learning, 1200 episodes)
+  1200: gates 4643 · modules lit per episode 10.1 · mean offset 2.74 · routes (gates) partner 2018, same 1983, other 642
+rebuilt: gates 4643 · partner 2018, same 1983, other 642 (C294's wipe-pairs: 2,018, 1,983, 642)
+
+gain 0   : single recall partner 20.3% (in 24 of 64) / others 0.1% | two cues: both partners 2, one 12, none 18 (of 32), other things active 0.0 | rest: activations 44, things active at once 2.47, replay partner 84% / others 5.6%
+gain 0.05: single recall partner 18.8% (in 22 of 64) / others 0.0% | two cues: both partners 1, one 11, none 20 (of 32), other things active 0.0 | rest: activations 49, things active at once 1.69, replay partner 90% / others 4.0%
+gain 0.1 : single recall partner 20.3% (in 24 of 64) / others 0.4% | two cues: both partners 1, one 11, none 20 (of 32), other things active 0.2 | rest: activations 57, things active at once 1.19, replay partner 88% / others 3.6%
+gain 0.2 : single recall partner 22.3% (in 27 of 64) / others 3.0% | two cues: both partners 1, one 12, none 19 (of 32), other things active 1.5 | rest: activations 72, things active at once 0.71, replay partner 83% / others 1.4%
+gain 0.4 : single recall partner 27.3% (in 32 of 64) / others 4.5% | two cues: both partners 4, one 13, none 15 (of 32), other things active 1.8 | rest: activations 95, things active at once 0.67, replay partner 68% / others 2.3%
+
+(304 s)

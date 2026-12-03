@@ -1,0 +1,7 @@
+C312 · growth and organisers · C311 Part B's growing sheet (16 → 64 columns, then 20000 steps) · C307's horizontal organiser D (gradient B's band boundaries), activator + 0.2 × D (capped) · 5 seeds
+  fixed sheet with D                        : spots 20, 24, 26, 23, 20 · field correlation between seeds 0.20 (range 0.01–0.32; thirds along x 0.15, 0.26, 0.20) · spots in the same place 25.2%
+  growing, a column every 500 steps, with D : spots 22, 27, 24, 22, 23 · field correlation between seeds 0.33 (range 0.08–0.48; thirds along x 0.20, 0.32, 0.48) · spots in the same place 35.8%
+  growing, a column every 2000 steps, with D: spots 25, 24, 24, 24, 25 · field correlation between seeds 0.37 (range 0.05–0.70; thirds along x 0.18, 0.33, 0.59) · spots in the same place 38.2%
+  (references, C311: growing without D, a column every 500 steps 0.24 / 38.2%; every 2,000 steps 0.05 / 22.5%; fixed free sheet −0.04 / 17.1%)
+
+(27 s)

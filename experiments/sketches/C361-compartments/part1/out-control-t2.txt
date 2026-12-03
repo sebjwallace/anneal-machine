@@ -1,0 +1,5 @@
+C361 · control · table 2 · refused steps 174184 · 80 + 35 s
+  region 0: 100 children · outside 0 · own-kind share 0.29 · domains per kind 4.0 · spacing 0.0108 (variation 0.14)
+  region 1: 100 children · outside 0 · own-kind share 0.31 · domains per kind 1.0 · spacing 0.0070 (variation 0.09)
+  region 2: 100 children · outside 0 · own-kind share 0.32 · domains per kind 4.0 · spacing 0.0099 (variation 0.03)
+  region 3: 100 children · outside 0 · own-kind share 0.32 · domains per kind 2.7 · spacing 0.0137 (variation 2.28)

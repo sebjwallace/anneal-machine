@@ -1,0 +1,50 @@
+[
+ {
+  "s": 0.6,
+  "seed": 1,
+  "steps": 1218,
+  "settled": true,
+  "bodies": 32,
+  "sizeCV": 0.3845142905919382,
+  "meanSize": 27.5,
+  "spacing": 0.1548282998659743,
+  "spacingCV": 0.08197799165666696,
+  "layered": 0.09375
+ },
+ {
+  "s": 0.6,
+  "seed": 2,
+  "steps": 2625,
+  "settled": true,
+  "bodies": 27,
+  "sizeCV": 0.3140120178027612,
+  "meanSize": 30.296296296296298,
+  "spacing": 0.16674830502563964,
+  "spacingCV": 0.0948662141973246,
+  "layered": 0.14814814814814814
+ },
+ {
+  "s": 0.6,
+  "seed": 3,
+  "steps": 1059,
+  "settled": true,
+  "bodies": 31,
+  "sizeCV": 0.26398927873753597,
+  "meanSize": 27.64516129032258,
+  "spacing": 0.1628491578312553,
+  "spacingCV": 0.06970881988318858,
+  "layered": 0
+ },
+ {
+  "s": 0.6,
+  "seed": 4,
+  "steps": 1390,
+  "settled": true,
+  "bodies": 32,
+  "sizeCV": 0.3517517737243575,
+  "meanSize": 27.5625,
+  "spacing": 0.160359439643672,
+  "spacingCV": 0.0995274317740891,
+  "layered": 0.09375
+ }
+]

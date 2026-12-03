@@ -1,0 +1,51 @@
+C290 · a gradient across the sheet · wiring all bundles present (C281 Part 3 arm N) · self-balancing (rate 0.01, speed 0.05) from zero offsets on a cleared sheet, no input, temperature 0.3, 6000 sweeps; readings per 8-column strip (strips 0..7; middle 3, 4; edges 0, 7) over the last 3000 sweeps
+
+uniform 0.01: strip targets 0.010 0.010 0.010 0.010 0.010 0.010 0.010 0.010
+  share of cells on  0.003 0.000 0.002 0.002 0.001 0.000 0.003 0.006
+  offset at the end  5.05 4.46 4.85 4.67 4.47 4.91 5.25 4.76
+  module onsets      2 0 1 1 1 0 1 5
+  correlation with the next strip 0.06 0.04 0.94 0.85 -0.08 -0.05 0.86 0.95 · middle with edges 0.94
+
+uniform 0.03: strip targets 0.030 0.030 0.030 0.030 0.030 0.030 0.030 0.030
+  share of cells on  0.030 0.031 0.040 0.036 0.032 0.035 0.037 0.035
+  offset at the end  4.23 4.43 5.12 4.94 4.46 5.22 5.07 4.39
+  module onsets      18 22 31 20 17 30 23 21
+  correlation with the next strip 0.82 0.86 0.85 0.75 0.87 0.85 0.73 0.63 · middle with edges 0.91
+
+uniform 0.055: strip targets 0.055 0.055 0.055 0.055 0.055 0.055 0.055 0.055
+  share of cells on  0.053 0.049 0.062 0.057 0.048 0.050 0.057 0.060
+  offset at the end  3.88 3.08 4.70 3.79 3.27 3.74 3.43 4.32
+  module onsets      39 27 34 37 35 35 34 35
+  correlation with the next strip 0.82 0.87 0.77 0.67 0.80 0.72 0.68 0.82 · middle with edges 0.86
+
+uniform 0.08: strip targets 0.080 0.080 0.080 0.080 0.080 0.080 0.080 0.080
+  share of cells on  0.078 0.078 0.075 0.081 0.078 0.076 0.081 0.077
+  offset at the end  4.37 3.92 3.22 4.62 3.70 3.90 4.75 4.40
+  module onsets      43 49 46 44 42 40 47 40
+  correlation with the next strip 0.56 0.55 0.36 0.43 0.57 0.46 0.62 0.54 · middle with edges 0.62
+
+uniform 0.1: strip targets 0.100 0.100 0.100 0.100 0.100 0.100 0.100 0.100
+  share of cells on  0.105 0.106 0.098 0.102 0.109 0.105 0.101 0.104
+  offset at the end  4.02 4.04 4.09 3.74 4.69 4.63 3.78 4.18
+  module onsets      58 57 75 55 70 54 52 70
+  correlation with the next strip 0.46 0.32 0.51 0.41 0.24 -0.08 0.21 0.04 · middle with edges 0.57
+
+gradient: strip targets 0.020 0.042 0.065 0.087 0.090 0.068 0.045 0.023
+  share of cells on  0.014 0.052 0.071 0.083 0.088 0.072 0.049 0.018
+  offset at the end  4.87 5.21 4.62 3.16 3.43 5.00 4.61 4.80
+  module onsets      7 29 45 43 49 41 27 10
+  correlation with the next strip 0.40 0.54 0.43 0.05 0.71 0.59 0.49 0.32 · middle with edges 0.66
+  traffic (onsets in a bundle target within 5 sweeps of the sender's onset), from strip (row) to strip (column):
+    0:    0   0   1   0   0   0   0   0
+    1:    1   3   1   1   1   0   3   0
+    2:    0   4   6   5   1   1   3   1
+    3:    1   3   8   3   1   0   0   1
+    4:    1   1   0   2   4  10   1   2
+    5:    0   1   1   0   1   6   5   1
+    6:    0   1   1   1   3   3   4   2
+    7:    0   0   0   0   1   1   1   0
+  per 1,000 sweeps, share on by strip: [0.04 0.12 0.06 0.12 0.20 0.13 0.06 0.13] [0.00 0.03 0.03 0.13 0.19 0.16 0.11 0.04] [0.03 0.01 0.03 0.09 0.16 0.06 0.10 0.04] [0.01 0.10 0.13 0.09 0.11 0.07 0.10 0.04] [0.00 0.03 0.03 0.04 0.17 0.10 0.06 0.05] [0.03 0.01 0.13 0.05 0.12 0.14 0.10 0.04]
+
+gradient strip against the uniform sheet at the nearest target (share on): 0: 0.014 vs 0.003 (uniform 0.01) · 1: 0.052 vs 0.031 (uniform 0.03) · 2: 0.071 vs 0.062 (uniform 0.055) · 3: 0.083 vs 0.081 (uniform 0.08) · 4: 0.088 vs 0.109 (uniform 0.1) · 5: 0.072 vs 0.076 (uniform 0.08) · 6: 0.049 vs 0.057 (uniform 0.055) · 7: 0.018 vs 0.035 (uniform 0.03)
+
+(117 s)

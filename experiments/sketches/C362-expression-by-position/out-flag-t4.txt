@@ -1,0 +1,1 @@
+C362 · flag · table 4 · core kind 1 · outside 0 · refused 170542 · coordination R² 0.87 · cluster size by signal (low → high) 77 61 53.2 184.7 213 213 198.2 70 70 70 · kind matches band 100 % · 74 + 60 s

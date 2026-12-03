@@ -44,3 +44,26 @@ way.
 
 Don't build towards co-occurrence learning; note whether it appears when the substrate's wiring changes, and what else
 changes with it.
+
+
+## Update (C289)
+
+Order learned too: a timing rule (listen to what turned on just before; drop routes whose receiver doesn't follow) gave
+forward routes 194 against 11 backward, and recall followed the direction. Rest didn't replay sequences in order.
+
+## Update (C286)
+
+With self-balancing at the world's own level of activity, the learning held over 2,400 episodes and at fast growth:
+217 partner routes against 54 others; one thing lit its partner at 27.7% against 0.3% for anything else. The brake on
+echo also brakes recall: what's open now is strong recall without echo (a cue that lifts the brake, B-13).
+
+## Update (C285)
+
+First co-occurrence learned: growth that links modules lit together, with use-driven pruning, from a bare start at slow
+growth, gave partner routes 20 times the control's and partner recall of 48% against 3.6%. It fades as learned routes add
+relay; keeping the substrate quiet while it learns is the open part.
+
+## Update (C284)
+
+Use-driven pruning driven by a world left no trace of its pairings (relay answers its own routes; random growth offers
+partner routes too rarely). Next: B-40, B-41.

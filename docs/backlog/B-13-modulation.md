@@ -1,6 +1,9 @@
 # B-13 · Modulation: something fundamental, not bolted on
 
-Status: **parked**. Parked by: owner, after C244.
+Status: **taken** (C291, 2 December 2026, after a conversation with the owner: regions broadcasting their discomfort to
+each other made collective decisions (winner-take-all, silence, a switch, a chase) and overwhelmed local regulation at
+most strengths. Open: weaker or saturating signals, signals on set points, local modulation, modulation on a learned
+substrate). Parked by: owner, after C244.
 
 ## The question
 

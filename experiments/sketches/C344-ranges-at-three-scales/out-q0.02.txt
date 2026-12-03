@@ -1,0 +1,6 @@
+C344 · long pull 0.02 (0.2 to 0.45) · capacity 2 · long push -0.2 · 400 particles, 4 kinds, bias 0.3, range 0.1
+Q 0.02 seed 1: CAP     3000 · components 38 (mean 7.3, largest 18) · empty 0.00 · groups 1 (largest 100 %) · rings 33 · cycles 33 · spacing 0.131 (variation 0.30) · bonds per particle 1.65
+Q 0.02 seed 2: CAP     3000 · components 42 (mean 7.3, largest 15) · empty 0.00 · groups 1 (largest 100 %) · rings 40 · cycles 40 · spacing 0.109 (variation 0.60) · bonds per particle 1.75
+Q 0.02 seed 3: CAP     3000 · components 36 (mean 8.7, largest 27) · empty 0.00 · groups 1 (largest 100 %) · rings 45 · cycles 45 · spacing 0.119 (variation 0.40) · bonds per particle 1.89
+Q 0.02 seed 4: CAP     3000 · components 46 (mean 6.0, largest 15) · empty 0.00 · groups 1 (largest 100 %) · rings 75 · cycles 75 · spacing 0.091 (variation 0.73) · bonds per particle 1.91
+time 102 s

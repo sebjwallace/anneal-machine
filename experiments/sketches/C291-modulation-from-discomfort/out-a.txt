@@ -1,0 +1,42 @@
+C291 · modulation from discomfort (runs a) · four quarters with targets 0.02, 0.04, 0.06, 0.08; a region's discomfort S = (mean of its cells' running averages − its target) × 100, sent signed or unsigned; each cell's threshold shifted by gain × the sum over other regions of coupling × signal; all bundles, self-balancing, temperature 0.3; settle 3000, flood region 0 3000–3200, silence region 0 5200–5400, to 7000
+
+none · signed · gain 0: energy settled 15.99 · last 1,000 13.62 | share on by region 0.013 0.049 0.069 0.099 (targets 0.02 0.04 0.06 0.08) · mean S -0.64 1.29 1.14 2.25 · spread of S 1.02 4.23 4.30 7.19 · sign changes 2 1 2 1
+  correlations (0-1, 0-2, 1-3, 2-3) 0.80 0.84 0.94 0.93 · flood: region 0 peak |S| 84.7, others' peak |S| 3.6 5.8 8.8 (settled 6.6 6.8 12.4), recovery 170 sweeps · silence: others' peak |S| 10.1 5.7 7.3, recovery 10 sweeps
+
+inhibitory · signed · gain 0.5: energy settled 46.74 · last 1,000 40.12 | share on by region 0.000 0.000 0.370 0.063 (targets 0.02 0.04 0.06 0.08) · mean S -2.00 -3.99 27.58 2.04 · spread of S 0.01 0.02 18.94 13.74 · sign changes 0 0 1 1
+  correlations (0-1, 0-2, 1-3, 2-3) – – -0.07 -0.92 · flood: region 0 peak |S| 84.6, others' peak |S| 42.8 26.8 8.0 (settled 4.0 44.2 29.9), recovery 50 sweeps · silence: others' peak |S| 21.3 6.0 37.4, recovery 10 sweeps
+
+inhibitory · signed · gain 2: energy settled 107.03 · last 1,000 95.31 | share on by region 0.911 0.000 0.000 0.000 (targets 0.02 0.04 0.06 0.08) · mean S 89.03 -4.00 -6.00 -8.00 · spread of S 0.10 0.00 0.00 0.00 · sign changes 0 0 0 0
+  correlations (0-1, 0-2, 1-3, 2-3) – – – – · flood: region 0 peak |S| 96.8, others' peak |S| 4.0 6.0 8.0 (settled 4.0 6.0 8.0), recovery 10 sweeps · silence: others' peak |S| 93.6 6.0 8.0, recovery 10 sweeps
+
+inhibitory · unsigned · gain 0.5: energy settled 27.84 · last 1,000 15.91 | share on by region 0.003 0.036 0.132 0.108 (targets 0.02 0.04 0.06 0.08) · mean S -1.63 -0.51 6.58 5.94 · spread of S 0.56 4.80 10.24 13.45 · sign changes 2 2 1 1
+  correlations (0-1, 0-2, 1-3, 2-3) 0.56 0.27 -0.08 -0.66 · flood: region 0 peak |S| 84.6, others' peak |S| 14.8 7.8 7.9 (settled 11.9 22.3 29.3), recovery 120 sweeps · silence: others' peak |S| 13.1 18.6 7.6, recovery 10 sweeps
+
+inhibitory · unsigned · gain 2: energy settled 20.00 · last 1,000 20.00 | share on by region 0.000 0.000 0.000 0.000 (targets 0.02 0.04 0.06 0.08) · mean S -2.00 -4.00 -6.00 -8.00 · spread of S 0.00 0.00 0.00 0.00 · sign changes 0 0 0 0
+  correlations (0-1, 0-2, 1-3, 2-3) – – – – · flood: region 0 peak |S| 84.6, others' peak |S| 4.0 6.0 8.0 (settled 4.0 6.0 8.0), recovery 190 sweeps · silence: others' peak |S| 4.0 6.0 8.0, recovery 10 sweeps
+
+excitatory · signed · gain 0.5: energy settled 374.12 · last 1,000 379.98 | share on by region 1.000 1.000 1.000 1.000 (targets 0.02 0.04 0.06 0.08) · mean S 96.45 94.50 92.55 90.63 · spread of S 3.11 3.01 2.91 2.75 · sign changes 0 0 0 0
+  correlations (0-1, 0-2, 1-3, 2-3) – – – – · flood: region 0 peak |S| 98.0, others' peak |S| 96.0 94.0 92.0 (settled 96.0 94.0 92.0), recovery 10 sweeps · silence: others' peak |S| 96.0 94.0 92.0, recovery 10 sweeps
+
+excitatory · signed · gain 2: energy settled 20.00 · last 1,000 379.98 | share on by region 0.000 0.000 0.000 0.000 (targets 0.02 0.04 0.06 0.08) · mean S -2.00 -4.00 -6.00 -8.00 · spread of S 0.00 0.00 0.00 0.00 · sign changes 0 0 0 0
+  correlations (0-1, 0-2, 1-3, 2-3) – – – – · flood: region 0 peak |S| 97.8, others' peak |S| 95.7 93.7 91.7 (settled 4.0 6.0 8.0), recovery none sweeps · silence: others' peak |S| 96.0 94.0 92.0, recovery none sweeps
+
+excitatory · unsigned · gain 0.5: energy settled 380.00 · last 1,000 379.98 | share on by region 1.000 1.000 1.000 1.000 (targets 0.02 0.04 0.06 0.08) · mean S 98.00 96.00 94.00 92.00 · spread of S 0.00 0.00 0.00 0.00 · sign changes 0 0 0 0
+  correlations (0-1, 0-2, 1-3, 2-3) – – – – · flood: region 0 peak |S| 98.0, others' peak |S| 96.0 94.0 92.0 (settled 96.0 94.0 92.0), recovery 10 sweeps · silence: others' peak |S| 96.0 94.0 92.0, recovery 10 sweeps
+
+excitatory · unsigned · gain 2: energy settled 380.00 · last 1,000 379.98 | share on by region 1.000 1.000 1.000 1.000 (targets 0.02 0.04 0.06 0.08) · mean S 98.00 96.00 94.00 92.00 · spread of S 0.00 0.00 0.00 0.00 · sign changes 0 0 0 0
+  correlations (0-1, 0-2, 1-3, 2-3) – – – – · flood: region 0 peak |S| 98.0, others' peak |S| 96.0 94.0 92.0 (settled 96.0 94.0 92.0), recovery 10 sweeps · silence: others' peak |S| 96.0 94.0 92.0, recovery 10 sweeps
+
+mixed · signed · gain 0.5: energy settled 19.10 · last 1,000 44.82 | share on by region 0.000 0.000 0.000 0.014 (targets 0.02 0.04 0.06 0.08) · mean S -2.00 -3.98 -5.99 -7.13 · spread of S 0.00 0.01 0.02 1.68 · sign changes 0 0 0 0
+  correlations (0-1, 0-2, 1-3, 2-3) – – -0.15 0.45 · flood: region 0 peak |S| 84.6, others' peak |S| 78.5 51.7 37.9 (settled 4.0 6.0 8.0), recovery 850 sweeps · silence: others' peak |S| 4.0 6.0 7.9, recovery 10 sweeps
+
+mixed · signed · gain 2: energy settled 171.54 · last 1,000 172.80 | share on by region 0.498 0.529 0.444 0.410 (targets 0.02 0.04 0.06 0.08) · mean S 46.00 43.33 39.76 38.86 · spread of S 36.70 35.84 36.82 35.19 · sign changes 2 3 3 2
+  correlations (0-1, 0-2, 1-3, 2-3) -0.02 -0.96 -0.97 -0.01 · flood: region 0 peak |S| 97.2, others' peak |S| 95.2 91.9 55.6 (settled 93.4 92.2 88.1), recovery 10 sweeps · silence: others' peak |S| 82.7 92.1 88.3, recovery 10 sweeps
+
+mixed · unsigned · gain 0.5: energy settled 14.13 · last 1,000 20.95 | share on by region 0.000 0.001 0.044 0.055 (targets 0.02 0.04 0.06 0.08) · mean S -1.99 -3.94 -1.98 -3.22 · spread of S 0.01 0.06 3.06 4.67 · sign changes 0 0 4 2
+  correlations (0-1, 0-2, 1-3, 2-3) -0.09 0.10 0.48 0.70 · flood: region 0 peak |S| 84.6, others' peak |S| 74.1 39.0 30.0 (settled 4.0 6.0 8.0), recovery 600 sweeps · silence: others' peak |S| 4.0 4.5 7.7, recovery 10 sweeps
+
+mixed · unsigned · gain 2: energy settled 166.87 · last 1,000 19.99 | share on by region 0.412 0.595 0.494 0.347 (targets 0.02 0.04 0.06 0.08) · mean S 46.33 50.20 36.54 31.50 · spread of S 33.23 33.14 33.40 32.65 · sign changes 2 2 4 3
+  correlations (0-1, 0-2, 1-3, 2-3) -0.05 -0.92 -0.95 -0.04 · flood: region 0 peak |S| 87.1, others' peak |S| 95.5 92.6 80.9 (settled 90.2 89.5 87.2), recovery 10 sweeps · silence: others' peak |S| 4.0 10.1 79.0, recovery 10 sweeps
+
+(408 s)

@@ -1,0 +1,6 @@
+C364 · A-L0.075
+A-L0.075 seed 1: A 30 % · regularity ratio 3.00 (A CV 0.09) · mean A–A 0.076 · A with an A neighbour 0 % · u values 20 undecided
+A-L0.075 seed 2: A 29 % · regularity ratio 2.86 (A CV 0.10) · mean A–A 0.078 · A with an A neighbour 0 % · u values 17 undecided
+A-L0.075 seed 3: A 30 % · regularity ratio 3.10 (A CV 0.09) · mean A–A 0.075 · A with an A neighbour 0 % · u values 18 undecided
+A-L0.075 seed 4: A 31 % · regularity ratio 3.38 (A CV 0.08) · mean A–A 0.075 · A with an A neighbour 0 % · u values 20 undecided
+time 8 s

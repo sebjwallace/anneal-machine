@@ -1,0 +1,127 @@
+[
+ {
+  "name": "cand-15",
+  "family": "search: hard-edged oriented family",
+  "kinds": 5,
+  "type": "material",
+  "repeatability": 0.96,
+  "composability": 0.97,
+  "settled": 1,
+  "settleSteps": [
+   1003,
+   null,
+   null
+  ],
+  "structure": 0.65,
+  "structureKind": "sorted",
+  "parts": {
+   "sorted": 0.649859943977591,
+   "layered": 0.4175252959146609,
+   "round": 0.2833941762523827,
+   "aligned": 0.5922460835715203,
+   "regular": 0
+  },
+  "seconds": 24,
+  "overall": 0.404
+ },
+ {
+  "name": "cand-16",
+  "family": "search: smooth ladder family",
+  "kinds": 3,
+  "type": "material",
+  "repeatability": 0.99,
+  "composability": 0.93,
+  "settled": 0,
+  "settleSteps": [
+   null,
+   null,
+   null
+  ],
+  "structure": 0.88,
+  "structureKind": "regular",
+  "parts": {
+   "sorted": 0.5795783381562629,
+   "layered": 0.34723768378635544,
+   "round": 0.10195007389028503,
+   "aligned": 0.005060559109346062,
+   "regular": 0.874900039968032
+  },
+  "seconds": 59,
+  "overall": 0.405
+ },
+ {
+  "name": "cand-17",
+  "family": "search: hard-edged oriented family",
+  "kinds": 5,
+  "type": "material",
+  "repeatability": 0.95,
+  "composability": 0.92,
+  "settled": 2,
+  "settleSteps": [
+   null,
+   1945,
+   1284
+  ],
+  "structure": 0.77,
+  "structureKind": "sorted",
+  "parts": {
+   "sorted": 0.7567567567567568,
+   "layered": 0.39118326376815593,
+   "round": 0.10801206611389068,
+   "aligned": 0.5898795301998324,
+   "regular": 0
+  },
+  "seconds": 27,
+  "overall": 0.561
+ },
+ {
+  "name": "cand-18",
+  "family": "search: smooth ladder family",
+  "kinds": 5,
+  "type": "object",
+  "repeatability": 0.95,
+  "composability": 0.92,
+  "settled": 0,
+  "settleSteps": [
+   null,
+   null,
+   null
+  ],
+  "structure": 0.35,
+  "structureKind": "layered",
+  "parts": {
+   "sorted": 0.29729414508980634,
+   "layered": 0.3275085197439584,
+   "round": 0.17748834246155584,
+   "aligned": 0.004016148591699519,
+   "regular": 0
+  },
+  "seconds": 54,
+  "overall": 0.153
+ },
+ {
+  "name": "cand-19",
+  "family": "search: hard-edged oriented family",
+  "kinds": 3,
+  "type": "material",
+  "repeatability": 0.96,
+  "composability": 0.93,
+  "settled": 3,
+  "settleSteps": [
+   1240,
+   1778,
+   1092
+  ],
+  "structure": 0.86,
+  "structureKind": "sorted",
+  "parts": {
+   "sorted": 0.8522336769759449,
+   "layered": 0.16143785495955115,
+   "round": 0.1894279748121411,
+   "aligned": 0.2695478273246628,
+   "regular": 0.19042434442328238
+  },
+  "seconds": 19,
+  "overall": 0.768
+ }
+]

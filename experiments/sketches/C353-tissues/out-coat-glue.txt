@@ -1,0 +1,6 @@
+C353 · coat-glue · arm coat-glue · w 0 · counts 240/80/80
+coat-glue      seed 1: settled  646 · cells 14 (filled 79 %) · in tissues of 3+ 0 % · tissues 0 · largest 1 · empty 0.08 · energy -5.9586 → -6.8125
+coat-glue      seed 2: settled  569 · cells 11 (filled 82 %) · in tissues of 3+ 0 % · tissues 0 · largest 1 · empty 0.08 · energy -7.0566 → -7.1176
+coat-glue      seed 3: settled  656 · cells 11 (filled 91 %) · in tissues of 3+ 0 % · tissues 0 · largest 1 · empty 0.16 · energy -8.2043 → -8.3624
+coat-glue      seed 4: settled  824 · cells 12 (filled 83 %) · in tissues of 3+ 0 % · tissues 0 · largest 1 · empty 0.08 · energy -6.8796 → -7.9037
+time 32 s

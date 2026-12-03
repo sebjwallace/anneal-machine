@@ -1,0 +1,23 @@
+C306 · chemistry on the sheet · 64 × 64 cells, no wiring · 5 seeds (each cell's own rates: gradients' decay ±20%, reactions' γ ±5%) · gradients: decay length 16, made at the left (A) and top (B) edges · Schnakenberg a 0.1, b 0.9, inhibitor 40× faster, γ 1 (calibrated: about 12 cells apart)
+
+1 · gradients and thresholds (9 identities: 3 bands of A × 3 of B)
+  regions' areas (cells), per seed: 449/464/452/462/474/451/441/462/441 · 482/476/440/474/486/430/429/447/432 · 449/506/429/474/487/467/424/449/411 · 444/459/441/477/510/460/444/432/429 · 461/476/444/491/489/440/455/440/400
+  ragged boundaries (extra identity changes per row or column; 0 is clean): 0.00, 0.00, 0.00, 0.00, 0.00 · near boundary (A, x < 32) 0.00, far boundary 0.00 per row
+  reproducibility: cells with the same identity in two seeds, mean over pairs 96.6% (range 95.6–97.6%)
+
+2 · repeats from noise (Turing, uniform)
+  patches per seed 30, 31, 31, 28, 29 (spread 1.2) · spacing about 11.7 cells · elongation (1 = round) mean 1.36 (largest per seed 2.1, 2.0, 2.2, 2.0, 2.3)
+  reproducibility: field correlation between seeds, mean over pairs -0.04 (range -0.24–0.12) · by thirds across the sheet (left, near A's source → right): -0.01, -0.07, -0.04
+  by thirds down the sheet (top → bottom): patches 10.4, 9.6, 9.8 · mean patch size (cells) 39.2, 48.8, 39.2
+
+3 · repeats anchored by gradient A (activator made a little more where A is high)
+  patches per seed 31, 32, 32, 30, 30 (spread 0.9) · spacing about 11.5 cells · elongation (1 = round) mean 1.41 (largest per seed 2.0, 2.3, 2.0, 2.0, 2.3)
+  reproducibility: field correlation between seeds, mean over pairs 0.06 (range -0.16–0.30) · by thirds across the sheet (left, near A's source → right): 0.26, -0.02, -0.04
+  by thirds down the sheet (top → bottom): patches 11.0, 9.6, 10.4 · mean patch size (cells) 39.9, 45.5, 39.4
+
+4 · composition: anchored by A, repeat size set by B (γ from 1 at the top to about 2 at the bottom)
+  patches per seed 53, 53, 49, 51, 50 (spread 1.6) · spacing about 8.9 cells · elongation (1 = round) mean 1.37 (largest per seed 2.2, 5.0, 5.1, 2.4, 2.2)
+  reproducibility: field correlation between seeds, mean over pairs 0.10 (range -0.00–0.20) · by thirds across the sheet (left, near A's source → right): 0.23, -0.00, 0.10
+  by thirds down the sheet (top → bottom): patches 14.8, 17.2, 19.2 · mean patch size (cells) 30.2, 24.3, 20.8
+
+(10 s)

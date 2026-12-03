@@ -1,0 +1,42 @@
+{
+ "name": "salt-and-pepper",
+ "from": "C364 Part B: lateral inhibition with state-blended relationships",
+ "kinds": 1,
+ "count": 400,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "state": {
+  "reach": 0.075,
+  "gain": 10,
+  "power": 4,
+  "rate": 0.05
+ },
+ "blend": {
+  "AA": [
+   {
+    "shape": "tri",
+    "a": -0.5,
+    "lo": 0.035,
+    "hi": 0.15
+   }
+  ],
+  "AB": [
+   {
+    "shape": "tri",
+    "a": 0.5,
+    "lo": 0.035,
+    "hi": 0.08
+   }
+  ],
+  "BB": [
+   {
+    "shape": "tri",
+    "a": 0.2,
+    "lo": 0.035,
+    "hi": 0.06
+   }
+  ]
+ }
+}

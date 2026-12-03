@@ -1,0 +1,1 @@
+C362 · random · table 4 · core kind 1 · outside 0 · refused 457392 · coordination R² 0.50 · cluster size by signal (low → high) 3.9 18.9 7 9.1 8 10.4 12.7 11.9 14.7 30.6 · 73 + 40 s

@@ -1,0 +1,1 @@
+C365 · body-t4 · body · start 1 · λ 0.800 · level 1 radii 0.050 0.041 0.066 0.045 cap 2 · level 2 radii 0.051 0.041 0.066 0.043 (÷ λ) cap 2 · self-similarity 1.00 · 150 + 241 s

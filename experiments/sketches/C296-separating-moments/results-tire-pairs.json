@@ -1,0 +1,25 @@
+{
+ "RUN": "tire-pairs",
+ "offset": 2.509630418237719,
+ "leftover": {
+  "before": 0.017388509114583332,
+  "beforeModules": 4,
+  "after": 0.015667317708333333,
+  "afterModules": 3.085
+ },
+ "routes": {
+  "same": 1565,
+  "partner": 1463,
+  "other": 903
+ },
+ "evenness": {
+  "pairs": 1924,
+  "mean": 2.0431392931392933,
+  "atLeast4": 261,
+  "atLeast8": 59
+ },
+ "recall": {
+  "partner": 0.12890625,
+  "other": 0.0008190524193548386
+ }
+}

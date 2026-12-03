@@ -1,0 +1,8 @@
+C358 · mixed · reaches 0.3, 0.2, 0.15, 0.08, 0.06, 0.04 · personal space 30
+mixed  table 3 start 1: CAP     3000 · spacing 0.015 · main 100 % · long radii 0.083 0.093 0.082 · short clumps 2×29 r0.09 · 3×17 r0.04 · 3×19 r0.10
+mixed  table 3 start 2: CAP     3000 · spacing 0.014 · main 100 % · long radii 0.086 0.090 0.079 · short clumps 2×28 r0.10 · 6×9 r0.26 · 3×19 r0.07
+  TABLE 3: plan repeatability (long kinds, Spearman) 1.00
+mixed  table 4 start 1: CAP     3000 · spacing 0.031 · main 36 % · long radii — 0.261 — · short clumps 2×19 r0.09 · 0×0 · 7×4 r0.36
+mixed  table 4 start 2: settled 2793 · spacing 0.033 · main 30 % · long radii — 0.190 — · short clumps 2×12 r0.00 · 0×0 · 1×26 r0.22
+  TABLE 4: plan repeatability (long kinds, Spearman) 1.00
+time 187 s

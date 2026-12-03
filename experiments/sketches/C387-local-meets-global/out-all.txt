@@ -1,0 +1,4 @@
+s1 wall · fibres 140 (29 distinct edges) · unit pairs 7 · centre-to-centre hops median 2 (local only 20) · all 2,2,2,2,2,2,2 vs 20,22,14,20,20,20,20 · clustering 0.444 · mean path 11.69
+s1 centre · fibres 140 (25 distinct edges) · unit pairs 7 · centre-to-centre hops median 1 (local only 20) · all 1,1,1,1,1,1,1 vs 20,22,14,20,20,20,20 · clustering 0.444 · mean path 11.79
+s2 wall · fibres 139 (19 distinct edges) · unit pairs 7 · centre-to-centre hops median 1 (local only 15) · all 1,2,1,2,2,1,1 vs 15,18,15,20,20,15,15 · clustering 0.443 · mean path 12.17
+s2 centre · fibres 139 (21 distinct edges) · unit pairs 7 · centre-to-centre hops median 1 (local only 15) · all 1,1,1,1,1,1,1 vs 15,18,15,20,20,15,15 · clustering 0.443 · mean path 12.12

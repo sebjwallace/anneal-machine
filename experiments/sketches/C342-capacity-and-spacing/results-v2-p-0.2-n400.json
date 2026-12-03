@@ -1,0 +1,178 @@
+[
+ {
+  "v": "2",
+  "seed": 1,
+  "A": [
+   [
+    -0.49,
+    -0.61,
+    1,
+    -0.28
+   ],
+   [
+    -0.61,
+    1,
+    0.21,
+    0.37
+   ],
+   [
+    1,
+    0.21,
+    -0.66,
+    0.16
+   ],
+   [
+    -0.28,
+    0.37,
+    0.16,
+    0.14
+   ]
+  ],
+  "steps": 3000,
+  "settled": false,
+  "blobShare": 0.5625,
+  "coordination": 5.05,
+  "bondsPerParticle": 1.665,
+  "inClusters": 0.885,
+  "largest": 17,
+  "components": 37,
+  "meanComponent": 7.27027027027027,
+  "largestComponent": 17,
+  "rings": 37,
+  "cycles": 37,
+  "spacing": 0.1273128236824433,
+  "spacingCV": 0.3018415121623517
+ },
+ {
+  "v": "2",
+  "seed": 2,
+  "A": [
+   [
+    -0.14,
+    0.13,
+    0.58,
+    -0.03
+   ],
+   [
+    0.13,
+    1,
+    0.25,
+    0.68
+   ],
+   [
+    0.58,
+    0.25,
+    -0.39,
+    1
+   ],
+   [
+    -0.03,
+    0.68,
+    1,
+    1
+   ]
+  ],
+  "steps": 3000,
+  "settled": false,
+  "blobShare": 0.9825,
+  "coordination": 9.02,
+  "bondsPerParticle": 1.79,
+  "inClusters": 1,
+  "largest": 16,
+  "components": 42,
+  "meanComponent": 7.5,
+  "largestComponent": 16,
+  "rings": 42,
+  "cycles": 42,
+  "spacing": 0.10677747938421095,
+  "spacingCV": 0.6029127668198545
+ },
+ {
+  "v": "2",
+  "seed": 3,
+  "A": [
+   [
+    0.61,
+    0.75,
+    -0.22,
+    -0.46
+   ],
+   [
+    0.75,
+    -0.49,
+    0.57,
+    0.56
+   ],
+   [
+    -0.22,
+    0.57,
+    0.55,
+    0.92
+   ],
+   [
+    -0.46,
+    0.56,
+    0.92,
+    0.15
+   ]
+  ],
+  "steps": 3000,
+  "settled": false,
+  "blobShare": 0.805,
+  "coordination": 6.98,
+  "bondsPerParticle": 1.895,
+  "inClusters": 0.9925,
+  "largest": 37,
+  "components": 37,
+  "meanComponent": 8.621621621621621,
+  "largestComponent": 21,
+  "rings": 45,
+  "cycles": 45,
+  "spacing": 0.12375179052183673,
+  "spacingCV": 0.43921272996243327
+ },
+ {
+  "v": "2",
+  "seed": 4,
+  "A": [
+   [
+    0.03,
+    0.26,
+    0.29,
+    0.72
+   ],
+   [
+    0.26,
+    0.74,
+    0.13,
+    1
+   ],
+   [
+    0.29,
+    0.13,
+    1,
+    0.64
+   ],
+   [
+    0.72,
+    1,
+    0.64,
+    -0.56
+   ]
+  ],
+  "steps": 2296,
+  "settled": true,
+  "blobShare": 0.9775,
+  "coordination": 8.495,
+  "bondsPerParticle": 1.925,
+  "inClusters": 1,
+  "largest": 15,
+  "components": 46,
+  "meanComponent": 6.1521739130434785,
+  "largestComponent": 15,
+  "rings": 74,
+  "cycles": 74,
+  "spacing": 0.09720613896964043,
+  "spacingCV": 0.686092219827402
+ }
+]

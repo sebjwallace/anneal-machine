@@ -1,0 +1,11 @@
+C320 · 48×48 wrapped · 4 types · 6 connections each within radius 6 · room 6 · T 0.1 · 200 sweeps
+length             s1  accepted/conn/sweep early 0.148 late 0.0205  persistence 0.547  reciprocity 0.320  mean length 1.72
+length             s2  accepted/conn/sweep early 0.151 late 0.0197  persistence 0.553  reciprocity 0.326  mean length 1.71
+length             s3  accepted/conn/sweep early 0.149 late 0.0200  persistence 0.558  reciprocity 0.322  mean length 1.71
+coop               s1  accepted/conn/sweep early 0.168 late 0.0057  persistence 0.881  reciprocity 0.798  mean length 3.18
+coop               s2  accepted/conn/sweep early 0.172 late 0.0058  persistence 0.888  reciprocity 0.807  mean length 3.18
+coop               s3  accepted/conn/sweep early 0.168 late 0.0055  persistence 0.890  reciprocity 0.794  mean length 3.16
+table              s1  accepted/conn/sweep early 0.153 late 0.0442  persistence 0.361  reciprocity 0.271  mean length 3.50
+table              s2  accepted/conn/sweep early 0.162 late 0.0188  persistence 0.578  reciprocity 0.372  mean length 3.60
+table              s3  accepted/conn/sweep early 0.139 late 0.0408  persistence 0.326  reciprocity 0.191  mean length 3.54
+time 28 s

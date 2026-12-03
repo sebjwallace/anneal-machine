@@ -1,0 +1,1 @@
+C367 · body-t4 · core · scale 0.6 · coverage 0.99 · placement 1.00 · radii 0.0145 0.0132 0.0167 0.0112 · cap 2 · 106 s

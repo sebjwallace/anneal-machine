@@ -1,0 +1,6 @@
+C350 · lobes own 2 cross 2 · control · own-kind angle none · cross-kind angle none · C346 world (w 0.05, R 0.2)
+control            seed 1: settled 1182 · own contacts 13.32 · line order -0.02 · direction order 0.00 · cross direction 0.01 (2263 pairs) · bodies 5 · empty 0.24 · energy @300 -5.9404 → end -12.6314
+control            seed 2: settled 1435 · own contacts 18.04 · line order 0.02 · direction order -0.00 · cross direction 0.02 (2869 pairs) · bodies 3 · empty 0.52 · energy @300 -6.2426 → end -16.5829
+control            seed 3: settled 1408 · own contacts 12.78 · line order 0.03 · direction order -0.00 · cross direction 0.00 (2307 pairs) · bodies 4 · empty 0.40 · energy @300 -4.8836 → end -12.333
+control            seed 4: settled 1155 · own contacts 12.34 · line order -0.01 · direction order 0.02 · cross direction -0.03 (2147 pairs) · bodies 4 · empty 0.40 · energy @300 -6.5745 → end -11.9467
+time 58 s

@@ -1,0 +1,1 @@
+C367 · rings · cap · scale 0.6 · coverage 0.77 · placement 1.00 · clusters 1 (mean 100.0) · roundness 1.00 · 104 s

@@ -1,0 +1,1 @@
+C359 · none · table 2 · placement 99 % · child spacing 0.005 · texture by region kind k0: 3×33 r0.09 · k1: 1×98 r0.09 · k2: 2×48 r0.08 · k3: 2×49 r0.02 · 55 + 49 s

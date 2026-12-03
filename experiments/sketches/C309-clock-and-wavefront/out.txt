@@ -1,0 +1,12 @@
+C309 · clock and wavefront · 64 × 64 cells · period 200 steps · front from step 500, 0.05 cells a step (accelerating: 0.03 → 0.09) · clocks ±5% where noisy · coupling K 0.02 where coupled · 5 seeds
+  ideal        : stripes per row 14.0 · width 4.8 cells (CV 0.17) · straightness 1.00 (left half 1.00, right 1.00) · agreement between seeds 100.0% · steps 1781, 1781, 1781, 1781, 1781
+  noisy        : stripes per row 30.3 · width 2.1 cells (CV 0.70) · straightness 0.62 (left half 0.68, right 0.55) · agreement between seeds 54.8% · steps 1781, 1781, 1781, 1781, 1781
+  random       : stripes per row 32.8 · width 1.9 cells (CV 0.69) · straightness 0.55 (left half 0.55, right 0.55) · agreement between seeds 50.0% · steps 1781, 1781, 1781, 1781, 1781
+  coupled      : stripes per row 13.9 · width 4.8 cells (CV 0.44) · straightness 0.67 (left half 0.67, right 0.67) · agreement between seeds 49.3% · steps 1781, 1781, 1781, 1781, 1781
+  ragged       : stripes per row 16.1 · width 4.0 cells (CV 0.56) · straightness 0.66 (left half 0.65, right 0.67) · agreement between seeds 49.6% · steps 1848, 1847, 1868, 1839, 1827
+  accelerating : stripes per row 12.7 · width 5.0 cells (CV 0.50) · straightness 0.67 (left half 0.67, right 0.67) · agreement between seeds 49.0% · steps 1688, 1688, 1688, 1688, 1688
+
+the cut, noisy: square agrees with before 45%, 47%, 54%, 46%, 58% · straightness in the square before 0.65, after 0.57 · phase coherence in the square after 0.08, 0.04, 0.03, 0.05, 0.03
+the cut, coupled: square agrees with before 54%, 72%, 47%, 54%, 34% · straightness in the square before 0.77, after 0.89 · phase coherence in the square after 0.77, 0.54, 0.64, 0.88, 0.81
+
+(4 s)

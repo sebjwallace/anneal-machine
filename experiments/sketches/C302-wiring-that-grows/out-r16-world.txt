@@ -1,0 +1,18 @@
+C302 · wiring that grows link by link · arm r16-world: reach 16, a world (C284's pairs, one pair held 3 sweeps every 60) · modules (block gates) given; 2 long gates per cell of up to 6 links, opening at 3; growth 0.01 per sweep per on cell; pruning 0.1 after 8 unanswered sweeps · self-balancing target 0.03, tiring 0.05/0.9 · 50000 sweeps
+   5000: links 4326 · activity 0.0399 · working bundles 90 · gate purity 0.91 · mean offset 2.29
+  10000: links 5204 · activity 0.0312 · working bundles 169 · gate purity 0.91 · mean offset 2.65
+  15000: links 5690 · activity 0.0307 · working bundles 226 · gate purity 0.92 · mean offset 2.81
+  20000: links 6104 · activity 0.0291 · working bundles 294 · gate purity 0.91 · mean offset 2.58
+  25000: links 6006 · activity 0.0298 · working bundles 293 · gate purity 0.92 · mean offset 2.51
+  30000: links 6019 · activity 0.0299 · working bundles 272 · gate purity 0.91 · mean offset 2.47
+  35000: links 6119 · activity 0.0291 · working bundles 309 · gate purity 0.92 · mean offset 2.25
+  40000: links 6618 · activity 0.0311 · working bundles 399 · gate purity 0.92 · mean offset 2.57
+  45000: links 7212 · activity 0.0310 · working bundles 475 · gate purity 0.91 · mean offset 2.73
+  50000: links 6946 · activity 0.0289 · working bundles 454 · gate purity 0.91 · mean offset 2.48
+
+links 6946 (of 49152 slots) · mean length 12.0 cells · gates by number of links (0–6): 4183 2203 1072 450 189 77 18
+bundling: gate purity 0.91 · working bundles (3+ links from one module) 454 · at growth, a link joining a gate went to its main module 41.1% of the time (27790 of 54169 growth events)
+between modules: pairs linked 961 · source modules per module: mean 3.8, spread (CV) 0.51, largest 17 · tracts (6+ links) 267, both ways 196 · compressed size of the module wiring 1233 bytes (same density at random 1294, as a lattice 188)
+pokes: cells lit beyond the poked module, mean 54, largest 89 · doubling bins (0, 1, 2–3, 4–7, …): 0 0 0 0 0 0 48 16 0 0 0 0 0 0 · occupied 2 with 0 gaps · control (no poke) mean 53, largest 82 · in the band: no
+
+(142 s)

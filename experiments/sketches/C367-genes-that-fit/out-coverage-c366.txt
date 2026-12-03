@@ -1,0 +1,4 @@
+body-t4 core 1.00 · green 0.95 · red 0.97 · cap 0.84
+body-t2 core 1.00 · green 0.99 · red 0.99 · cap 0.87
+spots core 0.95 · green 0.88 · red 0.85 · cap 0.71
+rings core 0.92 · green 0.94 · red 0.91 · cap 0.58

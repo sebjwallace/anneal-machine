@@ -1,0 +1,1 @@
+C367 · spots · red · scale 0.6 · coverage 0.72 · placement 0.89 · clusters 4 (mean 25.0) · roundness 0.16 · 86 s

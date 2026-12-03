@@ -1,0 +1,1 @@
+s1 baseline · units 23 core + 7 layer · local: connected 1, nearest-3 0.725 · long-range: connected 1, on a layer unit 0.619, median angle error 28.1°, edge 0.514, through core 0.193, median path 9.5 sp

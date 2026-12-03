@@ -1,0 +1,8 @@
+C358 · smooth · reaches 0.3, 0.2, 0.15, 0.08, 0.06, 0.04 · personal space 30
+smooth table 3 start 1: CAP     3000 · spacing 0.015 · main 100 % · long radii 0.079 0.088 0.079 · short clumps 3×19 r0.02 · 5×11 r0.21 · 5×11 r0.23
+smooth table 3 start 2: CAP     3000 · spacing 0.015 · main 100 % · long radii 0.090 0.081 0.079 · short clumps 3×19 r0.08 · 6×10 r0.21 · 5×12 r0.08
+  TABLE 3: plan repeatability (long kinds, Spearman) -0.50
+smooth table 4 start 1: CAP     3000 · spacing 0.031 · main 51 % · long radii — 0.308 — · short clumps 1×58 r0.07 · 2×3 r0.15 · 5×10 r0.09
+smooth table 4 start 2: CAP     3000 · spacing 0.030 · main 33 % · long radii — — — · short clumps 1×60 r0.03 · 0×0 · 5×11 r0.23
+  TABLE 4: plan repeatability (long kinds, Spearman) 0.50
+time 192 s

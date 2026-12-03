@@ -1,0 +1,6 @@
+C350 · lobes own 1 cross 1 · polar-own-cross-opposite · own-kind angle 0 · cross-kind angle 180 · C346 world (w 0.05, R 0.2)
+polar-own-cross-opposite seed 1: CAP     3000 · own contacts 15.07 · line order 1.00 · direction order 1.00 · cross direction -0.32 (2300 pairs) · bodies 4 · empty 0.40 · energy @300 -4.2833 → end -13.2939
+polar-own-cross-opposite seed 2: CAP     3000 · own contacts 21.20 · line order 1.00 · direction order 1.00 · cross direction -0.37 (3081 pairs) · bodies 2 · empty 0.48 · energy @300 -4.271 → end -17.1337
+polar-own-cross-opposite seed 3: CAP     3000 · own contacts 27.27 · line order 1.00 · direction order 1.00 · cross direction -0.31 (3899 pairs) · bodies 3 · empty 0.52 · energy @300 -3.3311 → end -21.9345
+polar-own-cross-opposite seed 4: settled 1812 · own contacts 11.79 · line order 1.00 · direction order 1.00 · cross direction -0.34 (1778 pairs) · bodies 4 · empty 0.20 · energy @300 -3.7471 → end -10.6834
+time 91 s

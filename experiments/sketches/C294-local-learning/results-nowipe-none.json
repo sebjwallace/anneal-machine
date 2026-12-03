@@ -1,0 +1,18 @@
+{
+ "RUN": "nowipe-none",
+ "routes": {
+  "same": 842,
+  "partner": 19,
+  "other": 1603
+ },
+ "evenness": {
+  "pairs": 1626,
+  "mean": 1.5153751537515374,
+  "atLeast4": 88,
+  "atLeast8": 10
+ },
+ "recall": {
+  "partner": 0,
+  "other": 0.00025201612903225806
+ }
+}

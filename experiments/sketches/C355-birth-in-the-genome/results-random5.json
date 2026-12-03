@@ -1,0 +1,119 @@
+{
+ "genome": "random5",
+ "steps": 965,
+ "total": 420,
+ "overlap": true,
+ "meanSpread": 0.1333089993302523,
+ "ringShare": 0,
+ "filledShare": 0,
+ "lineages": [
+  {
+   "size": 106,
+   "walls": 69,
+   "spread": 0.23994857446366025,
+   "round": -0.004993323793969617,
+   "filled": true
+  },
+  {
+   "size": 74,
+   "walls": 33,
+   "spread": 0.1675744990648733,
+   "round": 0.10505941000411352,
+   "filled": false
+  },
+  {
+   "size": 11,
+   "walls": 6,
+   "spread": 0.07039734502889963,
+   "round": 0.1646001969565967,
+   "filled": true
+  },
+  {
+   "size": 5,
+   "walls": 0,
+   "spread": 0.049343170069830425,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 71,
+   "walls": 42,
+   "spread": 0.23646376435400274,
+   "round": -0.1280984265467089,
+   "filled": true
+  },
+  {
+   "size": 12,
+   "walls": 3,
+   "spread": 0.08244332077197135,
+   "round": -0.3151774278384089,
+   "filled": false
+  },
+  {
+   "size": 5,
+   "walls": 0,
+   "spread": 0.10066047020326085,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 60,
+   "walls": 39,
+   "spread": 0.2285393254548819,
+   "round": -0.13172368739459847,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 12,
+   "spread": 0.10990670052708915,
+   "round": 0.07951932043523827,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 12,
+   "spread": 0.15761037225015112,
+   "round": -0.3797652691409949,
+   "filled": false
+  },
+  {
+   "size": 8,
+   "walls": 3,
+   "spread": 0.09096782778505881,
+   "round": -0.6391815797234587,
+   "filled": false
+  },
+  {
+   "size": 26,
+   "walls": 9,
+   "spread": 0.06585262198934833,
+   "round": -0.02240777562681488,
+   "filled": false
+  }
+ ],
+ "birth": [
+  {
+   "kids": 4,
+   "beta": 167,
+   "spread": 57,
+   "turn": 42,
+   "child": 2
+  },
+  {
+   "kids": 0,
+   "beta": 221,
+   "spread": 18,
+   "turn": 6,
+   "child": 0
+  },
+  {
+   "kids": 3,
+   "beta": 348,
+   "spread": 60,
+   "turn": 332,
+   "child": 0
+  }
+ ],
+ "seconds": 2.129
+}

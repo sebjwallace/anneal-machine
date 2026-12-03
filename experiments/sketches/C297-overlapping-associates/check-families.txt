@@ -1,0 +1,15 @@
+C297 · overlapping associates · world 21 families (a hub with two associates; hub–associate pairs 80% of episodes) · C296's tire arm (local learning, no wipe, tiring 0.05 / 0.9) · 1600 episodes of 60 sweeps
+  200: gates 2724 · mean offset 1.92 · routes (gates) hub–associate 629 (into hubs 300, into associates 329), sibling 26, same 943, other 1126
+  400: gates 3203 · mean offset 2.28 · routes (gates) hub–associate 820 (into hubs 388, into associates 432), sibling 78, same 1162, other 1143
+  600: gates 3247 · mean offset 2.37 · routes (gates) hub–associate 825 (into hubs 394, into associates 431), sibling 84, same 1284, other 1054
+  800: gates 3388 · mean offset 2.37 · routes (gates) hub–associate 908 (into hubs 443, into associates 465), sibling 76, same 1338, other 1066
+  1000: gates 3340 · mean offset 2.48 · routes (gates) hub–associate 829 (into hubs 376, into associates 453), sibling 71, same 1428, other 1012
+  1200: gates 3348 · mean offset 2.38 · routes (gates) hub–associate 785 (into hubs 355, into associates 430), sibling 81, same 1528, other 954
+  1400: gates 3467 · mean offset 2.31 · routes (gates) hub–associate 797 (into hubs 366, into associates 431), sibling 65, same 1613, other 992
+  1600: gates 3474 · mean offset 2.59 · routes (gates) hub–associate 799 (into hubs 357, into associates 442), sibling 88, same 1563, other 1024
+
+routes at the end (gates): hub–associate 799 (into hubs 357, into associates 442) · sibling 88 · same thing 1563 · other 1024
+  per family link 19.0 · per sibling pair 4.2 · per other ordered pair of things 0.26
+check · during learning (episodes 401 to 1600), when a hub was shown with one associate (965 episodes): the other associate became active in 102 (10.6%); a given thing outside the family 1.4%
+check · learned offsets: hub cells 3.14 · associate cells 2.38 · the loner's 0.34
+check · modules lit (gain 0, one pass): from a hub cue, its associates' modules 3.0% · from an associate cue, its hub's modules 1.2%

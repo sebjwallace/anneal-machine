@@ -1,0 +1,6 @@
+C356 · inverse · reaches 0.3, 0.15, 0.075, 0.04 · 400 particles
+inverse     seed 1: CAP     3000 · bodies 2 · empty 0.44 · own share 0.65 · clumps by kind (reach 0.3 → 0.04) 1×87 · 1×100 · 1×97 · 1×100
+inverse     seed 2: CAP     3000 · bodies 1 · empty 0.84 · own share 0.45 · clumps by kind (reach 0.3 → 0.04) 1×99 · 1×100 · 1×100 · 2×50
+inverse     seed 3: CAP     3000 · bodies 1 · empty 0.68 · own share 0.56 · clumps by kind (reach 0.3 → 0.04) 1×100 · 1×100 · 1×100 · 2×50
+inverse     seed 4: CAP     3000 · bodies 1 · empty 0.84 · own share 0.38 · clumps by kind (reach 0.3 → 0.04) 1×100 · 1×100 · 1×100 · 1×99
+time 72 s

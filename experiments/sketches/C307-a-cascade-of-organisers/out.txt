@@ -1,0 +1,23 @@
+C307 · a cascade of organisers · C306's sheet, noise and 5 seeds · level 1: boundary cells make C (vertical) and D (horizontal), decay length 4, ±20% noise, threshold 0.37 · level 2: Turing (γ 1), activator raised by 0.2 × (C + D) (capped at +0.2) or by 0.2 × A
+
+level 0 (regions) and level 1 (zones within regions: core, vertical rim, horizontal rim, corner; 36 identities)
+  agreement between seeds: 9 regions 96.6% · 36 identities 90.6% (range 87.5–92.6%)
+  by zone (cells of that zone in one seed with the same identity in another): core 95.2%, vertical rim 87.6%, horizontal rim 87.3%, corner 79.0%
+  cells per zone (core, vertical rim, horizontal rim, corner), per seed: 2034/856/843/363 · 2040/843/844/369 · 2057/828/854/357 · 2047/849/851/349 · 1984/855/890/367
+
+level 2 · free repeats (C306 reference)
+  spots per seed 30, 31, 31, 28, 29 (spread 1.2) · spots in the same place in another seed (within 3 cells) 17.1% (range 0.0–34.0%)
+  field correlation between seeds -0.04 (range -0.24–0.12) · in cores -0.04, in rims and corners -0.04
+  spots per region (seed 1's regions), per seed: 334433343 · 434323444 · 333434434 · 333334432 · 343323443
+
+level 2 · anchored by the edge gradient A, boost 0.2
+  spots per seed 30, 30, 30, 29, 28 (spread 0.8) · spots in the same place in another seed (within 3 cells) 21.7% (range 3.3–51.8%)
+  field correlation between seeds 0.03 (range -0.22–0.28) · in cores 0.03, in rims and corners 0.02
+  spots per region (seed 1's regions), per seed: 433433343 · 433224444 · 333334434 · 334343423 · 343322443
+
+level 2 · anchored by the organisers C and D, boost 0.2
+  spots per seed 24, 22, 24, 24, 23 (spread 0.8) · spots in the same place in another seed (within 3 cells) 75.7% (range 59.6–88.9%)
+  field correlation between seeds 0.83 (range 0.77–0.88) · in cores 0.87, in rims and corners 0.73
+  spots per region (seed 1's regions), per seed: 223343133 · 222224341 · 222324333 · 333223242 · 323322233
+
+(11 s)

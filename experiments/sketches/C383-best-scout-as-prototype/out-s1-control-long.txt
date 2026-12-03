@@ -1,0 +1,1 @@
+s1 control long · reached opposite 0.529 · steps per success 127 · connections on a layer unit 0.879 · angle error 28.12° · median path 42.5 sp · median steps 46 · edge 0.033 · on trace null · bundling 1.24 sp · total steps 9411 · scout success null

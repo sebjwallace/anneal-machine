@@ -1,0 +1,2 @@
+{"arm":"sheet","pieces":46,"cores":79,"separateShare":1,"movedLast1000":0.105}
+done 3595 cells

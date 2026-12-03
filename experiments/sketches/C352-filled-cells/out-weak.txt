@@ -1,0 +1,6 @@
+C352 · weak · wall senses core at 90° · wall–core pull 0.2 · wall : core 3 : 1
+weak      seed 1: settled  610 · rings 19 · filled 5 % (core per filled 1.0) · core inside rings 1 % · radius filled 0.029 (size 7.0) / empty 0.026 (size 16.2) · energy -6.0079 → -6.5376
+weak      seed 2: settled  300 · rings 19 · filled 11 % (core per filled 1.0) · core inside rings 2 % · radius filled 0.027 (size 9.5) / empty 0.027 (size 16.3) · energy -6.3733 → -6.3733
+weak      seed 3: settled  376 · rings 17 · filled 6 % (core per filled 1.0) · core inside rings 1 % · radius filled 0.028 (size 9.0) / empty 0.027 (size 18.2) · energy -6.2482 → -6.2482
+weak      seed 4: settled  584 · rings 15 · filled 7 % (core per filled 1.0) · core inside rings 1 % · radius filled 0.028 (size 10.0) / empty 0.027 (size 20.4) · energy -6.6897 → -7.1394
+time 21 s

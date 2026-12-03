@@ -1,0 +1,8 @@
+T 300 count s1 · whole modules 15 of 15 cores (1) · wrap offset 0.11 · core modules 10 (ticks 10.8) · sorting 0.688 · pieces 16 · isolated cores 15 of 15 (1) at 8.5
+T 300 count s2 · whole modules 13 of 14 cores (0.929) · wrap offset 0.09 · core modules 11 (ticks 10.8) · sorting 0.691 · pieces 16 · isolated cores 14 of 14 (1) at
+T 300 clock2 s1 · whole modules 14 of 14 cores (1) · wrap offset 0.09 · core modules 10 (ticks 10.8) · sorting 0.611 · pieces 16 · isolated cores 14 of 14 (1) at 9,
+T 300 clock2 s2 · whole modules 13 of 14 cores (0.929) · wrap offset 0.1 · core modules 11 (ticks 10.8) · sorting 0.713 · pieces 16 · isolated cores 14 of 14 (1) at
+T 600 clock2 s1 · whole modules 7 of 9 cores (0.778) · wrap offset 0.18 · core modules 6 (ticks 5.4) · sorting 0.698 · pieces 13 · isolated cores 9 of 9 (1) at 8.8,
+T 600 clock2 s2 · whole modules 11 of 13 cores (0.846) · wrap offset 0.14 · core modules 10 (ticks 5.4) · sorting 0.694 · pieces 15 · isolated cores 13 of 13 (1) at
+T 600 count s2 · whole modules 4 of 8 cores (0.5) · wrap offset 0.12 · core modules 6 (ticks 5.4) · sorting 0.767 · pieces 14 · isolated cores 8 of 8 (1) at 8.5,19.
+T 600 count s1 · whole modules 6 of 9 cores (0.667) · wrap offset 0.1 · core modules 6 (ticks 5.4) · sorting 0.677 · pieces 12 · isolated cores 9 of 9 (1) at 8.8,21

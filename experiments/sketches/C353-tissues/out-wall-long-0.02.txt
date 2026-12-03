@@ -1,0 +1,6 @@
+C353 · wall-long-0.02 · arm wall-long · w 0.02 · counts 300/100/0
+wall-long-0.02 seed 1: settled  833 · cells 5 (filled 100 %) · in tissues of 3+ 0 % · tissues 0 · largest 1 · empty 0.48 · energy -12.8749 → -21.8
+wall-long-0.02 seed 2: settled  590 · cells 6 (filled 100 %) · in tissues of 3+ 0 % · tissues 0 · largest 1 · empty 0.52 · energy -13.3411 → -19.6838
+wall-long-0.02 seed 3: settled  756 · cells 4 (filled 100 %) · in tissues of 3+ 0 % · tissues 0 · largest 1 · empty 0.52 · energy -10.4189 → -26.4305
+wall-long-0.02 seed 4: settled  585 · cells 7 (filled 100 %) · in tissues of 3+ 0 % · tissues 0 · largest 1 · empty 0.44 · energy -12.9595 → -17.991
+time 35 s

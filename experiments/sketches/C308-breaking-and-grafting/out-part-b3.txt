@@ -1,0 +1,3 @@
+C308 Part B3 · a second source on a sheet 128 × 64 · C307's cascade, absolute thresholds · 5 seeds
+  one source (left): A bands along the middle row, seed 1: 0@0 1@21 2@42 · mirror symmetry 0.02, 0.17, 0.11, 0.17, 0.29 (mean 0.15) · repeats, correlation between seeds 0.49
+  two sources (left and right): A bands along the middle row, seed 1: 0@0 1@22 2@43 1@85 0@107 · mirror symmetry 0.87, 0.92, 0.92, 0.89, 0.83 (mean 0.89) · repeats, correlation between seeds 0.85

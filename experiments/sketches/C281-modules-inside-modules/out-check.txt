@@ -1,0 +1,22 @@
+C281 · check (after the first run): held cells still on 1, 5, 20 sweeps after release (mean of 24 anchors), and cells on across the sheet after 50; wiring 0
+
+arm N
+  0.6 | poke of 8: 0.0 → 0.0 → 0.0 · sheet 0 | whole block of 16: 16.0 → 15.9 → 15.8 · sheet 15
+  1.0 | poke of 8: 0.0 → 0.0 → 0.0 · sheet 0 | whole block of 16: 15.6 → 7.5 → 0.0 · sheet 0
+  1.4 | poke of 8: 0.2 → 0.0 → 0.0 · sheet 1 | whole block of 16: 14.5 → 0.7 → 0.0 · sheet 1
+  1.8 | poke of 8: 0.1 → 0.0 → 0.0 · sheet 7 | whole block of 16: 12.5 → 0.0 → 0.0 · sheet 6
+  2.2 | poke of 8: 0.7 → 0.1 → 0.0 · sheet 22 | whole block of 16: 11.3 → 0.2 → 0.1 · sheet 21
+
+arm O
+  0.6 | poke of 8: 0.0 → 0.0 → 0.0 · sheet 0 | whole block of 16: 16.0 → 15.9 → 15.8 · sheet 15
+  1.0 | poke of 8: 0.0 → 0.0 → 0.0 · sheet 0 | whole block of 16: 15.6 → 7.5 → 0.0 · sheet 0
+  1.4 | poke of 8: 0.2 → 0.0 → 0.0 · sheet 1 | whole block of 16: 14.5 → 0.7 → 0.0 · sheet 1
+  1.8 | poke of 8: 0.1 → 0.0 → 0.0 · sheet 7 | whole block of 16: 12.8 → 0.0 → 0.0 · sheet 6
+  2.2 | poke of 8: 0.7 → 0.1 → 0.0 · sheet 22 | whole block of 16: 11.4 → 0.3 → 0.1 · sheet 21
+
+arm F
+  0.6 | poke of 8: 0.0 → 0.0 → 0.0 · sheet 0 | whole block of 16: 0.2 → 0.0 → 0.0 · sheet 0
+  1.0 | poke of 8: 0.0 → 0.0 → 0.0 · sheet 0 | whole block of 16: 0.3 → 0.0 → 0.0 · sheet 0
+  1.4 | poke of 8: 0.0 → 0.0 → 0.0 · sheet 1 | whole block of 16: 0.3 → 0.0 → 0.0 · sheet 1
+  1.8 | poke of 8: 0.1 → 0.0 → 0.0 · sheet 7 | whole block of 16: 0.3 → 0.0 → 0.0 · sheet 6
+  2.2 | poke of 8: 0.1 → 0.1 → 0.0 · sheet 22 | whole block of 16: 1.0 → 0.3 → 0.1 · sheet 22

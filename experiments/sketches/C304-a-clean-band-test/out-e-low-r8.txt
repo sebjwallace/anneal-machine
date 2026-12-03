@@ -1,0 +1,19 @@
+C303 · energy as the anchor · arm e-low-r8: reach 8 · energy: supply 0.0005, firing 0.02, upkeep 0.00005 per link, growth 0.05; offset 15 × (0.5 − energy); no target · modules given; 2 long gates of up to 6 links, opening at 3; growth 0.01; pruning 0.1 after 8 unanswered sweeps · tiring 0.05/0.9 · no input · 50000 sweeps
+   5000: links 1078 · activity 0.0124 · working bundles 2 · gate purity 0.98 · mean energy 0.660 · mean offset -2.40
+  10000: links 1099 · activity 0.0089 · working bundles 4 · gate purity 0.99 · mean energy 0.594 · mean offset -1.41
+  15000: links 1099 · activity 0.0087 · working bundles 3 · gate purity 0.99 · mean energy 0.630 · mean offset -1.94
+  20000: links 1152 · activity 0.0091 · working bundles 5 · gate purity 0.99 · mean energy 0.603 · mean offset -1.55
+  25000: links 1250 · activity 0.0087 · working bundles 12 · gate purity 0.99 · mean energy 0.613 · mean offset -1.69
+  30000: links 1320 · activity 0.0089 · working bundles 17 · gate purity 0.99 · mean energy 0.612 · mean offset -1.69
+  35000: links 1474 · activity 0.0088 · working bundles 10 · gate purity 0.99 · mean energy 0.610 · mean offset -1.65
+  40000: links 1569 · activity 0.0088 · working bundles 17 · gate purity 0.99 · mean energy 0.622 · mean offset -1.82
+  45000: links 1700 · activity 0.0091 · working bundles 27 · gate purity 0.99 · mean energy 0.593 · mean offset -1.40
+  50000: links 1796 · activity 0.0090 · working bundles 21 · gate purity 0.99 · mean energy 0.581 · mean offset -1.22
+
+links 1796 (of 49152 slots) · mean length 7.1 cells · gates by number of links (0–6): 6641 1335 190 23 3 0 0
+bundling: gate purity 0.99 · working bundles (3+ links from one module) 21 · at growth, a link joining a gate went to its main module 72.8% of the time (1608 of 7923 growth events)
+between modules: pairs linked 308 · source modules per module: mean 1.2, spread (CV) 0.61, largest 4 · tracts (6+ links) 123, both ways 108 · compressed size of the module wiring 511 bytes (same density at random 542, as a lattice 88)
+damage spreading at temperature 0 (64 trials, 4 moments), grown wiring: damage mean 105, median 122, largest 198 · none in 13 of 64, over 1,000 cells in 0 · doubling bins (0, 1, 2–3, 4–7, …): 13 0 1 0 0 2 0 18 30 0 0 0 0 0 · occupied 4 with 3 gaps · in the band: no
+the same trials with every long link removed (modules and inhibition only): damage mean 0, median 0, largest 16 · none in 63 of 64, over 1,000 cells in 0 · doubling bins (0, 1, 2–3, 4–7, …): 63 0 0 0 0 1 0 0 0 0 0 0 0 0 · occupied 1 with 0 gaps · in the band: no
+
+(120 s)

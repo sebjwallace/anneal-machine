@@ -1,0 +1,8 @@
+s1 touch local · local edges 5201 · long 0 · centre-wall 116 · inside 1 · clustering 0.439 · path 17.58 hops (component 1600) · σ 24.2
+s1 touch bundles · local edges 5201 · long 41 · centre-wall 116 · inside 0.959 · clustering 0.437 · path 12.55 hops (component 1600) · σ 33.38
+s1 unlike local · local edges 5405 · long 0 · centre-wall 466 · inside 1 · clustering 0.446 · path 16.98 hops (component 1600) · σ 24.04
+s1 unlike bundles · local edges 5405 · long 41 · centre-wall 466 · inside 0.967 · clustering 0.444 · path 12.08 hops (component 1600) · σ 33.25
+s2 touch local · local edges 5222 · long 0 · centre-wall 130 · inside 0.985 · clustering 0.437 · path 17.46 hops (component 1600) · σ 24.15
+s2 touch bundles · local edges 5222 · long 32 · centre-wall 130 · inside 0.959 · clustering 0.436 · path 12.46 hops (component 1600) · σ 33.39
+s2 unlike local · local edges 5434 · long 0 · centre-wall 538 · inside 0.99 · clustering 0.445 · path 16.77 hops (component 1600) · σ 24.06
+s2 unlike bundles · local edges 5434 · long 32 · centre-wall 538 · inside 0.968 · clustering 0.443 · path 11.9 hops (component 1600) · σ 33.48

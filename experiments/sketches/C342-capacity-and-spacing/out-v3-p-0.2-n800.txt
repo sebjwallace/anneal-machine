@@ -1,0 +1,6 @@
+C342 · capacity 3 · long push -0.2 · 800 particles, 4 kinds, bias 0.3, range 0.1
+v 3 push -0.2 N 800 seed 1: settled 1483 · components 26 (mean 28.9, largest 270) · rings 0 · cycles 286 · spacing 0.115 (variation 0.49) · bonds per particle 2.53
+v 3 push -0.2 N 800 seed 2: settled 1110 · components 46 (mean 17.2, largest 35) · rings 0 · cycles 366 · spacing 0.103 (variation 0.66) · bonds per particle 2.77
+v 3 push -0.2 N 800 seed 3: CAP     3000 · components 36 (mean 22.1, largest 100) · rings 0 · cycles 402 · spacing 0.108 (variation 0.61) · bonds per particle 2.91
+v 3 push -0.2 N 800 seed 4: settled 1074 · components 43 (mean 18.6, largest 33) · rings 0 · cycles 407 · spacing 0.113 (variation 0.62) · bonds per particle 2.91
+time 173 s

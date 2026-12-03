@@ -1,0 +1,6 @@
+C352 · morecore · wall senses core at 90° · wall–core pull 0.5 · wall : core 1 : 1
+morecore  seed 1: settled  435 · rings 15 · filled 100 % (core per filled 8.3) · core inside rings 63 % · radius filled 0.035 (size 13.1) / empty 0.000 (size 0.0) · energy -7.804 → -7.8118
+morecore  seed 2: settled  447 · rings 17 · filled 100 % (core per filled 6.5) · core inside rings 56 % · radius filled 0.033 (size 11.4) / empty 0.000 (size 0.0) · energy -7.0909 → -7.1679
+morecore  seed 3: settled  403 · rings 15 · filled 100 % (core per filled 7.9) · core inside rings 59 % · radius filled 0.035 (size 12.8) / empty 0.000 (size 0.0) · energy -7.3481 → -7.3492
+morecore  seed 4: settled  662 · rings 15 · filled 100 % (core per filled 6.8) · core inside rings 51 % · radius filled 0.033 (size 12.5) / empty 0.000 (size 0.0) · energy -6.7809 → -7.4658
+time 22 s

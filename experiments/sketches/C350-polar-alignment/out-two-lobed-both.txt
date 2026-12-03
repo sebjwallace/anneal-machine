@@ -1,0 +1,6 @@
+C350 · lobes own 2 cross 2 · two-lobed-both · own-kind angle 0 · cross-kind angle 0 · C346 world (w 0.05, R 0.2)
+two-lobed-both     seed 1: settled 1212 · own contacts 20.57 · line order 1.00 · direction order -0.00 · cross direction 0.02 (3163 pairs) · bodies 4 · empty 0.40 · energy @300 -5.4289 → end -18.5209
+two-lobed-both     seed 2: settled 1387 · own contacts 12.35 · line order 1.00 · direction order -0.01 · cross direction -0.03 (2271 pairs) · bodies 4 · empty 0.36 · energy @300 -5.9194 → end -11.9257
+two-lobed-both     seed 3: settled 1686 · own contacts 15.13 · line order 1.00 · direction order -0.01 · cross direction 0.02 (2312 pairs) · bodies 4 · empty 0.36 · energy @300 -4.7903 → end -13.9391
+two-lobed-both     seed 4: settled 1058 · own contacts 13.14 · line order 1.00 · direction order -0.00 · cross direction -0.01 (2296 pairs) · bodies 4 · empty 0.40 · energy @300 -4.8751 → end -12.573
+time 64 s

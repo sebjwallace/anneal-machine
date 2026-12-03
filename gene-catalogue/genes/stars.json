@@ -1,0 +1,39 @@
+{
+ "name": "stars",
+ "from": "C351 polar facing, front (0°)",
+ "kinds": 4,
+ "count": 400,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "pairs": [
+  {
+   "of": "own",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 1,
+     "lo": 0.035,
+     "hi": 0.1,
+     "face": [
+      0,
+      0
+     ],
+     "lobes": 1
+    }
+   ]
+  },
+  {
+   "of": "cross",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.05,
+     "lo": 0.1,
+     "hi": 0.2
+    }
+   ]
+  }
+ ]
+}

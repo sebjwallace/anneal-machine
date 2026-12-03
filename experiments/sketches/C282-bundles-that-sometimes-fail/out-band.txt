@@ -1,0 +1,27 @@
+C282 · the band: the poke matters (mean ≥ 2 × control, control < 1,024) and a broad spread (6+ bins, no gap)
+
+temperature 0.2: band width 5 step(s) of p at 0.4, 0.35, 0.3, 0.25, 0.2
+  p 1       1185 /    0 · 1 bins (0 gaps) · not broad
+  p 0.8     1070 /    0 · 2 bins (0 gaps) · not broad
+  p 0.6      828 /    0 · 4 bins (3 gaps) · not broad
+  p 0.5      661 /    0 · 6 bins (1 gaps) · not broad
+  p 0.4  *   345 /    0 · 8 bins (0 gaps)
+  p 0.35 *   198 /    0 · 8 bins (0 gaps)
+  p 0.3  *   130 /    0 · 8 bins (0 gaps)
+  p 0.25 *    62 /    0 · 7 bins (0 gaps)
+  p 0.2  *    27 /    0 · 6 bins (0 gaps)
+  p 0.1        5 /    0 · 4 bins (0 gaps) · not broad
+  p 0          0 /    0 · 0 bins (0 gaps) · not broad
+
+temperature 0.5: band width 5 step(s) of p at 0.4, 0.35, 0.3, 0.25, 0.2
+  p 1       1260 /    0 · 1 bins (0 gaps) · not broad
+  p 0.8     1165 /    0 · 2 bins (0 gaps) · not broad
+  p 0.6      899 /    0 · 3 bins (4 gaps) · not broad
+  p 0.5      742 /    0 · 6 bins (1 gaps) · not broad
+  p 0.4  *   392 /    0 · 7 bins (0 gaps)
+  p 0.35 *   234 /    0 · 7 bins (0 gaps)
+  p 0.3  *   144 /    0 · 8 bins (0 gaps)
+  p 0.25 *    63 /    0 · 7 bins (0 gaps)
+  p 0.2  *    27 /    0 · 6 bins (0 gaps)
+  p 0.1        5 /    0 · 4 bins (0 gaps) · not broad
+  p 0          0 /    0 · 0 bins (0 gaps) · not broad

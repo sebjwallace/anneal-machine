@@ -1,0 +1,6 @@
+C352 · inside · wall senses core at 90° · wall–core pull 0.5 · wall : core 3 : 1
+inside    seed 1: settled  418 · rings 19 · filled 84 % (core per filled 4.1) · core inside rings 66 % · radius filled 0.031 (size 16.5) / empty 0.026 (size 10.0) · energy -6.7402 → -6.8241
+inside    seed 2: settled  566 · rings 17 · filled 82 % (core per filled 4.9) · core inside rings 68 % · radius filled 0.032 (size 16.9) / empty 0.027 (size 19.0) · energy -7.2242 → -7.3425
+inside    seed 3: settled  440 · rings 17 · filled 94 % (core per filled 4.4) · core inside rings 70 % · radius filled 0.031 (size 17.9) / empty 0.027 (size 11.0) · energy -7.1274 → -7.1851
+inside    seed 4: settled  408 · rings 18 · filled 100 % (core per filled 3.5) · core inside rings 63 % · radius filled 0.030 (size 16.5) / empty 0.000 (size 0.0) · energy -7.3743 → -7.3776
+time 21 s

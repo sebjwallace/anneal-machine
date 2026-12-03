@@ -1,0 +1,13 @@
+C294 · local learning · wiped between episodes · world pairs · per-cell bundle gates (6 cells of one source module): pruned (0.1) when open (3 of 6) and their cell doesn't come on within 8 sweeps; sprouted (0.002 per sweep per empty slot of a cell that is on) from a source cell that is on with its block gate open (8 of 15); self-balancing target 0.03; temperature 0.2; 1200 episodes of 60 sweeps
+  200: gates 3307 · modules lit per episode 10.3 · mean offset 2.57 · routes (gates) partner 1111, same 1220, other 976
+  400: gates 3831 · modules lit per episode 10.2 · mean offset 2.63 · routes (gates) partner 1383, same 1625, other 823
+  600: gates 4200 · modules lit per episode 9.9 · mean offset 2.73 · routes (gates) partner 1697, same 1824, other 679
+  800: gates 4293 · modules lit per episode 10.0 · mean offset 2.65 · routes (gates) partner 1626, same 1951, other 716
+  1000: gates 4687 · modules lit per episode 10.2 · mean offset 3.07 · routes (gates) partner 1895, same 2067, other 725
+  1200: gates 4643 · modules lit per episode 10.1 · mean offset 2.74 · routes (gates) partner 2018, same 1983, other 642
+
+routes at the end (gates; ÷16 for module equivalents): partner 2018 (126.1) · same thing 1983 (123.9) · other 642 (40.1)
+how a module's cells listen to a source: 1742 module–source pairs, mean 2.7 of 16 cells; 4+ cells in 388, 8+ in 101
+recall (one thing held): partner's modules lit 19.5% (some in 22 of 64) · other things' 0.0%
+
+(195 s)

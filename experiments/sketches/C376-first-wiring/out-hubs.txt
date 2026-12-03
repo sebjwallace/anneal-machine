@@ -1,0 +1,4 @@
+tissue 1 reach 3: units 19 · top in-degrees [8, 7, 7] · arrivals at top two 0.26 · units receiving none 4
+tissue 1 reach 8: units 19 · top in-degrees [15, 13, 12] · arrivals at top two 0.49 · units receiving none 12
+tissue 2 reach 3: units 26 · top in-degrees [7, 6, 6] · arrivals at top two 0.17 · units receiving none 8
+tissue 2 reach 8: units 26 · top in-degrees [35, 13, 9] · arrivals at top two 0.62 · units receiving none 13

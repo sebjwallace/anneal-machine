@@ -1,0 +1,85 @@
+{
+ "gene": "filled-cells",
+ "from": "C352 inside: walls sense own kind at the side and the core inward",
+ "type": "material",
+ "repeatability": 0.98,
+ "composability": 0.97,
+ "settled": "3 of 3",
+ "settleSteps": [
+  348,
+  309,
+  455
+ ],
+ "discSettled": 555,
+ "descriptors": {
+  "box": [
+   {
+    "layering": 0.2038318754669687,
+    "regularity": 0.4979563872041626,
+    "clusters": 18,
+    "largestShare": 0.1225,
+    "meanCluster": 22.055555555555557,
+    "ownShare": 0.5792978208232445,
+    "nematic": -0.03951106304026244,
+    "polar": 0.21295454802253272,
+    "roundness": 0.7005999957046585,
+    "radial": [
+     0.031143804377435413,
+     0.020597314980040766
+    ],
+    "fateA": null
+   },
+   {
+    "layering": 0.3577769901678516,
+    "regularity": 0.5705031776362938,
+    "clusters": 16,
+    "largestShare": 0.1125,
+    "meanCluster": 24.625,
+    "ownShare": 0.6118708175734653,
+    "nematic": -0.05047808235551474,
+    "polar": 0.24582009319165524,
+    "roundness": 0.6677219182139164,
+    "radial": [
+     0.037464349467313356,
+     0.017720485359916886
+    ],
+    "fateA": null
+   },
+   {
+    "layering": 0.29701311799299907,
+    "regularity": 0.5288312404244102,
+    "clusters": 20,
+    "largestShare": 0.095,
+    "meanCluster": 20,
+    "ownShare": 0.568236507390856,
+    "nematic": -0.055198663399071125,
+    "polar": 0.21828658074582946,
+    "roundness": 0.6971514489889242,
+    "radial": [
+     0.03227685579094876,
+     0.01749419947932335
+    ],
+    "fateA": null
+   }
+  ],
+  "disc": {
+   "layering": 0.23552734199774256,
+   "regularity": 0.5532023466497362,
+   "clusters": 22,
+   "largestShare": 0.08,
+   "meanCluster": 18.136363636363637,
+   "ownShare": 0.5973259929217459,
+   "nematic": -0.06774024915387171,
+   "polar": 0.2241189825192946,
+   "roundness": 0.6743548499531132,
+   "radial": [
+    0.03387297287741477,
+    0.020958630966568245
+   ],
+   "fateA": null
+  }
+ },
+ "seconds": 39,
+ "tested": "2026-12-03",
+ "battery": "v0 (3 starts in a wrapped unit box; 1 in a disc of equal area with a smooth soft wall)"
+}

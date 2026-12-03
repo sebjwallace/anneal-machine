@@ -1,0 +1,1 @@
+C359 · rings · table 2 · placement 77 % · child spacing 0.010 · texture by region kind k0: 3×32 r0.90 · k1: 8×11 r0.97 · k2: 2×39 r0.62 · k3: 4×22 r0.98 · 56 + 47 s

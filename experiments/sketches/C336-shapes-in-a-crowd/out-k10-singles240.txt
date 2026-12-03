@@ -1,0 +1,6 @@
+C336 · shapes in a crowd · core 10 · side 0.05 · 3 kinds · cap 3000 steps
+core 10 singles 240 seed 1: settled 1248 steps · 394 assemblies · clusters  37, largest  54, in clusters 0.90 · singles bound 0.47 · mixed clusters 0.24 · overlap 0.71 · contacts 17.05 · regularity 0.68 
+core 10 singles 240 seed 2: settled 1891 steps · 394 assemblies · clusters  13, largest 345, in clusters 0.97 · singles bound 0.78 · mixed clusters 0.08 · overlap 0.31 · contacts 11.22 · regularity 0.87 
+core 10 singles 240 seed 3: CAP     3000 steps · 394 assemblies · clusters   1, largest 394, in clusters 1.00 · singles bound 1.00 · mixed clusters 1.00 · overlap 0.38 · contacts 18.54 · regularity 0.89 
+core 10 singles 240 seed 4: settled 2414 steps · 394 assemblies · clusters   2, largest 353, in clusters 0.99 · singles bound 0.98 · mixed clusters 1.00 · overlap 0.31 · contacts 11.59 · regularity 0.85 
+time 31 s

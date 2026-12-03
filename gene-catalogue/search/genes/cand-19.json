@@ -1,0 +1,104 @@
+{
+ "name": "cand-19",
+ "from": "search: hard-edged oriented family",
+ "kinds": 3,
+ "count": 200,
+ "steps": 2000,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.677,
+     "lo": 0.035,
+     "hi": 0.112,
+     "align": 90,
+     "alobes": 2
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.746,
+     "lo": 0.035,
+     "hi": 0.097
+    }
+   ]
+  },
+  {
+   "of": [
+    2,
+    2
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.806,
+     "lo": 0.035,
+     "hi": 0.117
+    }
+   ]
+  },
+  {
+   "of": [
+    0,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.186,
+     "lo": 0.07,
+     "hi": 0.229
+    }
+   ]
+  },
+  {
+   "of": [
+    0,
+    2
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": -0.265,
+     "lo": 0.07,
+     "hi": 0.235
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    2
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.085,
+     "lo": 0.07,
+     "hi": 0.214,
+     "face": [
+      135,
+      135
+     ],
+     "lobes": 1
+    }
+   ]
+  }
+ ]
+}

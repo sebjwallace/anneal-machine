@@ -1,0 +1,471 @@
+{
+ "RUN": "succession-ordered",
+ "trace": [
+  {
+   "e": 200,
+   "p": 0.23046875,
+   "lit": 20,
+   "offset": 1.391524575680805,
+   "routes": {
+    "same": 17,
+    "forward": 120,
+    "backward": 4,
+    "skip": 10,
+    "unrelated": 85
+   }
+  },
+  {
+   "e": 400,
+   "p": 0.263671875,
+   "lit": 20.405,
+   "offset": 2.4993387646714904,
+   "routes": {
+    "same": 15,
+    "forward": 154,
+    "backward": 10,
+    "skip": 12,
+    "unrelated": 79
+   }
+  },
+  {
+   "e": 600,
+   "p": 0.2822265625,
+   "lit": 19.295,
+   "offset": 2.627371664724902,
+   "routes": {
+    "same": 13,
+    "forward": 179,
+    "backward": 8,
+    "skip": 26,
+    "unrelated": 63
+   }
+  },
+  {
+   "e": 800,
+   "p": 0.2646484375,
+   "lit": 18.815,
+   "offset": 2.70905846284871,
+   "routes": {
+    "same": 9,
+    "forward": 184,
+    "backward": 7,
+    "skip": 19,
+    "unrelated": 52
+   }
+  },
+  {
+   "e": 1000,
+   "p": 0.267578125,
+   "lit": 19.385,
+   "offset": 2.283844775018228,
+   "routes": {
+    "same": 17,
+    "forward": 189,
+    "backward": 6,
+    "skip": 20,
+    "unrelated": 42
+   }
+  },
+  {
+   "e": 1200,
+   "p": 0.279296875,
+   "lit": 18.8,
+   "offset": 2.3637191833521998,
+   "routes": {
+    "same": 14,
+    "forward": 194,
+    "backward": 8,
+    "skip": 23,
+    "unrelated": 47
+   }
+  },
+  {
+   "e": 1400,
+   "p": 0.2734375,
+   "lit": 19.45,
+   "offset": 2.298238905378958,
+   "routes": {
+    "same": 9,
+    "forward": 193,
+    "backward": 11,
+    "skip": 22,
+    "unrelated": 45
+   }
+  },
+  {
+   "e": 1600,
+   "p": 0.2734375,
+   "lit": 18.725,
+   "offset": 2.3039499134749355,
+   "routes": {
+    "same": 20,
+    "forward": 201,
+    "backward": 6,
+    "skip": 15,
+    "unrelated": 38
+   }
+  },
+  {
+   "e": 1800,
+   "p": 0.287109375,
+   "lit": 19.755,
+   "offset": 2.490892096022249,
+   "routes": {
+    "same": 21,
+    "forward": 198,
+    "backward": 6,
+    "skip": 18,
+    "unrelated": 51
+   }
+  },
+  {
+   "e": 2000,
+   "p": 0.2822265625,
+   "lit": 19.01,
+   "offset": 2.2798954124562,
+   "routes": {
+    "same": 12,
+    "forward": 200,
+    "backward": 9,
+    "skip": 20,
+    "unrelated": 48
+   }
+  },
+  {
+   "e": 2200,
+   "p": 0.265625,
+   "lit": 18.655,
+   "offset": 2.649154722272015,
+   "routes": {
+    "same": 14,
+    "forward": 179,
+    "backward": 8,
+    "skip": 26,
+    "unrelated": 45
+   }
+  },
+  {
+   "e": 2400,
+   "p": 0.2705078125,
+   "lit": 18.615,
+   "offset": 2.341113685848293,
+   "routes": {
+    "same": 14,
+    "forward": 194,
+    "backward": 11,
+    "skip": 20,
+    "unrelated": 38
+   }
+  }
+ ],
+ "final": {
+  "same": 14,
+  "forward": 194,
+  "backward": 11,
+  "skip": 20,
+  "unrelated": 38
+ },
+ "fromA": [
+  {
+   "firstOn": [
+    0,
+    null,
+    null,
+    null
+   ],
+   "others": 3
+  },
+  {
+   "firstOn": [
+    0,
+    null,
+    null,
+    null
+   ],
+   "others": 2
+  },
+  {
+   "firstOn": [
+    0,
+    null,
+    null,
+    null
+   ],
+   "others": 2
+  },
+  {
+   "firstOn": [
+    0,
+    37,
+    null,
+    null
+   ],
+   "others": 2
+  },
+  {
+   "firstOn": [
+    0,
+    null,
+    null,
+    null
+   ],
+   "others": 2
+  },
+  {
+   "firstOn": [
+    0,
+    null,
+    null,
+    null
+   ],
+   "others": 2
+  },
+  {
+   "firstOn": [
+    0,
+    0,
+    2,
+    null
+   ],
+   "others": 0
+  },
+  {
+   "firstOn": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "others": 0
+  },
+  {
+   "firstOn": [
+    0,
+    1,
+    null,
+    null
+   ],
+   "others": 2
+  },
+  {
+   "firstOn": [
+    0,
+    null,
+    null,
+    null
+   ],
+   "others": 3
+  },
+  {
+   "firstOn": [
+    0,
+    null,
+    null,
+    null
+   ],
+   "others": 3
+  },
+  {
+   "firstOn": [
+    0,
+    0,
+    1,
+    2
+   ],
+   "others": 0
+  },
+  {
+   "firstOn": [
+    0,
+    null,
+    null,
+    null
+   ],
+   "others": 2
+  },
+  {
+   "firstOn": [
+    0,
+    null,
+    null,
+    null
+   ],
+   "others": 2
+  },
+  {
+   "firstOn": [
+    0,
+    null,
+    null,
+    null
+   ],
+   "others": 1
+  },
+  {
+   "firstOn": [
+    0,
+    null,
+    null,
+    null
+   ],
+   "others": 2
+  }
+ ],
+ "fromB": [
+  {
+   "firstOn": [
+    null,
+    0,
+    18,
+    2
+   ],
+   "others": 2
+  },
+  {
+   "firstOn": [
+    null,
+    0,
+    null,
+    null
+   ],
+   "others": 0
+  },
+  {
+   "firstOn": [
+    null,
+    0,
+    null,
+    null
+   ],
+   "others": 2
+  },
+  {
+   "firstOn": [
+    null,
+    0,
+    0,
+    null
+   ],
+   "others": 2
+  },
+  {
+   "firstOn": [
+    null,
+    0,
+    null,
+    null
+   ],
+   "others": 2
+  },
+  {
+   "firstOn": [
+    null,
+    0,
+    0,
+    null
+   ],
+   "others": 2
+  },
+  {
+   "firstOn": [
+    null,
+    0,
+    1,
+    null
+   ],
+   "others": 0
+  },
+  {
+   "firstOn": [
+    null,
+    0,
+    0,
+    1
+   ],
+   "others": 0
+  },
+  {
+   "firstOn": [
+    null,
+    0,
+    null,
+    2
+   ],
+   "others": 0
+  },
+  {
+   "firstOn": [
+    null,
+    0,
+    null,
+    null
+   ],
+   "others": 2
+  },
+  {
+   "firstOn": [
+    null,
+    0,
+    null,
+    null
+   ],
+   "others": 1
+  },
+  {
+   "firstOn": [
+    null,
+    0,
+    0,
+    2
+   ],
+   "others": 0
+  },
+  {
+   "firstOn": [
+    null,
+    0,
+    null,
+    null
+   ],
+   "others": 4
+  },
+  {
+   "firstOn": [
+    null,
+    0,
+    null,
+    null
+   ],
+   "others": 4
+  },
+  {
+   "firstOn": [
+    null,
+    0,
+    null,
+    null
+   ],
+   "others": 2
+  },
+  {
+   "firstOn": [
+    null,
+    0,
+    null,
+    null
+   ],
+   "others": 2
+  }
+ ],
+ "rest": {
+  "activations": 41,
+  "next": {
+   "forward": 1,
+   "backward": 3,
+   "skip": 1,
+   "unrelated": 35
+  },
+  "n": 40,
+  "longestForward": 0
+ }
+}

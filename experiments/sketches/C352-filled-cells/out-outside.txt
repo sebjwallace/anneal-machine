@@ -1,0 +1,6 @@
+C352 · outside · wall senses core at 270° · wall–core pull 0.5 · wall : core 3 : 1
+outside   seed 1: settled  493 · rings 15 · filled 0 % (core per filled 0.0) · core inside rings 0 % · radius filled 0.000 (size 0.0) / empty 0.026 (size 19.1) · energy -7.9244 → -7.997
+outside   seed 2: settled  729 · rings 11 · filled 0 % (core per filled 0.0) · core inside rings 0 % · radius filled 0.000 (size 0.0) / empty 0.027 (size 24.6) · energy -8.3619 → -9.6072
+outside   seed 3: settled  519 · rings 12 · filled 0 % (core per filled 0.0) · core inside rings 0 % · radius filled 0.000 (size 0.0) / empty 0.026 (size 22.8) · energy -7.7844 → -8.8648
+outside   seed 4: settled  333 · rings 14 · filled 0 % (core per filled 0.0) · core inside rings 0 % · radius filled 0.000 (size 0.0) / empty 0.026 (size 17.2) · energy -7.7409 → -7.7409
+time 23 s

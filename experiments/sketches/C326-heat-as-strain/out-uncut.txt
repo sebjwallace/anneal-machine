@@ -1,0 +1,14 @@
+C326 · heat as strain · 60 to start, 4 kinds, cool < 0.3 for 100 → spawn (wait 200); hot > H (1.5,3) for 150 → die; cap 1500; cut at 2500
+H1.5-b0-s1         population   53 @500  207 @1500  442 @2500 1013 end · births 1275 deaths 322 (25%, young 47%) · edge births 64% · last-500 growth 32.9%
+H1.5-b0-s2         population   32 @500  100 @1500  144 @2500  273 end · births 361 deaths 148 (41%, young 39%) · edge births 65% · last-500 growth 36.5%
+H1.5-b0-s3         population   38 @500  140 @1500  275 @2500  520 end · births 792 deaths 332 (42%, young 35%) · edge births 60% · last-500 growth 16.3%
+H1.5-b0.3-s1       population   43 @500   95 @1500  169 @2500  207 end · births 300 deaths 153 (51%, young 39%) · edge births 52% · last-500 growth 9.5%
+H1.5-b0.3-s2       population    7 @500    8 @1500    8 @2500    8 end · births 6 deaths 58 (967%, young 98%) · edge births 67% · last-500 growth 0.0%
+H1.5-b0.3-s3       population   15 @500   24 @1500   25 @2500   25 end · births 27 deaths 62 (230%, young 94%) · edge births 52% · last-500 growth 0.0%
+H3-b0-s1           population   51 @500  218 @1500  521 @2500 1156 end · births 1230 deaths 134 (11%, young 38%) · edge births 71% · last-500 growth 27.7%
+H3-b0-s2           population   40 @500   90 @1500  167 @2500  255 end · births 248 deaths 53 (21%, young 81%) · edge births 65% · last-500 growth 13.3%
+H3-b0-s3           population   48 @500  133 @1500  323 @2500  747 end · births 859 deaths 172 (20%, young 33%) · edge births 65% · last-500 growth 28.6%
+H3-b0.3-s1         population   41 @500  125 @1500  184 @2500  246 end · births 262 deaths 76 (29%, young 62%) · edge births 48% · last-500 growth 9.3%
+H3-b0.3-s2         population    7 @500    9 @1500   10 @2500   10 end · births 7 deaths 57 (814%, young 100%) · edge births 71% · last-500 growth 0.0%
+H3-b0.3-s3         population   15 @500   31 @1500   35 @2500   38 end · births 37 deaths 59 (159%, young 95%) · edge births 49% · last-500 growth 5.6%
+time 14 s

@@ -1,0 +1,1 @@
+control s1 · N 800 · lam null · integrity 0.818 · layout 0.1314 0.0755 0.1869 0.1382 · sorting null · end/peak speed 0.037

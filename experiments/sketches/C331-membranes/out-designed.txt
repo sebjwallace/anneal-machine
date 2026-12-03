@@ -1,0 +1,14 @@
+C331 · membranes · designed · sticks spaced 0.04 · 3 kinds · cap 3000 steps
+L 2 designed seed 1: CAP     3000 steps · 300 assemblies · clusters  26, largest  23, in clusters 0.98 · contacts 8.07 · tail contacts 1.00 · neighbours head 10.9 / tail 18.8 · alignment 0.48
+L 2 designed seed 2: CAP     3000 steps · 300 assemblies · clusters  26, largest  31, in clusters 0.98 · contacts 8.53 · tail contacts 1.00 · neighbours head 11.8 / tail 20.0 · alignment 0.49
+L 2 designed seed 3: CAP     3000 steps · 300 assemblies · clusters  28, largest  21, in clusters 0.99 · contacts 7.39 · tail contacts 1.00 · neighbours head 10.3 / tail 17.3 · alignment 0.47
+L 2 designed seed 4: CAP     3000 steps · 300 assemblies · clusters  27, largest  27, in clusters 0.99 · contacts 8.52 · tail contacts 1.00 · neighbours head 11.6 / tail 19.7 · alignment 0.48
+L 3 designed seed 1: settled 1337 steps · 200 assemblies · clusters  18, largest  20, in clusters 0.98 · contacts 11.43 · tail contacts 0.99 · neighbours head 19.6 / tail 26.8 · alignment 0.68
+L 3 designed seed 2: settled 1425 steps · 200 assemblies · clusters  19, largest  25, in clusters 0.96 · contacts 11.55 · tail contacts 0.98 · neighbours head 19.7 / tail 27.0 · alignment 0.68
+L 3 designed seed 3: settled 1753 steps · 200 assemblies · clusters  22, largest  25, in clusters 1.00 · contacts 11.32 · tail contacts 1.00 · neighbours head 19.4 / tail 26.5 · alignment 0.69
+L 3 designed seed 4: settled 1628 steps · 200 assemblies · clusters  20, largest  24, in clusters 0.97 · contacts 11.72 · tail contacts 0.98 · neighbours head 20.1 / tail 27.4 · alignment 0.69
+L 4 designed seed 1: settled 1474 steps · 150 assemblies · clusters  17, largest  19, in clusters 1.00 · contacts 9.92 · tail contacts 1.00 · neighbours head 15.6 / tail 28.0 · alignment 0.62
+L 4 designed seed 2: settled  757 steps · 150 assemblies · clusters  16, largest  22, in clusters 1.00 · contacts 12.08 · tail contacts 1.00 · neighbours head 18.9 / tail 34.2 · alignment 0.63
+L 4 designed seed 3: settled  859 steps · 150 assemblies · clusters  13, largest  24, in clusters 0.97 · contacts 11.75 · tail contacts 0.99 · neighbours head 18.6 / tail 33.1 · alignment 0.63
+L 4 designed seed 4: settled 1186 steps · 150 assemblies · clusters  13, largest  21, in clusters 0.99 · contacts 13.37 · tail contacts 1.00 · neighbours head 21.4 / tail 37.5 · alignment 0.63
+time 33 s

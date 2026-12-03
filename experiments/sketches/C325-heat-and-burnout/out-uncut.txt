@@ -1,0 +1,8 @@
+C325 · heat and burnout · 60 to start, 4 kinds, cool < 0.0034 for 100 → spawn (wait 200); hot > 0.0204 for 150 → die; cap 1500; cut at 2500
+b0-s1        population   72 @500  165 @1500  323 @2500  768 end · births 715 deaths 7 · edge births 41% · last-500 growth 30.4%
+b0-s2        population   85 @500  179 @1500  371 @2500  932 end · births 878 deaths 6 · edge births 40% · last-500 growth 31.5%
+b0-s3        population   72 @500  173 @1500  336 @2500  785 end · births 734 deaths 9 · edge births 39% · last-500 growth 31.1%
+b0.3-s1      population   75 @500  150 @1500  293 @2500  673 end · births 618 deaths 5 · edge births 47% · last-500 growth 30.2%
+b0.3-s2      population   67 @500  147 @1500  257 @2500  600 end · births 541 deaths 1 · edge births 53% · last-500 growth 29.6%
+b0.3-s3      population   79 @500  151 @1500  276 @2500  642 end · births 587 deaths 5 · edge births 48% · last-500 growth 31.0%
+time 54 s

@@ -1,0 +1,10 @@
+C333 · a filling medium · sol800 · solvent 800 · sticks spaced 0.04 · 4 kinds · cap 3000 steps
+L 3 sol800 seed 1: CAP     3000 steps · 900 assemblies · clusters  10, largest 366, in clusters 1.00 · contacts 39.72 · tails buried 1.00 · heads wet 1.00 · tail contacts 0.99 · neighbours head 74.9 / tail 18.5 · alignment 0.94
+L 3 sol800 seed 2: CAP     3000 steps · 900 assemblies · clusters   7, largest 824, in clusters 0.99 · contacts 41.34 · tails buried 1.00 · heads wet 1.00 · tail contacts 0.98 · neighbours head 78.7 / tail 20.2 · alignment 0.82
+L 3 sol800 seed 3: CAP     3000 steps · 900 assemblies · clusters  10, largest 790, in clusters 1.00 · contacts 37.12 · tails buried 1.00 · heads wet 1.00 · tail contacts 0.95 · neighbours head 70.7 / tail 20.4 · alignment 0.90
+L 3 sol800 seed 4: CAP     3000 steps · 900 assemblies · clusters   9, largest 579, in clusters 1.00 · contacts 44.53 · tails buried 1.00 · heads wet 1.00 · tail contacts 0.98 · neighbours head 87.5 / tail 20.9 · alignment 0.88
+L 4 sol800 seed 1: CAP     3000 steps · 875 assemblies · clusters   3, largest 848, in clusters 1.00 · contacts 32.68 · tails buried 1.00 · heads wet 1.00 · tail contacts 0.97 · neighbours head 63.8 / tail 16.7 · alignment 0.74
+L 4 sol800 seed 2: CAP     3000 steps · 875 assemblies · clusters   7, largest 844, in clusters 1.00 · contacts 34.30 · tails buried 1.00 · heads wet 1.00 · tail contacts 0.97 · neighbours head 65.3 / tail 16.2 · alignment 0.81
+L 4 sol800 seed 3: CAP     3000 steps · 875 assemblies · clusters   1, largest 872, in clusters 1.00 · contacts 29.60 · tails buried 1.00 · heads wet 1.00 · tail contacts 1.00 · neighbours head 60.9 / tail 16.6 · alignment 0.82
+L 4 sol800 seed 4: CAP     3000 steps · 875 assemblies · clusters   6, largest 838, in clusters 1.00 · contacts 31.74 · tails buried 1.00 · heads wet 1.00 · tail contacts 1.00 · neighbours head 62.3 / tail 19.2 · alignment 0.64
+time 116 s

@@ -1,0 +1,18 @@
+C303 · energy as the anchor · arm e-mid-r8: reach 8 · energy: supply 0.0015, firing 0.02, upkeep 0.00005 per link, growth 0.05; offset 15 × (0.5 − energy); no target · modules given; 2 long gates of up to 6 links, opening at 3; growth 0.01; pruning 0.1 after 8 unanswered sweeps · tiring 0.05/0.9 · no input · 50000 sweeps
+   5000: links 1732 · activity 0.0322 · working bundles 11 · gate purity 0.97 · mean energy 0.590 · mean offset -1.36
+  10000: links 2245 · activity 0.0295 · working bundles 19 · gate purity 0.96 · mean energy 0.581 · mean offset -1.21
+  15000: links 2725 · activity 0.0300 · working bundles 31 · gate purity 0.96 · mean energy 0.587 · mean offset -1.31
+  20000: links 3113 · activity 0.0315 · working bundles 56 · gate purity 0.96 · mean energy 0.527 · mean offset -0.40
+  25000: links 3291 · activity 0.0307 · working bundles 68 · gate purity 0.97 · mean energy 0.560 · mean offset -0.90
+  30000: links 3400 · activity 0.0311 · working bundles 61 · gate purity 0.96 · mean energy 0.563 · mean offset -0.94
+  35000: links 3466 · activity 0.0315 · working bundles 73 · gate purity 0.96 · mean energy 0.540 · mean offset -0.60
+  40000: links 3589 · activity 0.0315 · working bundles 78 · gate purity 0.97 · mean energy 0.543 · mean offset -0.64
+  45000: links 3475 · activity 0.0315 · working bundles 66 · gate purity 0.97 · mean energy 0.541 · mean offset -0.62
+  50000: links 3626 · activity 0.0318 · working bundles 81 · gate purity 0.97 · mean energy 0.541 · mean offset -0.62
+
+links 3626 (of 49152 slots) · mean length 7.0 cells · gates by number of links (0–6): 5302 2273 511 94 11 1 0
+bundling: gate purity 0.97 · working bundles (3+ links from one module) 81 · at growth, a link joining a gate went to its main module 57.0% of the time (15957 of 45651 growth events)
+between modules: pairs linked 666 · source modules per module: mean 2.6, spread (CV) 0.45, largest 8 · tracts (6+ links) 196, both ways 166 · compressed size of the module wiring 844 bytes (same density at random 974, as a lattice 152)
+damage spreading (64 trials from the running state; activity at the end 0.0447, 238 modules off): cells differing at any sweep, mean 440, median 436, largest 555; at the end, mean 168; none in 0 · doubling bins (0, 1, 2–3, 4–7, …): 0 0 0 0 0 0 0 0 0 57 7 0 0 0 · occupied 2 with 0 gaps · in the band: no
+
+(141 s)

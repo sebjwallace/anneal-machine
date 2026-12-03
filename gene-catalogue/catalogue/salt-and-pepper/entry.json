@@ -1,0 +1,73 @@
+{
+ "gene": "salt-and-pepper",
+ "from": "C364 Part B: lateral inhibition with state-blended relationships",
+ "type": "object",
+ "repeatability": 0.93,
+ "composability": 0.91,
+ "settled": "0 of 3",
+ "settleSteps": [
+  null,
+  null,
+  null
+ ],
+ "discSettled": null,
+ "descriptors": {
+  "box": [
+   {
+    "layering": 0,
+    "regularity": 0,
+    "clusters": 7,
+    "largestShare": 0.81,
+    "meanCluster": 56.857142857142854,
+    "ownShare": null,
+    "nematic": -0.015147880700498054,
+    "polar": 0.004709001304670063,
+    "roundness": 0.05593230935205626,
+    "radial": null,
+    "fateA": 0.2175
+   },
+   {
+    "layering": 0,
+    "regularity": 0,
+    "clusters": 3,
+    "largestShare": 0.895,
+    "meanCluster": 133.33333333333334,
+    "ownShare": null,
+    "nematic": -0.029149416621576166,
+    "polar": -0.0071458111272365175,
+    "roundness": 0.031905266270050144,
+    "radial": null,
+    "fateA": 0.195
+   },
+   {
+    "layering": 0,
+    "regularity": 0,
+    "clusters": 6,
+    "largestShare": 0.4125,
+    "meanCluster": 66.5,
+    "ownShare": null,
+    "nematic": 0.01219582177639281,
+    "polar": 0.02115949690586406,
+    "roundness": 0.06802228335239657,
+    "radial": null,
+    "fateA": 0.19
+   }
+  ],
+  "disc": {
+   "layering": 0,
+   "regularity": 0.09079242319659242,
+   "clusters": 9,
+   "largestShare": 0.3625,
+   "meanCluster": 44.22222222222222,
+   "ownShare": null,
+   "nematic": -0.02439783710381301,
+   "polar": 0.00704378049285917,
+   "roundness": 0.06226591434454964,
+   "radial": null,
+   "fateA": 0.2025
+  }
+ },
+ "seconds": 306,
+ "tested": "2026-12-03",
+ "battery": "v0 (3 starts in a wrapped unit box; 1 in a disc of equal area with a smooth soft wall)"
+}

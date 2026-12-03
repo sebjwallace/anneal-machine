@@ -1,0 +1,10 @@
+s1 sprinkled g0 (inhibitory 279) · contained false · ever fired 1 · steps to 90% 22 · arrival at other red units 13,4,11,7,18,10 · cells firing in last 50 steps 1600
+s1 sprinkled g1 (inhibitory 279) · contained false · ever fired 0.982 · steps to 90% 27 · arrival at other red units 13,4,12,7,19,10 · cells firing in last 50 steps 1514
+s1 sprinkled g2 (inhibitory 279) · contained false · ever fired 0.964 · steps to 90% 28 · arrival at other red units 13,4,12,7,21,10 · cells firing in last 50 steps 1413
+s1 walls g1 (inhibitory 208) · contained false · ever fired 0.927 · steps to 90% 39 · arrival at other red units 13,5,13,8,22,20 · cells firing in last 50 steps 0
+s1 walls g2 (inhibitory 208) · contained false · ever fired 0.914 · steps to 90% 40 · arrival at other red units 13,5,13,8,22,20 · cells firing in last 50 steps 0
+s2 sprinkled g0 (inhibitory 288) · contained false · ever fired 1 · steps to 90% 21 · arrival at other red units 17,14,10,8,3,18 · cells firing in last 50 steps 1600
+s2 sprinkled g1 (inhibitory 288) · contained false · ever fired 0.984 · steps to 90% 24 · arrival at other red units 19,14,11,8,3,18 · cells firing in last 50 steps 1513
+s2 sprinkled g2 (inhibitory 288) · contained false · ever fired 0.954 · steps to 90% 26 · arrival at other red units 17,14,11,8,3,18 · cells firing in last 50 steps 1408
+s2 walls g1 (inhibitory 208) · contained false · ever fired 0.964 · steps to 90% 47 · arrival at other red units 18,19,13,10,3,19 · cells firing in last 50 steps 1506
+s2 walls g2 (inhibitory 208) · contained false · ever fired 0.966 · steps to 90% 47 · arrival at other red units 18,19,13,10,3,19 · cells firing in last 50 steps 1504

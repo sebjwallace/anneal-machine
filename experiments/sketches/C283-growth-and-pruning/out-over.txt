@@ -1,0 +1,23 @@
+C283 · growth and pruning · start overgrown (every slot full) · C282's substrate (block gate 15, bundle gates of 6 needing 3, t 0.5, most open gate; rivalry within 4, β 1; temperature 0.2); episodes: clear, hold one random module 3 sweeps, run to 3 quiet sweeps or 60; after each, a bundle whose source lit and whose receiver didn't withers with chance 0.1, and each empty slot sprouts with chance s; 600 episodes
+
+s 0.0025: p over episodes 0.61 0.54 0.49 0.49 0.49 0.49 0.50 0.50 0.51 0.49 0.51 0.51
+  last 200: p 0.503 (0.49 to 0.51) · by level 2/3/4/5 0.39/0.55/0.56/0.54 · modules lit per episode 23.0 · failed share (last window) 0.38 · mean size 390
+  sizes: 0 33  1+ 0  2+ 0  4+ 0  8+ 0  16+ 12  32+ 15  64+ 9  128+ 11  256+ 32  512+ 88  1024+ 0  2048+ 0 → broad (6+ bins, no gap)
+
+s 0.005: p over episodes 0.61 0.57 0.55 0.52 0.52 0.52 0.54 0.54 0.54 0.56 0.54 0.55
+  last 200: p 0.547 (0.53 to 0.56) · by level 2/3/4/5 0.48/0.63/0.58/0.53 · modules lit per episode 30.6 · failed share (last window) 0.43 · mean size 552
+  sizes: 0 26  1+ 0  2+ 0  4+ 2  8+ 1  16+ 9  32+ 8  64+ 8  128+ 7  256+ 8  512+ 128  1024+ 3  2048+ 0 → broad (6+ bins, no gap)
+
+s 0.01: p over episodes 0.65 0.60 0.61 0.60 0.60 0.62 0.62 0.62 0.60 0.59 0.62 0.61
+  last 200: p 0.599 (0.58 to 0.62) · by level 2/3/4/5 0.52/0.62/0.65/0.65 · modules lit per episode 38.8 · failed share (last window) 0.45 · mean size 713
+  sizes: 0 20  1+ 0  2+ 0  4+ 5  8+ 0  16+ 7  32+ 4  64+ 4  128+ 0  256+ 1  512+ 147  1024+ 12  2048+ 0 → not broad
+
+s 0.02: p over episodes 0.73 0.69 0.69 0.70 0.67 0.70 0.70 0.69 0.70 0.70 0.68 0.70
+  last 200: p 0.700 (0.67 to 0.72) · by level 2/3/4/5 0.69/0.73/0.69/0.70 · modules lit per episode 45.0 · failed share (last window) 0.53 · mean size 853
+  sizes: 0 15  1+ 0  2+ 0  4+ 0  8+ 1  16+ 7  32+ 3  64+ 3  128+ 1  256+ 0  512+ 102  1024+ 68  2048+ 0 → not broad
+
+s 0.04: p over episodes 0.80 0.78 0.79 0.75 0.79 0.80 0.78 0.79 0.79 0.80 0.79 0.78
+  last 200: p 0.787 (0.76 to 0.82) · by level 2/3/4/5 0.72/0.74/0.84/0.80 · modules lit per episode 50.0 · failed share (last window) 0.57 · mean size 983
+  sizes: 0 14  1+ 0  2+ 0  4+ 1  8+ 1  16+ 1  32+ 0  64+ 0  128+ 0  256+ 0  512+ 41  1024+ 142  2048+ 0 → not broad
+
+(817 s)

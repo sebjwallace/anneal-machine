@@ -1,0 +1,93 @@
+{
+ "gene": "polar-grains",
+ "from": "C350 polar alignment, own and other kinds",
+ "type": "material",
+ "repeatability": 0.92,
+ "composability": 0.96,
+ "settled": "3 of 3",
+ "settleSteps": [
+  1423,
+  1387,
+  1285
+ ],
+ "discSettled": 1372,
+ "descriptors": {
+  "box": [
+   {
+    "layering": 0.2860995236125894,
+    "regularity": 0.44881944881917324,
+    "clusters": 4,
+    "largestShare": 0.475,
+    "meanCluster": 100,
+    "ownShare": 0.7554462403373156,
+    "nematic": 0.9999981426301238,
+    "polar": 0.999999535642049,
+    "roundness": 0.018881050404368223,
+    "radial": [
+     0.06710086956394581,
+     0.09006403340203534,
+     0.07877278203558745,
+     0.037546896006266955
+    ],
+    "fateA": null
+   },
+   {
+    "layering": 0.25426783258646257,
+    "regularity": 0.49218605769435597,
+    "clusters": 5,
+    "largestShare": 0.3075,
+    "meanCluster": 80,
+    "ownShare": 0.7715221924337206,
+    "nematic": 0.9999999999994666,
+    "polar": 0.9999999999998677,
+    "roundness": 0.027541493851661533,
+    "radial": [
+     0.053708068387479456,
+     0.08063900013220204,
+     0.08405946156920036,
+     0.04521991648321125
+    ],
+    "fateA": null
+   },
+   {
+    "layering": 0.22901182305382073,
+    "regularity": 0.6247001199040959,
+    "clusters": 4,
+    "largestShare": 0.3925,
+    "meanCluster": 100,
+    "ownShare": 0.7955735364112327,
+    "nematic": 0.99999999999404,
+    "polar": 0.9999999999985106,
+    "roundness": 0.01346370101022086,
+    "radial": [
+     0.04842010068829082,
+     0.0570033614980561,
+     0.06229363222634486,
+     0.0876797561415802
+    ],
+    "fateA": null
+   }
+  ],
+  "disc": {
+   "layering": 0.2773776113061134,
+   "regularity": 0.6722728204141515,
+   "clusters": 4,
+   "largestShare": 0.3275,
+   "meanCluster": 99.75,
+   "ownShare": 0.7507179781734635,
+   "nematic": 0.999999999958266,
+   "polar": 0.9999999999895676,
+   "roundness": 0.030726526287665354,
+   "radial": [
+    0.0390684583720393,
+    0.07107772096199938,
+    0.09106610825883825,
+    0.06629351361784501
+   ],
+   "fateA": null
+  }
+ },
+ "seconds": 147,
+ "tested": "2026-12-03",
+ "battery": "v0 (3 starts in a wrapped unit box; 1 in a disc of equal area with a smooth soft wall)"
+}

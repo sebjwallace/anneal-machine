@@ -1,0 +1,1 @@
+control s1 · sp 0.0039 · centres 70 (spacing 6.05 sp, CV 0.104) · modules 0 (core clusters 70) · size CV NaN · layered NaN · sorting 0.71 · roles 70/105/625

@@ -1,0 +1,14 @@
+C319 · 3000 steps · late window 2000–3000 · clusters linked under 0.04, at least 10; moving = shift ≥ 0.05 in 100 steps, coherence ≥ 0.7
+A-s1           peak speed 0.12522  late 1.59e-4  late/peak 0.0013  clusters seen    6  moving   0  median size 10  largest shift 0.001
+A-s2           peak speed 0.11761  late 6.35e-4  late/peak 0.0054  clusters seen    8  moving   0  median size 14  largest shift 0.003
+B-s1           peak speed 0.10657  late 1.92e-4  late/peak 0.0018  clusters seen   82  moving   0  median size 12  largest shift 0.003
+B-s2           peak speed 0.10530  late 3.57e-6  late/peak 0.0000  clusters seen   85  moving   0  median size 17  largest shift 0.000
+C-mutual-s1    peak speed 0.10707  late 1.13e-3  late/peak 0.0106  clusters seen  140  moving   0  median size 27  largest shift 0.032
+C-mutual-s2    peak speed 0.10958  late 5.95e-4  late/peak 0.0054  clusters seen  198  moving   0  median size 26  largest shift 0.043
+C-mutual-s3    peak speed 0.11021  late 8.83e-5  late/peak 0.0008  clusters seen  130  moving   0  median size 54  largest shift 0.001
+C-mutual-s4    peak speed 0.09663  late 1.90e-4  late/peak 0.0020  clusters seen  105  moving   0  median size 70  largest shift 0.003
+C-lopsided-s1  peak speed 0.88195  late 3.23e-1  late/peak 0.3666  clusters seen   49  moving   6  median size 27  largest shift 0.377
+C-lopsided-s2  peak speed 0.22997  late 5.63e-2  late/peak 0.2447  clusters seen   38  moving   2  median size 45  largest shift 0.088
+C-lopsided-s3  peak speed 1.19367  late 5.87e-1  late/peak 0.4917  clusters seen   27  moving  11  median size 77  largest shift 0.138
+C-lopsided-s4  peak speed 0.86210  late 7.76e-1  late/peak 0.9003  clusters seen   19  moving  17  median size 540  largest shift 0.245
+time 509 s

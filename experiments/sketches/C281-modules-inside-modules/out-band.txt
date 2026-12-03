@@ -1,0 +1,53 @@
+C281 · the band (defined beforehand): the poke matters (poke mean ≥ 2 × control, control < 1,024) and a broad spread (6+ bins, no gap)
+per arm and temperature: in band (*) · poke mean / control mean · occupied bins (gaps)
+
+arm N: band width 0 step(s)
+  0.2       0 /     0 · 0 bins (0 gaps) · not broad
+  0.4       0 /     0 · 0 bins (0 gaps) · not broad
+  0.6       0 /     0 · 0 bins (0 gaps) · not broad
+  0.8       0 /     0 · 0 bins (0 gaps) · not broad
+  1.0       0 /     0 · 0 bins (0 gaps) · not broad
+  1.2       0 /     0 · 0 bins (0 gaps) · not broad
+  1.4       0 /     0 · 1 bins (0 gaps) · not broad
+  1.6       0 /     0 · 2 bins (1 gaps) · not broad
+  1.8       0 /     0 · 3 bins (0 gaps) · not broad
+  2.0       0 /     0 · 2 bins (1 gaps) · not broad
+  2.2       0 /     1 · 3 bins (0 gaps) · poke does not matter · not broad
+  2.4       1 /     1 · 2 bins (0 gaps) · poke does not matter · not broad
+  2.6       2 /     1 · 3 bins (0 gaps) · poke does not matter · not broad
+  2.8       5 /     4 · 4 bins (0 gaps) · poke does not matter · not broad
+  3.0      11 /    10 · 3 bins (0 gaps) · poke does not matter · not broad
+
+arm O: band width 0 step(s)
+  0.2       0 /     0 · 0 bins (0 gaps) · not broad
+  0.4       0 /     0 · 0 bins (0 gaps) · not broad
+  0.6       0 /     0 · 0 bins (0 gaps) · not broad
+  0.8       0 /     0 · 0 bins (0 gaps) · not broad
+  1.0       0 /     0 · 0 bins (0 gaps) · not broad
+  1.2       0 /     0 · 1 bins (0 gaps) · not broad
+  1.4       0 /     0 · 1 bins (0 gaps) · not broad
+  1.6       0 /     0 · 2 bins (1 gaps) · not broad
+  1.8       0 /     0 · 3 bins (0 gaps) · not broad
+  2.0       0 /     0 · 2 bins (1 gaps) · not broad
+  2.2       0 /     1 · 3 bins (0 gaps) · poke does not matter · not broad
+  2.4       1 /     1 · 2 bins (0 gaps) · poke does not matter · not broad
+  2.6       2 /     1 · 3 bins (0 gaps) · not broad
+  2.8       5 /     3 · 4 bins (0 gaps) · poke does not matter · not broad
+  3.0      11 /    11 · 3 bins (0 gaps) · poke does not matter · not broad
+
+arm F: band width 0 step(s)
+  0.2       0 /     0 · 0 bins (0 gaps) · not broad
+  0.4       0 /     0 · 0 bins (0 gaps) · not broad
+  0.6       0 /     0 · 0 bins (0 gaps) · not broad
+  0.8       0 /     0 · 0 bins (0 gaps) · not broad
+  1.0       0 /     0 · 0 bins (0 gaps) · not broad
+  1.2       0 /     0 · 0 bins (0 gaps) · not broad
+  1.4       0 /     0 · 0 bins (0 gaps) · not broad
+  1.6       0 /     0 · 1 bins (0 gaps) · not broad
+  1.8       0 /     0 · 1 bins (0 gaps) · not broad
+  2.0       0 /     0 · 1 bins (0 gaps) · not broad
+  2.2       0 /     1 · 2 bins (0 gaps) · poke does not matter · not broad
+  2.4       1 /     1 · 2 bins (0 gaps) · poke does not matter · not broad
+  2.6       1 /     1 · 3 bins (0 gaps) · not broad
+  2.8       5 /     5 · 4 bins (0 gaps) · poke does not matter · not broad
+  3.0      11 /    10 · 3 bins (0 gaps) · poke does not matter · not broad

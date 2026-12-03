@@ -1,0 +1,18 @@
+{
+ "RUN": "wipe-pairs",
+ "routes": {
+  "same": 1983,
+  "partner": 2018,
+  "other": 642
+ },
+ "evenness": {
+  "pairs": 1742,
+  "mean": 2.6653272101033294,
+  "atLeast4": 388,
+  "atLeast8": 101
+ },
+ "recall": {
+  "partner": 0.1953125,
+  "other": 0.0004410282258064516
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "genome": "halo",
+ "steps": 1623,
+ "total": 420,
+ "overlap": true,
+ "meanSpread": 0.06314360637165543,
+ "ringShare": 0,
+ "filledShare": 0,
+ "lineages": [
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.07028801141058166,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.05948006735117297,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.061412715651988456,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.054954853277609704,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.07238872942851933,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.07855173666004003,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.060206374949454314,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.07317976669817543,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.0638881541280468,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.05827861942425873,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.055938798649273536,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.05560680951451178,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.060962778080696355,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.053470165998255784,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.05905598715036927,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.06792608421336696,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.061299366461055806,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.06562315587192775,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.05730913843077142,
+   "round": 0,
+   "filled": false
+  },
+  {
+   "size": 21,
+   "walls": 0,
+   "spread": 0.07305081408303252,
+   "round": 0,
+   "filled": false
+  }
+ ],
+ "birth": [
+  {
+   "kids": 4,
+   "beta": 0,
+   "spread": 0,
+   "turn": 0,
+   "child": 1
+  },
+  {
+   "kids": 4,
+   "beta": 0,
+   "spread": 0,
+   "turn": 0,
+   "child": 2
+  },
+  {
+   "kids": 0,
+   "beta": 0,
+   "spread": 0,
+   "turn": 0,
+   "child": 0
+  }
+ ],
+ "seconds": 1.817
+}

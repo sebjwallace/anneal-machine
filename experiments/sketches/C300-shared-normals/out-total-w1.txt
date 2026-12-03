@@ -1,0 +1,14 @@
+C300 · shared normals · condition total (offset speed 0.05, drift 0.003) · share w 1 (target towards 0 × own average + 1 × the 5 × 5 modules' average) · plain substrate, no input · settle 8000 (fixed set points), then 30000
+   3000: top-left quarter activity 0.0660 target 0.0627 | rest activity 0.0667 target 0.0612
+   6000: top-left quarter activity 0.0768 target 0.0861 | rest activity 0.0797 target 0.0878
+   9000: top-left quarter activity 0.0803 target 0.0843 | rest activity 0.0810 target 0.0759
+  12000: top-left quarter activity 0.0835 target 0.0841 | rest activity 0.0817 target 0.0818
+  15000: top-left quarter activity 0.0847 target 0.0857 | rest activity 0.0837 target 0.0843
+  18000: top-left quarter activity 0.0847 target 0.0793 | rest activity 0.0825 target 0.0821
+  21000: top-left quarter activity 0.0835 target 0.0752 | rest activity 0.0839 target 0.0832
+  24000: top-left quarter activity 0.0867 target 0.0803 | rest activity 0.0873 target 0.0884
+  27000: top-left quarter activity 0.0850 target 0.0874 | rest activity 0.0853 target 0.0852
+  30000: top-left quarter activity 0.0867 target 0.0870 | rest activity 0.0857 target 0.0885
+
+sealed at the end (target below 0.001, never on in the last 5000): 0 of 4096 · top-left quarter 0 of 1024 · rest 0 of 3072
+activity: whole run 0.0818, last 5000 0.0861 · quarters' mean pairwise correlation 0.16

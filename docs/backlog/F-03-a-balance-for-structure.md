@@ -10,6 +10,13 @@ gates, nearby features fused whatever their history, and the frequency signal sw
 structure stays modest but can't tell often from once beyond a single gate. Learning seems to need a balance of its own:
 structure growing where it's earned, not everywhere.
 
+## Update (C283)
+
+On modules joined by bundles, random growth against use-driven pruning (a route withers when its sender lights and its
+receiver doesn't) gave the number of routes a balance: the same from overgrown and from bare, moving far less than the
+growth rate, settling at the upper edge of C282's every-size band. Structure can balance itself; whether this carries
+over to learning what goes together (G-01) is the next question.
+
 ## The question
 
 What keeps structure growing where it's earned? Candidates, untested: forming regulated by a balance of its own (a cell

@@ -1,0 +1,896 @@
+[
+ {
+  "temp": 0.2,
+  "mode": "regulating",
+  "trace": [
+   {
+    "sweep": 300,
+    "on": 2,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.3805617569187816
+   },
+   {
+    "sweep": 600,
+    "on": 4,
+    "modules": 0,
+    "things": 0,
+    "offset": 2.942684922355338
+   },
+   {
+    "sweep": 900,
+    "on": 213,
+    "modules": 12,
+    "things": 4,
+    "offset": 2.9540507342536233
+   },
+   {
+    "sweep": 1200,
+    "on": 145,
+    "modules": 9,
+    "things": 2,
+    "offset": 3.100020890579856
+   },
+   {
+    "sweep": 1500,
+    "on": 83,
+    "modules": 5,
+    "things": 1,
+    "offset": 2.929385834193238
+   },
+   {
+    "sweep": 1800,
+    "on": 8,
+    "modules": 0,
+    "things": 0,
+    "offset": 2.6680859774103265
+   },
+   {
+    "sweep": 2100,
+    "on": 370,
+    "modules": 23,
+    "things": 6,
+    "offset": 2.8302264129691777
+   },
+   {
+    "sweep": 2400,
+    "on": 364,
+    "modules": 21,
+    "things": 7,
+    "offset": 3.4315296736969
+   },
+   {
+    "sweep": 2700,
+    "on": 157,
+    "modules": 9,
+    "things": 4,
+    "offset": 3.987528997144377
+   },
+   {
+    "sweep": 3000,
+    "on": 183,
+    "modules": 11,
+    "things": 3,
+    "offset": 4.024991995151744
+   }
+  ],
+  "activations": 37,
+  "everActive": 35,
+  "activeShare": 0.03802083333333333,
+  "replay": {
+   "partner": 0.7837837837837838,
+   "others": 0.05187445510026152,
+   "ratio": 15.109243697479
+  },
+  "succession": {
+   "partner": 0.1111111111111111,
+   "chance": 0.028218694885361537,
+   "n": 36
+  },
+  "label": "circulating",
+  "firstActivation": 670
+ },
+ {
+  "temp": 0.2,
+  "mode": "frozen",
+  "trace": [
+   {
+    "sweep": 300,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 600,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 900,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 1200,
+    "on": 1,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 1500,
+    "on": 3,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 1800,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 2100,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 2400,
+    "on": 1,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 2700,
+    "on": 1,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 3000,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   }
+  ],
+  "activations": 0,
+  "everActive": 0,
+  "activeShare": 0,
+  "replay": null,
+  "succession": null,
+  "label": "dark",
+  "firstActivation": null
+ },
+ {
+  "temp": 0.3,
+  "mode": "regulating",
+  "trace": [
+   {
+    "sweep": 300,
+    "on": 133,
+    "modules": 8,
+    "things": 3,
+    "offset": 3.4202099684425096
+   },
+   {
+    "sweep": 600,
+    "on": 3,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.24145165707208
+   },
+   {
+    "sweep": 900,
+    "on": 19,
+    "modules": 1,
+    "things": 0,
+    "offset": 3.082376480987966
+   },
+   {
+    "sweep": 1200,
+    "on": 145,
+    "modules": 9,
+    "things": 2,
+    "offset": 2.924924186109015
+   },
+   {
+    "sweep": 1500,
+    "on": 152,
+    "modules": 9,
+    "things": 2,
+    "offset": 3.035368595225085
+   },
+   {
+    "sweep": 1800,
+    "on": 289,
+    "modules": 18,
+    "things": 5,
+    "offset": 3.5287200033448576
+   },
+   {
+    "sweep": 2100,
+    "on": 240,
+    "modules": 15,
+    "things": 5,
+    "offset": 4.036232895314048
+   },
+   {
+    "sweep": 2400,
+    "on": 97,
+    "modules": 6,
+    "things": 2,
+    "offset": 4.194446916510323
+   },
+   {
+    "sweep": 2700,
+    "on": 6,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.979463341832324
+   },
+   {
+    "sweep": 3000,
+    "on": 229,
+    "modules": 13,
+    "things": 4,
+    "offset": 3.729735816768402
+   }
+  ],
+  "activations": 40,
+  "everActive": 39,
+  "activeShare": 0.03442708333333333,
+  "replay": {
+   "partner": 0.7,
+   "others": 0.03951612903225805,
+   "ratio": 17.714285714285722
+  },
+  "succession": {
+   "partner": 0.07894736842105263,
+   "chance": 0.02548036758563073,
+   "n": 38
+  },
+  "label": "circulating",
+  "firstActivation": 220
+ },
+ {
+  "temp": 0.3,
+  "mode": "frozen",
+  "trace": [
+   {
+    "sweep": 300,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 600,
+    "on": 2,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 900,
+    "on": 2,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 1200,
+    "on": 2,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 1500,
+    "on": 2,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 1800,
+    "on": 3,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 2100,
+    "on": 0,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 2400,
+    "on": 3,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 2700,
+    "on": 2,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 3000,
+    "on": 1,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.677260951897284
+   }
+  ],
+  "activations": 0,
+  "everActive": 0,
+  "activeShare": 0,
+  "replay": null,
+  "succession": null,
+  "label": "dark",
+  "firstActivation": null
+ },
+ {
+  "temp": 0.4,
+  "mode": "regulating",
+  "trace": [
+   {
+    "sweep": 300,
+    "on": 51,
+    "modules": 3,
+    "things": 1,
+    "offset": 3.5723776927621063
+   },
+   {
+    "sweep": 600,
+    "on": 188,
+    "modules": 10,
+    "things": 4,
+    "offset": 3.3452492395199016
+   },
+   {
+    "sweep": 900,
+    "on": 131,
+    "modules": 8,
+    "things": 2,
+    "offset": 3.367752622639631
+   },
+   {
+    "sweep": 1200,
+    "on": 155,
+    "modules": 9,
+    "things": 2,
+    "offset": 3.5481443006814115
+   },
+   {
+    "sweep": 1500,
+    "on": 273,
+    "modules": 17,
+    "things": 4,
+    "offset": 3.6083116474006878
+   },
+   {
+    "sweep": 1800,
+    "on": 199,
+    "modules": 12,
+    "things": 5,
+    "offset": 3.89025357726974
+   },
+   {
+    "sweep": 2100,
+    "on": 220,
+    "modules": 13,
+    "things": 4,
+    "offset": 4.098907425399115
+   },
+   {
+    "sweep": 2400,
+    "on": 85,
+    "modules": 5,
+    "things": 2,
+    "offset": 4.210472707171866
+   },
+   {
+    "sweep": 2700,
+    "on": 122,
+    "modules": 7,
+    "things": 3,
+    "offset": 3.9791103374683883
+   },
+   {
+    "sweep": 3000,
+    "on": 166,
+    "modules": 10,
+    "things": 3,
+    "offset": 3.9254822572790453
+   }
+  ],
+  "activations": 41,
+  "everActive": 38,
+  "activeShare": 0.03661458333333333,
+  "replay": {
+   "partner": 0.7073170731707317,
+   "others": 0.032651455546813514,
+   "ratio": 21.66265060240965
+  },
+  "succession": {
+   "partner": 0.125,
+   "chance": 0.025396825396825383,
+   "n": 40
+  },
+  "label": "circulating",
+  "firstActivation": 90
+ },
+ {
+  "temp": 0.4,
+  "mode": "frozen",
+  "trace": [
+   {
+    "sweep": 300,
+    "on": 23,
+    "modules": 1,
+    "things": 0,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 600,
+    "on": 130,
+    "modules": 7,
+    "things": 2,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 900,
+    "on": 137,
+    "modules": 7,
+    "things": 2,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 1200,
+    "on": 148,
+    "modules": 8,
+    "things": 2,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 1500,
+    "on": 145,
+    "modules": 8,
+    "things": 2,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 1800,
+    "on": 152,
+    "modules": 8,
+    "things": 2,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 2100,
+    "on": 147,
+    "modules": 8,
+    "things": 2,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 2400,
+    "on": 143,
+    "modules": 8,
+    "things": 2,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 2700,
+    "on": 150,
+    "modules": 8,
+    "things": 2,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 3000,
+    "on": 144,
+    "modules": 8,
+    "things": 2,
+    "offset": 3.677260951897284
+   }
+  ],
+  "activations": 2,
+  "everActive": 2,
+  "activeShare": 0.0275,
+  "replay": {
+   "partner": 0,
+   "others": 0.008064516129032258,
+   "ratio": 0
+  },
+  "succession": {
+   "partner": 0,
+   "chance": 0.015873015873015872,
+   "n": 1
+  },
+  "label": "latched",
+  "firstActivation": 330
+ },
+ {
+  "temp": 0.5,
+  "mode": "regulating",
+  "trace": [
+   {
+    "sweep": 300,
+    "on": 126,
+    "modules": 7,
+    "things": 2,
+    "offset": 3.771545295814405
+   },
+   {
+    "sweep": 600,
+    "on": 131,
+    "modules": 8,
+    "things": 2,
+    "offset": 3.8343661795090296
+   },
+   {
+    "sweep": 900,
+    "on": 6,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.6070323618651217
+   },
+   {
+    "sweep": 1200,
+    "on": 89,
+    "modules": 5,
+    "things": 1,
+    "offset": 3.2260513489920615
+   },
+   {
+    "sweep": 1500,
+    "on": 331,
+    "modules": 20,
+    "things": 6,
+    "offset": 3.0940899962760944
+   },
+   {
+    "sweep": 1800,
+    "on": 187,
+    "modules": 11,
+    "things": 3,
+    "offset": 3.313292047009734
+   },
+   {
+    "sweep": 2100,
+    "on": 264,
+    "modules": 16,
+    "things": 5,
+    "offset": 3.458765700553949
+   },
+   {
+    "sweep": 2400,
+    "on": 123,
+    "modules": 7,
+    "things": 2,
+    "offset": 3.925563363693828
+   },
+   {
+    "sweep": 2700,
+    "on": 121,
+    "modules": 7,
+    "things": 3,
+    "offset": 3.922696356167373
+   },
+   {
+    "sweep": 3000,
+    "on": 106,
+    "modules": 6,
+    "things": 1,
+    "offset": 3.9665759999185175
+   }
+  ],
+  "activations": 41,
+  "everActive": 39,
+  "activeShare": 0.03473958333333333,
+  "replay": {
+   "partner": 0.8048780487804879,
+   "others": 0.04051927616050352,
+   "ratio": 19.864077669902922
+  },
+  "succession": {
+   "partner": 0.05128205128205128,
+   "chance": 0.028083028083028063,
+   "n": 39
+  },
+  "label": "circulating",
+  "firstActivation": 30
+ },
+ {
+  "temp": 0.5,
+  "mode": "frozen",
+  "trace": [
+   {
+    "sweep": 300,
+    "on": 349,
+    "modules": 19,
+    "things": 5,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 600,
+    "on": 341,
+    "modules": 19,
+    "things": 5,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 900,
+    "on": 340,
+    "modules": 19,
+    "things": 5,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 1200,
+    "on": 347,
+    "modules": 19,
+    "things": 5,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 1500,
+    "on": 345,
+    "modules": 19,
+    "things": 5,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 1800,
+    "on": 332,
+    "modules": 19,
+    "things": 4,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 2100,
+    "on": 339,
+    "modules": 19,
+    "things": 4,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 2400,
+    "on": 344,
+    "modules": 19,
+    "things": 4,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 2700,
+    "on": 339,
+    "modules": 19,
+    "things": 4,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 3000,
+    "on": 340,
+    "modules": 19,
+    "things": 4,
+    "offset": 3.677260951897284
+   }
+  ],
+  "activations": 28,
+  "everActive": 6,
+  "activeShare": 0.06994791666666667,
+  "replay": {
+   "partner": 0.8928571428571429,
+   "others": 0.051267281105990756,
+   "ratio": 17.415730337078664
+  },
+  "succession": {
+   "partner": 0.2,
+   "chance": 0.015873015873015872,
+   "n": 5
+  },
+  "label": "circulating",
+  "firstActivation": 40
+ },
+ {
+  "temp": 0.6,
+  "mode": "regulating",
+  "trace": [
+   {
+    "sweep": 300,
+    "on": 147,
+    "modules": 7,
+    "things": 2,
+    "offset": 3.6161844770408593
+   },
+   {
+    "sweep": 600,
+    "on": 4,
+    "modules": 0,
+    "things": 0,
+    "offset": 3.48889038798023
+   },
+   {
+    "sweep": 900,
+    "on": 152,
+    "modules": 9,
+    "things": 2,
+    "offset": 3.2234265165992864
+   },
+   {
+    "sweep": 1200,
+    "on": 313,
+    "modules": 18,
+    "things": 6,
+    "offset": 2.991346309066487
+   },
+   {
+    "sweep": 1500,
+    "on": 136,
+    "modules": 8,
+    "things": 2,
+    "offset": 3.1805856527816188
+   },
+   {
+    "sweep": 1800,
+    "on": 88,
+    "modules": 4,
+    "things": 2,
+    "offset": 3.415529428562729
+   },
+   {
+    "sweep": 2100,
+    "on": 247,
+    "modules": 14,
+    "things": 5,
+    "offset": 3.706860674572411
+   },
+   {
+    "sweep": 2400,
+    "on": 218,
+    "modules": 11,
+    "things": 3,
+    "offset": 4.115198374089552
+   },
+   {
+    "sweep": 2700,
+    "on": 154,
+    "modules": 9,
+    "things": 2,
+    "offset": 4.166236166087766
+   },
+   {
+    "sweep": 3000,
+    "on": 406,
+    "modules": 23,
+    "things": 7,
+    "offset": 4.231258342897277
+   }
+  ],
+  "activations": 55,
+  "everActive": 49,
+  "activeShare": 0.038697916666666665,
+  "replay": {
+   "partner": 0.8363636363636363,
+   "others": 0.05014662756598237,
+   "ratio": 16.678362573099424
+  },
+  "succession": {
+   "partner": 0.12962962962962962,
+   "chance": 0.02469135802469133,
+   "n": 54
+  },
+  "label": "circulating",
+  "firstActivation": 30
+ },
+ {
+  "temp": 0.6,
+  "mode": "frozen",
+  "trace": [
+   {
+    "sweep": 300,
+    "on": 273,
+    "modules": 15,
+    "things": 5,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 600,
+    "on": 274,
+    "modules": 15,
+    "things": 5,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 900,
+    "on": 269,
+    "modules": 15,
+    "things": 5,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 1200,
+    "on": 277,
+    "modules": 15,
+    "things": 5,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 1500,
+    "on": 293,
+    "modules": 17,
+    "things": 5,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 1800,
+    "on": 292,
+    "modules": 16,
+    "things": 5,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 2100,
+    "on": 287,
+    "modules": 17,
+    "things": 5,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 2400,
+    "on": 294,
+    "modules": 16,
+    "things": 5,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 2700,
+    "on": 286,
+    "modules": 16,
+    "things": 5,
+    "offset": 3.677260951897284
+   },
+   {
+    "sweep": 3000,
+    "on": 287,
+    "modules": 16,
+    "things": 5,
+    "offset": 3.677260951897284
+   }
+  ],
+  "activations": 5,
+  "everActive": 5,
+  "activeShare": 0.07546875,
+  "replay": {
+   "partner": 0.4,
+   "others": 0.03225806451612903,
+   "ratio": 12.4
+  },
+  "succession": {
+   "partner": 0,
+   "chance": 0.01984126984126984,
+   "n": 4
+  },
+  "label": "latched",
+  "firstActivation": 30
+ }
+]

@@ -1,0 +1,2 @@
+C355 · random6 · 4000 steps · 36 particles · overlap true · 0 s · mean lineage spread 0.039 · rings (of lineages with 6+ walls) 0 % · filled 0 %
+  birth: k0: 2 kids β 31° spread 28° turn 87° → k2 | k1: 1 kids β 338° spread 50° turn 266° → k1 | k2: 0 kids β 269° spread 72° turn 316° → k2

@@ -1,0 +1,20 @@
+C305 · readiness · arm target-r16: reach 16 · self-balancing target 0.03 (C302's reach-8 run) · modules given; 2 long gates of up to 6 links, opening at 3; growth 0.01; pruning 0.1 after 8 unanswered sweeps · tiring 0.05/0.9 · no input · 50000 sweeps
+   5000: links 4754 · activity 0.0319 · working bundles 16 · gate purity 0.87 · mean offset 0.37
+  10000: links 5108 · activity 0.0267 · working bundles 38 · gate purity 0.88 · mean offset -0.38
+  15000: links 6464 · activity 0.0303 · working bundles 135 · gate purity 0.88 · mean offset -0.44
+  20000: links 7579 · activity 0.0312 · working bundles 182 · gate purity 0.87 · mean offset -0.28
+  25000: links 9225 · activity 0.0314 · working bundles 271 · gate purity 0.84 · mean offset 0.17
+  30000: links 11148 · activity 0.0336 · working bundles 444 · gate purity 0.81 · mean offset 1.12
+  35000: links 12646 · activity 0.0276 · working bundles 559 · gate purity 0.80 · mean offset 0.55
+  40000: links 13426 · activity 0.0290 · working bundles 660 · gate purity 0.79 · mean offset 0.19
+  45000: links 15243 · activity 0.0300 · working bundles 871 · gate purity 0.77 · mean offset 0.39
+  50000: links 17863 · activity 0.0345 · working bundles 1176 · gate purity 0.74 · mean offset 1.45
+
+links 17863 (of 49152 slots) · mean length 11.2 cells · gates by number of links (0–6): 1434 1811 1753 1422 916 520 336
+bundling: gate purity 0.74 · working bundles (3+ links from one module) 1176 · at growth, a link joining a gate went to its main module 29.9% of the time (38514 of 60806 growth events)
+between modules: pairs linked 1238 · source modules per module: mean 4.8, spread (CV) 0.46, largest 11 · tracts (6+ links) 782, both ways 690 · compressed size of the module wiring 1382 bytes (same density at random 1559, as a lattice 210)
+damage spreading at temperature 0 (64 trials, 4 moments), grown wiring: damage mean 23, median 13, largest 424 · none in 13 of 64, over 1,000 cells in 0 · doubling bins (0, 1, 2–3, 4–7, …): 13 0 2 12 12 16 5 3 0 1 0 0 0 0 · occupied 7 with 1 gaps · in the band: no
+the same trials with every long link removed (modules and inhibition only): damage mean 0, median 0, largest 16 · none in 60 of 64, over 1,000 cells in 0 · doubling bins (0, 1, 2–3, 4–7, …): 60 0 1 2 0 1 0 0 0 0 0 0 0 0 · occupied 3 with 1 gaps · in the band: no
+readiness (off cells at the four moments): drive mean -4.95, spread (SD) 3.05, within 1 of firing 1.7% · offsets' spread (SD) 1.85 · damage breadth (SD of log2(1 + damage)) 2.01
+
+(164 s)

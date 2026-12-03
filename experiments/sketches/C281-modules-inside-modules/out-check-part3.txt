@@ -1,0 +1,16 @@
+temperature 0.3 (24 pokes; ignited runs only)
+  poke 1: 50 blocks lit · 0 touch another lit block · 8 × 8 blocks holding 0/1/2/3/4 lit: 20/38/6/0/0
+  poke 4: 51 blocks lit · 0 touch another lit block · 8 × 8 blocks holding 0/1/2/3/4 lit: 15/47/2/0/0
+  poke 8: 55 blocks lit · 0 touch another lit block · 8 × 8 blocks holding 0/1/2/3/4 lit: 15/43/6/0/0
+  poke 12: 53 blocks lit · 0 touch another lit block · 8 × 8 blocks holding 0/1/2/3/4 lit: 17/41/6/0/0
+  poke 13: 54 blocks lit · 0 touch another lit block · 8 × 8 blocks holding 0/1/2/3/4 lit: 15/44/5/0/0
+  poke 17: 52 blocks lit · 0 touch another lit block · 8 × 8 blocks holding 0/1/2/3/4 lit: 19/38/7/0/0
+  poke 19: 53 blocks lit · 0 touch another lit block · 8 × 8 blocks holding 0/1/2/3/4 lit: 17/41/6/0/0
+  7 runs with more than 4 blocks lit; lit sets shared between runs: mean 23% (pairs 21)
+temperature 1 (unpoked, 4 runs)
+  run 0: 55 blocks lit · 0 touch another lit block · 8 × 8 blocks holding 0/1/2/3/4 lit: 18/37/9/0/0
+  run 1: 52 blocks lit · 0 touch another lit block · 8 × 8 blocks holding 0/1/2/3/4 lit: 18/40/6/0/0
+  run 2: 54 blocks lit · 0 touch another lit block · 8 × 8 blocks holding 0/1/2/3/4 lit: 14/46/4/0/0
+  run 3: 56 blocks lit · 0 touch another lit block · 8 × 8 blocks holding 0/1/2/3/4 lit: 13/46/5/0/0
+  4 runs with more than 4 blocks lit; lit sets shared between runs: mean 22% (pairs 6)
+lit sets shared between cool pokes and warm unpoked runs: mean 18%

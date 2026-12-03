@@ -1,0 +1,14 @@
+C330 · assemblies · side 0.05 · 3 kinds · cap 3000 steps
+4      seed 1: settled 1337 steps · 150 assemblies · clusters  18, largest  13, in clusters 0.95 · contacts 8.11 · regularity 0.12 · species [1,0,0,2]
+4      seed 2: settled  300 steps · 150 assemblies · clusters  11, largest  22, in clusters 0.95 · contacts 13.55 · regularity 0.76 · species [1,0,0,1]
+4      seed 3: settled  508 steps · 150 assemblies · clusters   8, largest  34, in clusters 0.97 · contacts 22.64 · regularity 0.93 · species [1,0,1,2]
+4      seed 4: settled  313 steps · 150 assemblies · clusters  12, largest  26, in clusters 1.00 · contacts 15.32 · regularity 0.89 · species [0,0,2,2]
+5      seed 1: settled  403 steps · 120 assemblies · clusters  11, largest  18, in clusters 0.99 · contacts 11.63 · regularity 0.08 · species [1,0,0,0,0]
+5      seed 2: settled 1805 steps · 120 assemblies · clusters   7, largest  45, in clusters 1.00 · contacts 6.22 · regularity 0.57 · species [0,0,1,2,2]
+5      seed 3: settled  604 steps · 120 assemblies · clusters   8, largest  25, in clusters 0.98 · contacts 15.87 · regularity 0.68 · species [2,1,2,0,1]
+5      seed 4: settled 1817 steps · 120 assemblies · clusters   1, largest 120, in clusters 1.00 · contacts 5.03 · regularity 0.08 · species [1,1,0,1,0]
+mixed  seed 1: settled 1742 steps · 193 assemblies · clusters  16, largest  18, in clusters 0.98 · contacts 11.22 · regularity 0.11 · species [0,0]
+mixed  seed 2: settled 1416 steps · 193 assemblies · clusters   9, largest  40, in clusters 0.98 · contacts 9.91 · regularity 0.51 · species [2,1]
+mixed  seed 3: settled 1029 steps · 193 assemblies · clusters   7, largest  40, in clusters 0.99 · contacts 17.97 · regularity 0.80 · species [0,1]
+mixed  seed 4: CAP     3000 steps · 193 assemblies · clusters   6, largest  81, in clusters 0.99 · contacts 7.07 · regularity 0.24 · species [1,1]
+time 27 s

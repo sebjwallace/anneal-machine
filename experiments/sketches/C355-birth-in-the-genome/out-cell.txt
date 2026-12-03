@@ -1,0 +1,2 @@
+C355 · cell · 2145 steps · 140 particles · overlap true · 1 s · mean lineage spread 0.027 · rings (of lineages with 6+ walls) 100 % · filled 95 %
+  birth: k0: 0 kids β 0° spread 0° turn 0° → k0 | k1: 6 kids β 0° spread 60° turn 90° → k0

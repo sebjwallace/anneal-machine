@@ -1,0 +1,72 @@
+outcomes: unlimited 21, self-limiting 11, collapse 28 (of 60)
+
+statistic                         unlimited   self-limiting        collapse   best threshold: correct (baseline)
+mean self-pull                        0.143           0.156           0.259   0.80 (0.82)
+mean cross-pull                      -0.006           0.134           0.333   0.80 (0.82)
+weakest self-pull                    -0.487          -0.483          -0.360   0.83 (0.82)
+strongest cross-pull                  0.775           0.884           0.923   0.80 (0.82)
+kinds attracting themselves           2.333           2.273           2.821   0.82 (0.82)
+skin kind                             0.476           0.636           0.786   0.60 (0.82)
+spread                                0.501           0.561           0.527   0.80 (0.82)
+
+per table: seed, outcome, end, mean self-pull, mean cross-pull
+  13 collapse          0  -0.51  +0.61
+  43 unlimited       973  -0.28  -0.11
+  28 collapse          0  -0.28  +0.65
+  22 self-limiting   137  -0.24  +0.15
+  33 unlimited       745  -0.18  +0.01
+  55 collapse          3  -0.16  +0.31
+  36 unlimited       390  -0.13  +0.07
+  14 unlimited       335  -0.09  +0.15
+  12 self-limiting   293  -0.09  +0.09
+   9 unlimited       284  -0.05  +0.07
+  34 collapse         10  -0.04  +0.25
+   1 unlimited       643  -0.02  +0.16
+  27 unlimited       163  +0.02  +0.17
+  59 collapse         37  +0.02  +0.02
+  42 self-limiting    59  +0.03  +0.06
+  53 self-limiting    59  +0.06  +0.08
+  58 unlimited      1016  +0.07  -0.19
+  35 collapse          0  +0.08  +0.60
+  23 collapse          0  +0.09  +0.51
+   8 unlimited       864  +0.09  -0.04
+   4 unlimited       150  +0.10  +0.19
+  37 self-limiting   126  +0.14  +0.26
+   2 self-limiting    59  +0.15  +0.06
+  57 unlimited      1102  +0.19  -0.14
+  52 collapse          0  +0.20  +0.37
+  54 unlimited       885  +0.21  +0.10
+  30 collapse          0  +0.21  +0.54
+  48 collapse          0  +0.21  +0.41
+  17 collapse          0  +0.23  +0.35
+  10 unlimited      1152  +0.24  -0.30
+  32 unlimited       150  +0.24  +0.33
+  46 collapse          0  +0.24  +0.40
+  44 self-limiting    64  +0.25  +0.09
+  60 unlimited       382  +0.26  +0.04
+  20 collapse         14  +0.27  +0.11
+   6 self-limiting    60  +0.29  +0.08
+  25 collapse          5  +0.30  +0.31
+  50 collapse          9  +0.30  +0.13
+  15 collapse          0  +0.32  +0.22
+  31 unlimited      1500  +0.32  -0.33
+  29 self-limiting    93  +0.33  +0.36
+  38 unlimited       108  +0.33  -0.21
+  39 collapse         31  +0.36  +0.15
+  40 unlimited       492  +0.38  +0.11
+  26 self-limiting    81  +0.38  +0.16
+  47 collapse          6  +0.38  +0.50
+  18 unlimited       704  +0.39  +0.14
+  45 unlimited      1133  +0.41  -0.23
+   7 self-limiting   164  +0.41  +0.08
+  51 collapse         13  +0.41  +0.16
+   5 collapse         33  +0.44  +0.34
+  11 collapse         19  +0.44  +0.36
+  16 collapse          0  +0.46  +0.48
+  19 collapse          0  +0.48  +0.44
+  21 collapse         35  +0.49  +0.02
+  24 collapse         23  +0.49  +0.09
+  56 collapse         22  +0.52  +0.28
+   3 unlimited       337  +0.52  -0.12
+  41 collapse         26  +0.63  +0.30
+  49 collapse          0  +0.67  +0.39

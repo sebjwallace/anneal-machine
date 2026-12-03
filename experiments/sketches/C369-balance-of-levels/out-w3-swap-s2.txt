@@ -1,0 +1,1 @@
+w3 swap s2 · N 800 · lam 0.363 · integrity 0.891 · layout 0.1269 0.0578 0.2026 0.1189 · sorting 0.3 0.546 0.53 0.385 · end/peak speed 0.052

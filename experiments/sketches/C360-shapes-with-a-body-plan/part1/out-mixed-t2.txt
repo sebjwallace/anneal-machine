@@ -1,0 +1,5 @@
+C360 · mixed · table 2 · 60×2, 40×3, 30×4, 24×5
+mixed   table 2 start 1: settled  603 · main body 100 % · overlap 0.99 · kind radii 0.127 0.041 0.107 0.123 · shape radii (stick tri sq pent) 0.128 0.073 0.036 0.137
+mixed   table 2 start 2: settled  545 · main body 100 % · overlap 0.99 · kind radii 0.127 0.040 0.108 0.120 · shape radii (stick tri sq pent) 0.126 0.072 0.036 0.137
+  repeatability: kinds 1.00 · shapes 1.00 · species {"2":[0,3],"3":[1,2,3],"4":[1,1,1,2],"5":[2,2,3,0,0]}
+time 30 s

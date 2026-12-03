@@ -1957,6 +1957,1217 @@ The story of how the system came to be: each entry is an arc that opens with a g
 - **Contract:** shaped CTR-1 DEF-2
 - **Lesson:** More forming floods structure; learning needs a balance of its own.
 
+### QST-84 · Question: Can the shape of the wiring alone widen the narrow band where a poke sets off activity of every size? Modules inside modules, one level of modules, and flat wiring, with the same inputs per cell and the same lengths of links (backlog B-35, from brain models where nested modules stretch the edge).
+
+- **Heat:** C262 to C277: interesting behaviour lived only in narrow bands, found by mapping; self-balancing (C275 to C277) held the band through activity. Whether structure can do it too was untested.
+- **Experiments:** [C281](../../experiments/sketches/C281-modules-inside-modules/)
+- **Given by hand:** No memories: a 64 × 64 sheet, each cell listening to 23 others through one gate (t 0.5); nested modules (blocks of 4 × 4 fully wired, then 4, 2, 1, 1 links at levels 2 to 5), one level of modules, or flat, the latter two re-drawn at the same lengths; inhibition between non-partners within 4, β 1; C262 Part 2's poke and counting; temperature 0.2 to 3.0 in 15 steps; 2 wirings × 24 pokes; the band defined beforehand. Wiring described on its own (lab/wiring.js, new). Check after the first run (disclosed): held pokes and whole blocks, read after release.
+- **Closed by OUT-146 · Outcome (not borne out):** Nothing spread in any arm at any temperature: band width 0 in all three, the arms indistinguishable at every step; from frozen (to 1.2) to flicker (3 to 93 cells on, the poke no bigger than the unpoked control at 3.0; largest anything 23 cells). The check: a fully lit 4 × 4 module held itself at 0.6 (15.8 of 16 after 20 sweeps) and lit nothing else; the same cells on flat wiring went dark at once; a poke of 8 never lit its module; warmth unlatched a module (gone by 1.8) before noise lit anything.
+- **CLM-148 · Claim:** When a cell pools all its inputs into one gate and needs half of them, the sparse links between modules are outvoted by the dense local ones and can't carry activity: modules become latches (a fully lit module holds itself when cool, from wiring alone, with no memory placed), not relays, and the arrangement can't widen a band because nothing spreads at all. How a cell groups its inputs (one pooled gate, or several taken by the most open) may set the regime more than how the links are arranged.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Pooled into one gate, links between modules are mute: modules latch, they don't relay.
+
+### QST-85 · Question: What lets activity cross between modules, for cells that light on a share of a gate? Near and far inputs on gates of their own; then links between modules bundled (several from one source module on one gate) or scattered at the same lengths (C281 Parts 2 and 3, after the owner's challenge that the cell's structure was free to change).
+
+- **Heat:** C281 Part 1: with one pooled gate per cell, nothing spread in any arrangement; modules held as latches but couldn't relay.
+- **Experiments:** [C281](../../experiments/sketches/C281-modules-inside-modules/)
+- **Given by hand:** Part 2: each cell's 23 inputs on a near gate (within 4.5) and a far gate, gate sizes identical in all arms; temperature 0.1 to 1.5. Part 3: five gates per cell, a block gate (15) and a bundle gate of 6 per level 2 to 5, bundled from one source module (arm N) or re-drawn at the same lengths (O: block gates kept; F: everything); 39 inputs. Otherwise Part 1's rules, poke, counting and band. One reading after Part 2 (pokes inside one block: 4 of 24) and one check after Part 3 (the pattern of lit modules), both disclosed.
+- **Closed by OUT-147 · Outcome (partly):** Part 2: no band in any arm; on modular wiring a poke lit and held its own module about one time in four (10 or 11 of 48), never crossing; from 0.6 noise warmed every arm alike. Part 3: bundled links relayed and scattered links didn't: in arm N a poke either fizzled or lit about a third of the sheet (14 to 22 of 48 runs reached 1,024+; none between 16 and 1,023) while the control stayed dark to 0.6; from 0.7 to 0.8 the web ignited itself. Still no band (all or nothing). The check: ignited sheets settled at 50 to 56 lit modules of 256, none touching another, mostly one per 8 × 8 region, in a different arrangement every run (22% shared, about chance).
+- **CLM-149 · Claim:** For cells that light on a share of a gate, activity crosses between modules only over bundles: several links from one source on one gate. The same links scattered, nested or not, don't carry it. Giving near and far inputs separate gates lets a module be lit by part of itself and hold, but not pass activity on. What decides crossing is whether links from one place arrive together, more than how the links are nested.
+- **CLM-150 · Claim:** Bundled relay is all or nothing (fizzle, or about a third of the sheet), so it gives no broad spread; and relay plus rivalry leaves a spaced pattern of active modules, close to the densest packing rivalry's reach allows, formed anew each run: self-organised layout at the level of modules.
+- **PAT-26 · Pattern:** Do the arithmetic of the lighting rule before running a new structure: what a poke, a lit module and a resting cell give each gate against its threshold, including the poke's geometry. Part 1's null was visible in one line (8 can't reach 11.5 of 23), and Part 2's estimate missed that most pokes straddle modules.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Activity crosses between modules over bundles, not scattered links; relay plus rivalry spaces the active modules.
+
+### QST-86 · Question: When some bundles between modules are missing (each present with chance p, fixed in the wiring), does all-or-nothing relay give way to avalanches of every size, and over how wide a range of p (backlog B-38)?
+
+- **Heat:** C281 Part 3: bundled modules relayed all or nothing (fizzle or a third of the sheet); no band at any temperature. Brain models stretch the edge with sparse or unreliable links between modules.
+- **Experiments:** [C282](../../experiments/sketches/C282-bundles-that-sometimes-fail/)
+- **Given by hand:** C281 Part 3's arm N; each module's bundle at each level present with chance p = 1, 0.8, 0.6, 0.5, 0.4, 0.35, 0.3, 0.25, 0.2, 0.1, 0; a whole 4 × 4 module as the poke (C281's 8-cell poke mostly straddled modules); temperature 0.2 and 0.5; 3 wirings × 32 pokes; C281's band definition; modules reachable through bundles read from the wiring. Nothing changed after the run.
+- **Closed by OUT-148 · Outcome (borne out):** A band 5 steps of p wide (0.2 to 0.4) at both temperatures: sizes from nothing to hundreds of cells across 6 to 8 doubling bins with no gaps (mean 27 to 392, largest 171 to 969); control dark throughout. At p 1 and 0.8 all or nothing (about 1,000 to 1,300 cells, 49 to 54 modules); at 0.1, 82% stayed in their module. Activity lit about a fifth of the modules reachable through bundles when routes were plentiful, rising to 0.8 of them at p 0.2. Means within about 20% between the two temperatures.
+- **CLM-151 · Claim:** The number of routes between modules sets the regime: with certain relay, sparse routes give avalanches of every size over a range of the setting (a band held by structure, the same at two temperatures, with no regulation), where plentiful routes give all or nothing and too few keep activity home. A second route to the balance, beside self-balancing.
+- **CLM-152 · Claim:** Rivalry widens a structural band: by capping how much of a well-connected web can light at once, it makes spread fall off more gently than reach as routes thin. Reach through the wiring is the ceiling; rivalry sets the share of it that lights.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Sparse routes between modules hold a band by structure; rivalry stretches it.
+
+### QST-87 · Question: Can two local rules, routes sprouting at random and a route withering when its sender lights and its receiver doesn't, give the number of routes between modules a balance, and does it settle near C282's every-size band (frontier F-03, backlog B-29)?
+
+- **Heat:** C280: unchecked forming flooded structure; C282: the number of routes between modules sets the regime, with a band of every-size avalanches at p 0.2 to 0.4 set by hand.
+- **Experiments:** [C283](../../experiments/sketches/C283-growth-and-pruning/)
+- **Given by hand:** C282's substrate (a bundle's links shared by its whole module); episodes: clear, light one random module, up to 60 sweeps, temperature 0.2; pruning chance 0.1 for a bundle whose source lit and receiver never did; growth s = 0.0025, 0.005, 0.01, 0.02, 0.04 per empty slot per episode; overgrown and bare starts; 600 episodes; deletion rather than going cold. Nothing changed after the run.
+- **Closed by OUT-149 · Outcome (partly):** Both starts settled at the same share of routes for every rate (0.503 / 0.468, 0.547 / 0.542, 0.599 / 0.602, 0.700 / 0.691, 0.787 / 0.791), steady within about ±0.03: sixteen times the growth, about 1.6 times the routes. Failed share of tried bundles rose with routes (0.36 to 0.57). At s 0.0025 and 0.005 the settled sizes spread over 7 to 8 bins with no gaps (weighted to large); from 0.01, gaps and all-or-nothing. Settled at the band's upper edge, not inside. Level-2 (neighbouring) bundles pruned most at slow growth (0.39 against 0.44 to 0.57).
+- **CLM-153 · Claim:** Structure can have a balance of its own: steady growth against pruning driven by use (a route withers when its sender lights and its receiver doesn't) settles the number of routes at the same value from overgrown and from bare, and because pruning only judges routes that were tried, the settled value follows activity and moves far less than the rates.
+- **CLM-154 · Claim:** Use-driven pruning settles structure at the edge of the every-size band, not inside it: pruning needs activity to act on, so the balance sits where activity is just enough to prune at growth's pace. Rivalry makes routes into neighbours fail, so they are pruned first and long-range routes survive.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Growth against use-driven pruning gives structure a balance, at the edge of the band.
+
+### QST-88 · Question: Does C283's use-driven pruning, driven by a world where things go together, keep the routes between usual partners, so one thing recalls its partner (gap G-01)?
+
+- **Heat:** C283: growth against use-driven pruning balances structure; its corollaries conjectured that a world driving the activity would make the surviving routes those the world uses.
+- **Experiments:** [C284](../../experiments/sketches/C284-the-world-prunes/)
+- **Given by hand:** C283's substrate and rules (s 0.005, w 0.1, temperature 0.2); 64 things of 4 scattered modules covering the sheet; 32 usual pairs shown 80% of the time, or a control with random pairs; episodes show two things (held 3 sweeps, then up to 60); overgrown and bare starts; 1,200 episodes; enrichment against chance from each slot's candidates; recall by holding one thing. Nothing changed after the run.
+- **Closed by OUT-150 · Outcome (not borne out):** Partner routes at chance in the pairs arm (5 against 7.2, 12 against 8.0) as in the control (12 against 8.6, 9 against 8.4); recall of partners no better than of other things (pairs 13.7% / 13.4%, 15.2% / 12.7%; control 12.9% / 11.8%, 7.8% / 11.3%). 8 shown modules lit 42.6 to 43.8 per episode; slots settled at about 0.45 full in every run.
+- **CLM-155 · Claim:** Use-driven pruning ("sender on, receiver off" withers) keeps routes that carry activity, not routes a world pairs, when relay is common: a route that relays lights its own receiver and keeps itself. At C283's balance relay made up about four-fifths of what lit, so the world's pairings left no mark. Pruning also needs proposals: random growth offered partner routes too rarely to select.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A route that relays answers itself: pruning learns activity, not the world, when relay dominates.
+
+### QST-89 · Question: If routes grow only between modules lit in the same episode, from a bare (quiet) start, does use-driven pruning then keep a world's associations, so one thing recalls its partner (gap G-01; backlog B-41 with B-40)?
+
+- **Heat:** C284: random growth plus use-driven pruning learned nothing of a world's pairings: relay answered its own routes, and random growth offered partner routes too rarely.
+- **Experiments:** [C285](../../experiments/sketches/C285-growth-follows-co-activity/)
+- **Given by hand:** C284's world, pruning and readings; growth: an empty slot of a lit module sprouts with chance s (0.02 or 0.1) from a module lit in the same episode; bare start; pairs and a no-pairs control; 1,200 episodes. Nothing changed after the run.
+- **Closed by OUT-151 · Outcome (partly):** At s 0.02: partner routes 102 against 5 in the control (×12.1 against ×1.0 chance), recall of the partner 48.0% of its modules against 3.6% for other things (control 5.5% / 3.9%), partner recalled in 55 of 64 things; but relay rose from 8 to 20 modules lit per episode and slots (0.32) were still filling at the end. At s 0.1: relay returned (about 51 modules lit), partner routes 19 against 5, recall 29.3% / 17.3% (control 18.0% / 18.0%).
+- **CLM-156 · Claim:** Growth that proposes routes between modules lit together, with pruning that removes routes whose receivers don't follow their senders, learns co-occurrence: from a quiet start at slow growth, routes between things that go together were 20 times the control's and one thing recalled its partner. The first co-occurrence learning in the project. What growth proposes decides what pruning can keep.
+- **CLM-157 · Claim:** Learning and liveliness pull against each other: learned routes add relay, growth links what relay lit too, and the substrate drifts towards the lively balance where routes are kept for carrying activity. The world's signal is cleanest while the substrate is quiet; fast growth closes that window within a few hundred episodes.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Propose by co-activity, prune by use: co-occurrence learned, while the substrate stays quiet.
+
+### QST-90 · Question: Does self-balancing (each cell steering its own sensitivity towards a target level of activity) keep a learning substrate in its quiet window, so co-activity growth and use-driven pruning go on learning a world's pairings over a long run and at fast growth?
+
+- **Heat:** C285: co-occurrence learned from a quiet start, but learned routes add relay, which grows more routes, and the substrate drifts into the lively state where the world's signal is lost (fast at s 0.1).
+- **Experiments:** [C286](../../experiments/sketches/C286-learning-with-self-balancing/)
+- **Given by hand:** C285's world, learning rules and readings; C275's self-balancing (rate 0.01, speed 0.05, bound ±10), target 0.03 (the world's own level, from arithmetic), and 0.015 and 0.06 at s 0.1; off and on × pairs and control × s 0.02 and 0.1; 2,400 episodes; readouts at 1,200 and 2,400. Off runs reproduce C285 at 1,200. Nothing changed after the run.
+- **Closed by OUT-152 · Outcome (borne out):** With target 0.03, relay held at about 10 modules lit per episode (off: 25 and 51). Slow growth: partner routes 143 against 28 others, recall 20.7% / 0.4% (off at 2,400: 86 against 222, 36.7% / 5.5%). Fast growth: 217 against 54, recall 27.7% / 0.3% (off: 16 against 511, 21.5% / 18.5%). Controls flat. Recall rose through the run with the regulator on. Target 0.015: cleanest wiring (196 against 21), recall 0%. Target 0.06: relay 17, 112 against 282, 19.1% / 2.9%.
+- **CLM-158 · Claim:** Self-balancing and learning work together: cells steering their own sensitivity to the world's own level of activity hold relay down while the world's showings (which hold whole modules on) still get through, so co-activity growth and use-driven pruning go on learning cleanly over a long run and at fast growth, where without the regulator the signal fades or is lost.
+- **CLM-159 · Claim:** A brake on echo is a brake on recall: recall is relay along learned routes, so the regulator's target trades how clean the learning is against how strongly it can be recalled. At the world's level, recall was weaker than without the brake but 10 to 100 times more selective; too low a target stopped recall entirely.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Self-balancing holds the learning window open; its target trades clean learning against strong recall.
+
+### QST-91 · Question: What does a substrate that has learned a world's pairings do when the world stops: dark, latched, random, or replaying what it learned (frontier F-02)?
+
+- **Heat:** C286: self-balancing kept learning clean but braked recall; C277: self-balancing with rivalry kept memories circulating with no cue.
+- **Experiments:** [C287](../../experiments/sketches/C287-the-learned-substrate-left-alone/)
+- **Given by hand:** C286's final substrates rebuilt exactly (learned with self-balancing; its no-pairs control; learned without it); cleared, no input, 3,000 sweeps at temperature 0.2 to 0.6; cells regulating (target 0.03) or frozen; a thing active at 2 of 4 modules lit; replay read within 20 sweeps of an activation. One reporting guard added after the first run (disclosed); outputs unchanged.
+- **Closed by OUT-153 · Outcome (borne out):** Regulating, the learned substrate went quiet, lowered its thresholds, woke by itself (first activation at sweep 670 at 0.2, 30 at 0.6) and circulated at every temperature, 35 to 49 of 64 things active over the run, 2 to 7 at a time; a thing's partner was active with it 70% to 84% of the time against 3% to 5% for each other thing (ratio 15 to 22). The control woke and wandered alike (29 to 38 things) with ratio 0 to 1.1. Partners lit together rather than in succession (next activation the partner 5% to 13%, chance about 2.5%). Frozen: dark at 0.2 to 0.3, stuck on 2 to 6 things when warm. Learned without the regulator: dark to 0.4, then a crowd of 13 or 14 things, no pairs.
+- **CLM-160 · Claim:** Self-balancing gives a learned substrate a life of its own at rest: with no input, cells lower their thresholds until noise lights something and raise them as activity returns, so activity starts, stops and wanders; what lights follows the learned routes, so rest replays what was learned (partners 15 to 22 times as likely as other things). The regulator makes rest alive; learning gives it content. Frozen thresholds give darkness or a stuck state.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Left alone, a learned, self-balancing substrate wakes itself and replays what it learned.
+
+### QST-92 · Question: With learning left on while a learned substrate rests and replays, does it consolidate (partner routes held, stray ones pruned)? And is recall stronger along the regulator's cycle at rest (frontier F-02)?
+
+- **Heat:** C287: a learned, self-balancing substrate wakes at rest and replays its pairs; C286: the regulator braked recall during learning.
+- **Experiments:** [C288](../../experiments/sketches/C288-consolidation-at-rest/)
+- **Given by hand:** C286's learned substrate and control as rebuilt in C287; rest as C287 (3,000 sweeps, regulating) at 0.2 and 0.4; learning off, or C286's growth (s 0.1) and pruning (0.1) applied to 30-sweep windows; recall probed every 500 sweeps on a copy with the offsets as they stood. One check after the run (disclosed): the spread of offsets during rest.
+- **Closed by OUT-154 · Outcome (partly):** No consolidation: learning on during rest gave partner routes 208 and 206 (from 217) and other routes 78 and 84 (from 54). Recall rose with rest, learning or not: partner 28.1% before, peaks of 43% to 51%, 37.5% to 45.7% at the end; unrelated things 0.3% to 1% to 4%; the control showed no partner preference. Mean offset unchanged (3.68 to 3.70 at 0.2). The check: the spread of offsets across cells rose from 2.14 to 3.98; cells under 2 from 817 to 1,905; the top tenth from 6.45 to 9.37.
+- **CLM-161 · Claim:** Rest improves recall by redistributing the brake, not lowering it: self-balancing at rest lowers the thresholds of cells that stay quiet and raises those of cells just replayed, so the substrate is primed wherever it hasn't recently been used; recall of partners rose by half while recall of unrelated things stayed low. The same unevenness moves activity on at rest.
+- **CLM-162 · Claim:** Co-activity growth during rest blurs learning: replay can't tell pairs that go together from pairs that happen to wake at the same time, so it links them. Consolidation would need timing (one following another) or pruning without growth.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Rest primes what's quiet and tires what's just been used: recall improves; learning at rest blurs.
+
+### QST-93 · Question: Can the substrate learn what follows what (order, not only what goes together), recall it in order, and replay it in order at rest?
+
+- **Heat:** C285 to C288 learned pairs by co-activity; a shown thing latches on, so co-activity growth would link a whole sequence both ways. C288 conjectured tiredness would push replay forward.
+- **Experiments:** [C289](../../experiments/sketches/C289-sequences/)
+- **Given by hand:** C286's substrate and self-balancing (target 0.05 from arithmetic); 16 sequences of 4 things, shown a thing every 6 sweeps in 40-sweep episodes; a new succession rule (a module turning on may listen to one that turned on within 8 sweeps before; a route withers when its source turns on and its receiver doesn't within 8), against a shuffled world and C286's co-activity rule; 2,400 episodes; recall from the first and second things; rest 3,000 sweeps. One check after the run (disclosed): rest read every sweep.
+- **Closed by OUT-155 · Outcome (partly):** Succession, ordered: forward routes 194 against 11 backward (shuffled 48 and 48; co-activity 142 and 115 with 247 skip); recall from the second thing went forward 38%, backward 0% (shuffled 25% / 19%); from the first: second 31%, third after second 13%, fourth after third 13%, a chain within 0 to 2 sweeps. Rest: no ordered replay in any arm (next activation forward 3, backward 4 of 40 in the ordered arm, per-sweep check).
+- **CLM-163 · Claim:** A local timing rule turns order in time into direction in wiring: listen to what turned on just before you, and drop a route whose receiver doesn't follow its source. Shown in order, routes ran forward 18 to 1 and recall followed the direction; shuffled, the rule learned only nearness in time. The timing rule learns what follows what; the co-activity rule learns what goes together.
+- **CLM-164 · Claim:** Learned sequences recall compressed and short (a step or two within a sweep or two), and learning a direction didn't make the substrate replay it at rest: replay needs routes strong enough and waking whole enough to carry a step.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A timing rule learns order; recall plays it compressed; rest didn't replay it.
+
+### QST-94 · Question: With the self-balancing target changing smoothly across the sheet, does each region keep its own level, does activity move between regions, and what forms where they meet (backlog B-31)?
+
+- **Heat:** C286: the target is a dial between quiet and lively; C287: self-balancing gives a substrate a life of its own at rest. Every substrate so far had the same settings everywhere.
+- **Experiments:** [C290](../../experiments/sketches/C290-a-gradient-across-the-sheet/)
+- **Given by hand:** C281 and C282's bundled modules (all bundles, or p 0.3), self-balancing from zero offsets, no input, temperature 0.3, 6,000 sweeps; target 0.01 at the edges rising to 0.1 in the middle (up and back), against uniform targets 0.01 to 0.1; readings per 8-column strip. Nothing changed after the run.
+- **Closed by OUT-156 · Outcome (partly):** Each strip settled near its own target (all bundles within about 0.01; p 0.3, six of eight strips). Little traffic between strips (about 100 bundle relays in 3,000 sweeps with all bundles, under 40 with p 0.3), no drive from lively to quiet, no borders. Uniform quiet sheets moved together (middle with edges 0.86 to 0.94), lively ones apart (0.57 to 0.62); the gradient decoupled regions (0.66 with all bundles, 0.08 with p 0.3); correlations followed the wiring's hierarchy.
+- **CLM-165 · Claim:** Per-cell self-balancing makes regions autonomous: a gradient of targets lays out a gradient of activity that holds region by region, with every temperament side by side and little passing between them. Quiet substrates move in unison and lively ones in independent parts; who moves with whom follows the wiring's hierarchy.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A gradient of targets holds: local regulation makes regions autonomous.
+
+### QST-95 · Question: If regions with their own set points broadcast their discomfort (distance from the set point) to each other, shifting each other's thresholds (the owner's picture of modulation between subsystems), what collective dynamics appear, and do they fall together into lower collective discomfort (backlog B-13)?
+
+- **Heat:** C290: self-regulating regions ignore each other; C286 to C288 kept pointing at a signal that changes how the substrate treats activity rather than carrying it.
+- **Experiments:** [C291](../../experiments/sketches/C291-modulation-from-discomfort/)
+- **Given by hand:** C290's substrate (all bundles), self-balancing; four quarters with targets 0.02, 0.04, 0.06, 0.08; discomfort S = (region mean of running averages − target) × 100, sent signed or unsigned; each cell's threshold shifted by gain (0.25, 0.5, 1, 2) × the sum of other regions' signals, coupling inhibitory, excitatory or a mixed ring; settle, flood region 0, silence region 0. Region-level signal computed by the code (a crutch). Nothing changed after the run.
+- **Closed by OUT-157 · Outcome (not borne out):** At gains 0.5 and up, signals overwhelmed local regulation and locked collective states: inhibition with direction, winner-take-all (region 0 at 55% and 91%, others dark, at gains 1 and 2); inhibition without direction, all dark; excitation, flooded, and with direction a bistable switch (dark, then flooded for good after the flood); the mixed ring, large swings with regions opposite each other round the ring (0 and 2, 1 and 3) in opposition (correlations −0.85 to −0.97). Collective discomfort mostly rose (gain 0.25: 21.9 to 27.7 against 16.0 unmodulated); lowered only by the unsigned ring at 0.25 (14.4).
+- **CLM-166 · Claim:** Broadcasting discomfort between regions makes them decide together, and the sign structure of the coupling is the decision rule: mutual inhibition with direction gives competition and a winner; inhibition without direction, collective silence; excitation, contagion and a two-state switch; a mixed ring, a chase. Unbounded region-wide signals outrun slow, bounded self-regulation, so in most of the range modulation drove the regions far from their comfort rather than settling them.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Modulation from discomfort makes regions decide together: competition, silence, switching or a chase.
+
+### QST-96 · Question: Below the strengths where C291's modulation locked in, is there a gentle range where regions fall together into lower collective discomfort, and how does each coupling give way to lock-in (backlog B-42)?
+
+- **Heat:** C291: modulation between regions locked in at gains of 0.5 and up; only one weak setting lowered collective discomfort.
+- **Experiments:** [C292](../../experiments/sketches/C292-gentle-modulation/)
+- **Given by hand:** C291's design with gains 0 to 0.3 in steps of 0.05, two seeds, runs to 5,000 sweeps, labels set beforehand (dark, flooded, winner, chase, near set points, other), and energy also among active regions. Nothing changed after the run.
+- **Closed by OUT-158 · Outcome (not borne out):** No coupling lowered collective discomfort beyond the seed spread (unmodulated 16.0 and 7.2; weak gains 9 to 16). Excitation with direction: near set points at 0.05, all dark at 0.1, flooded from 0.15; without direction, flooded from 0.15 to 0.2. Inhibition drifted from about 0.15, rising to 24 to 33 by 0.3; with direction, partial winners (one region near dark, another 2 to 3 times target); without direction, the regions' order reversed by 0.25 (the region set to 0.02 at 0.116 to 0.119, the one set to 0.08 at 0.052 to 0.056). The unsigned ring held at 10.7 to 14.6 at every gain.
+- **CLM-167 · Claim:** Weak modulation between self-regulating regions didn't measurably calm them; regulation already does most of the settling. Excitatory modulation tips abruptly (near set points, dark, flooded within a tenth of a gain); inhibitory modulation drifts and reallocates activity between regions, and without direction can reverse which region is busiest, so the signals rather than the set points decide.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Gentle modulation didn't calm; excitation tips, inhibition reallocates.
+
+### QST-97 · Question: If each module sends its discomfort only along its own bundles (no region-wide signal), does modulation still make whole-sheet decisions, or patterns in space and coordination along the wiring (backlog B-46)?
+
+- **Heat:** C291, C292: a region-wide signal computed by the code either locked the sheet into collective states or was absorbed; reordered after C292 to make modulation local.
+- **Experiments:** [C293](../../experiments/sketches/C293-local-modulation/)
+- **Given by hand:** C291's substrate and quarter set points; each module's discomfort (its cells' mean running average − target, × 100) sent along its bundles, shifting receivers' thresholds by gain (0.05 to 0.8) × the sum of their sources' signals; inhibitory or excitatory, signed or unsigned; two seeds; readings over sweeps 2,000 to 3,000 (the flood ran but wasn't read, disclosed).
+- **Closed by OUT-159 · Outcome (partly):** Local inhibition with direction never locked in up to 0.8: a mosaic (quarters 2 to 3 times their targets, about 45% of modules dark, 30% to 40% busy); joined modules' correlation fell from 0.20 to −0.20 and −0.25 (unjoined about 0). At gains 0.05 and 0.1 collective discomfort 5.5 to 7.5 in all four runs against 8.4 and 12.9 unmodulated. Unsigned inhibition dark from 0.4. Excitation with direction: dark at 0.05, churning checkerboard at 0.1 (patchiness −0.34, −0.43), flooded at 0.2, dark at 0.4 and 0.8.
+- **CLM-168 · Claim:** Where modulation travels decides its scale: broadcast by region it makes whole-sheet decisions; sent along the wiring it makes many local ones. A bundle that carries both activity and inhibitory restraint sets cooperation against competition by their balance: joined modules move together when relay dominates and take turns when restraint does, leaving a mosaic of local winners rather than one.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Modulation along the wiring makes local competition, not whole-sheet decisions.
+
+### QST-98 · Question: Do the learning results of C283 to C288 hold when growth and pruning are done locally (by each cell and each of its gates) rather than from a module-level reading computed by the code, and without the wipe between episodes (technical item T-01)?
+
+- **Heat:** The disclosures practice found every learning result resting on module-level "lit", growth's source chosen by the code, and a wipe between episodes.
+- **Experiments:** [C294](../../experiments/sketches/C294-local-learning/)
+- **Given by hand:** C286's pair learning with per-cell bundle gates: a gate removed (0.1) when open (3 of 6) and its cell doesn't come on within 8 sweeps; a cell that is on sprouts (0.002 per sweep per empty slot) from a source cell that is on with its block gate open (8 of 15), 6 cells of its block; self-balancing 0.03; wiped or not; pairs or control; 1,200 episodes of 60 sweeps. The partner search is still by the code (disclosed). Nothing changed after the run.
+- **Closed by OUT-160 · Outcome (partly):** Wiped: partner gates 2,018 against 11 in the control, unrelated 642, recall 19.5% / 0.0% (C286 at 1,200: 15.6% / 0.2%); module–source pairs with 8+ of 16 cells listening: 101. Not wiped: partner gates 545 against 19 in the control but unrelated 1,177, recall 0.8%, mean offset 4.4 against 2.7, only 11 pairs with 8+ cells.
+- **CLM-169 · Claim:** Co-occurrence learning holds with local rules: each cell growing its own gates while on, and each gate removing itself when it opens and its cell doesn't follow, learned pairs as well as the module-level rules did. Routes become graded (how many of a module's cells listen to a source). The learning results of C283 to C288 were the substrate's, not the crutch's.
+- **CLM-170 · Claim:** The wipe between episodes carries real weight: without it, latched leftovers of one moment are on with the next and are learned as co-occurrence, unrelated routes outgrow partner ones and recall fails. A substrate learning by co-activity needs its own way to separate moments.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Learning holds with local rules; the wipe between moments was doing real work.
+
+### QST-99 · Question: On a substrate that learned locally (C294), what does local modulation (each cell's threshold shifted by the discomfort of the modules it learned to listen to) do to recall, to two cues at once, and to rest (backlog B-47)?
+
+- **Heat:** C293: modulation along the wiring made local competition; C294: learning made local holds; C286 to C288: recall braked, rest replays and primes.
+- **Experiments:** [C295](../../experiments/sketches/C295-modulation-on-a-learned-substrate/)
+- **Given by hand:** C294's wipe-pairs and wipe-none substrates rebuilt exactly; inhibitory signed modulation per cell from its own gates' source modules, gain 0 to 0.4; regulator running in every test; single recall (64 cues), two unrelated cues at once (32), rest (3,000 sweeps); temperature 0.2. Nothing changed after the run.
+- **Closed by OUT-161 · Outcome (partly):** Rest: activations 44 to 95 and things active at once 2.47 to 0.67 as the gain rose, replay of partners 84% to 68% against 2% to 6% (control: same turn-taking, no pairs). Single recall: partner 20.3% to 27.3%, others 0.1% to 4.5%. Two cues: both partners 2 to 4, one 11 to 13, none 15 to 20 of 32, consistent with independent recall at every gain.
+- **CLM-171 · Claim:** Local modulation along learned routes sets the tempo of rest: things wake more often, briefly, one pair at a time, still replaying what was learned. During recall, signed inhibitory modulation acts as a broad release of the brake (stronger, less specific). It doesn't make recall choose between separately learned things: competition needs shared wiring.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Modulation on a learned substrate makes rest take turns; it releases recall but doesn't choose.
+
+### QST-100 · Question: Without the wipe between episodes, what in the substrate could separate one moment from the next, so local co-activity learning still learns the world's pairs (technical item T-02)?
+
+- **Heat:** C294: local learning holds with the wipe and fails at recall without it (leftovers learned as co-occurrence; offsets high).
+- **Experiments:** [C296](../../experiments/sketches/C296-separating-moments/)
+- **Given by hand:** C294's no-wipe run (reproduced exactly) with three mechanisms, one setting each chosen beforehand: growth only between cells that have just come on (onset: within 30 sweeps after 10+ off); tiring 0.05, recovery 0.9; a broadcast restraint of 1 on free cells while a new pair is held. Pairs world and control, 1,200 episodes. Disclosed after the first run: the restraint's arithmetic was on the wrong scale (margins count cells: a full block gate gives 7.5), so Part 2 ran it at 8; a check of what is on as each pair arrives.
+- **Closed by OUT-162 · Outcome (partly):** Partner / unrelated gates and recall (partner / others): none 545 / 1,177, 0.8% / 0.0%; onset 291 / 63, 0.0% / 0.1%; tire 1,463 / 903, 12.9% / 0.1%; restraint 1: 645 / 1,146, 2.3% / 0.1%; restraint 8: 1,964 / 684, 18.8% / 0.2% (wiped, C294: 2,018 / 642, 19.5% / 0.0%). Offsets: 2.5 to 2.8 where leftovers were cleared (tire, restraint 8, wipe), 4.2 to 4.8 otherwise. About half of what is on as a pair arrives is the previous pair.
+- **CLM-172 · Claim:** A substrate can separate moments itself: tiring of what has been on recovers most of the wiped learning and recall; a brief restraint at each new input recovers all of it when it exceeds the latching margin, and almost nothing below it. Leftovers cost twice, as false co-occurrence and by raising the regulator's thresholds; learning only from onsets fixes the first alone, giving clean but thin routes and no recall.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Tiring lets moments separate without a wipe; leftovers harm by raising thresholds as much as by being learned.
+
+### QST-101 · Question: In a world whose structure overlaps (families: a hub shown with each of two associates, never the associates together), what does a substrate with local learning, tiring and local modulation do: choose between associates, wander, or something else?
+
+- **Heat:** C295: competition needs shared wiring; C296: tiring replaces the wipe; every learning experiment so far showed separate pairs.
+- **Experiments:** [C297](../../experiments/sketches/C297-overlapping-associates/)
+- **Given by hand:** C284's things in 21 families (hub shown twice as often as each associate) and a random-pairs control; C296's tire arm (local learning, no wipe), 1,600 episodes; tests at modulation gains 0, 0.1, 0.2: hub cues (105) and associate cues (126), 150 sweeps each. Disclosed after the run: a check of relay during learning, offsets by role and module-level recall.
+- **Closed by OUT-163 · Outcome (partly):** Hub–associate gates 799 (control 36); sibling gates 88 (control 19) though siblings were never shown together; during learning the hub relayed the absent sibling in 10.6% of episodes (outside things 1.4%). Hub cues: both associates in 4 to 5 of 105 (independence predicts 0.4 to 1.0), always at once, never one after the other; 2 switches in 315 cues. Associate cues brought the hub in 0 of 126. Hub offsets 3.14 against associates' 2.38. Recall weak overall; control's floor uneven at gains 0.1 and 0.2.
+- **CLM-173 · Claim:** With overlapping associates, local co-activity learning links things that share an associate, through relay during learning, though the world never showed them together: learning compounds on the substrate's own activity. Overlap then binds rather than competes: a hub's associates are recalled together as one unit, not chosen between. Self-balancing restrains what is shown more often, so a frequently shown hub is not woken by its associates.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Overlap binds: the substrate fills in links the world didn't show, and recalls families as units.
+
+### QST-102 · Question: If each cell's set point drifts towards its own history, what does the substrate become: does normal hold without an anchor, are there after-effects when the world changes, do set points hold a memory (backlog B-49)?
+
+- **Heat:** The owner's set-point picture of modulation; C296 and C297: self-balancing working against what was learned.
+- **Experiments:** [C298](../../experiments/sketches/C298-set-points-that-drift/)
+- **Given by hand:** A plain substrate (modules, no learning), tiring; targets drifting towards each cell's running average at 0, 0.0001, 0.0003, 0.001 per sweep; one quarter of the sheet shown things for 6,000 sweeps, then 9,000 quiet. Nothing changed after the run.
+- **Closed by OUT-164 · Outcome (partly):** End of the busy phase, busy quarter's activity 0.030 / 0.052 / 0.081 / 0.125 (fixed to fastest drift; offsets +6.2 to +0.6). In the quiet, silence then a synchronised burst in every arm, the silence lasting about 7,000 / 5,000 / 3,500 / 2,500 sweeps. Set-point gap halved within 1,000 to 2,500 sweeps and overshot below the rest at the faster drifts. The rest's target wandered (0.012 to 0.056 at the fastest drift) under a boom-and-bust rhythm present in every arm.
+- **CLM-174 · Claim:** A fixed set point fights the world (a region kept busy is pushed back to the target); a drifting one adapts, letting the change stand as the new normal. After-effects need no adaptation: a region restrained together falls silent and reignites as one burst; drift shortens it. Set points remember only the recent past, including the substrate's own response, and overshoot. Normal held without an anchor, kept moving by a slow boom-and-bust rhythm.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Fixed set points fight the world; drifting ones get used to it. Shared restraint ends in a burst.
+
+### QST-103 · Question: What sets the pace of the slow rhythm a sheet keeps when left alone, and what do set points drifting towards their own history do to it (backlog B-51)?
+
+- **Heat:** C298: a boom-and-bust rhythm in every arm, fixed set points included; at the fastest drift, silence nearly sealed itself.
+- **Experiments:** [C299](../../experiments/sketches/C299-two-speeds/)
+- **Given by hand:** C298's plain substrate, no input; offset speed 0.025, 0.05, 0.1 × drift 0, 0.0003, 0.001, 0.003; settle 3,000 (no drift), then 30,000 sweeps. Nothing changed after the run. Disclosed: the settle was too short for the slow regulator to wake the sheet before drift began.
+- **Closed by OUT-165 · Outcome (partly):** Fixed set points: period 3,908 / 3,621 / 4,420 sweeps (slow to fast regulator), cycles mostly activity (spells 2,600 to 3,700, silences 700 to 1,300), quarters correlated 0.55 to 0.88. Drift: 5 of 9 runs sealed into permanent silence (all of speed 0.025, before waking; speed 0.1 at 0.001; all at 0.003), one partly dead (speed 0.1, drift 0.0003: 1,408 cells sealed, quarters out of step 0.12), three lived (speed 0.05 at 0.0003 and 0.001; 0.0003 made the rhythm regular, CV 0.08 against 0.59).
+- **CLM-175 · Claim:** A sheet left alone keeps a slow rhythm whose period hardly depends on the regulator's speed. Set points that follow their own history can follow silence to zero, and then nothing wakes the cell: adaptive set points bring death, as an absorbing state, which fixed ones don't. Survival is a race between offsets falling towards firing and targets falling towards zero; death can be partial, leaving living and dead regions side by side. A little drift can regularise the rhythm.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Adaptive set points can learn silence as normal, and die of it; the rhythm's pace isn't the regulator's.
+
+### QST-104 · Question: If each cell's set point drifts towards a mix of its own and its neighbourhood's activity, does a dead region beside a living one revive, do the living get dragged down, and does sharing stop the sealing C299 found (backlog B-50)?
+
+- **Heat:** C299: set points following their own history can follow silence to zero; sheets sealed wholly or partly, leaving living and dead regions side by side.
+- **Experiments:** [C300](../../experiments/sketches/C300-shared-normals/)
+- **Given by hand:** C299's plain substrate, no input; settle 8,000 sweeps (fixed set points), then 30,000 with drift; sharing w 0, 0.5, 1 (neighbourhood of 5 × 5 modules, computed by the code). Conditions: a quarter planted dead (speed 0.05, drift 0.0003); C299's partial-death (0.1, 0.0003) and total-death (0.05, 0.003) settings. Nothing changed after the run. Disclosed: the planted cells' offsets were left near firing, so early firing in every arm.
+- **Closed by OUT-166 · Outcome (partly):** Planted dead quarter: sealed 849 of 1,024 (w 0), 175 (w 0.5; rings 1 to 4 revived, rings 5 to 8 silent for the last 21,000 sweeps), 0 (w 1; all revived). Living part's activity unchanged. Partial-death settings: sealed 493 / 0 / 0. Fast drift: 3,195 / 486 / 0, the wholly shared sheet at activity 0.086 (about three times the others).
+- **CLM-176 · Claim:** Shared normals keep a substrate alive: when part of a cell's normal comes from its neighbourhood, it can't seal unless its neighbourhood is silent too. Revival travels in from the border as a front whose reach depends on how much is shared: none with own history, partway with a stable living/dead border at half, all the way when wholly shared. The dead don't drag the living down. Wholly shared normals with fast drift lose their anchor upwards.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Shared normals revive the dead from the border, as far as sharing reaches; the living aren't dragged down.
+
+### QST-105 · Question: On a substrate that learns, what do adaptive set points (own history, shared) do to things the world stops showing: do they fade, seal or stay wakeable (backlog B-52)?
+
+- **Heat:** C299: set points following their own history can seal silent cells; C300: shared normals revive them; C297: what is shown more is restrained.
+- **Experiments:** [C301](../../experiments/sketches/C301-set-points-and-forgetting/)
+- **Given by hand:** C296's tire arm (local learning, no wipe) in C284's pairs world; set points fixed, drifting at 0.0003 towards own average, or towards half own and half the 5 × 5-module neighbourhood's; 1,200 episodes learning all 32 pairs, then 1,200 in which 16 pairs are never shown. Nothing changed after the run. Disclosed: the random split favoured the neglected group from the start.
+- **Closed by OUT-167 · Outcome (partly):** Recall after learning (kept / neglected): fixed 6.3% / 19.5%, own 16.4% / 39.1%, shared 11.7% / 35.9% (all: 12.9%, 27.8%, 23.8%). After neglect: fixed 0.0% / 37.5%, own 3.1% / 35.2%, shared 12.5% / 33.6%. Neglected things' cells on 5.7% to 9.0% throughout the neglect; sealed cells 0, 47, 0. Offsets after neglect: kept 3.1 to 3.9, neglected 0.7 to 1.3. Neglected partner gates fell 40% to 58%; unrelated gates more than doubled.
+- **CLM-177 · Claim:** On a learning substrate that replays, things the world stops showing don't fall silent, so adaptive set points don't seal them, and their recall holds even as their wiring thins: recall follows thresholds more than wiring. What the world keeps showing is restrained by self-balancing and becomes hard to recall (fixed and own-history set points; shared ones avoided it here). Set points that drift to the substrate's real level about double recall.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Neglect didn't make things fade; being shown did. Replay keeps the unshown alive.
+
+### QST-106 · Question: Can the wiring between modules emerge link by link, with nothing grouping links by source: do bundles, tracts and recognisable organisation form, and does the dynamics sit in the band (backlog B-53)?
+
+- **Heat:** C281: bundles relay, scattered links don't; C282, C283: structure holds a band and growth against pruning balances; the owner: emergent connectome, the loop of form and function.
+- **Experiments:** [C302](../../experiments/sketches/C302-wiring-that-grows/)
+- **Given by hand:** Modules given (block gates); two long gates per cell of up to 6 single links, opening at 3; growth 0.01 per sweep per on cell from an on cell within reach; pruning of unanswered links; self-balancing, tiring; reach 8, 16, 32, no input; reach 16 without pruning; reach 16 with C284's world of pairs; 50,000 sweeps. Nothing changed after the run; a check of the world arm's partner links from saved results, disclosed.
+- **Closed by OUT-168 · Outcome (partly):** Gate purity at the end 0.87 / 0.74 / 0.60 (reach 8 / 16 / 32) against 0.57 / 0.30 / 0.10 at growth; without pruning 0.39. Working bundles 2,047 at reach 8. Tracts mostly reciprocal (96%, 88%, 63%). With a world, partners' modules linked 1.83 per module pair against 0.020 for unrelated, and wiring settled (about 7,000 links); without input it kept growing. Pokes never differed from unpoked controls (self-ignition), so the band test failed as designed.
+- **CLM-178 · Claim:** Bundled wiring emerges from single links: growth towards activity plus pruning of the unanswered gathers links by source, because a gate needing several sources at once is answered only when they share a module. Reach shapes the form (short: a sparse, organised web of local, mostly two-way tracts; long: a mesh), and a world writes its structure into the wiring. A poke test from a cleared sheet can't measure relay on a self-balancing substrate.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Bundles grow by themselves; reach shapes the wiring's look; a world writes itself in.
+
+### QST-107 · Question: With an energy budget in place of self-balancing's target (firing and links cost energy, energy refills at a supply rate, stored energy sets excitability), does a level of activity emerge from supply, does grown wiring settle, and does a fair test find the band (backlog B-54)?
+
+- **Heat:** C298 to C300: set points left to themselves drifted, died or ran hot; C302: grown wiring never settled without a world; the owner: what anchors the middle?
+- **Experiments:** [C303](../../experiments/sketches/C303-energy-as-the-anchor/)
+- **Given by hand:** C302's grown wiring, no input; energy per cell (supply 0.0005, 0.0015, 0.0045; firing 0.02; upkeep 0.00005 per link; growth 0.05); reach 8 and 16; C302's reach-8 run as reference; damage spreading (one module nudged, same random numbers) in place of pokes. Part 1 (offset 10 × (0.5 − energy)) stayed dark in every energy arm; Part 2 (15 ×), disclosed.
+- **Closed by OUT-169 · Outcome (partly):** Part 2: activity 0.009 / 0.032 / 0.111 at low / middle / high supply (no target). Links 1,796 / 3,626 / 8,415, settled at the middle supply (fixed target: 16,089, still growing). Purity 0.87 to 0.99, working bundles 21 / 81 / 378 (fixed: 2,047). Territories of dense wiring at high supply. Damage in every trial, narrow: means 133 / 440 / 551 cells (reach 16: 655; fixed target 202); never died out, never the band.
+- **CLM-179 · Claim:** An energy budget anchors activity with no target: the level follows supply nearly in proportion, and silence is no longer a trap. The budget also anchors form: grown wiring settles at an amount set by supply, sparse and pure, and spare energy lets dense territories form. Excitability must reach ignition at full energy or the substrate stays dark. Damage spreading here is bounded and narrow, and confounded by shared noise.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Energy anchors the middle with no target, and settles wiring too.
+
+### QST-108 · Question: Measured without noise, do the grown wirings of C302 (fixed target) and C303 (energy budget) carry a nudge in the band (every size), die out, or spread everywhere?
+
+- **Heat:** C302's pokes swamped by self-ignition; C303's damage test shared random numbers, so a nudge also spread through the noise; the owner: what makes the bands?
+- **Experiments:** [C304](../../experiments/sketches/C304-a-clean-band-test/)
+- **Given by hand:** The eight wirings regrown exactly; damage spreading at temperature 0 (64 trials from 4 moments, one module switched on once, 30 sweeps), with and without the long links. Nothing changed after the run.
+- **Closed by OUT-170 · Outcome (partly):** Fixed target: damage from none to a few hundred cells (reach 8: mean 38, 9 died, 7 bins with 1 gap; reach 16: 23, 13 died, 7 bins 1 gap; no pruning: median 2, largest 215, 8 bins no gaps, the band's mark met). Energy: a characteristic size (middle supply mean 196, high 226, none died; low: died 13 or 64 to 255 cells). Long links removed: mostly died (except high supply, 30 to 90 cells). Nothing beyond about 12% of the sheet.
+- **CLM-180 · Claim:** Where grown wiring sits between order and chaos depends on the regulator it grew under: fixed-target wiring carries nudges at many sizes, near the band (the unpruned mesh meets it); energy-budget wiring carries them to a characteristic size and rarely lets them die. Grown long links do the carrying. The cleanest form is not the most balanced dynamics.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Without noise: fixed-target wiring near the band, energy wiring at a set size.
+
+### QST-109 · Question: Does how unevenly ready resting cells are to fire explain why fixed-target wiring carried nudges at many sizes and energy wiring at one typical size (C304), and does uneven supply move energy wiring towards the band?
+
+- **Heat:** C304: fixed target near the band, energy at a characteristic size; the reading offered: varied readiness gives every size.
+- **Experiments:** [C305](../../experiments/sketches/C305-readiness/)
+- **Given by hand:** C304's eight wirings regrown exactly with readiness read (resting cells' drive and offsets at four moments); energy at middle supply with each cell's own supply, lognormal spread 0.5 and 1.0. Nothing changed after the run; one relation noticed post hoc.
+- **Closed by OUT-171 · Outcome (no):** Offsets' spread 1.56 to 1.88 (fixed target) against 2.25 to 2.96 (energy); uneven supply 2.87, 3.56. Breadth of damage with uneven supply 1.97 → 0.87 → 0.67, no deaths; links 3,626 → 2,505 → 1,469. Post hoc: resting cells within 1 of firing 0.7% to 2.5% (fixed; nudges died 9 to 13 of 64 except reach 32) against 5.9% to 9.8% (energy; none died).
+- **CLM-181 · Claim:** Varied readiness is not what puts grown wiring near the band: energy wirings were the more varied, and uneven supply narrowed the spread of nudges and thinned the wiring. What lines up (post hoc, untested) is the density of ready cells: few, and nudges often die or vary widely; many, and they always reach a typical size, like a threshold of percolation.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Not variety in readiness: the density of ready cells, perhaps.
+
+### QST-110 · Question: With no wiring, what identities fall out on a sheet of cells from diffusing chemicals (gradients and thresholds, Turing repeats, their composition), and is the layout the same across seeds for the same rules (backlog B-55)?
+
+- **Heat:** The owner: brain architecture is laid down by development from compact rules, the same each time; gradients give cells positions, composed global to local. C302 to C305: activity-grown wiring didn't look recognisably structured.
+- **Experiments:** [C306](../../experiments/sketches/C306-chemistry-on-the-sheet/)
+- **Given by hand:** A new chemistry substrate (64 × 64, diffusion and reactions); gradients from the left and top edges (decay length 16, ±20% noise per cell) read through thresholds into 9 identities; Schnakenberg repeats (γ 1 from a calibration beforehand) free, anchored by one gradient, and sized by the other; 5 seeds. Nothing changed after the run.
+- **Closed by OUT-172 · Outcome (partly):** Regions: 96.6% of cells the same identity across seeds. Repeats: 28 to 31 spots, about 12 cells apart, every seed; field correlation between seeds −0.04. Anchored: 0.26 near the source, about 0 elsewhere. Composition: patches per third down 14.8, 17.2, 19.2, sizes 30, 24, 21 cells; positions not reproducible (correlation 0.10).
+- **CLM-182 · Claim:** Chemistry on the sheet encodes the plan, not the detail: gradients read through thresholds give the same regions in the same places from noisy cells; self-organised repeats give the same count and spacing but different positions; a gentle gradient pins them only near its source; composition gives regions with their own repeat size. Pinning repeats needs more (a cascade of organisers, a moving front, or small domains).
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Gradients give the plan reproducibly; repeats give the rule, not the layout.
+
+### QST-111 · Question: If region boundaries become sources of a short-range chemical (organisers), do regions get reproducible inner zones, and do self-organised repeats anchored to them land in the same places each seed (backlog B-58)?
+
+- **Heat:** C306: gradients give a reproducible plan; Turing repeats a reproducible rule but random positions; a gentle edge gradient pins them only near its source.
+- **Experiments:** [C307](../../experiments/sketches/C307-a-cascade-of-organisers/)
+- **Given by hand:** C306's sheet, noise and seeds; boundary cells make C (vertical) and D (horizontal), decay length 4, read at e⁻¹ into core, rims and corners (36 identities); Turing repeats free, anchored by the edge gradient at boost 0.2, or by the organisers at boost 0.2. Nothing changed after the run.
+- **Closed by OUT-173 · Outcome (yes):** Regions 96.6%, zones 90.6% agreement (cores 95.2%, corners 79.0%). Repeats: field correlation between seeds −0.04 free, 0.03 edge-anchored, 0.83 organiser-anchored; spots in the same place 17.1%, 21.7%, 75.7%. Organiser-anchored: 22 to 24 spots, one per core and rows along boundaries, stretched along them.
+- **CLM-183 · Claim:** A cascade of organisers makes nested structure reproducible: boundaries of one level become sources for the next, so regions, zones and self-organised repeats come out the same each seed (correlation 0.83 against −0.04 free). Local organisers pin repeats where a global gradient of the same strength doesn't; boundaries, not gradients, carry information down the cascade.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Boundaries as organisers make nested structure the same every time.
+
+### QST-112 · Question: Does the cascade's architecture know what it is supposed to be: does a cut piece regrow the same, and does a grafted source or organiser duplicate or rearrange it (backlog B-59)?
+
+- **Heat:** C307: a cascade of organisers gives nested structure the same each seed; the classic grafts (second organiser, mirror digits).
+- **Experiments:** [C308](../../experiments/sketches/C308-breaking-and-grafting/)
+- **Given by hand:** C307's cascade, 5 seeds. A: a 20 × 20 square wiped and regrown (organiser-anchored and free repeats). B1: A made at both edges (64 wide). B2: a line of cells making C in one core. B3 (added after B1, disclosed): a second source on a 128-wide sheet.
+- **Closed by OUT-174 · Outcome (yes):** Cut: repeats in the square correlate 0.97 with before (organisers) against 0.25 (free); identities 100%. Second source, wide: regions 0-1-2-1-0, mirror symmetry 0.89 (one source 0.15), seeds 0.85. Second source, narrow: A axis erased (band 0 everywhere), three horizontal bands, seeds 0.20. Grafted organiser: 0.90 inside its region, 0.97 outside.
+- **CLM-184 · Claim:** Cascade-built architecture repairs and copies itself: cut out, it regrows its old layout because its information lives in sources and boundaries, not parts; a second source builds a mirror-image copy when there is room for the gradients to fall through their thresholds between the sources, and erases the axis when there isn't. A small grafted organiser is absorbed.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** The cascade regrows when cut and mirrors itself when grafted.
+
+### QST-113 · Question: With a clock in every cell and a front sweeping across that freezes each cell's phase, what stripes freeze out with exact or noisy clocks, shared or random starts, coupling or none, and does a cut heal (backlog B-60)?
+
+- **Heat:** Somitogenesis (clock and wavefront); C308: pattern held by present sources regrows.
+- **Experiments:** [C309](../../experiments/sketches/C309-clock-and-wavefront/)
+- **Given by hand:** Phase clocks on the 64 × 64 sheet (period 200 steps); a straight front from step 500 at 0.05 cells a step; six arms (ideal; ±5% noise; random start; coupled K 0.02; coupled with ragged front; coupled with accelerating front), 5 seeds; a 16 × 16 square unfrozen afterwards. Nothing changed after the run.
+- **Closed by OUT-175 · Outcome (partly):** Ideal: 14 straight stripes, 4.8 cells, 100% across seeds. Noisy or random: salt and pepper (straightness 0.55 to 0.62). Coupled: 13.9 stripes per row, 4.8 cells, curved and branching (straightness 0.67), 49% agreement (chance). Cut: no healing (coupled square fell into one phase, coherence 0.54 to 0.88).
+- **CLM-185 · Claim:** A clock and a moving front turn time into stripes, exact when clocks are shared and exact. Clock noise without coupling destroys them; coupling restores their size but not their straightness: from a random start the clocks form waves and the front freezes their shape, giving fingerprint-like stripes, the same in kind every seed. Pattern laid down by a passing front lives in the past and doesn't regrow.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Time becomes stripes; coupled clocks make fingerprints; the past doesn't regrow.
+
+### QST-114 · Question: Does a pacemaker straighten the stripes that noisy coupled clocks freeze into, and can clocks segment one band of the cascade's regions into a body plan (backlog B-65)?
+
+- **Heat:** C309: coupled noisy clocks from a random start give fingerprint-like stripes; embryos' segments are straight.
+- **Experiments:** [C310](../../experiments/sketches/C310-a-pacemaker/)
+- **Given by hand:** C309's clocks (±5%, K 0.02) and front, with a pacemaker at the right edge (Part A); clocks only in the middle band of C307's regions (Part B); after A's null, clocks started together, a 4-column pacemaker, an 8-column pacemaker, and Part B again (Part C, disclosed). A fault found: the pacemaker's cells started at random and were uncoupled.
+- **Closed by OUT-176 · Outcome (partly):** Part A: straightness 0.68 to 0.71, agreement about 49% in every arm (incoherent pacemaker). Part C: started together and coupled, straightness 0.96, agreement 93.7%; with a coherent 4-column pacemaker, 16 stripes per row (against 14), 4.1 cells wide, still 0.96. Body plan with clocks started together: 94.1% agreement, trunk stripes 0.97 straight, 92.7% the same.
+- **CLM-186 · Claim:** Clocks started together and coupled keep time against noise, and a front freezes straight, reproducible stripes; started at random they form domains that a front freezes as curved stripes. A coherent pacemaker sets the spacing; an incoherent one does nothing. Clocks laid into one band of the cascade's regions give a reproducible body plan: mechanisms compose.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Started together, clocks make straight segments; regions plus segments make a body plan.
+
+### QST-115 · Question: On a sheet that grows at one edge, can the growing tip make the clocks' front, setting segment size by growth speed, and does growth order self-organised spots (backlog B-61)?
+
+- **Heat:** C309, C310: a hand-made front; C306: Turing spots reproducible in count, not in place.
+- **Experiments:** [C311](../../experiments/sketches/C311-growing-while-patterning/)
+- **Given by hand:** A 64-tall sheet growing at its right edge (a copied column every set number of steps). Part A: clocks started together, coupled, the tip making a short-range signal (decay length 4), clocks stopping where it falls below e⁻¹; a column every 20 or 10 steps. Part B: Schnakenberg spots growing from 16 to 64 columns, a column every 100, 500 or 2,000 steps, against the fixed sheet. 5 seeds. Nothing changed after the run.
+- **Closed by OUT-177 · Outcome (partly):** Part A: stripes 5.1 cells (predicted 5) and 8.9 (predicted 10), straightness 1.00 and 0.99, agreement 99.9% and 98.2%. Part B: field correlation between seeds −0.04 fixed, 0.13 / 0.24 / 0.05 at a column per 100 / 500 / 2,000 steps; spots added gradually; 25 to 27 spots against 28 to 31.
+- **CLM-187 · Claim:** A growing tip can make the front: its short-range signal moves with growth, and clocks in step freeze into straight, reproducible segments whose length is growth speed × half a period. Growth adds self-organised spots one by one at its edge, making a more even lattice, but orders them only along the growth direction; reproducibility rises modestly and not with slowness.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Growth makes the front: segments sized by growth and clock. Spots ordered along growth only.
+
+### QST-116 · Question: With growth along one direction and horizontal organisers across it, do spots land in the same places every seed (backlog B-66)?
+
+- **Heat:** C311: growth orders spots along its direction only; C307: organisers pin spots.
+- **Experiments:** [C312](../../experiments/sketches/C312-growth-and-organisers/)
+- **Given by hand:** C311 Part B's growing sheet (16 → 64 columns) with C307's horizontal organiser D raising the activator; fixed sheet with D, growing every 500 and 2,000 steps with D; 5 seeds. Nothing changed after the run.
+- **Closed by OUT-178 · Outcome (partly):** Field correlation between seeds: 0.20 fixed with D, 0.33 growing every 500 with D, 0.37 every 2,000 with D (thirds along x 0.18, 0.33, 0.59); C311 without D 0.24 and 0.05. Rows fixed in every seed; lattices regular; positions along rows shifted between seeds.
+- **CLM-188 · Claim:** Organisers across and growth along give regular lattices with fixed rows, the most orderly spots so far, but shifted along the growth direction from seed to seed: growth gives spacing, not position, and propagates whatever phase its first elements had. Each direction of freedom needs its own anchor.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Growth gives spacing, not position; each direction needs an anchor.
+
+### QST-117 · Question: What orientation fields form on the sheet from neighbour alignment alone, a uniform cue, and cues from the cascade's organisers; where do defects sit, and are they the same each seed (backlog B-63)?
+
+- **Heat:** Planar cell polarity; C307: organisers at boundaries pin pattern.
+- **Experiments:** [C313](../../experiments/sketches/C313-orientation-fields/)
+- **Given by hand:** Each cell a direction (XY alignment with four neighbours, rate 0.1, noise ±0.05), random start, 5,000 steps; cues none, uniform (G 0.2), away from C307's organisers C + D (G 0.2, 0.05); 5 seeds. Nothing changed after the run.
+- **Closed by OUT-179 · Outcome (partly):** Alignment only: 4 to 10 defects, likeness between seeds −0.10. Uniform cue: no defects, order 1.00, likeness 0.99. Organiser cues: the cascade's geometry (plaid), likeness 0.75, defects at boundary crossings, 47.9% in the same place; none at core centres (predicted there). Weaker cues: likeness 0.23.
+- **CLM-189 · Claim:** Orientation fields show three regimes of one rule: alignment alone gives a few chance-placed swirls; a global cue aligns everything; cues from the cascade's organisers give a field with the cascade's geometry, alike between seeds, defects gathered where boundaries cross. The plan sets where folds and defects can be; alignment smooths the rest. Weak local cues lose to alignment.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Organiser cues give orientation fields the cascade's geometry; defects mark its junctions.
+
+### QST-118 · Question: Stacked on one sheet, do the mechanisms of C306 to C313 give recognisable structure at several levels at once, and which levels come out the same every seed (backlog B-67)?
+
+- **Heat:** The owner's detour: global plan, then lower plans, then finer structure; C307's cascade, C310's segments, C313's orientation.
+- **Experiments:** [C314](../../experiments/sketches/C314-a-composite-body/)
+- **Given by hand:** 128 × 128: gradients (decay length 32) into 9 regions; region organisers; clocks started together segmenting the trunk (hand-made front, 0.06 a step); segment organisers; spots anchored to all organisers, γ 3 / 2 / 1 by band; orientation cued by the organisers; 5 seeds. Nothing changed after the run.
+- **Closed by OUT-180 · Outcome (partly):** Plan 98.6% the same; 22 trunk segments every seed, 89.0%; spots correlation head 0.12, trunk 0.31, tail 0.46 (in the same place 65%, 56%, 48%); orientation likeness 0.43 (trunk 0.30), 17 to 32 defects; segments invisible to the orientation field.
+- **CLM-190 · Claim:** The mechanisms compose into a body with structure at several scales: a plan, segments in one band, a texture per band, a direction field. Reproducibility falls level by level, set by how dense each level's anchors are relative to its elements; levels that share a signal can mask each other (the orientation field followed the regions and missed the segments).
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A composite body: plan, segments, textures, directions; each level as fixed as its anchors.
+
+### QST-119 · Question: If tissue grows only out of its own spots, with the chemistry living on the shape it grows, does closing the loop between pattern and shape give forms that don't read as an overlay (backlog B-68, 1)?
+
+- **Heat:** The theory note overlay and loop: a pipeline gives an overlay; development is a closed loop.
+- **Experiments:** [C315](../../experiments/sketches/C315-a-shape-that-answers-back/)
+- **Given by hand:** Tissue on a 128 × 128 space from a disc; Schnakenberg on the tissue only; growth every 20 steps out of spots (loop) or anywhere at the edge (control); to 3,000 cells or 400,000 steps; 5 seeds. Parts 2, 3, 3b (disclosed): the second chemical drained at the edge; supplied at 1.8; at 1.2 (3b's note written after it ran).
+- **Closed by OUT-181 · Outcome (partly):** Loop: growth stopped by itself at 733 to 1,219 cells (γ 1) and 285 to 421 (γ 2), lobed, a spot per lobe. Control: round ragged blobs to 3,000 cells. Fast growth: blobs. Part 2: no growth (the second chemical is fuel, not inhibitor). Parts 3, 3b: the activator ran away at the fed edge.
+- **CLM-191 · Claim:** Closing the loop between pattern and shape gives self-limiting, lobed bodies: tissue growing out of its own spots stops by itself at a size set by the chemistry, a lobe per spot, while the open loop grows without form. Branching needs the signal held at the growing edge, which this chemistry can't do by edge exchange: its second substance is the activator's fuel, not an inhibitor.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A closed loop gives a body that stops growing by itself; branching needs a true inhibitor.
+
+### QST-120 · Question: Does a self-limiting loop body regrow to its size after a cut (size as a target), and does a chemistry with a true inhibitor leaking at the growing edge give tips and branching (backlog B-68, 1)?
+
+- **Heat:** C315: the closed loop gives lobed bodies that stop by themselves; no branching with Schnakenberg.
+- **Experiments:** [C316](../../experiments/sketches/C316-size-and-tips/)
+- **Given by hand:** Part A: C315's loop (Schnakenberg), grown to its stop, a slice cut off, 400,000 more steps (not C315's exact bodies: the growth stream is drawn differently, disclosed). Part B: Gierer–Meinhardt (γ 1 from a calibration beforehand) on growing tissue, inhibitor leaking at the edge or not; 5 seeds. Nothing changed after the run.
+- **Closed by OUT-182 · Outcome (no):** Part A: back within 20% in 3 of 5 at each spot size (e.g. 772 → 536 → 761; 672 → 492 → 505). Part B with the leak: the whole rim lit (1 to 4 peaks), round blobs with fringes, 3,000 cells in about 5,500 steps; without: irregular lobed bodies, 14 to 24 peaks, no self-limiting.
+- **CLM-192 · Claim:** A loop that stops where its spots are surrounded doesn't sense its size: cut, it regrows only where the cut exposes spots. An inhibitor drained along the whole edge lights the whole rim, giving growth everywhere and no tips: tip growth needs a winner at a point on the edge. A size set point would need a signal of the whole body.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Local stopping isn't size sensing; a lit rim isn't a tip.
+
+### QST-121 · Question: With kinds of cell that each move only by their own comfort about their neighbours, does a mutual set of preferences settle while a lopsided one keeps moving with structure that persists while it moves (backlog B-69)?
+
+- **Heat:** The owner's attraction and repulsion between kinds of cell (his particle-life experiments); the theory note settling and chasing: every loop so far shared a downhill, so it came to rest.
+- **Experiments:** [C317](../../experiments/sketches/C317-settling-and-chasing/)
+- **Given by hand:** Wrapped 96 × 96 sheet, three kinds plus 30% empty; preferences over 8 neighbours M = S + λ·A (S symmetric, A lopsided, random per seed); moves into empty by own comfort, swaps by both agreeing; noise T 0.2 and 0.6; λ 0, 0.5, 1, 2; 6 seeds, 3,000 sweeps; movement free. Part 2's following reading added after the first run, before it was computed (disclosed).
+- **Closed by OUT-183 · Outcome (partly):** Mutual: persistence 0.89 to 0.99 at T 0.2 (0.27 to 0.95 at T 0.6), no following (|F| within 0.003 / 0.013). Lopsided: following in the direction the matrix predicts in 79 of 79 clear pairs; persistence falls with λ in every seed (to 0.02 to 0.92 at λ 2). The strongest lopsided worlds churned without form; no structure travelled as a body.
+- **CLM-193 · Claim:** Mutual preferences give a shared downhill and rest, with no arrow of time; lopsided ones make kinds follow each other as the preferences say and the sheet stops settling. Lopsidedness alone doesn't give moving bodies: strong lopsidedness churns into speckle, moderate rearranges slowly. The mutual part builds structure, the lopsided part moves it; moving bodies probably need cohesion that outlasts the chase.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** No shared downhill, no rest; but no rest isn't yet a body that moves.
+
+### QST-122 · Question: If every kind of cell strongly likes its own kind (cooperation within a body) while kinds pull on each other lopsidedly (competition between bodies), do kinds form bodies that hold together and move (backlog B-69)?
+
+- **Heat:** C317: lopsided preferences make kinds follow each other, but strong lopsidedness churned and nothing moved as a body; the theory note cooperation and nested basins (the owner's competition and cooperation, up and down the levels).
+- **Experiments:** [C318](../../experiments/sketches/C318-bodies-that-move/)
+- **Given by hand:** C317's model with cohesion (S's diagonal fixed at 1 or 2), range 1 or 2 (comfort scaled by 8 / count), 50% empty; λ 0 to 2, T 0.2, seeds 1 to 4; bodies tracked by overlap (at least 12 cells, 100 sweeps, moving = 6 cells net). Part 2, added after Part 1 was read (disclosed): λ 3 and 4 at range 2.
+- **Closed by OUT-184 · Outcome (partly):** Cohesion 2 froze every body up to λ 3 (0 to 2% moving). At cohesion 1, range 2: 0 to 3% moving up to λ 1, 5 to 19% at λ 2, 13 to 50% at λ 3, 19 to 62% at λ 4 with bodies dissolving (persistence down to 0.04). Range 2 moved more than range 1. Following sign-correct 114 of 114.
+- **CLM-194 · Claim:** Cooperation within bodies (cohesion) turns lopsided churn into bodies; competition between kinds moves them only when the lopsided pull outweighs the cohesion by about two to four times; below, frozen droplets; above, dissolution. The ratio of competition between to cooperation within sets the regime; moving bodies are ragged, moving by losing and regaining members.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Too much cooperation freezes, too much competition dissolves; bodies move in the band between.
+
+### QST-123 · Question: Reproducing the owner's particle experiment (charges, weighted charges, then groups with a weighted table of pulls), do mutual pulls settle and lopsided ones keep moving, and do free particles form bodies that move (backlog B-70, a tangent)?
+
+- **Heat:** The owner, after C318: illustrate what he means with the particle experiment he ran a year ago; cells can't move like particles.
+- **Experiments:** [C319](../../experiments/sketches/C319-particles-tangent/)
+- **Given by hand:** Particle-life force (push inside 0.3 of range 0.1, triangular pull beyond), friction, no noise, wrapped box; A ±1 charges and B weighted charges (1,000 particles, 2 seeds each), C 6 groups with a mutual or lopsided table (1,500 particles, 4 seeds each); 3,000 steps; clusters linked under 0.04. A live page with the same rules. Nothing changed after the run.
+- **Closed by OUT-185 · Outcome (yes):** Charges and mutual tables: late speed 0.0% to 1.06% of peak, no moving bodies; mutual groups froze into ringed cells, membranes and worms. Lopsided tables: 24% to 90% of peak, moving bodies in 4 of 4 worlds (2 to 17), the fastest shifting 0.38 of the box in 100 steps.
+- **CLM-195 · Claim:** On free particles, mutual pulls settle (rich static form: rings, membranes, worms) and lopsided pulls keep moving, with bodies that travel as units. What the lattice lacked for moving bodies was shared motion: a particle moves by the summed pull of all its neighbours, with a little momentum, so a body's members go the same way together.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Particles reproduce the fork: mutual freezes into form, lopsided moves as bodies.
+
+### QST-124 · Question: With typed forces acting on wiring (a table of pulls between four types over a distance profile, limited connections and room, and cooperation from the wiring itself), does the connectome take on repeated typed microcircuits and modules of modules that length cost alone doesn't give (backlog B-71)?
+
+- **Heat:** The particle tangent (C319) and the note forces on wiring: the organic look comes from preferred distance, frustration, many neighbours and levels as the same force at a larger scale; cortical wiring is a type-by-type table with distance profiles.
+- **Experiments:** [C320](../../experiments/sketches/C320-forces-on-wiring/)
+- **Given by hand:** 48 × 48 wrapped, 4 random types, 6 connections each within radius 6, moved by the source's own comfort (typed pull peaking at 3.6 cells, wire cost, crowding above 6, cooperation c from returned connections and shared targets), T 0.1, 200 sweeps, 3 seeds; arms length, cooperation only, table, table + coop 0.25 / 0.5 / 1, lopsided + coop 0.5. Part 2 readings added after the run (disclosed): force layouts and beads on strings.
+- **Closed by OUT-186 · Outcome (no):** Repetition of typed composition −0.05 to +0.04 in every mutual arm (lopsided up to 0.20 in one seed): no microcircuit. The realised table follows P. With cooperation: knots of about 8, 88–92% of connections inside, each linked to a median 2–3 others (beads on strings); length and table: every community touching 9–16 others. Lopsided indistinguishable from mutual.
+- **CLM-196 · Claim:** Typed pulls on wiring set the mix of connections but don't organise types when every cell has plenty of choice: frustration needs scarcity. Cooperation from the wiring itself (returned connections, shared targets), a force at the wiring's own scale, turns a featureless mesh into beads on strings, visible only in the wiring's own geometry; untyped cooperation gives untyped beads.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Wiring's own cooperation strings it into beads; types need scarcity or typed cooperation to matter.
+
+### QST-125 · Question: In the particle world, what do pulls between kinds that drift at random between −1 and 1 add, the owner's remembered detail (backlog B-70, a tangent)?
+
+- **Heat:** The owner remembered his particle world's weights drifting with noise, which added dynamics; particle life has been the most playful and given the most interesting structures.
+- **Experiments:** [C321](../../experiments/sketches/C321-drifting-pulls/)
+- **Given by hand:** C319's particles, 1,000, 6 kinds, 5,000 steps; every table entry a reflected Gaussian walk with step σ 0, 0.008, 0.024, 0.064; mutual tables kept mutual (paired steps) or lopsided; seeds 1, 2.
+- **Closed by OUT-187 · Outcome (partly):** Mutual tables with drift keep moving (late speed 4.7% to 53% of peak against 0.3% fixed); variety rises with drift in both kinds; slow drift gives eras of structure. Fast drift didn't blur clustering (share clustered as high as static); no clear sweet spot in drift rate with two seeds.
+- **CLM-197 · Claim:** A shared downhill that moves keeps a world from settling as surely as no shared downhill: drifting mutual pulls give structures that hold while they last, in a world that never comes to rest, and carry it through eras rather than one repertoire. The drift is blind; drift that answers back would move through a structured part of table space.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A moving downhill wakes a frozen world: structures that hold, in a world that doesn't.
+
+### QST-126 · Question: With mutual pulls, does building in phases (a first set of kinds settles and freezes, its particles spawn children of new kinds that settle around the frozen ones, repeated) give a body plan first and lower-level structure after (backlog B-70, a tangent)?
+
+- **Heat:** The owner's idea after C321: phases that settle and freeze, then new particles that interact with the frozen ones; his hypothesis: body plan first, then lower levels.
+- **Experiments:** [C322](../../experiments/sketches/C322-phases/)
+- **Given by hand:** C319's force, per-pair range from the newer phase; 8 kinds, 2 per phase, one mutual table per seed; phase 1 of 120 in a central disc; 2 children per parent within 0.01; settle below 2% of peak; 4 phases; same range or shrinking (0.1 to 0.035); 3 seeds. Part 2 (a fault: the peak was the birth burst) measured the peak after step 100, minimum 400; added after Part 1, disclosed.
+- **Closed by OUT-188 · Outcome (partly):** Phases 3 and 4 stay on the scaffold (79% to 100%) and build layers onto earlier bodies; phase 2 children are thrown outward (45% to 58% on the scaffold) and 69% to 98% of the final area lies outside phase 1's. A dispersed phase 1 gave a field of repeated layered cells. Shrinking range: later clusters a quarter to a third the size (dust-like); same range: 0.7 to 0.9.
+- **CLM-198 · Claim:** Settling, freezing and building the next phase among the frozen structure gives levels that interweave without overlay: each phase dresses the last one's structures. The first phase acts as anchors, not an outline; many similar anchors give many copies of one layered cell, a repeated microcircuit. Children born on their parents scatter; whether gentler birth gives a filled-in body plan is untested.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Freeze and build on it: each phase dresses the last; anchors repeat cells.
+
+### QST-127 · Question: Do particles with an orientation and sites round them, each sensitive to different kinds, assemble into structures the plain particles can't, and settle quickly (backlog B-73)?
+
+- **Heat:** The owner's idea: receptive fields that differ by direction (poles, triangles, squares), each site sensitive to a different kind; avoid runaway; start simple and stable; settle fast.
+- **Experiments:** [C324](../../experiments/sketches/C324-orientation/)
+- **Given by hand:** 400 particles, 3 kinds, sites 1 (control), 2, 3, 4, sensitivities drawn per seed, 4 seeds, cap 2,000 steps. Part 1: smooth wide lobes, straight-line forces only. Part 2 (added after Part 1, disclosed): one energy per pair with exact forces and turning, narrow sites, adaptive coordination.
+- **Closed by OUT-189 · Outcome (partly):** Part 1: everything clumped into spiky mixed balls; nothing settled. Part 2: two sites gave rods, chains and branching filaments, three and four gave open irregular networks; still 0 of 16 settled (oriented runs at 12% to 57% of peak speed), likely from the explicit time-step with steep angular forces.
+- **CLM-199 · Claim:** Orientation adds shapes isotropic pulls can't make (rods and filaments with two sites), but only with narrow sites (about one partner each) and forces written from one energy; wide sites let every particle present its best side and everything clumps. Settling then needs a careful time-step for the steep turning forces.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Narrow sites make rods and filaments; wide sites make clumps; settling needs a better integrator.
+
+### QST-128 · Question: Can each particle's own heat run development locally (calm long enough: spawn gently; hot long enough: burn out), giving a structure that grows, limits itself, turns over and regrows after a cut (backlog B-75)?
+
+- **Heat:** The owner's idea: replace global phases with local settling and spawning; misfits burn out; nothing frozen; cells that exist only for a while to help make a shape.
+- **Experiments:** [C325](../../experiments/sketches/C325-heat-and-burnout/)
+- **Given by hand:** C319's isotropic force on an open plane; 4 kinds, mutual table with bias 0 or 0.3; 60 to start; heat = smoothed speed; cool 100 steps → spawn at the preferred distance, wait 200; hot 150 steps after age 100 → die; cap 1,500; half cut away at step 2,500 or not; 3 seeds; 4,000 steps.
+- **Closed by OUT-190 · Outcome (partly):** Grew a spreading colony of small multi-kind clumps, about 30% per 500 steps (600 to 930 particles by step 4,000), never levelling off; deaths 0.2% to 1.3% of births; after the cut it kept growing and re-rounded (1.03 to 1.58 of the pre-cut size).
+- **CLM-200 · Claim:** Spawning when calm grows and regrows a colony cheaply, but heat read as speed sees motion, not strain: a squeezed particle at rest reads cool, and in open space nothing stays unsettled, so nothing is a misfit and growth never stops. Selection needs heat as strain and a limit.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Calm spawns a colony; without strain and a limit, nothing is a misfit.
+
+### QST-129 · Question: With heat read as strain (the forces a particle holds against, even at rest) instead of speed, does the owner's local rule (calm: spawn gently; hot: burn out) select, limit growth and regrow (backlog B-75)?
+
+- **Heat:** C325: heat as speed missed strain; nothing died and growth never stopped. The owner's word was strain.
+- **Experiments:** [C326](../../experiments/sketches/C326-heat-as-strain/)
+- **Given by hand:** C325 with heat = smoothed sum of the sizes of the pair forces; cool below 0.3, hot above H 1.5 or 3; bias 0 or 0.3; cut or not; 3 seeds; 4,000 steps.
+- **Closed by OUT-191 · Outcome (partly):** Deaths 10% to 51% of births in every run. Bias 0.3 seed 1: an irregular, lobed body levelled off at about 200 to 250 particles and regrew to 0.76 to 0.82 after a cut, into a new shape; seeds 2 and 3 burned down to 5 to 38 from a strained start; bias 0 grew without limit.
+- **CLM-201 · Claim:** Heat as strain makes the local rule select: children born where they don't fit, and particles packed too tightly, burn out. The table sets a body's size (how soon its inside is strained); one table grew an irregular body that limited itself. Regrowth after a cut makes a body of the same kind, not the same shape: the rule has no memory of the outline.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Strain selects; the table sets the size; regrowth without memory makes a new shape.
+
+### QST-130 · Question: Is there a table bias between loose and cohesive where heat-as-strain bodies limit themselves reliably (backlog B-75)?
+
+- **Heat:** C326: bias 0 grew without limit; bias 0.3 gave one self-limiting body and two burn-outs.
+- **Experiments:** [C327](../../experiments/sketches/C327-the-middle-table/)
+- **Given by hand:** C326 unchanged except bias 0.1, 0.15, 0.2; H 3; seeds 1 to 6 (each seed one table, shifted by the bias); cut or not.
+- **Closed by OUT-192 · Outcome (no):** Self-limiting in 1, 2, 2 of 6 seeds; each seed's table kept its character across biases (seed 6 an irregular elongated body of 60 to 100 every time; seed 1 always unlimited). Cut self-limited bodies regrew to 0.50 to 1.29.
+- **CLM-202 · Claim:** Under the local heat rule, the table (the genotype) decides whether a body grows without limit, limits itself or burns out, and what shape it takes; the bias only tunes size. Finding body-making tables is a search over tables, not over a setting.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** The table is the genotype: it carries the body plan; the bias only tunes size.
+
+### QST-131 · Question: Across many random tables, which make self-limiting bodies under the heat-as-strain rule, and what do they share (backlog B-75)?
+
+- **Heat:** C327: the table, not the bias, decides the body.
+- **Experiments:** [C328](../../experiments/sketches/C328-a-survey-of-tables/)
+- **Given by hand:** C327's rule at bias 0.15, 60 random tables, 4,000 steps; seven table statistics declared beforehand; a band on cross-pull added after the run with a leave-one-out check (disclosed).
+- **Closed by OUT-193 · Outcome (partly):** 11 of 60 self-limiting (18%), 21 unlimited, 28 collapse. Mean cross-pull orders the outcomes (−0.01, 0.13, 0.33) but no statistic or band predicts self-limiting better than chance when checked fairly (best 0.83 against 0.82).
+- **CLM-203 · Claim:** About one random table in five makes a self-limiting body; attraction between kinds orders spreading, bodies and burn-out on average, but a body comes from the whole table, not one number: it has to be searched for.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A body comes from the whole table; no one number predicts it.
+
+### QST-132 · Question: If each particle carries its own table, inherited with small changes, and burnout selects, does the population evolve tables that make lasting bodies (backlog B-75)?
+
+- **Heat:** The owner's distributed search, inside the simulation; C328: bodies have to be found.
+- **Experiments:** [C329](../../experiments/sketches/C329-inherited-tables/)
+- **Given by hand:** C327's rule with per-particle tables (pair strength the average of both particles' entries, balanced); 60 founders with random tables at bias 0.15; mutation 0.05 or none; 6,000 steps; cap 1,500; 4 seeds.
+- **Closed by OUT-194 · Outcome (no):** A few lineages took over (5 to 10 of 60); selected tables moved to weaker cross-pull (about +0.15 to −0.15 to −0.26) in every growing seed; 3 of 4 worlds grew to the cap in both arms. Lineages formed sectors.
+- **CLM-204 · Claim:** Selection inside the simulation finds what reproduces: with open space and success measured per particle, that is spreading, not bodies. For selection to find bodies, a body's fate must matter to its parts: a shared limit, or competition between bodies.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Selection finds the runaway unless the body's fate matters to its parts.
+
+### QST-133 · Question: How does structure form when particles are held in rigid shapes (sticks, triangles, squares, pentagons) with kinds at their corners (backlog B-76)?
+
+- **Heat:** The owner's idea, a different angle on orientation (C324 parked): spatial constraints; he tried it a year ago without getting far.
+- **Experiments:** [C330](../../experiments/sketches/C330-assemblies/)
+- **Given by hand:** Rigid assemblies with side 0.05, kinds at corners drawn per seed, C319's mutual force between particles of different assemblies, rigid-body motion with friction; single-species worlds of each shape and a mixed world; about 600 particles; 4 seeds; cap 3,000 steps.
+- **Closed by OUT-195 · Outcome (yes):** 18 of 20 settled (some within a few hundred steps). Sticks with a self-attracting end and an avoiding end formed micelles across the space; same-kind sticks made a mesh or balls; triangles rosettes and ringed cells; squares and pentagons cored bodies, arcs, a lattice-like gas; mixed worlds composite rosettes.
+- **CLM-205 · Claim:** Spatial constraint plus kinds gives self-assembly without new forces: rigid shapes moved by balanced particle forces settle, and the pattern of kinds on a shape decides what it builds (an amphiphilic stick makes micelles). Orientation comes from the shape, not from angular forces.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Shape plus kinds self-assembles: sticks make micelles.
+
+### QST-134 · Question: Do longer sticks (head, middle, tail) form bilayers and closed vesicles instead of micelles (backlog B-76)?
+
+- **Heat:** C330: two-particle sticks made micelles; real membranes are made of longer amphiphiles; compartments were where the owner's particle memories began.
+- **Experiments:** [C331](../../experiments/sketches/C331-membranes/)
+- **Given by hand:** C330's rigid assemblies; straight sticks of 2, 3, 4 particles (head, middles, tail), spacing 0.04; a designed amphiphile table or 4 random tables; about 600 particles; cap 3,000 steps.
+- **Closed by OUT-196 · Outcome (no):** Designed: micelles at length 2, fans (half-micelles) at 3 and 4; no bilayers or vesicles. Random tables: two made connected nets (star hubs joined by sticks; bundles of parallel sticks joined at hubs).
+- **CLM-206 · Claim:** Length alone doesn't make a membrane: without a medium to drive tails together and hold heads at a flat face, amphiphilic sticks knot into micelles and fans. Some tables make tissue-like nets of hubs and bundles.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A membrane needs a medium; sticks alone make knots, fans and nets.
+
+### QST-135 · Question: With a solvent that heads like and tails avoid, do sticks form bilayers and closed vesicles (backlog B-76)?
+
+- **Heat:** C331: without a medium, longer sticks knotted into fans; real membranes are made by water as much as by lipids.
+- **Experiments:** [C332](../../experiments/sketches/C332-a-medium/)
+- **Given by hand:** C331's sticks (lengths 2, 3, 4; 300 stick particles) plus 300 free solvent particles; table: heads +0.5 to solvent, middles −0.4, tails −0.8, solvent +0.3 to itself; middles' self-pull 0.5 or 0; 4 seeds; cap 3,000.
+- **Closed by OUT-197 · Outcome (partly):** Bilayer strips (tails together, heads out) at every length; tails buried 100%, heads wet 92% to 100%; strips joined into branching nets partitioning space into polygons. The solvent condensed into droplets; no vesicles; 18 of 24 runs at the cap.
+- **CLM-207 · Claim:** The medium makes the membrane: with a solvent that heads like and tails avoid, the same sticks that made fans form bilayers and branching nets. Closing a membrane into a compartment needs the medium everywhere; a solvent that condenses into droplets leaves empty space that doesn't penalise open edges.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** The medium makes the membrane; closing it needs the medium everywhere.
+
+### QST-136 · Question: With solvent filling the space and not attracting itself, do bilayer strips close into vesicles (backlog B-76)?
+
+- **Heat:** C332: bilayers and nets, but the solvent condensed into droplets and nothing closed.
+- **Experiments:** [C333](../../experiments/sketches/C333-a-filling-medium/)
+- **Given by hand:** C332 with solvent self-pull 0, 800 or 1,200 solvent particles, middles neutral, lengths 3 and 4, 4 seeds, cap 3,000; vesicles counted by eye.
+- **Closed by OUT-198 · Outcome (no):** No strip closed into a ring; 3 of 16 worlds closed a polygon of several strips round solvent (a foam cell). Tails buried and heads wet 100%. Heads gathered solvent into dense fans; 15 of 16 at the cap.
+- **CLM-208 · Claim:** Bilayers form reliably with a solvent, but closing needs an even medium: when heads pull solvent strongly, it gathers in fans at strip ends and the open edges cost little. Compartments appear first as foam cells, polygons of strips, not as single vesicles.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Strips don't close while open edges are cheap; foam cells come first.
+
+### QST-137 · Question: Does a push from each assembly's centre on everything outside it (excluded volume) stop shapes overlapping and make them meet at their edges (backlog B-76)?
+
+- **Heat:** The owner noticed shapes overlapping (C330 to C333) and proposed a mutual push from each assembly's centre, not too strong.
+- **Experiments:** [C334](../../experiments/sketches/C334-a-body-for-each-shape/)
+- **Given by hand:** C330's assemblies (side 0.05) plus a linear core push of strength k from each centre within the circumradius, balanced; k 0, 0.5, 1 (Part 1), 3, 10 (Part 2, added after Part 1, disclosed); 4 seeds per shape; a corrected strictly-inside overlap reading added after Part 1 (disclosed).
+- **Closed by OUT-199 · Outcome (partly):** k up to 1 barely changed overlap (squares 0.90 to 0.99). k 10: triangles 0.00 to 0.07 in 3 of 4 seeds; shapes met edge to edge (triangle nets, square tilings, pentagon tilings); some tables still stacked; settled 15 → 9 of 16 as k rose.
+- **CLM-209 · Claim:** Excluded volume makes assemblies compose by their edges (nets and tilings instead of piles), but the body must be strong enough to resist the summed pull of a crowd of corners (about ten times a particle's push here); it slows settling, and strong same-kind corner attraction can still stack shapes.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A strong enough body makes shapes tile instead of pile.
+
+### QST-138 · Question: With a body (core 10), what do shapes build at different sizes (backlog B-76)?
+
+- **Heat:** The owner's second experiment after C334: different shapes and sizes.
+- **Experiments:** [C335](../../experiments/sketches/C335-shapes-and-sizes/)
+- **Given by hand:** C334's model at core 10, side 0.03, 0.05, 0.08, about 600 particles per world (a fixed count: a design confound), 4 seeds per shape.
+- **Closed by OUT-200 · Outcome (partly):** Side 0.03: compact separate clusters; 0.05: edge-to-edge nets and tilings; 0.08: shapes covered nearly the whole box and crowded into mosaics, confounded with crowding.
+- **CLM-210 · Claim:** Small shapes act as directional blobs and cluster compactly; mid-sized shapes compose by their edges. Comparing sizes needs the covered area held fixed, not the particle count.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Small shapes clump, mid-sized tile; compare sizes at equal area.
+
+### QST-139 · Question: With bodies (cores), what do all four shapes build together, with single free particles among them (backlog B-76)?
+
+- **Heat:** The owner, after C334 and C335: the same experiment with solvent (single particles) and a diversity of shapes.
+- **Experiments:** [C336](../../experiments/sketches/C336-shapes-in-a-crowd/)
+- **Given by hand:** C334's model: 60 sticks, 40 triangles, 30 squares, 24 pentagons in one world (side 0.05), core 0 or 10, 0 or 240 singles of random kind; 4 seeds; cap 3,000.
+- **Closed by OUT-201 · Outcome (partly):** Core 10 lowered overlap in every seed; singles bound to shapes 46% to 100%; with core and singles, two seeds joined 345 to 394 of 394 assemblies into one structure, one of them a closed loop of mixed shapes round an empty region. Singles made clusters less mixed in two seeds.
+- **CLM-211 · Claim:** A diversity of shapes with bodies composes larger mixed structures than any one shape; single particles mostly act as glue, tying shapes into one structure, and in one seed into a closed loop round an empty region: a boundary of many parts.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Mixed shapes with bodies and glue make bands, bodies, and once a loop.
+
+### QST-140 · Question: What changes when each pair of kinds has a range as well as a strength (backlog B-78)?
+
+- **Heat:** The owner: a relationship between kinds is not just strength but also range; single particles first.
+- **Experiments:** [C337](../../experiments/sketches/C337-ranges/)
+- **Given by hand:** 1,000 particles, 4 kinds; universal push inside 0.03; each pair's pull or push from 0.03 to its range; arms: one range 0.1; random ranges 0.05 to 0.2; a designed reference (own kind +1 at 0.06, other kinds −0.5 at 0.2); 4 seeds; cap 3,000.
+- **Closed by OUT-202 · Outcome (partly):** Reference: single-kind clusters of about 45, spaced 0.21 with spacing variation 0.05 to 0.11: a near-perfect lattice. Random ranges: visibly different structure in 2 of 4 seeds (spaced dots, layered and ringed bodies), spacing not more even than one range.
+- **CLM-212 · Claim:** Range is a second dimension of a relationship: strength decides who binds, range decides how far apart things stay. Short-range attraction within kinds with long-range repulsion between them makes a regular lattice of repeated, evenly spaced units; random ranges find such patterns only sometimes.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Strength decides who binds; range decides spacing.
+
+### QST-141 · Question: Does C337's spacing rule combined with a layering table give repeated, concentric, evenly spaced bodies (backlog B-78)?
+
+- **Heat:** C337: a lattice of evenly spaced single-kind dots; the owner recognised it from his experiment of a year ago; the combination was the next step.
+- **Experiments:** [C338](../../experiments/sketches/C338-spaced-layered-bodies/)
+- **Given by hand:** C337's force; three kinds (core 200, middle 300, outer 400) with short-range layering pulls and a long-range push between outer particles of strength 0, −0.25, −0.5, −1 (range 0.2); 4 seeds.
+- **Closed by OUT-203 · Outcome (partly):** With the push, 27 to 30 bodies spaced evenly (variation 0.06 to 0.11 against 0.17 to 0.21 without); concentric layering only 0% to 17%: bodies layered as striped sandwiches or inverted rings.
+- **CLM-213 · Claim:** A long-range push between bodies' outer kind spaces compound bodies evenly, but a shell needs its kind to hold together at short range and repel at long range; with one sign and range per pair, bodies layer as stripes or inverted rings instead of concentric cells.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Spacing transfers; shells need short pull and long push in one pair.
+
+### QST-142 · Question: With two terms per pair (a short-range and a long-range one), does the outer kind form shells round spaced bodies (backlog B-78)?
+
+- **Heat:** C338: one term per pair made striped bodies; a shell needs a kind that holds close and repels far.
+- **Experiments:** [C339](../../experiments/sketches/C339-two-term-relationships/)
+- **Given by hand:** C338's table with outer–outer short pull o 0, 0.3, 0.6, 1 (range 0.06) plus long push −0.5 (range 0.2); 4 seeds.
+- **Closed by OUT-204 · Outcome (no):** 26 to 32 evenly spaced bodies (spacing variation 0.06 to 0.11) at every o; concentric layering 0% to 29%; the outer kind clumped on one side. Bodies of about 30 particles.
+- **CLM-214 · Claim:** A short self-pull with a long self-push keeps bodies spaced but doesn't make shells at about 30 particles a body: too small for layers to wrap round. The push that spaces bodies limits their size; spacing and size trade off.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Spacing keeps bodies small; small bodies sandwich, not wrap.
+
+### QST-143 · Question: What do shape assemblies (with bodies) do when relationships have ranges as well as strengths (backlogs B-78, B-76)?
+
+- **Heat:** The owner's parked request: ranges with shapes, after C337's lattice of dots from single particles.
+- **Experiments:** [C340](../../experiments/sketches/C340-shapes-with-ranges/)
+- **Given by hand:** C334's assemblies (side 0.05, core 10) with C337's range-dependent force; worlds sticks, triangles, squares, mixed; arms one range, random ranges per pair, reference (own kind +1 at 0.06, others −0.5 at 0.2); 4 seeds; cap 3,000.
+- **Closed by OUT-205 · Outcome (partly):** Reference: evenly spaced stripes of shapes (parallel lanes, fingerprints, a ring of squares), one spanning structure in 15 of 16 worlds, not dots. Random ranges: separate bodies (micelles, rosettes, barrels), spacing variation under 0.2 in 11 of 13 multi-cluster worlds.
+- **CLM-215 · Claim:** Range carries over to shapes and gives both classic pattern families: round units under short attraction and long repulsion make spots; shapes with mixed corners make evenly spaced stripes. Random ranges with shapes often make evenly spaced bodies. Strength decides who binds, range decides spacing, shape decides spots or stripes.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Round units make spots; shapes make stripes.
+
+### QST-144 · Question: Does limiting each particle's partners (capacity) stop particles clumping into wasted blobs (backlog B-79)?
+
+- **Heat:** The owner: clumping has wasted most particles inside blobs; of the relationship ingredients, capacity answers it.
+- **Experiments:** [C341](../../experiments/sketches/C341-capacity/)
+- **Given by hand:** C337's single particles, 800, 4 kinds, tables −1 to 1 plus 0.3, range 0.1; attraction only through bonds (form on contact, break beyond range), capacity 1, 2, 3, 4 or unlimited; 4 seeds; cap 3,000.
+- **Closed by OUT-206 · Outcome (partly):** Unlimited: dense blobs (17 to 42 close neighbours, 85% to 99% buried). Capacity 1 to 4: no blobs (4 to 7 close neighbours, every particle used; bonds per particle 0.9 to 3.6), but a space-filling mesh of pairs, chains, networks; none settled.
+- **CLM-216 · Claim:** Capacity removes clumping and uses every particle, but alone it gives no shape: a space-filling, ever-rearranging mesh. It removes the waste and the order together; open, shaped structure needs capacity combined with something that sets shape or spacing.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Capacity ends the blobs, and the order with them.
+
+### QST-145 · Question: Does capacity plus a long-range push give open, shaped, spaced structures with nothing wasted (backlogs B-79, B-78)?
+
+- **Heat:** C341: capacity removed the blobs but gave a space-filling mesh.
+- **Experiments:** [C342](../../experiments/sketches/C342-capacity-and-spacing/)
+- **Given by hand:** C341's bonded attraction with capacity 2 or 3, plus a long push p 0 or −0.2 (range 0.2) for every pair, N 400 or 800; 4 seeds; cap 3,000.
+- **Closed by OUT-207 · Outcome (partly):** With the push at N 400: small rings and knots of about 8 to 10 mixed particles, evenly spaced in 2 of 4 seeds per capacity by eye; rings at capacity 2 37 to 74 (24 to 38 without); capacity 3's largest component 14 to 61 (75 to 308 without); 12 of 16 settled with the push, 0 of 16 without. Declared spacing reading not improved (fragments).
+- **CLM-217 · Claim:** Capacity and range are complementary: capacity removes waste (no particle buried), a long-range push breaks the mesh into separate units, sets their spacing and lets the world settle. Together they give small, open, evenly spaced units; making them larger without blobs is the next question.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Capacity removes waste, range sets spacing; together, open spaced units.
+
+### QST-146 · Question: Do different capacities per kind (branch points, hubs, strands, caps) grow larger, structured units under the long push (backlog B-79)?
+
+- **Heat:** C342: capacity plus a long push gave small open units of about 8 to 10.
+- **Experiments:** [C343](../../experiments/sketches/C343-capacity-by-kind/)
+- **Given by hand:** C342's model (push −0.2, N 400) with capacities 2,2,2,2 · 3,2,2,2 · 4,2,2,2 · 3,3,2,2 · 3,2,2,1; 4 seeds; cap 3,000.
+- **Closed by OUT-208 · Outcome (no):** Mean unit size at most 1.3 × strands (6.2 to 8.6 against up to 10.9); layout set by the seed; rings fell and cycles rose with extra capacity (units become nets); caps cut cycles; repetition at most 0.18; settling 0 to 3 of 4.
+- **CLM-218 · Claim:** Capacity sets wiring, range sets size: under a long push, per-kind valence rewires the same units (loops to nets, capped strands) but does not make them larger. Larger units need a different push range, strength or density.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Capacity sets wiring; range sets size.
+
+### QST-147 · Question: Does a weak long-range pull above the medium push give higher-order structure mixed with local units (backlog B-78)?
+
+- **Heat:** C342: capacity plus a 0.2 push gave a flat lattice of small units; the longest range so far was 0.2.
+- **Experiments:** [C344](../../experiments/sketches/C344-ranges-at-three-scales/)
+- **Given by hand:** C342 (capacity 2, push −0.2 to 0.2, N 400) plus a pull Q in a band 0.2 to 0.45 for every pair, Q 0, 0.02, 0.05, 0.1; 4 seeds; cap 3,000.
+- **Closed by OUT-209 · Outcome (partly):** At Q 0.05 each world gathered into one body of distinct units (empty share 0.28 to 0.48 against 0), shapes varying by table (net of knots, band of rows, grid); never several bodies; close neighbours rose from 5 to 9 to 15 to 22 (Q 0.05) and 25 to 43 (Q 0.1): the pull bypasses capacity. The groups reading was faulty.
+- **CLM-219 · Claim:** Each level of structure needs its own pull-then-push pair: a long pull gathers units into a body, but with nothing pushing at a still longer range there is one body only; and a force on every pair undoes capacity, so higher levels should act between units.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A long pull makes one body of units; several need a push beyond it.
+
+### QST-148 · Question: With plain particles, no bonds, and a strong personal-space push, do layered bands of pull and push at widening ranges build bodies of units (backlog B-78)?
+
+- **Heat:** C344: a long pull made one body of units and crushed them; the owner's fix from his own experiment: personal space for every particle.
+- **Experiments:** [C345](../../experiments/sketches/C345-layered-ranges/)
+- **Given by hand:** Personal space (linear, −5 inside 0.035); short pull by kind 0.035 to 0.1; medium push −0.2 0.1 to 0.2; long pull 0.05, 0.1, 0.2 over 0.2 to 0.32; far push 0.32 to 0.45; 1 to 4 tiers; control with a weak core; N 400; 4 seeds.
+- **Closed by OUT-210 · Outcome (partly):** Personal space: open units, close neighbours 5 to 13 against 13 to 17, no lasting jiggle (all but one run settled). Layers: an even spread of about 23 units in 34 of 36 three- and four-tier runs; two gathered, into one body each; never several.
+- **CLM-220 · Claim:** Personal space (a strong, soft push on every particle) prevents stacking without jiggle under heavy friction. Layered ranges need scale separation: each level a few times the one below and the world several times the top; a world five units across has no room for bodies of units.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Personal space stops stacking; layers need room.
+
+### QST-149 · Question: If each kind pulls its own kind strongly at short range and other kinds weakly at long range, does structure build in stages into bodies of groups (backlog B-78)?
+
+- **Heat:** C345: uniform bands balanced everywhere ("too much balance"); the owner's earlier experiments showed same-kind groups forming first, then other kinds joining once a group had mass.
+- **Experiments:** [C346](../../experiments/sketches/C346-gathering-by-kind/)
+- **Given by hand:** Plain particles, personal space; own kind +1 from 0.035 to 0.1; other kinds +w from 0.1 to R; w 0, 0.02, 0.05; R 0.2, 0.35; N 400; 4 seeds.
+- **Closed by OUT-211 · Outcome (partly):** Rosettes: pure clumps gathered into flower-like composite bodies; own-kind share 0.75 to 0.87 at the end; R 0.2 gave 2 to 5 bodies (empty 0.24 to 0.52), R 0.35 gave 1 to 3 larger ones; without the cross pull, small clumps spread evenly. Staging not judged: the bodies reading was faulty.
+- **CLM-221 · Claim:** Levels come from relationships that differ by kind and range, not from uniform bands: a strong short own-kind pull with a weak long cross-kind pull (zero at contact) gives pure parts gathered into composite bodies, several of them, spaced by the cross pull's reach, with no long push.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Own kind close, other kinds far and weak: rosettes of pure parts.
+
+### QST-150 · Question: Does orientation as a gene of the relationship (facing: the bearing of the other particle from one's heading) give new body plans (backlogs B-73, B-78)?
+
+- **Heat:** C346: rosettes from kind-specific ranges; C324: orientation as narrow sites never settled.
+- **Experiments:** [C347](../../experiments/sketches/C347-facing/)
+- **Given by hand:** C346's world (w 0.05, R 0.2) plus headings; pair energy U(d) × ½[g(α_i) + g(α_j)], g = cos²(α − φ); forces and overdamped turning from it; own/cross angles none/none, 0/none, 0/0, 0/90; 4 seeds. Part 2 after a turning-sign fault.
+- **Closed by OUT-212 · Outcome (partly):** Filaments in parallel multi-kind bundles (own ends), longer frayed bundles (plus cross ends), segmented ribbons of alternating pure rods (plus cross sides); heading order 0.72 to 0.97; energy fell in all runs; none settled by 3,000 steps; two readings swamped by bundling.
+- **CLM-222 · Claim:** Orientation works as a broad, energy-derived factor on a relationship: it turns pure clumps into filaments, and the relative angle between two relationships sets the body plan (ends with ends: bundles; ends with sides: segmented ribbons).
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Facing angles give filaments, bundles and segments.
+
+### QST-151 · Question: Does orientation as alignment (the angle between two particles' headings gates their relationship) change the body plan (backlogs B-73, B-78)?
+
+- **Heat:** C347: facing gave filaments, bundles and segmented ribbons.
+- **Experiments:** [C348](../../experiments/sketches/C348-alignment/)
+- **Given by hand:** C346's world plus headings; pair energy U(d) × cos²(θ_i − θ_j − φ); own/cross angles none/none, none/90, 0/90, 0/0; 4 seeds.
+- **Closed by OUT-213 · Outcome (yes):** Rosettes kept (bodies within ±1 of control in 3 or 4 of 4 seeds); petals became uniform heading domains (order 0.98 to 1.00); perpendicular cross relations −0.21 to −0.48 (woven bodies); parallel 1.00 (one domain per body); energy fell in all runs; 14 of 16 settled.
+- **CLM-223 · Claim:** Facing shapes, alignment textures: a facing angle makes a pull directional and changes the body plan; an alignment angle gates a pull by agreement and writes heading domains inside the same plan (woven or grain-like).
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Alignment writes texture inside the body plan.
+
+### QST-152 · Question: How varied are the forms when every pair of kinds has random genes for strength, range and orientation (backlogs B-86, B-87)?
+
+- **Heat:** C346 to C348 used a few hand-picked settings shared by whole classes of relationships.
+- **Experiments:** [C349](../../experiments/sketches/C349-random-genomes/)
+- **Given by hand:** 32 random genomes: per pair, strength ± log-uniform 0.02 to 1, band start 0.035 to 0.12 and width 0.03 to 0.15, orientation none, facing or alignment, two-lobed or one-sided, any angle; personal space; N 400.
+- **Closed by OUT-214 · Outcome (partly):** By eye, at least six kinds of form (spirals, ringed cores, banded capsules, starbursts, wavy chains, woven bodies); 16 of 32 strongly ordered; energy fell in 31 of 32; the declared classes failed (28 of 32 'spread', as loose particles fill the empty-share grid).
+- **CLM-224 · Claim:** The genome space is rich: random genomes express far more forms than hand-picked settings, and one-sided (polar) facing at oblique angles adds handedness, curling chains into rings and spirals. Surveys need body-level readings, not whole-world ones.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Random genomes are richly varied; polar oblique facing makes spirals.
+
+### QST-153 · Question: Does polar alignment (the more two headings agree, the stronger the relationship; none when opposite) give bodies a direction (backlog B-87)?
+
+- **Heat:** C348: two-lobed alignment gave heading domains along lines, either way.
+- **Experiments:** [C350](../../experiments/sketches/C350-polar-alignment/)
+- **Given by hand:** C346's world plus headings; factor (1 + cos(Δ − φ))/2; arms control, two-lobed parallel both, polar own, polar both, polar own with cross opposite (φ 180°); 4 seeds.
+- **Closed by OUT-215 · Outcome (yes):** Direction order 1.00 with polar against 0.00 with two-lobed; polar both: cross direction 1.00 (whole bodies point one way); cross opposite −0.31 to −0.37; shapes unchanged; energy fell in all runs; cross opposite settled 1 of 4.
+- **CLM-225 · Claim:** Polar alignment gives a body a direction it points in, which two-lobed alignment cannot; shapes stay the same. Direction becomes behaviour only with something that acts along it (polar facing, or drift along the heading).
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Polar alignment: bodies that point one way.
+
+### QST-154 · Question: Does one-sided facing (a particle senses its own kind on one side only) change the geometry of what a kind builds (backlog B-87)?
+
+- **Heat:** C347: two-lobed facing gave filaments; C349: one-sided oblique facing appeared to make spirals.
+- **Experiments:** [C351](../../experiments/sketches/C351-polar-facing/)
+- **Given by hand:** C346's world plus headings; own-kind factor (1 + cos(α − φ))/2 at φ 0°, 90°, 180°, against two-lobed ends; 4 seeds.
+- **Closed by OUT-216 · Outcome (yes):** Front: inward stars (inwardness 1.00 in all seeds); behind: outward bursts (−1.00); side: rings, all turning the same way (roundness +1.00 in all seeds), packed into rosettes of rings; all one-sided runs settled; energy fell in all.
+- **CLM-226 · Claim:** Where a particle senses decides the geometry its kind builds: front makes centres, behind makes bursts, side makes closed rings carrying the rule's handedness. Rings are the first cell-like bounded units in the tangent, from one relationship gene.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Sense to the side: rings; in front: stars; behind: bursts.
+
+### QST-155 · Question: Can a second kind be held inside side-sensing rings, giving filled cells (backlogs B-87, B-72)?
+
+- **Heat:** C351: side-sensing made rings whose sensing side faces the centre.
+- **Experiments:** [C352](../../experiments/sketches/C352-filled-cells/)
+- **Given by hand:** Two kinds: wall (own +1, sensing own kind at 90°, one-sided), core (own +1, no angle); wall–core pull c sensed by the wall at ψ; arms ψ 90° c 0.5, c 0.2, no angle, ψ 270°, and 1 : 1 core; N 400; 4 seeds.
+- **Closed by OUT-217 · Outcome (yes):** Inside: 82 to 100 % of rings filled, 63 to 70 % of core inside; no angle 13 to 23 %; outside 0 %; pull 0.2 1 to 2 %; with more core, walls grew to fit (6.5 to 8.3 core per cell, 100 % filled). All settled in 300 to 730 steps.
+- **CLM-227 · Claim:** A cell-like body plan (wall around core, repeated) is expressible as three relationship genes; the angle of the wall–core relationship decides inside or outside, a threshold pull is needed, and walls grow to fit their cores.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Three genes make filled cells.
+
+### QST-156 · Question: Can C352's cells be gathered into tissues by a pull between cells (backlogs B-87, B-78, B-72)?
+
+- **Heat:** C352: three genes make filled cells, 15 to 19 per world, evenly spread; C346: a weak cross pull built a level above parts of different kinds.
+- **Experiments:** [C353](../../experiments/sketches/C353-tissues/)
+- **Given by hand:** C352's cells plus wall–wall long pull 0.02 or 0.05 over 0.1 to 0.25, or a coat kind sensed outward by the wall (sticky to itself, or reaching for itself 0.05 over 0.1 to 0.25); 4 seeds.
+- **Closed by OUT-218 · Outcome (no):** No groups of 3 cells in any arm. Wall pulls fused cells (4 to 7 large thick-walled cells instead of 17 to 19); a sticky coat made pairs and short chains of distinct cells; a reaching coat fused cells into three-layered ones (core, wall, coat halo).
+- **CLM-228 · Claim:** Units made of one kind have no identity: drawn together, they fuse. A level above cells needs boundaries that join without merging (a coat that holds neighbours apart, walls that push their own kind outward) or different kinds of unit.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Identical cells fuse; a level above needs identity at the boundary.
+
+### QST-157 · Question: Does settle-freeze-spawn (each particle freezes when its own motion settles and spawns the next generation; frozen parents still act) grow layered, global-to-local forms with overlapping generations (backlog B-72)?
+
+- **Heat:** C322 and C323: clocked phases, C323 stopped as too slow; the owner's revised idea: growth in response to each particle settling.
+- **Experiments:** [C354](../../experiments/sketches/C354-growth/)
+- **Given by hand:** 20 founders; freeze at age 60 when 30-step mean speed is under 10 % of own peak; 4 children each at 0.035, random directions; 3 generations, reaches 0.3, 0.15, 0.075; genomes layered, clumping, shells and 6 random.
+- **Closed by OUT-219 · Outcome (partly):** Runs took seconds; overlap in 8 of 9; layered: founders spread (0.162), children (0.046), grandchildren (0.029), nested dandelion-like units; clumping collapsed into balls; random genomes mostly grew founder-with-halo units; 3 left half their founders unsettled.
+- **CLM-229 · Claim:** Growth by local settling works and is cheap, and shrinking ranges by generation layer it from global to local; but a fixed birth rule (count, distance, random direction) shapes the forms more than the genes. Birth belongs in the genome.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Settle, freeze, spawn grows layers; birth must be in the genome.
+
+### QST-158 · Question: With birth written into the genome (number of children, angle, spread, turn, child kind), does the genome shape what grows (backlogs B-72, B-87)?
+
+- **Heat:** C354: a fixed birth rule made nearly every genome grow founder-with-halo units.
+- **Experiments:** [C355](../../experiments/sketches/C355-birth-in-the-genome/)
+- **Given by hand:** C354's growth with headings and one-sided sensing; genomes halo (control), ring, cell, branch, and 6 random (3 kinds, 12 founders, depth 4).
+- **Closed by OUT-220 · Outcome (partly):** Ring 95 % round; cell 95 % filled and round; branch fronds, lineage spread 0.238 against halo 0.063; random: 2 grew nothing, 2 stopped early (36, 45 particles), 2 reached the cap (tangles, knots). Ring and cell geometry largely written into the birth genes.
+- **CLM-230 · Claim:** Birth in the genome lets growth lay out a form that frozen structure keeps; but hand-written birth geometry is close to drawing the form, and random birth genomes are mostly unviable. A search over growth genomes needs viability first.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Birth genes shape growth; random ones rarely live.
+
+### QST-159 · Question: With kinds on a ladder of reach (0.3 down to 0.04), does the shape of the force (hard-edged triangle, exponential, inverse square) change the structure (backlogs B-78, B-89)?
+
+- **Heat:** The owner, seeing our force drawn: straight-line tents with hard edges, not smooth fields.
+- **Experiments:** [C356](../../experiments/sketches/C356-force-shapes/)
+- **Given by hand:** Random tables (C342's), personal space, N 400, all pairs; pair reach the geometric mean of the kinds' reaches; three shapes with matched depth; 4 seeds.
+- **Closed by OUT-221 · Outcome (yes):** Triangle: 5 to 17 small core-and-ring spots per world; exponential and inverse square: 1 to 3 bodies (empty share 0.44 to 0.88), each kind in about one region, layered as core and rings, some with a cap on one side; smooth worlds did not settle by 3,000 steps.
+- **CLM-231 · Claim:** Whether forces end decides pattern or body: hard edges tile the world into repeated units; smooth tails make it one system that gathers into a body, layered by the kinds' reaches. A random table with smooth forces already expresses a layered body.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Hard edges make patterns; smooth tails make bodies.
+
+### QST-160 · Question: Does a table with smooth forces make the same body from different starting positions: is it a body plan (backlog B-88)?
+
+- **Heat:** C356: smooth forces gathered worlds into bodies layered by kind; the owner recognised his experiment from a year ago.
+- **Experiments:** [C357](../../experiments/sketches/C357-same-plan-every-time/)
+- **Given by hand:** C356's exponential arm; four kinds (reaches 0.3 to 0.04) and six kinds (0.3 to 0.04); 4 tables × 4 starts each; readings: each kind's mean radius and offset in the main body.
+- **Closed by OUT-222 · Outcome (yes):** Four kinds: 3 of 4 tables gave the same layer order in all starts (repeatability 1.00), the fourth 0.87; caps always the same kind. Six kinds: segmented bodies (lobes, bands, sectors, outer rings), repeatability 0.89, 1.00, 0.97 (fourth an artefact of two bodies). Particles packed about 3 × closer than personal space.
+- **CLM-232 · Claim:** With smooth forces and a ladder of reaches, the table is a body plan: it decides core, ring order and cap, and makes the same body from any start (up to rotation); more kinds give segmented bodies. The summed smooth forces overwhelm personal space.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** The table is a body plan: the same body from every start.
+
+### QST-161 · Question: Do long-reach kinds with smooth forces (the plan) and short-reach kinds with hard-edged forces (texture) give a body with patterned regions (backlogs B-88, B-78, B-87)?
+
+- **Heat:** C356, C357: smooth forces make repeatable bodies; hard edges make patterns.
+- **Experiments:** [C358](../../experiments/sketches/C358-nested-structure/)
+- **Given by hand:** Six kinds of 60 (long 0.3, 0.2, 0.15 smooth; short 0.08, 0.06, 0.04 hard-edged among themselves); personal space −30; arms all smooth, mixed, mixed with side-sensing rings; 4 tables × 2 starts.
+- **Closed by OUT-223 · Outcome (no):** Short kinds scattered thinly through the bodies in every arm (texture in 2 of 8 mixed runs); no rings; the long kinds' plan repeated in 3 of 4 tables; spacing 0.014 to 0.033 (packing partly fixed).
+- **CLM-233 · Claim:** A local pattern needs its kind dense where it is to form; kinds placed by smooth pulls spread over the whole body and stay too sparse to pattern. Nested texture needs local kinds concentrated in regions (by growth into the plan, or region-bound kinds).
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Texture needs density where it forms.
+
+### QST-162 · Question: If a body plan is grown, frozen, and each founder spawns a child drawn to its own region, does a texture rule among the children pattern each region (backlogs B-88, B-72, B-89)?
+
+- **Heat:** C357: repeatable bodies; C358: texture failed because local kinds were too sparse where they should pattern.
+- **Experiments:** [C359](../../experiments/sketches/C359-growing-into-the-plan/)
+- **Given by hand:** C357's four-kind exponential body (tables 2, 4), frozen at step 3,000; one child per founder (texture kind per region), personal space 0.01, region pull +1 and other regions −0.5 over 0.01 to 0.04; texture rules none, spots, rings; 2,000 steps.
+- **Closed by OUT-224 · Outcome (yes):** Placement 75 to 99 %; spots: 5 to 8 evenly spaced spots per region; rings: nested ring-cells in some regions (roundness 0.47 to 1.00); none: 1 to 4 blobs per region. Children pack inside their personal space; some wander out under rings.
+- **CLM-234 · Claim:** Growth into a frozen plan places local material in each region, and a short texture rule among the children then patterns it: nested structure, with the plan and the texture written by separate parts of the genome.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A frozen plan plus children gives nested structure.
+
+### QST-163 · Question: Can shape assemblies make a body plan with C357's smooth forces and ladder of reach (backlogs B-76, B-88)?
+
+- **Heat:** C330 to C340: shapes made micelles, tilings, stripes, spaced bodies, never a body plan; C357: smooth forces make repeatable plans with particles.
+- **Experiments:** [C360](../../experiments/sketches/C360-shapes-with-a-body-plan/)
+- **Given by hand:** C340's assemblies (60 sticks, 40 triangles, 30 squares, 24 pentagons; cores 10) with C357's four-kind exponential relationships; corners one kind per shape or mixed; tables 2, 4; starts 1, 2; Part 2 scales smooth forces by 0.1 or 0.03.
+- **Closed by OUT-225 · Outcome (no):** Full strength: perfectly repeatable layering by kind and shape (Spearman 1.00) but shapes crushed together (overlap 0.97 to 1.00). Scaled to 0.1 or 0.03: shapes intact (overlap 0 to 0.05) but unsorted in a world-wrapping slab, not repeatable, not settled.
+- **CLM-235 · Claim:** The body plan survives being carried by shapes, but scale breaks it: a pull strong enough to sort crushes the shapes, a weak one leaves them unsorted, and many shapes leave no room for a round body. Fewer shapes and normalised forces are needed together.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Shapes: sorted but crushed, or intact but unsorted.
+
+### QST-164 · Question: If a frozen body becomes passive compartments, with children at the parents' positions, of several kinds, bounded to their region and interacting only within it, what does each compartment make (backlogs B-88, B-72, B-89)?
+
+- **Heat:** C359: children patterned a frozen plan but some wandered and parents still acted; the owner's design: hard compartments, passive parents, separate small worlds.
+- **Experiments:** [C361](../../experiments/sketches/C361-compartments/)
+- **Given by hand:** C357's body (tables 2, 4) frozen; regions by nearest parent's kind, closed within 0.02 (Part 2); one child per parent at its position, 3 child kinds per region, each region its own table; child forces hard, smooth or none.
+- **Closed by OUT-226 · Outcome (partly):** No leaks (Part 2); control mixed at chance (0.29 to 0.36); with tables, compartments structured by their walls: table 4's core a membrane-and-nucleus cell (lining 4.14 hard, 3.06 smooth), outer regions spots and crescents; sorting predictions failed (4 of 8, 3 of 8).
+- **CLM-236 · Claim:** Compartments separate levels cleanly: a frozen plan's regions become small worlds whose structure depends on their own rules and on their walls; a round compartment can make a cell with a membrane and a nucleus. The recipe repeats level by level.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Compartments: each region its own world; a core became a cell.
+
+### QST-165 · Question: If children share one genome and express it according to a signal read from the frozen body's field, does structure follow position instead of looking arbitrary (backlogs B-89, B-88)?
+
+- **Heat:** C361: compartments with random rules per region looked arbitrary to the owner.
+- **Experiments:** [C362](../../experiments/sketches/C362-expression-by-position/)
+- **Given by hand:** C357's body (tables 2, 4) frozen and passive; signal from the core kind's field; children bounded to the body; arms random (C361), flag (kind by signal band, one table), graded (pull reach by signal).
+- **Closed by OUT-227 · Outcome (partly):** By eye: flag gave concentric bands following the signal; graded gave a radial, evenly spaced arrangement (small clusters at the core to crescents at the edge); random as C361. The declared coordination reading failed (graded 0.15 and 0.84; random 0.19 and 0.50).
+- **CLM-237 · Claim:** Coherence across levels needs information to pass between them: walls carry shape, a field carries position. One shared genome expressed by a signal from the level above gives structure that follows the body; random rules per region do not.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** One genome read by position: coordinated, not arbitrary.
+
+### QST-166 · Question: Does a second signal, from the parent kind furthest off-centre, give children a front and a back (backlogs B-89, B-88)?
+
+- **Heat:** C362: one signal (the core's field) gave coordinated but round structure.
+- **Experiments:** [C363](../../experiments/sketches/C363-two-signals/)
+- **Given by hand:** C362 with signal B from the cap kind; arms graded (C362), graded two (reach by A, size by B), flag two (four kinds by high or low A and B, one table); tables 2, 4.
+- **Closed by OUT-228 · Outcome (yes):** Flag two: head (cap side), core, tail-sheath; separation 1.59 and 1.76 body radii. Graded two: front-back gradient 0.39 and 0.79, largest clusters at the cap end. Control: 0.20 and 0.81 (table 4's body lopsided already).
+- **CLM-238 · Claim:** Two signals from a frozen body give children two coordinates; one shared genome then builds a polarised body (head, middle, tail) on the body's own axis: positional information arising from the body's layout.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Two signals: a front and a back.
+
+### QST-167 · Question: Does lateral inhibition (an internal state with the Notch–Delta neighbour rule) work in our world, and does it make structure when the state decides relationships (backlogs B-81, B-89)?
+
+- **Heat:** The owner asked how cell division ties to differentiation; lateral inhibition was the mechanism not yet tried.
+- **Experiments:** [C364](../../experiments/sketches/C364-lateral-inhibition/)
+- **Given by hand:** One state u per particle, u → 1 / (1 + (10 Ī)⁴) at rate 0.05; Part A: 400 on a jittered grid, reach 0.075, 0.125, 0.2; Part B: moving particles, A–A push, A–B pull, B–B weak pull blended by u; control with random A; 4 seeds.
+- **Closed by OUT-229 · Outcome (partly):** Reach 0.075: salt-and-pepper, 30 % A, none touching, regularity 2.86 to 3.38 × chance. Reaches 0.125 and 0.2: no pattern (uniform). Part B: regularity 2.66 to 3.21 against 0.92 to 1.01 (control); A spaced along the rims of a branching network of B patches.
+- **CLM-239 · Claim:** An internal state with a neighbour rule makes regular local spacing from nothing, a mechanism independent of forces and fields; combined with relationships it shapes the arrangement. Its rule must steepen with the number of neighbours averaged.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Lateral inhibition: spacing from neighbours alone.
+
+### QST-168 · Question: Can a body plan be packaged as a gene (module) and composed: a small copy of itself, inside itself (backlogs B-88, B-89; the owner's idea of programming the genome)?
+
+- **Heat:** C357: tables are repeatable body plans; C361: frozen bodies become compartments.
+- **Experiments:** [C365](../../experiments/sketches/C365-genes-as-modules/)
+- **Given by hand:** Module files for C357's tables 2 and 4; scaling multiplies lengths and forces; level 1 at full size, frozen; level 2 the same module free (0.25), inside the core (0.31 to 0.36) or inside the body (0.8); starts 1, 2.
+- **Closed by OUT-230 · Outcome (partly):** Table 4: self-similarity 1.00 and same cap kind in all six runs (a miniature body inside the big body's core). Table 2: 0.40 in 5 of 6 (its second form, onion against lobed), 1.00 in 1.
+- **CLM-240 · Claim:** A reliable body plan packaged as a module reproduces exactly at any scale when lengths and forces scale together, and composes into regions of another module, including its own: genes as composable modules work, provided each module is reliable (one outcome from any start).
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A gene inside itself: a body in its own core.
+
+### QST-169 · Question: Which genes keep their character in any environment but adapt to it (polymorphism), when placed as level-2 children in different regions of a frozen body (backlog B-90)?
+
+- **Heat:** C365: genes compose as modules; the owner read table 2's two forms as polymorphism.
+- **Experiments:** [C366](../../experiments/sketches/C366-polymorphic-genes/)
+- **Given by hand:** C357 table 4's body frozen; genes body-t4, body-t2, spots, rings (module files) at scale 0.37, 100 particles, in the core, green ring, red ring, cap and open space.
+- **Closed by OUT-231 · Outcome (partly):** rings: always rings (roundness 1.00 in 3 of 4 regions), count and size set by the space (one nested ring of 99 to 100 in round spaces, 3 to 4 in curved ones, 10 in open space); body-t4: order kept everywhere (Spearman 0.80 to 1.00); body-t2: form changed by region; spots: 2 to 6 blobs instead of 15 spots. Elongation reading failed.
+- **CLM-241 · Claim:** Genes differ in how they respond to context: rigid (the same plan, squeezed), polymorphic (the same kind of structure, its number, size or form set by the space), plastic (reshaped). A gene library needs this label besides reliability.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Rigid, polymorphic, plastic genes.
+
+### QST-170 · Question: Do placed genes fit their region organically when the frozen parents act on them (a soft boundary) and they are shrunk less (backlog B-90)?
+
+- **Heat:** C366: genes in hard compartments with no force looked plonked in, not fitted (the owner).
+- **Experiments:** [C367](../../experiments/sketches/C367-genes-that-fit/)
+- **Given by hand:** C366's level 1 and genes; frozen parents pull a gene to its region and push it from others (C359's rule), walls only at the body's edge; scales 0.6 and 0.37; 100 particles; four regions.
+- **Closed by OUT-232 · Outcome (yes):** At 0.6, body genes took their region's shape (arcs, two arms, a crescent) with layer order kept (Spearman 0.8 to 1.0); rings filled their space (roundness 0.94 to 1.00); spots blobbed and leaked; placement 0.45 to 1.00. Coverage reading uninformative; fit judged by eye.
+- **CLM-242 · Claim:** Composition needs the level above to act on the level below: a boundary that pulls and pushes makes a placed gene conform to its region while keeping its character; a boundary that only contains it leaves it plonked. A gene's type depends on how its environment touches it.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Genes fit when the boundary acts on them.
+
+### QST-171 · Question: Can a body plan and textures inside its regions come out of one continuous run, cells dividing in place and switching program, with no freezing (backlog B-91)?
+
+- **Heat:** Catalogue compositions (freeze, then run genes inside regions) looked crammed and broken; the owner: composition may only be natural if the whole thing runs together.
+- **Experiments:** [C368](../../experiments/sketches/C368-one-continuous-development/)
+- **Given by hand:** Cell clock (division every 400 steps, 50 to 800 cells; switch at the last division); asymmetric division for sub-kinds; body-t4 pull shared out by 100 / N; texture λ from measured spacing; textures filled-cells, spots, rings, polar-grains by region; strengths 1 and 3.
+- **Closed by OUT-233 · Outcome (yes, with a trade-off):** Textures appear as patterns among packed neighbours throughout their regions (sorting 0.29 to 0.68 at w 3), integrity 0.79 to 0.86 (control 0.82 to 0.84). At w 1 the body layout holds; at w 3 the core breaks into a mosaic of compartments and regions 0 and 1 swap (2 of 4 kept).
+- **CLM-243 · Claim:** In one continuous medium, composition is a balance between levels, not a nesting: the body holds density so a texture can only rearrange cells, and the texture's strength against the body decides which level shows. Strength is part of a gene, alongside scale.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Compose by switching programs in one run; balance the levels.
+
+### QST-172 · Question: In one continuous run, is there a balance that shows both the body plan and clear textures: a middle strength, or a different texture in the core?
+
+- **Heat:** C368: at w 3 the textures were clear but the core (spots) broke into islands and the layout changed.
+- **Experiments:** [C369](../../experiments/sketches/C369-balance-of-levels/)
+- **Given by hand:** C368's run (clock, asymmetric division, share-out, λ from spacing); w 2; swap: rings in the core, spots in the cap; w 2 and w 3.
+- **Closed by OUT-234 · Outcome (yes, by placement):** Spots in the core break it at every strength (w 2 barely keeps rank order; islands by eye). Rings in the core keep it whole and divide it into a honeycomb of compartments; textures show in every region; integrity 0.87 to 0.89. The two middle layers swap (a pair already fragile in control); the cap's spots are faint by eye.
+- **CLM-244 · Claim:** Where a gene goes matters more than its strength: a gene has a compatibility with a role. Island makers (spots) break a region that must stay whole; compartment makers (rings) keep it whole and divide it into cells.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Place genes by role: compartment makers in the core.
+
+### QST-173 · Question: Does switching by a cell's own neighbourhood (inside its region) instead of the clock keep borders plain, hold the layout and spare the core?
+
+- **Heat:** C368, C369: every cell switched at once on a clock set by hand.
+- **Experiments:** [C370](../../experiments/sketches/C370-switch-by-signal/)
+- **Given by hand:** C369's run; switch when at least 5 of 6 nearest are own region, checked every 50 steps, permanent; w 3; plain and swapped.
+- **Closed by OUT-235 · Outcome (no):** Integrity lower than the clock in all 4 (0.68 to 0.80 against 0.84 to 0.89); border cells mostly switched anyway (0.58 to 0.70); the core no better protected (radius 0.104 to 0.106 against 0.108); thin layers hardly switch.
+- **CLM-245 · Claim:** A region's cells must change program together: a patchy, cell-by-cell switch leaves mismatched neighbours that tear the tissue. The switching signal should be shared by the region (a community effect), not a per-cell headcount.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Switch together, not one by one.
+
+### QST-174 · Question: Can a region-shared signal boosted by committed cells (the community effect) switch each region together, without a set time, as well as the clock?
+
+- **Heat:** C370: a cell-by-cell switch tore the tissue; a region must change program together.
+- **Experiments:** [C371](../../experiments/sketches/C371-community-switch/)
+- **Given by hand:** C370's run; signal per cell relaxing to its own-region neighbourhood share (switched neighbours count double) and shared within its region; commit above a threshold (0.8; Part 2: 0.6, disclosed); signal starts at the last division.
+- **Closed by OUT-236 · Outcome (yes, with the threshold tuned):** Regions switch as groups (90% within 7 to 118 steps). At 0.8 only the core and cap switch and the half-switched body tears (integrity 0.63 to 0.77). At 0.6 the swapped body switches fully and matches the clock (0.87, 0.89); with a spot-island core the green layer switches only 40 to 48%.
+- **CLM-246 · Claim:** A community switch makes regions change program as groups and tests their shape for free: only thick, unbroken regions switch. Which genes sit next door decides whether a region stays whole enough to switch.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Regions switch as communities; thin ones cannot.
+
+### QST-175 · Question: Can the community switch lose its threshold: commit when a region's own signal exceeds the strongest other region's?
+
+- **Heat:** C371: the threshold was tuned after the fact (0.8 to 0.6), and thin layers still failed in the plain body.
+- **Experiments:** [C372](../../experiments/sketches/C372-switch-by-plurality/)
+- **Given by hand:** C371's run; an "other" signal (largest single other-region share, relaxing at 0.02); commit when own exceeds other; no threshold.
+- **Closed by OUT-237 · Outcome (yes):** Switched 0.97 to 1.00, thin and broken layers included; integrity within 0.03 of the clock. Thick regions commit at once (spread 0); thin layers over 43 to 485 steps (13 of 16 regions under 300, predicted 14).
+- **CLM-247 · Claim:** A region-relative comparison (own signal against the strongest neighbour region's) replaces a fixed threshold; the community boost matters only where a region is thin. The remaining timer is the end of growth.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Commit when your region leads; no threshold needed.
+
+### QST-176 · Question: Can one continuous tissue make many copies of one module (same inner layers), from spaced centres, roles by distance and one program with no module identity?
+
+- **Heat:** The owner's aim: brain-like modularity, repeated units like columns. C368 to C372 composed one texture per region.
+- **Experiments:** [C373](../../experiments/sketches/C373-repeated-modules/)
+- **Given by hand:** C368's growth; summed long-range lateral inhibition (g 3, L 6 sp, from a pilot judged by numbers only); roles by distance from the nearest centre (1.5 and 2.6 sp); module forces by role; Parts 2 and 3 fixed spacing measurement and signal scale.
+- **Closed by OUT-238 · Outcome (no):** Every centre landed on the tissue's edge (fewer neighbours, less inhibition); no module formed inside. Spacing CV 0.01 looked perfect because points evenly spaced along an edge are regular. A second pilot with averaged, steeper inhibition stayed uniform or again chose the edge.
+- **CLM-248 · Claim:** Long-range lateral inhibition picks the tissue's edge, not spaced centres in the bulk. A regularity reading can be perfect for an edge; look at pictures before trusting readings, pilots included.
+- **INC-19 · Incident:** A pilot judged by printed numbers only chose parameters that put all centres on the edge; three parts of the experiment ran before a picture showed it.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Look at the pilot; long-range inhibition finds the edge.
+
+### QST-177 · Question: Can an activator–inhibitor place module centres through the bulk, and one role program then build the same layered unit at every spot?
+
+- **Heat:** C373: long-range lateral inhibition put every centre on the tissue's edge.
+- **Experiments:** [C374](../../experiments/sketches/C374-activator-inhibitor-modules/)
+- **Given by hand:** C373 Part 3's run with spacing by Gierer–Meinhardt (rates and spreads from three pilots, looked at); core where the activator is above half its maximum, middle within 2 sp; C373's role forces at w 1 and 3.
+- **Closed by OUT-239 · Outcome (yes):** 9 to 13 modules spread through the bulk (core share in the inner half 0.30 to 0.40 against 0.40 for all cells); layered 0.92 to 1.00 and sorting 0.81 to 0.82 at w 3. At w 1 the units are round and separate; at w 3 neighbouring units fuse into bands (seen by eye; the count misses it).
+- **CLM-249 · Claim:** Repetition needs a spacing mechanism that works in the bulk (an activator–inhibitor, not long-range lateral inhibition) and a unit program weak enough not to join neighbouring copies. Roles read from the spacing signal plus one role program make repeated units with the same inner layers and no module identity.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Activator–inhibitor spots make repeated modules; keep the unit program gentle.
+
+### QST-178 · Question: Do repeated modules carry their own size: does a bigger tissue get more units of the same size?
+
+- **Heat:** C374 made about a dozen units in 800 cells; brains grow by adding copies of a fixed-size module.
+- **Experiments:** [C375](../../experiments/sketches/C375-modules-carry-their-size/)
+- **Given by hand:** C374's run at w 1 with 400, 800 and 1,600 cells; everything else unchanged.
+- **Closed by OUT-240 · Outcome (yes):** Modules per 100 cells 1.25 to 1.75 and core cells per module 5.8 to 8.4 at every size; 5 to 7 units at 400 cells, 10 to 12 at 800, 22 at 1,600; spots through the bulk at every size. Drawn at one scale, the units match.
+- **CLM-250 · Claim:** A module whose size is set in the genome (spreads counted in neighbours) keeps its size as the tissue grows: growth adds copies, not bigger copies.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** More tissue, more modules, same size.
+
+### QST-179 · Question: What wiring comes for free when each repeated unit sends tips that climb the other units' signal?
+
+- **Heat:** The owner's aim: modularity with wiring. C374 and C375 gave repeated units in continuous tissue; nothing connected them.
+- **Experiments:** [C376](../../experiments/sketches/C376-first-wiring/)
+- **Given by hand:** C375's tissues, fixed; signal by straight-line distance, reach 3 or 8 spacings; 3 tips per unit, pushed from home, turning towards the others' gradient, persistence and noise by hand; iteration limit 600.
+- **Closed by OUT-241 · Outcome (baseline):** Every tip connects along nearly straight paths (median tortuosity 1.04 to 1.10). Short reach gives a local mesh (68 to 82% to the 3 nearest units); long reach gives hubs (top two units take 49 to 62% of arrivals; half the units get none). Crossings 20 to 37% of nearby thread pairs. No partner choice.
+- **CLM-251 · Claim:** Gradient-following wiring is reliable but non-specific: the signal's reach alone switches it between a local mesh and hubs. Specific wiring needs units that differ in what they give off and what their tips seek.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Free wiring: reach makes mesh or hubs, never partners.
+
+### QST-180 · Question: Do typed signals make wiring specific: tips that climb only their sought type's signal, connecting to whatever they touch first?
+
+- **Heat:** C376: free wiring follows geometry (mesh or hubs); no unit chooses a partner.
+- **Experiments:** [C377](../../experiments/sketches/C377-picking-partners/)
+- **Given by hand:** C376's run; unit types dealt by hand; seek tables pairs (A↔B) and cycle (A→B→C→A); reach 4 and 8 spacings; contact with any unit connects.
+- **Closed by OUT-242 · Outcome (yes):** All tips connect; specificity 87 to 97% (pairs) and 72 to 98% (cycle) against chance 35 to 50%. The cycle's wiring is directed (0 to 8 two-way pairs against 5 to 16 for pairs). Most errors are bumps into wrong units just outside the source. Long reach not reliably more specific; more hub-like in 2 of 4.
+- **CLM-252 · Claim:** A seek table in the genome (which type each type's tips climb towards) sets the wiring graph: two-way links for pairs, a directed loop for a cycle. Errors come from contact anywhere, not from guidance.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Typed signals make wiring programmable.
+
+### QST-181 · Question: If unit types come from development (position in a gradient, or lateral inhibition between units), does the circuit's layout follow?
+
+- **Heat:** C377 dealt types by hand; the owner: explore wiring from biology on settled tissue snapshots.
+- **Experiments:** [C378](../../experiments/sketches/C378-types-from-development/)
+- **Given by hand:** C377's wiring; a position signal on the cell graph from one edge with thresholds by hand; lateral inhibition between units (C364's rule); reach 6 spacings.
+- **Closed by OUT-243 · Outcome (yes):** Position gives a convergent projection onto the source side, with threads bundled along the edge; with the cycle, a short chain and a long return (C→A 24 to 28 sp against 8 to 10). Neighbours give a short alternating mesh (median 9.4 sp, specificity 88 to 96%). Position's bands were very unequal; specificity 51 to 68% (chance 12 to 19%).
+- **CLM-253 · Claim:** How types arise sets the circuit's layout: a gradient makes long convergent projections (which bundle along boundaries), lateral inhibition makes short local meshes. Rare, distant targets cost specificity.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Development decides the layout: projections from gradients, meshes from neighbours.
+
+### QST-182 · Question: Does matching graded tags (chemoaffinity) make an ordered map between two sheets of units?
+
+- **Heat:** C378 used a gradient for bands; vision wires one sheet to another in order.
+- **Experiments:** [C379](../../experiments/sketches/C379-topographic-map/)
+- **Given by hand:** C378's setting; sources left, targets right; tag from a top-edge signal; targets weighted by tag match (width 0.5); control unweighted; Part 2 inverted match added after seeing the control.
+- **Closed by OUT-244 · Outcome (partly):** Adjacent sheets map in order for free (control 0.82, 0.84); matching gives 0.80, 0.93 and halves tag error. Inverted matching reverses the order (−0.63, −0.23) via detours round the edge. Only the targets nearest the midline are reached (first contact).
+- **CLM-254 · Claim:** Geometry gives a coarse ordered map between adjacent sheets for free; graded matching tightens it and can override geometry (an inverted map). Coverage needs synapses only on a match, or limited inputs per target.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Maps come cheap from geometry; matching sets their direction.
+
+### QST-183 · Question: If the rim tissue is made the open ground and signals spread through it, do threads run through the tissue between units instead of round its edge?
+
+- **Heat:** The owner: threads detour round the edge while the grey rim tissue (white matter, in effect) is unused.
+- **Experiments:** [C380](../../experiments/sketches/C380-highways-through-rim/)
+- **Given by hand:** C377's pairs wiring at reach 6; cell ownership (core, middle to nearest unit, rest rim); tissue signals per type carried by rim and that type's units; highways: steps only onto rim, own or sought units; Part 2 changed how tips read the signal (log direction, fading home push).
+- **Closed by OUT-245 · Outcome (partly):** Inside the tissue, threads follow the corridors between units; 100% correct, no longer paths (9 to 10.5 sp). Outer-edge share rose (35 to 40% against 2 to 4%): outer units' tips wander in the broad faint outer band. Part 1 (raw-level steering) tangled tips at the edge.
+- **CLM-255 · Claim:** The rim can serve as white matter without changing any cell: ground rules plus signals that travel through the ground route wiring along the corridors between units. Tips need to read signals scale-free (log direction) and should not be sent outward into wide, faint ground.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Highways work inside; the outer band is a trap.
+
+### QST-184 · Question: On the frozen composite tissue, do highways keep long-range wiring (each inner-layer unit to the opposite unit) off the outer edge, alongside local wiring in the core?
+
+- **Heat:** The owner: use a composite tissue for wiring; C380 tested highways where the baseline barely used the edge.
+- **Experiments:** [C381](../../experiments/sketches/C381-wiring-the-composite-tissue/)
+- **Given by hand:** The try's composite tissues, frozen; units as same-region, same-sub-kind clusters; angle round the centre given; highways: closed units, per-source signals through ground and targets, log steering, inward launch.
+- **Closed by OUT-246 · Outcome (yes):** Outer-edge share 0 to 3% with highways against about 50%; 71 to 86% land on layer units (baseline 52 to 62%); angle error 14 to 28°. Long-range fibres go round the closed core in bundles (a ring tract). Local wiring connects at once. The core-crossing reading was flawed (inflated radius).
+- **CLM-256 · Claim:** With closed regions and signals through the open ground, long-range fibres route round obstacles and bundle where the open path narrows: tracts can come from the ground's shape alone, before trail following.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Closed regions make fibres bundle into tracts.
+
+### QST-185 · Question: Do scouts that explore first and lay a trace let many later connections follow one crafted route, for straighter, cheaper, more bundled wiring?
+
+- **Heat:** The owner's idea: pioneer-like scouts find the highways once; hundreds of connections follow.
+- **Experiments:** [C382](../../experiments/sketches/C382-scouts-lay-highways/)
+- **Given by hand:** C381's composite tissue and highway rules; 12 noisy scouts per unit; the best scout's trace rising towards its target; 20 connections per unit following it (C381's signal off the trace); Part 2 judged scouts by target first, then length.
+- **Closed by OUT-247 · Outcome (no gain here):** Followers as accurate and more reliable (88 to 93% reach the layer against 66 to 85%), but not shorter (51 and 33 sp against 42.5 and 37), cost about twice the steps, and no tighter. The control already bundles: the spreading signal explores all routes at once. Scout traces are wiggly and followers copy them. Part 1's shortest-scout rule led every connection to the unit next door.
+- **CLM-257 · Claim:** A signal spreading through open ground is itself a scout: it explores every route at once and all readers share the result. Individual scouts pay only where targets do not broadcast far or routes must outlast the signal; their traces need reinforcement to straighten, and must be judged by the right target before length.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** The spreading signal already scouts.
+
+### QST-186 · Question: With scouts identical to connections, does the best scout as a prototype route serve its followers better than each finding its own way, at long and short signal reach?
+
+- **Heat:** C382: noisy scouts left wiggly traces; the owner: scouts should be ordinary connections sent ahead.
+- **Experiments:** [C383](../../experiments/sketches/C383-best-scout-as-prototype/)
+- **Given by hand:** C382 Part 2's run with scouts identical to connections; a sensing limit (Part 2: 1e-9, set after Part 1's 0.001 blinded every tip); losses 0.002 and 0.05; 20 connections per unit.
+- **Closed by OUT-248 · Outcome (no):** Prototype routes smooth; followers keep to them with paths as short or shorter, but reach opposite less often (34 to 46% against 44 to 56%) and cost more per success at both reaches. Failures: contact with units the route skirts, and one bet per unit. The short reach still guided tips (control 44%).
+- **CLM-258 · Claim:** A shared route only helps followers if following it cannot go wrong: with contact-anywhere connections, a route that skirts other units hands followers to them. Prototypes need matching contact, and more than one bet per source.
+- **INC-20 · Incident:** A third experiment in which a comment written on the same line as code silently disabled it (here the scouts' cost and records). Comments go on their own line or in block form.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Prototypes need partners that only match the right fibre.
+
+### QST-187 · Question: With matching contact (connect only to a matching unit), do the owner's prototypes pay, and do three prototypes beat one?
+
+- **Heat:** C383: followers lost out because any contact connected; one prototype is one bet.
+- **Experiments:** [C384](../../experiments/sketches/C384-prototypes-with-matching/)
+- **Given by hand:** C383 Part 2's run at long reach; matching contact (weight at least half the best); control, one prototype, three prototypes; 20 connections per unit.
+- **Closed by OUT-249 · Outcome (yes, modestly):** Matching lifts connections to 92 to 100%. Followers match or beat lone connections (100 = 100%; 99 and 98% against 92%), with fewer steps each (99 to 123 against 125 and 161), and rescue a unit stuck at home. Paths no shorter; three prototypes add nothing; scouts not repaid at 20 followers.
+- **CLM-259 · Claim:** Matching contact is the main fix for wiring errors. With it, prototype routes give consistency and rescue stuck sources at lower per-connection cost; their overall cost is repaid only when many connections follow.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Match on contact; then prototypes help.
+
+### QST-188 · Question: Does local wiring (each cell to its six nearest allowed cells by touch, with or without a role table) stay inside units with no unit identity?
+
+- **Heat:** The owner: from global to local wiring.
+- **Experiments:** [C385](../../experiments/sketches/C385-wiring-inside-units/)
+- **Given by hand:** The frozen composite tissue; roles centre, wall, ring, other; walls to the nearest centre's unit within 3 sp; budget of 6; reach 1.5 and 3 sp; role table by hand.
+- **Closed by OUT-250 · Outcome (yes):** Touch alone keeps 93 to 94% inside units (compact units), the table 99 to 100%; modularity 0.88 to 0.95; clustering 0.37 to 0.60. Reach does not change the inside share (budget fills first). Wiring is like-to-like: centre–centre 467 to 559 edges, centre–wall 72 to 172.
+- **CLM-260 · Claim:** Local modular wiring comes from the tissue's form: compact units keep proximity wiring inside them without identity. Proximity is like-to-like; joining layers (column-style) needs rules that prefer unlike partners.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Compact units wire themselves; joining layers needs unlike-first rules.
+
+### QST-189 · Question: Does an unlike-first local rule make column-like circuits, and does adding long-range bundles to local wiring make a small world?
+
+- **Heat:** C385: local wiring like-to-like; centre-to-wall links rare.
+- **Experiments:** [C386](../../experiments/sketches/C386-columns-and-small-world/)
+- **Given by hand:** C385's tissue, roles, units, budget 6, reach 3 sp; unlike-first (up to 3 choices from the other role); C384's control connections as long edges.
+- **Closed by OUT-251 · Outcome (yes):** Unlike-first raises centre–wall links about four-fold (466 and 538 against 116 and 130) with 99 to 100% inside units. 32 to 41 long edges (under 1%) cut mean path from about 17 to 12 hops (28 to 29%) with clustering unchanged (0.44); σ from 24 to 33.
+- **CLM-261 · Claim:** The role a cell reaches for sets local circuit shape (like-to-like meshes or unlike-first columns); a few long links on dense local wiring make a small world, cutting paths by over a quarter at under 1% of edges.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Columns from unlike-first; a small world from a few long links.
+
+### QST-190 · Question: What does combining local and global wiring look like, with fibres arriving on an input layer (the wall) as in cortex?
+
+- **Heat:** The owner: combine the local wiring with the earlier global wiring.
+- **Experiments:** [C387](../../experiments/sketches/C387-local-meets-global/)
+- **Given by hand:** C386's unlike-first local wiring; C384's routed fibres (one-prototype arm) from a source centre cell to the target's wall or centre; a fibre counts one hop.
+- **Closed by OUT-252 · Outcome (yes):** Centre to far centre in 1 to 2 hops with fibres against 15 to 22 through local wiring; wall endings cost exactly one extra hop; clustering and mean path unchanged between endings.
+- **CLM-262 · Claim:** Local and global wiring plug together when fibres leave from one layer and arrive on another: the local column joins input to output, one hop, giving each unit a defined way in and way out.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** In by the wall, out from the centre.
+
+### QST-191 · Question: On a connectome built from the grown wiring, how does a pulse spread through local circuits and fibres, and what do fibre delays do?
+
+- **Heat:** The owner: run activity on an abstraction of the wiring and draw it back onto the tissue.
+- **Experiments:** [C388](../../experiments/sketches/C388-first-pulses/)
+- **Given by hand:** Connectome generated from C387 (local links delay 1; fibres one way, weight = fibre count, delay = length / 3 sp); Greenberg–Hastings cells (refractory 8); start in one unit; thresholds 1 and 2; local, delayed fibres, fast fibres.
+- **Closed by OUT-253 · Outcome (no balance):** Threshold 1: everything fires; delayed fibres speed the wave 9 to 19%, fast fibres 35 to 44%; with fibres activity never stops (delayed pulses re-ignite recovered tissue). Threshold 2: activity dies within about 5 steps (5 to 7% fire).
+- **CLM-263 · Claim:** Excitation alone either dies or runs away on this wiring; delayed fibres act as feedback loops that outlast refractoriness and make activity self-sustaining. Containing it needs inhibition. Fast fibres are what make long-range wiring speed things up.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Flood or silence: inhibition needed.
+
+### QST-192 · Question: Does local inhibition (a fifth of cells, or every unit's wall, quietening their neighbours) contain a pulse on the grown connectome?
+
+- **Heat:** C388: excitation alone floods (and reverberates with fibres) or dies.
+- **Experiments:** [C389](../../experiments/sketches/C389-local-inhibition/)
+- **Given by hand:** C388's connectome and model at threshold 1 with delayed fibres; inhibitory cells sprinkled (20%) or walls, −g to neighbours for 3 steps; g 1, 2 (Part 2: 4, 8, added after Part 1).
+- **Closed by OUT-254 · Outcome (no):** No run contained: 91 to 98% fire at every g; reverberation stops only with wall inhibition in tissue 1. Strength makes no difference past g 2. Walls slow the wave about two-fold.
+- **CLM-264 · Claim:** Inhibition limited to an inhibitory cell's own neighbours cannot contain an easily triggered wave: coverage and timing limit it, not strength. Brains' inhibition reaches wider than excitation and is driven by the same input (feedforward).
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Inhibition must reach wider and arrive with the input.
+
+### QST-193 · Question: Does inhibition that reaches wider (two or three hops), or a global brake on thresholds, contain a pulse on the grown connectome?
+
+- **Heat:** C389: neighbour-only inhibition failed on coverage and timing.
+- **Experiments:** [C390](../../experiments/sketches/C390-inhibition-that-reaches/)
+- **Given by hand:** C389's model and connectome; inhibition within H hops (2, 3); a brake (threshold 1 + β × share fired); Part 2 graded inputs (0.35 per link), added after Part 1.
+- **Closed by OUT-255 · Outcome (partly):** Wide inhibition at 3 hops contained the pulse in one tissue (8% fire, 2 far units, then quiet), not the other (25%, still firing). The brake and graded inputs flip the tissue from flood to death: with six or seven local links per cell, waves needing several coincident inputs cannot propagate (even with no inhibition).
+- **CLM-265 · Claim:** With few links per cell, activity is all-or-nothing: one input fires a cell (flood) or several are needed (death). Controllable spreading needs many inputs per cell, so that "several of many" is robust and inhibition can tune it.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Too few links per cell: no middle ground.
+
+### QST-194 · Question: With many links per cell (about 22) and a several-of-many threshold (4), does spreading become graded so that a brake or inhibition can tune it?
+
+- **Heat:** C390: with six or seven links per cell, activity is all-or-nothing.
+- **Experiments:** [C391](../../experiments/sketches/C391-dense-wiring/)
+- **Given by hand:** Dense connectomes built on the composite tissue (budget 20, reach 5 sp, unlike-first half); C384's fibres; threshold 4; brake and wide inhibition (Part 2: much weaker settings, added after Part 1).
+- **Closed by OUT-256 · Outcome (no):** With no control the pulse spreads (91 to 99%) and ends by itself (no reverberation). Every brake (down to β 1) and inhibition (down to 0.1) stops the wave at the start (4 to 7%): with whole-number inputs any raise means five neighbours instead of four.
+- **CLM-266 · Claim:** Dense wiring makes a single pulse spread and end by itself, but deterministic whole-number thresholds keep the tissue on a knife edge: any brake kills it. Graded control needs probabilistic firing.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** The cliff moved; noise is needed to smooth it.
+
+### QST-195 · Question: With probabilistic cells (firing chance rising smoothly with input), do a brake and inhibition become dials that set how far a pulse spreads?
+
+- **Heat:** C391: deterministic cells on dense wiring sit on a knife edge.
+- **Experiments:** [C392](../../experiments/sketches/C392-probabilistic-cells/)
+- **Given by hand:** C391's dense connectomes; firing probability 1 / (1 + e^-(x - 4) / 0.5); brake β 5 to 40; wide inhibition g 0.5 to 2; three repeats.
+- **Closed by OUT-257 · Outcome (yes):** The brake is graded: share fired 18, 10, 8, 5% (tissue 1) and 28, 16, 12, 8% (tissue 2). With no brake a pulse fires 29 to 35% of cells, reaches 3.3 to 4.3 of 6 far units and ends (contained in 5 of 6 runs). Wide inhibition at the carried-over strengths stops everything.
+- **CLM-267 · Claim:** Probabilistic firing turns the cliff into a slope: brakes become dials, and on dense wiring single pulses spread, reach far units and end by themselves. Inhibition must be scaled to how many cells it reaches.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Chance makes activity tunable.
+
+### QST-196 · Question: Does a one-way ring of units, driven by contained bursts, carry activity round in order and keep a rhythm?
+
+- **Heat:** C392 gave contained bursts; C377 showed seek rules make one-way loops.
+- **Experiments:** [C393](../../experiments/sketches/C393-a-loop-rhythm/)
+- **Given by hand:** Ring fibres grown by C384's rules seeking the next unit anticlockwise; C391's dense local wiring; C392's probabilistic cells and brake; Part 2 fibre arbors of 6, added after Part 1 (single-cell endings could not ignite units).
+- **Closed by OUT-258 · Outcome (yes, in one tissue):** Tissue 2 with brake β 20: 96 to 100% in order, 6 to 10 laps in 600 steps, period 51 to 58 steps, still going at the end. Tissue 1's ring has a weak closing link and never sustains. Without arbors no unit is ignited. The two-way control ping-pongs with period about 27.
+- **CLM-268 · Claim:** A one-way ring of units with branching fibre endings and a brake keeps a self-sustaining rhythm set by its wiring (delays plus local spread per unit); a weak link breaks it, and two-way pairs give a ping-pong rhythm instead.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A grown ring keeps a rhythm.
+
+### QST-197 · Question: What happens when two grown rhythms share units: coexist, lock or take over?
+
+- **Heat:** The owner: see rhythms interact. C393: a seven-unit ring keeps a rhythm.
+- **Experiments:** [C394](../../experiments/sketches/C394-rhythms-interacting/)
+- **Given by hand:** C393's tissue 2 and ring A; ring B (three of the units, clockwise) grown by named targets; dense wiring, arbors, probabilistic cells, brake β 20; start in a shared unit; 3 repeats × 1,000 steps.
+- **Closed by OUT-259 · Outcome (runaway):** Alone: A keeps going (one to several bursts; 56-step laps when one), B steadily (48-step laps). Together: order collapses (9 to 15% for each ring) and every unit fires every 10 steps, the fastest recovery allows.
+- **CLM-269 · Claim:** Two rhythms sharing units at full strength merge into a runaway at the refractory limit; coupling needs weaker links or activity-driven inhibition at the meeting points. All units at the refractory rate is a simple runaway alarm.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Coupled at full strength, rhythms run away together.
+
+### QST-198 · Question: As a one-way bridge between two separate rhythms is strengthened, does the follower keep its beat, lock or run away?
+
+- **Heat:** C394: rings sharing units at full strength run away. The owner chose a coupling sweep.
+- **Experiments:** [C395](../../experiments/sketches/C395-coupling-sweep/)
+- **Given by hand:** Tissue 2; ring P (3 units) and ring Q (4 units), no shared units; bridge 25 → 27 at 0, 2, 5, 10, 20 of 20 grown connections; reverse bridge at 20; C394's cells and brake; 3 repeats × 1,000 steps.
+- **Closed by OUT-260 · Outcome (locks):** P (lap 38) dies alone; Q (lap 41) is steady and leads. From 5 connections up, P locks to Q's beat (one lap per Q lap, about 5 steps behind) in all 7 surviving runs; below 5 it misses half the laps. No runaway. P driving Q does not lock: Q gains extra circulating bursts. 3 of 18 two-ring runs died.
+- **CLM-270 · Claim:** One-way coupling from a steady ring locks a weaker ring to its beat without runaway; the steady ring leads, not the faster. A follower that can hold several bursts turns off-beat input into extra bursts instead of locking.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A steady rhythm can pace another through a one-way bridge.
+
+### QST-199 · Question: Can a growing tissue lay down repeated segments with a clock and a front, segment length set by growth speed × period?
+
+- **Heat:** The owner asked what the wiring and activity work suggests for growing tissue; first of four ideas (B-107 to B-110).
+- **Experiments:** [C396](../../experiments/sketches/C396-clock-and-wavefront/)
+- **Given by hand:** New minimal model: a strand grown from a moving tail (6 wide, about 100 long); a clock in every cell (±10% rates, neighbour coupling); a signal from the tail whose fall below a threshold freezes each clock; periods 150, 300, 600; control without coupling; 2 seeds.
+- **Closed by OUT-261 · Outcome (segments):** Regular segments, one per tick: 3.0, 6.1 to 6.3 and 12.4 to 12.5 cells for expected 3, 6, 12; 85 to 100% full width; away from the ends, size CV 0.03 to 0.07 (0.20 to 0.39 at period 150). Without coupling, segments break up (slanted or salt and pepper; 41% and 75% full width) though the mean spacing survives.
+- **CLM-271 · Claim:** A coupled clock and a front trailing growth lay down modules in sequence, at a spacing of speed × period: a second route to repeated modules, with size as a knob and an order built in. Neighbour coupling is needed to keep segments whole.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A clock and a front lay down segments one tick at a time.
+
+### QST-200 · Question: Do the clock's segments become modules when their halves take roles (core and border) that set adhesion?
+
+- **Heat:** C396: a clock and front lay down segments. The owner: make them modules.
+- **Experiments:** [C397](../../experiments/sketches/C397-segments-into-modules/)
+- **Given by hand:** C396's strand; roles from the frozen half, adhesion core–core 0.4, border–border 0.2, core–border 0.05; periods 300 and 600, coupled; period 300 uncoupled; roles on and off; 2 seeds.
+- **Closed by OUT-262 · Outcome (sharpened):** One core module per tick with roles (10–11 of 10.8; 6 of 5.4), but equally without. Roles straighten edges and even sizes (stripe CV 0.11–0.21 from 0.28–0.60); sorting barely rises (+0.004 to +0.03). At the free end the first core rounds and pinches off (2–3 pieces). No rescue of an uncoupled clock.
+- **CLM-272 · Claim:** The clock decides the modules; role adhesion decides their shape and separation. At a free end a self-sticky core buds off its border: a route to separate units from a strand.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Roles shape the clock's segments; at a free end they bud.
+
+### QST-201 · Question: Does every segment come away when the core–border glue is cut, or does separation need a push?
+
+- **Heat:** C397: the first core buds off at the free end. The owner: go on.
+- **Experiments:** [C398](../../experiments/sketches/C398-segments-bud-off/)
+- **Given by hand:** C397's strand with roles, 6,000 steps after growth; core–border adhesion 0.05 or 0 (Part 1), repulsion −0.1 or −0.3 (Part 2, the one fix); periods 300 and 600; 2 seeds.
+- **Closed by OUT-263 · Outcome (push separates):** Cutting the glue changes nothing: only the first core is isolated (1 of 8; 0 of 15). A boundary push separates every core at both strengths and periods (all isolated; 16 to 32 pieces), keeping the clock's spacing.
+- **CLM-273 · Claim:** Separation needs an active push at the boundary, not a lack of glue. Clock, front, roles and boundary repulsion make a growing strand into an ordered row of separate units.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A push at the boundary, not missing glue, makes segments come away.
+
+### QST-202 · Question: With a segment identity and a push only between segments, does each piece become a whole module (core wrapped by its own border)?
+
+- **Heat:** C398: a boundary push separates every half segment; borders do not wrap their cores. The owner: try identity.
+- **Experiments:** [C399](../../experiments/sketches/C399-whole-modules/)
+- **Given by hand:** C398's strand; identity by tick count or a second clock at twice the period; push between segments −0.3 (Part 1) or −0.1 (Part 2, the one fix); inside a segment core–core 0.4, core–border 0.3, border–border 0.2; periods 300 and 600; 2 seeds.
+- **Closed by OUT-264 · Outcome (whole at 300):** Period 300: 93 to 100% of cores in whole, round modules (wrap offset 0.08 to 0.32) at both pushes and identities. Period 600: at −0.3 half the borders leave (50 to 85% whole); at −0.1 borders stay (64 to 100%) but modules mostly have not rounded in the time.
+- **CLM-274 · Claim:** Clock, front, roles and identity plus a push between segments make an ordered row of whole modules. Each border sits between its core's pull and the next core's push; the balance sets whether borders stay, and big modules round slowly.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** An identity per segment turns pieces into whole modules, in order.
+
+### QST-203 · Question: What makes the 2D field of clock-made modules settled (still and packed) instead of jostling and clumping?
+
+- **Heat:** The 2D try of C399's rules: rings bead into modules, but the field is loose and cores clump. The owner: what makes cells settle?
+- **Experiments:** [C400](../../experiments/sketches/C400-settled-modules/)
+- **Given by hand:** 2D ring-tail growth, period 300, shared tail clock; arms: C399 rules; settle (border glue across segments, maturation halving mobility every 1,000 steps, ranking 0.5/0.25/0.2); sheet (Part 2 fix: push only core to core across segments); one seed each.
+- **Closed by OUT-265 · Outcome (still, not packed):** Maturation stills the field (movement 0.024 and 0.105 against 1.27); the ranking gives one round core per module. Not a sheet: 77 pieces (settle), 46 (sheet), against 76: rings bead and gaps open before glue can hold.
+- **CLM-275 · Claim:** Settling has two parts: still (maturation gives it) and packed (needs something filling space, such as growth pressure or the body force). Glue between modules cannot close gaps that open as rings bead.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Maturing stills the modules; packing them needs pressure.
+
 ## Index back: experiments
 
 | Experiment | Entries |
@@ -2234,6 +3445,128 @@ The story of how the system came to be: each entry is an arc that opens with a g
 | [C278](../../experiments/sketches/C278-diversity-of-set-points/) | QST-81 |
 | [C279](../../experiments/sketches/C279-learning-what-goes-together/) | QST-82 |
 | [C280](../../experiments/sketches/C280-letting-repetition-count/) | QST-83 |
+| [C281](../../experiments/sketches/C281-modules-inside-modules/) | QST-84, QST-85 |
+| [C282](../../experiments/sketches/C282-bundles-that-sometimes-fail/) | QST-86 |
+| [C283](../../experiments/sketches/C283-growth-and-pruning/) | QST-87 |
+| [C284](../../experiments/sketches/C284-the-world-prunes/) | QST-88 |
+| [C285](../../experiments/sketches/C285-growth-follows-co-activity/) | QST-89 |
+| [C286](../../experiments/sketches/C286-learning-with-self-balancing/) | QST-90 |
+| [C287](../../experiments/sketches/C287-the-learned-substrate-left-alone/) | QST-91 |
+| [C288](../../experiments/sketches/C288-consolidation-at-rest/) | QST-92 |
+| [C289](../../experiments/sketches/C289-sequences/) | QST-93 |
+| [C290](../../experiments/sketches/C290-a-gradient-across-the-sheet/) | QST-94 |
+| [C291](../../experiments/sketches/C291-modulation-from-discomfort/) | QST-95 |
+| [C292](../../experiments/sketches/C292-gentle-modulation/) | QST-96 |
+| [C293](../../experiments/sketches/C293-local-modulation/) | QST-97 |
+| [C294](../../experiments/sketches/C294-local-learning/) | QST-98 |
+| [C295](../../experiments/sketches/C295-modulation-on-a-learned-substrate/) | QST-99 |
+| [C296](../../experiments/sketches/C296-separating-moments/) | QST-100 |
+| [C297](../../experiments/sketches/C297-overlapping-associates/) | QST-101 |
+| [C298](../../experiments/sketches/C298-set-points-that-drift/) | QST-102 |
+| [C299](../../experiments/sketches/C299-two-speeds/) | QST-103 |
+| [C300](../../experiments/sketches/C300-shared-normals/) | QST-104 |
+| [C301](../../experiments/sketches/C301-set-points-and-forgetting/) | QST-105 |
+| [C302](../../experiments/sketches/C302-wiring-that-grows/) | QST-106 |
+| [C303](../../experiments/sketches/C303-energy-as-the-anchor/) | QST-107 |
+| [C304](../../experiments/sketches/C304-a-clean-band-test/) | QST-108 |
+| [C305](../../experiments/sketches/C305-readiness/) | QST-109 |
+| [C306](../../experiments/sketches/C306-chemistry-on-the-sheet/) | QST-110 |
+| [C307](../../experiments/sketches/C307-a-cascade-of-organisers/) | QST-111 |
+| [C308](../../experiments/sketches/C308-breaking-and-grafting/) | QST-112 |
+| [C309](../../experiments/sketches/C309-clock-and-wavefront/) | QST-113 |
+| [C310](../../experiments/sketches/C310-a-pacemaker/) | QST-114 |
+| [C311](../../experiments/sketches/C311-growing-while-patterning/) | QST-115 |
+| [C312](../../experiments/sketches/C312-growth-and-organisers/) | QST-116 |
+| [C313](../../experiments/sketches/C313-orientation-fields/) | QST-117 |
+| [C314](../../experiments/sketches/C314-a-composite-body/) | QST-118 |
+| [C315](../../experiments/sketches/C315-a-shape-that-answers-back/) | QST-119 |
+| [C316](../../experiments/sketches/C316-size-and-tips/) | QST-120 |
+| [C317](../../experiments/sketches/C317-settling-and-chasing/) | QST-121 |
+| [C318](../../experiments/sketches/C318-bodies-that-move/) | QST-122 |
+| [C319](../../experiments/sketches/C319-particles-tangent/) | QST-123 |
+| [C320](../../experiments/sketches/C320-forces-on-wiring/) | QST-124 |
+| [C321](../../experiments/sketches/C321-drifting-pulls/) | QST-125 |
+| [C322](../../experiments/sketches/C322-phases/) | QST-126 |
+| [C323](../../experiments/sketches/C323-phase-one/) | — |
+| [C324](../../experiments/sketches/C324-orientation/) | QST-127 |
+| [C325](../../experiments/sketches/C325-heat-and-burnout/) | QST-128 |
+| [C326](../../experiments/sketches/C326-heat-as-strain/) | QST-129 |
+| [C327](../../experiments/sketches/C327-the-middle-table/) | QST-130 |
+| [C328](../../experiments/sketches/C328-a-survey-of-tables/) | QST-131 |
+| [C329](../../experiments/sketches/C329-inherited-tables/) | QST-132 |
+| [C330](../../experiments/sketches/C330-assemblies/) | QST-133 |
+| [C331](../../experiments/sketches/C331-membranes/) | QST-134 |
+| [C332](../../experiments/sketches/C332-a-medium/) | QST-135 |
+| [C333](../../experiments/sketches/C333-a-filling-medium/) | QST-136 |
+| [C334](../../experiments/sketches/C334-a-body-for-each-shape/) | QST-137 |
+| [C335](../../experiments/sketches/C335-shapes-and-sizes/) | QST-138 |
+| [C336](../../experiments/sketches/C336-shapes-in-a-crowd/) | QST-139 |
+| [C337](../../experiments/sketches/C337-ranges/) | QST-140 |
+| [C338](../../experiments/sketches/C338-spaced-layered-bodies/) | QST-141 |
+| [C339](../../experiments/sketches/C339-two-term-relationships/) | QST-142 |
+| [C340](../../experiments/sketches/C340-shapes-with-ranges/) | QST-143 |
+| [C341](../../experiments/sketches/C341-capacity/) | QST-144 |
+| [C342](../../experiments/sketches/C342-capacity-and-spacing/) | QST-145 |
+| [C343](../../experiments/sketches/C343-capacity-by-kind/) | QST-146 |
+| [C344](../../experiments/sketches/C344-ranges-at-three-scales/) | QST-147 |
+| [C345](../../experiments/sketches/C345-layered-ranges/) | QST-148 |
+| [C346](../../experiments/sketches/C346-gathering-by-kind/) | QST-149 |
+| [C347](../../experiments/sketches/C347-facing/) | QST-150 |
+| [C348](../../experiments/sketches/C348-alignment/) | QST-151 |
+| [C349](../../experiments/sketches/C349-random-genomes/) | QST-152 |
+| [C350](../../experiments/sketches/C350-polar-alignment/) | QST-153 |
+| [C351](../../experiments/sketches/C351-polar-facing/) | QST-154 |
+| [C352](../../experiments/sketches/C352-filled-cells/) | QST-155 |
+| [C353](../../experiments/sketches/C353-tissues/) | QST-156 |
+| [C354](../../experiments/sketches/C354-growth/) | QST-157 |
+| [C355](../../experiments/sketches/C355-birth-in-the-genome/) | QST-158 |
+| [C356](../../experiments/sketches/C356-force-shapes/) | QST-159 |
+| [C357](../../experiments/sketches/C357-same-plan-every-time/) | QST-160 |
+| [C358](../../experiments/sketches/C358-nested-structure/) | QST-161 |
+| [C359](../../experiments/sketches/C359-growing-into-the-plan/) | QST-162 |
+| [C360](../../experiments/sketches/C360-shapes-with-a-body-plan/) | QST-163 |
+| [C361](../../experiments/sketches/C361-compartments/) | QST-164 |
+| [C362](../../experiments/sketches/C362-expression-by-position/) | QST-165 |
+| [C363](../../experiments/sketches/C363-two-signals/) | QST-166 |
+| [C364](../../experiments/sketches/C364-lateral-inhibition/) | QST-167 |
+| [C365](../../experiments/sketches/C365-genes-as-modules/) | QST-168 |
+| [C366](../../experiments/sketches/C366-polymorphic-genes/) | QST-169 |
+| [C367](../../experiments/sketches/C367-genes-that-fit/) | QST-170 |
+| [C368](../../experiments/sketches/C368-one-continuous-development/) | QST-171 |
+| [C369](../../experiments/sketches/C369-balance-of-levels/) | QST-172 |
+| [C370](../../experiments/sketches/C370-switch-by-signal/) | QST-173 |
+| [C371](../../experiments/sketches/C371-community-switch/) | QST-174 |
+| [C372](../../experiments/sketches/C372-switch-by-plurality/) | QST-175 |
+| [C373](../../experiments/sketches/C373-repeated-modules/) | QST-176 |
+| [C374](../../experiments/sketches/C374-activator-inhibitor-modules/) | QST-177 |
+| [C375](../../experiments/sketches/C375-modules-carry-their-size/) | QST-178 |
+| [C376](../../experiments/sketches/C376-first-wiring/) | QST-179 |
+| [C377](../../experiments/sketches/C377-picking-partners/) | QST-180 |
+| [C378](../../experiments/sketches/C378-types-from-development/) | QST-181 |
+| [C379](../../experiments/sketches/C379-topographic-map/) | QST-182 |
+| [C380](../../experiments/sketches/C380-highways-through-rim/) | QST-183 |
+| [C381](../../experiments/sketches/C381-wiring-the-composite-tissue/) | QST-184 |
+| [C382](../../experiments/sketches/C382-scouts-lay-highways/) | QST-185 |
+| [C383](../../experiments/sketches/C383-best-scout-as-prototype/) | QST-186 |
+| [C384](../../experiments/sketches/C384-prototypes-with-matching/) | QST-187 |
+| [C385](../../experiments/sketches/C385-wiring-inside-units/) | QST-188 |
+| [C386](../../experiments/sketches/C386-columns-and-small-world/) | QST-189 |
+| [C387](../../experiments/sketches/C387-local-meets-global/) | QST-190 |
+| [C388](../../experiments/sketches/C388-first-pulses/) | QST-191 |
+| [C389](../../experiments/sketches/C389-local-inhibition/) | QST-192 |
+| [C390](../../experiments/sketches/C390-inhibition-that-reaches/) | QST-193 |
+| [C391](../../experiments/sketches/C391-dense-wiring/) | QST-194 |
+| [C392](../../experiments/sketches/C392-probabilistic-cells/) | QST-195 |
+| [C393](../../experiments/sketches/C393-a-loop-rhythm/) | QST-196 |
+| [C394](../../experiments/sketches/C394-rhythms-interacting/) | QST-197 |
+| [C395](../../experiments/sketches/C395-coupling-sweep/) | QST-198 |
+| [C396](../../experiments/sketches/C396-clock-and-wavefront/) | QST-199 |
+| [C397](../../experiments/sketches/C397-segments-into-modules/) | QST-200 |
+| [C398](../../experiments/sketches/C398-segments-bud-off/) | QST-201 |
+| [C399](../../experiments/sketches/C399-whole-modules/) | QST-202 |
+| [C400](../../experiments/sketches/C400-settled-modules/) | QST-203 |
+| [gallery](../../experiments/sketches/gallery/) | — |
+| [try](../../experiments/sketches/try-clock-in-2d/) [try](../../experiments/sketches/try-everything-together/) [try](../../experiments/sketches/try-texture-in-body/) | — |
 
 ## Index forward: contract clauses
 
@@ -2242,7 +3575,7 @@ What shaped each clause. A clause with no entries hasn't been tested or argued f
 | Clause | | Entries |
 |---|---|---|
 | CTR-1 DEF-1 | Energy: the cost of the whole description: what the machine keeps (DEF-4) plus what it costs to ex | PRB-1 (created), PRB-18 (confirmed), PRB-20 (confirmed) |
-| CTR-1 DEF-2 | Heat: energy that a better description could remove: anything not yet cheaply explained. | QST-1 (shaped), HYP-60 (confirmed), QST-60 (challenged), QST-61 (shaped), QST-62 (shaped), QST-63 (shaped), QST-64 (shaped), QST-65 (shaped), QST-66 (shaped), QST-67 (shaped), QST-68 (shaped), QST-69 (shaped), QST-70 (shaped), QST-71 (shaped), QST-72 (shaped), QST-73 (shaped), QST-74 (shaped), QST-75 (shaped), QST-76 (shaped), QST-77 (shaped), QST-78 (shaped), QST-79 (shaped), QST-80 (shaped), QST-81 (shaped), QST-82 (shaped), QST-83 (shaped) |
+| CTR-1 DEF-2 | Heat: energy that a better description could remove: anything not yet cheaply explained. | QST-1 (shaped), HYP-60 (confirmed), QST-60 (challenged), QST-61 (shaped), QST-62 (shaped), QST-63 (shaped), QST-64 (shaped), QST-65 (shaped), QST-66 (shaped), QST-67 (shaped), QST-68 (shaped), QST-69 (shaped), QST-70 (shaped), QST-71 (shaped), QST-72 (shaped), QST-73 (shaped), QST-74 (shaped), QST-75 (shaped), QST-76 (shaped), QST-77 (shaped), QST-78 (shaped), QST-79 (shaped), QST-80 (shaped), QST-81 (shaped), QST-82 (shaped), QST-83 (shaped), QST-84 (shaped), QST-85 (shaped), QST-86 (shaped), QST-87 (shaped), QST-88 (shaped), QST-89 (shaped), QST-90 (shaped), QST-91 (shaped), QST-92 (shaped), QST-93 (shaped), QST-94 (shaped), QST-95 (shaped), QST-96 (shaped), QST-97 (shaped), QST-98 (shaped), QST-99 (shaped), QST-100 (shaped), QST-101 (shaped), QST-102 (shaped), QST-103 (shaped), QST-104 (shaped), QST-105 (shaped), QST-106 (shaped), QST-107 (shaped), QST-108 (shaped), QST-109 (shaped), QST-110 (shaped), QST-111 (shaped), QST-112 (shaped), QST-113 (shaped), QST-114 (shaped), QST-115 (shaped), QST-116 (shaped), QST-117 (shaped), QST-118 (shaped), QST-119 (shaped), QST-120 (shaped), QST-121 (shaped), QST-122 (shaped), QST-123 (shaped), QST-124 (shaped), QST-125 (shaped), QST-126 (shaped), QST-127 (shaped), QST-128 (shaped), QST-129 (shaped), QST-130 (shaped), QST-131 (shaped), QST-132 (shaped), QST-133 (shaped), QST-134 (shaped), QST-135 (shaped), QST-136 (shaped), QST-137 (shaped), QST-138 (shaped), QST-139 (shaped), QST-140 (shaped), QST-141 (shaped), QST-142 (shaped), QST-143 (shaped), QST-144 (shaped), QST-145 (shaped), QST-146 (shaped), QST-147 (shaped), QST-148 (shaped), QST-149 (shaped), QST-150 (shaped), QST-151 (shaped), QST-152 (shaped), QST-153 (shaped), QST-154 (shaped), QST-155 (shaped), QST-156 (shaped), QST-157 (shaped), QST-158 (shaped), QST-159 (shaped), QST-160 (shaped), QST-161 (shaped), QST-162 (shaped), QST-163 (shaped), QST-164 (shaped), QST-165 (shaped), QST-166 (shaped), QST-167 (shaped), QST-168 (shaped), QST-169 (shaped), QST-170 (shaped), QST-171 (shaped), QST-172 (shaped), QST-173 (shaped), QST-174 (shaped), QST-175 (shaped), QST-176 (shaped), QST-177 (shaped), QST-178 (shaped), QST-179 (shaped), QST-180 (shaped), QST-181 (shaped), QST-182 (shaped), QST-183 (shaped), QST-184 (shaped), QST-185 (shaped), QST-186 (shaped), QST-187 (shaped), QST-188 (shaped), QST-189 (shaped), QST-190 (shaped), QST-191 (shaped), QST-192 (shaped), QST-193 (shaped), QST-194 (shaped), QST-195 (shaped), QST-196 (shaped), QST-197 (shaped), QST-198 (shaped), QST-199 (shaped), QST-200 (shaped), QST-201 (shaped), QST-202 (shaped), QST-203 (shaped) |
 | CTR-1 DEF-3 | Misfit: parts that don't fit cheaply together: a gap, a conflict, something unexplained. The sourc | QST-1 (shaped), HYP-60 (confirmed), QST-24 (confirmed), QST-28 (confirmed), HYP-61 (confirmed), QST-29 (confirmed), QST-30 (confirmed), QST-32 (confirmed), QST-38 (confirmed), QST-39 (confirmed), QST-40 (confirmed), QST-42 (confirmed), QST-56 (confirmed), QST-60 (confirmed) |
 | CTR-1 DEF-4 | Structure: what the machine keeps: parts, things built from parts, memories. | — |
 | CTR-1 DEF-5 | Flow: what it costs to explain what the machine receives with the structure it has. | PRB-1 (created) |

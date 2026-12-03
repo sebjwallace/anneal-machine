@@ -1,0 +1,6 @@
+C314 · a composite body · 128 × 128 · plan (gradients decay length 32, 9 regions) → region organisers → trunk segmented by clocks (front 0.06 a step) → segment organisers → spots (γ head 3, trunk 2, tail 1) → orientation · 5 seeds
+  plan: regions agree 98.6% · segments along the middle row 22, 22, 22, 22, 22 · trunk segments agree 89.0%
+  spots: per seed 212, 209, 201, 202, 207 · per band (head/trunk/tail), seed 1: 118/56/38 · field correlation between seeds 0.29 (head 0.12, trunk 0.31, tail 0.46) · spots in the same place: head 65.1%, trunk 55.5%, tail 48.0%
+  orientation: likeness between seeds 0.43 (trunk 0.30) · defects per seed 32, 25, 17, 25, 32
+
+(128 s)

@@ -1,0 +1,1 @@
+C366 · body-t2 · green · elongation 1.22 · radii 0.0347 0.0310 0.0366 0.0436 · cap null · 71 s

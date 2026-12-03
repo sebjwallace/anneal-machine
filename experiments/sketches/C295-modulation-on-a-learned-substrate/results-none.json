@@ -1,0 +1,110 @@
+{
+ "ARM": "none",
+ "routes": {
+  "same": 2386,
+  "partner": 11,
+  "other": 1307
+ },
+ "results": [
+  {
+   "gain": 0,
+   "single": {
+    "partner": 0,
+    "other": 0.003339213709677419,
+    "any": 0
+   },
+   "two": {
+    "both": 0,
+    "one": 0,
+    "none": 32,
+    "others": 0.15625
+   },
+   "rest": {
+    "activations": 39,
+    "atOnce": 2.37,
+    "replayPartner": 0.05128205128205128,
+    "replayOthers": 0.04590570719602975
+   }
+  },
+  {
+   "gain": 0.05,
+   "single": {
+    "partner": 0.00390625,
+    "other": 0.012915826612903218,
+    "any": 1
+   },
+   "two": {
+    "both": 0,
+    "one": 0,
+    "none": 32,
+    "others": 0.375
+   },
+   "rest": {
+    "activations": 35,
+    "atOnce": 1.5766666666666667,
+    "replayPartner": 0,
+    "replayOthers": 0.025345622119815656
+   }
+  },
+  {
+   "gain": 0.1,
+   "single": {
+    "partner": 0.015625,
+    "other": 0.019027217741935484,
+    "any": 2
+   },
+   "two": {
+    "both": 0,
+    "one": 0,
+    "none": 32,
+    "others": 1.09375
+   },
+   "rest": {
+    "activations": 41,
+    "atOnce": 1.1933333333333334,
+    "replayPartner": 0.04878048780487805,
+    "replayOthers": 0.023996852871754515
+   }
+  },
+  {
+   "gain": 0.2,
+   "single": {
+    "partner": 0.03515625,
+    "other": 0.03723538306451614,
+    "any": 4
+   },
+   "two": {
+    "both": 0,
+    "one": 2,
+    "none": 30,
+    "others": 2.3125
+   },
+   "rest": {
+    "activations": 53,
+    "atOnce": 0.97,
+    "replayPartner": 0.03773584905660377,
+    "replayOthers": 0.025258673158855733
+   }
+  },
+  {
+   "gain": 0.4,
+   "single": {
+    "partner": 0.0546875,
+    "other": 0.045047883064516125,
+    "any": 6
+   },
+   "two": {
+    "both": 0,
+    "one": 4,
+    "none": 28,
+    "others": 3.15625
+   },
+   "rest": {
+    "activations": 74,
+    "atOnce": 0.9366666666666666,
+    "replayPartner": 0.05405405405405406,
+    "replayOthers": 0.027680906713164758
+   }
+  }
+ ]
+}

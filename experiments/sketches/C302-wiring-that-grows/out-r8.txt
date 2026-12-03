@@ -1,0 +1,18 @@
+C302 · wiring that grows link by link · arm r8: reach 8, no input · modules (block gates) given; 2 long gates per cell of up to 6 links, opening at 3; growth 0.01 per sweep per on cell; pruning 0.1 after 8 unanswered sweeps · self-balancing target 0.03, tiring 0.05/0.9 · 50000 sweeps
+   5000: links 4383 · activity 0.0324 · working bundles 45 · gate purity 0.92 · mean offset 0.49
+  10000: links 4564 · activity 0.0267 · working bundles 116 · gate purity 0.93 · mean offset -0.31
+  15000: links 5285 · activity 0.0277 · working bundles 235 · gate purity 0.93 · mean offset -0.88
+  20000: links 6694 · activity 0.0333 · working bundles 434 · gate purity 0.92 · mean offset -0.42
+  25000: links 8299 · activity 0.0315 · working bundles 648 · gate purity 0.91 · mean offset 0.32
+  30000: links 9460 · activity 0.0300 · working bundles 842 · gate purity 0.90 · mean offset 0.20
+  35000: links 10958 · activity 0.0285 · working bundles 1117 · gate purity 0.90 · mean offset -0.04
+  40000: links 13015 · activity 0.0333 · working bundles 1472 · gate purity 0.88 · mean offset 0.65
+  45000: links 14754 · activity 0.0289 · working bundles 1789 · gate purity 0.87 · mean offset 0.53
+  50000: links 16089 · activity 0.0299 · working bundles 2047 · gate purity 0.87 · mean offset 0.45
+
+links 16089 (of 49152 slots) · mean length 6.9 cells · gates by number of links (0–6): 2187 1735 1437 1127 797 543 366
+bundling: gate purity 0.87 · working bundles (3+ links from one module) 2047 · at growth, a link joining a gate went to its main module 56.5% of the time (28550 of 46183 growth events)
+between modules: pairs linked 649 · source modules per module: mean 2.5, spread (CV) 0.47, largest 6 · tracts (6+ links) 464, both ways 446 · compressed size of the module wiring 818 bytes (same density at random 960, as a lattice 152)
+pokes: cells lit beyond the poked module, mean 136, largest 275 · doubling bins (0, 1, 2–3, 4–7, …): 0 0 0 0 0 0 0 35 28 1 0 0 0 0 · occupied 3 with 0 gaps · control (no poke) mean 121, largest 265 · in the band: no
+
+(144 s)

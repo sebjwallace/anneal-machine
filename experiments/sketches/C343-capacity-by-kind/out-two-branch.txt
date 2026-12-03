@@ -1,0 +1,6 @@
+C343 · capacities 3,3,2,2 · long push -0.2 · 400 particles, 4 kinds, bias 0.3, range 0.1
+two-branch   seed 1: CAP     3000 · components 35 (mean 8.9, largest 27) · rings 8 · cycles 67 · repetition 0.18 · close 5.0 · spacing 0.136 (variation 0.31) · bonds per particle 1.86
+two-branch   seed 2: CAP     3000 · components 44 (mean 8.3, largest 14) · rings 7 · cycles 97 · repetition 0.01 · close 8.9 · spacing 0.116 (variation 0.51) · bonds per particle 2.15
+two-branch   seed 3: CAP     3000 · components 33 (mean 10.9, largest 44) · rings 15 · cycles 101 · repetition -0.02 · close 6.5 · spacing 0.132 (variation 0.31) · bonds per particle 2.25
+two-branch   seed 4: CAP     3000 · components 47 (mean 8.2, largest 15) · rings 5 · cycles 131 · repetition -0.01 · close 8.6 · spacing 0.103 (variation 0.67) · bonds per particle 2.40
+time 61 s

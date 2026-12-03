@@ -1,0 +1,10 @@
+C321 · lopsided · 1000 particles, 6 kinds · 5000 steps · drift σ 0, 0.008, 0.024, 0.064 per step, reflected at ±1
+lopsided-s1-sig0         late/peak speed 0.3956  late: in clusters 0.74  clusters 9.0  largest 527
+lopsided-s1-sig0.008     late/peak speed 0.1352  late: in clusters 0.77  clusters 13.8  largest 264
+lopsided-s1-sig0.024     late/peak speed 0.0954  late: in clusters 0.87  clusters 19.8  largest 267
+lopsided-s1-sig0.064     late/peak speed 0.4179  late: in clusters 0.88  clusters 16.6  largest 282
+lopsided-s2-sig0         late/peak speed 0.0570  late: in clusters 0.78  clusters 3.1  largest 428
+lopsided-s2-sig0.008     late/peak speed 0.0992  late: in clusters 0.84  clusters 2.8  largest 482
+lopsided-s2-sig0.024     late/peak speed 0.1554  late: in clusters 0.90  clusters 12.2  largest 325
+lopsided-s2-sig0.064     late/peak speed 0.1653  late: in clusters 0.89  clusters 18.1  largest 197
+time 488 s

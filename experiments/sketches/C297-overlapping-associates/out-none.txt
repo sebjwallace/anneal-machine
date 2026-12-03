@@ -1,0 +1,21 @@
+C297 · overlapping associates · world random pairs (control; families defined, never shown) · C296's tire arm (local learning, no wipe, tiring 0.05 / 0.9) · 1600 episodes of 60 sweeps
+  200: gates 2528 · mean offset 2.12 · routes (gates) hub–associate 52 (into hubs 24, into associates 28), sibling 3, same 975, other 1498
+  400: gates 2955 · mean offset 2.07 · routes (gates) hub–associate 41 (into hubs 21, into associates 20), sibling 6, same 1386, other 1522
+  600: gates 3048 · mean offset 2.29 · routes (gates) hub–associate 39 (into hubs 18, into associates 21), sibling 10, same 1499, other 1500
+  800: gates 3245 · mean offset 2.38 · routes (gates) hub–associate 14 (into hubs 7, into associates 7), sibling 3, same 1662, other 1566
+  1000: gates 3231 · mean offset 2.29 · routes (gates) hub–associate 8 (into hubs 5, into associates 3), sibling 11, same 1739, other 1473
+  1200: gates 3304 · mean offset 2.45 · routes (gates) hub–associate 22 (into hubs 9, into associates 13), sibling 14, same 1786, other 1482
+  1400: gates 3226 · mean offset 2.34 · routes (gates) hub–associate 19 (into hubs 9, into associates 10), sibling 6, same 1747, other 1454
+  1600: gates 3197 · mean offset 2.35 · routes (gates) hub–associate 36 (into hubs 16, into associates 20), sibling 19, same 1690, other 1452
+
+routes at the end (gates): hub–associate 36 (into hubs 16, into associates 20) · sibling 19 · same thing 1690 · other 1452
+  per family link 0.9 · per sibling pair 0.9 · per other ordered pair of things 0.37
+
+gain 0  : hub cues (105): associate B 0, C 1, either 1, both 0 (independence predicts 0.0): at once 0, one after the other only 0; switches 0; a given other thing 0.8%
+          associate cues (126): hub 0 · sibling 1 (after the hub 0) · a given other thing 0.7%
+gain 0.1: hub cues (105): associate B 0, C 8, either 8, both 0 (independence predicts 0.0): at once 0, one after the other only 0; switches 0; a given other thing 1.7%
+          associate cues (126): hub 0 · sibling 2 (after the hub 0) · a given other thing 1.8%
+gain 0.2: hub cues (105): associate B 0, C 10, either 10, both 0 (independence predicts 0.0): at once 0, one after the other only 0; switches 0; a given other thing 3.1%
+          associate cues (126): hub 0 · sibling 5 (after the hub 0) · a given other thing 3.0%
+
+(686 s)

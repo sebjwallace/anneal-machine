@@ -1,0 +1,1 @@
+{ "name": "filaments", "found": "C347, two-lobed facing along the ends", "kinds": 1, "count": 400, "terms": [[[{"shape": "tri", "a": 1, "lo": 0.035, "hi": 0.1, "sense": 0, "lobes": 2}]]], "personal": { "strength": 5, "radius": 0.035 }, "steps": 3000 }

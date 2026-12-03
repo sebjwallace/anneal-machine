@@ -1,0 +1,25 @@
+{
+ "RUN": "none-none",
+ "offset": 4.12152968494393,
+ "leftover": {
+  "before": 0.024636637369791665,
+  "beforeModules": 5.969166666666666,
+  "after": 0.0200042724609375,
+  "afterModules": 4.533333333333333
+ },
+ "routes": {
+  "same": 842,
+  "partner": 19,
+  "other": 1603
+ },
+ "evenness": {
+  "pairs": 1626,
+  "mean": 1.5153751537515374,
+  "atLeast4": 88,
+  "atLeast8": 10
+ },
+ "recall": {
+  "partner": 0,
+  "other": 0.00025201612903225806
+ }
+}

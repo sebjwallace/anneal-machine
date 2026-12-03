@@ -1,0 +1,1 @@
+C363 · graded · table 4 · core kind 1 · cap kind 2 (offset 1.15) · outside 0 · front-back Spearman(size, p) 0.81 · cluster size by signal A 56.2 55.5 51.6 37.7 32.1 37  21.2 21.1 20.9 · 72 + 88 s

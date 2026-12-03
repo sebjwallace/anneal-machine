@@ -1,0 +1,10 @@
+C354 · random1 · 2295 steps · 420 particles · overlap true · 3 s
+  g0: born 20 · frozen 20 · freezes from 60 to 1142 · spacing 0.113
+  g1: born 80 · frozen 80 · freezes from 120 to 1448 · spacing 0.036
+  g2: born 320 · frozen 320 · freezes from 180 to 2293 · spacing 0.031
+  g0–g0: −0.07 0.093–0.177
+  g0–g1: −0.48 0.042–0.139
+  g0–g2: +0.17 0.037–0.057
+  g1–g1: +0.09 0.041–0.132
+  g1–g2: −0.07 0.032–0.059
+  g2–g2: +0.07 0.034–0.054

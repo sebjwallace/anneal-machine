@@ -1,0 +1,5 @@
+C361 · hard · table 4 · refused steps 457392 · 76 + 36 s
+  region 0: 100 children · outside 0 · own-kind share 0.43 · domains per kind 3.3 · lining 1.32 (0.066 0.050 0.065) · spacing 0.0080 (variation 0.30)
+  region 1: 100 children · outside 0 · own-kind share 0.67 · domains per kind 1.0 · lining 4.14 (0.030 0.037 0.009) · spacing 0.0048 (variation 0.68)
+  region 2: 100 children · outside 0 · own-kind share 0.95 · domains per kind 2.7 · lining 2.16 (0.063 0.044 0.029) · spacing 0.0058 (variation 0.55)
+  region 3: 100 children · outside 0 · own-kind share 0.51 · domains per kind 2.3 · lining 1.38 (0.032 0.044 0.035) · spacing 0.0054 (variation 0.68)

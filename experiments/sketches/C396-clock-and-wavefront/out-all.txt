@@ -1,0 +1,8 @@
+T 300 K 0.05 s2 · expected 6 · wavelength 6.31 · stripes 27 (fragments 2) · full width 0.926 · size CV 0.43 · cells 594 (frozen 559) · strand width 4.32 · front 8.5 cells behind the tail
+T 600 K 0.05 s2 · expected 12 · wavelength 12.41 · stripes 15 (fragments 0) · full width 1 · size CV 0.354 · cells 594 (frozen 565) · strand width 4.34 · front 8.5 cells behind the tail
+T 300 K 0 s2 · expected 6 · wavelength 6.48 · stripes 29 (fragments 7) · full width 0.414 · size CV 0.952 · cells 594 (frozen 565) · strand width 4.32 · front 8.5 cells behind the tail
+T 150 K 0.05 s2 · expected 3 · wavelength 2.99 · stripes 50 (fragments 2) · full width 0.9 · size CV 1.107 · cells 594 (frozen 559) · strand width 4.31 · front 8.5 cells behind the tail
+T 600 K 0.05 s1 · expected 12 · wavelength 12.51 · stripes 14 (fragments 2) · full width 0.929 · size CV 0.276 · cells 594 (frozen 559) · strand width 4.32 · front 8.6 cells behind the tail
+T 300 K 0.05 s1 · expected 6 · wavelength 6.11 · stripes 29 (fragments 1) · full width 0.862 · size CV 0.601 · cells 594 (frozen 565) · strand width 4.32 · front 8.5 cells behind the tail
+T 300 K 0 s1 · expected 6 · wavelength 6.29 · stripes 24 (fragments 4) · full width 0.75 · size CV 0.737 · cells 594 (frozen 559) · strand width 4.32 · front 8.6 cells behind the tail
+T 150 K 0.05 s1 · expected 3 · wavelength 3.02 · stripes 53 (fragments 1) · full width 0.849 · size CV 0.947 · cells 594 (frozen 565) · strand width 4.35 · front 8.5 cells behind the tail

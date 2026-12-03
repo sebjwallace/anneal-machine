@@ -1,0 +1,6 @@
+C338 · spaced, layered bodies · outer–outer long push s 0 · 900 particles (core 200, middle 300, outer 400)
+s 0     seed 1: settled  795 · bodies 24 · mean size 36 (variation 0.41) · spacing 0.168 (variation 0.17) · layered 0.04
+s 0     seed 2: settled 1049 · bodies 23 · mean size 36 (variation 0.60) · spacing 0.147 (variation 0.19) · layered 0.22
+s 0     seed 3: settled  601 · bodies 23 · mean size 37 (variation 0.61) · spacing 0.153 (variation 0.17) · layered 0.09
+s 0     seed 4: settled 1085 · bodies 22 · mean size 38 (variation 0.54) · spacing 0.163 (variation 0.21) · layered 0.14
+time 51 s

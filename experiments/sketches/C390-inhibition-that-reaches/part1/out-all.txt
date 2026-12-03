@@ -1,0 +1,10 @@
+s1 wide 2 (inhibitory 279) · contained false · ever fired 0.608 · steps to 90% 78 · arrival at other red units -,4,67,8,45,10 · cells firing in last 50 steps 783
+s1 wide 3 (inhibitory 279) · contained false · ever fired 0.254 · steps to 90% 38 · arrival at other red units -,-,-,15,-,10 · cells firing in last 50 steps 248
+s1 brake 5 (inhibitory 0) · contained false · ever fired 0.052 · steps to 90% 5 · arrival at other red units -,-,-,-,-,- · cells firing in last 50 steps 0
+s1 brake 10 (inhibitory 0) · contained false · ever fired 0.052 · steps to 90% 5 · arrival at other red units -,-,-,-,-,- · cells firing in last 50 steps 0
+s1 brake 20 (inhibitory 0) · contained false · ever fired 0.052 · steps to 90% 5 · arrival at other red units -,-,-,-,-,- · cells firing in last 50 steps 0
+s2 wide 2 (inhibitory 288) · contained false · ever fired 0.641 · steps to 90% 129 · arrival at other red units 105,14,74,9,3,18 · cells firing in last 50 steps 734
+s2 wide 3 (inhibitory 288) · contained true · ever fired 0.076 · steps to 90% 13 · arrival at other red units -,14,-,-,3,- · cells firing in last 50 steps 0
+s2 brake 5 (inhibitory 0) · contained true · ever fired 0.072 · steps to 90% 16 · arrival at other red units -,14,-,-,-,- · cells firing in last 50 steps 0
+s2 brake 10 (inhibitory 0) · contained true · ever fired 0.072 · steps to 90% 16 · arrival at other red units -,14,-,-,-,- · cells firing in last 50 steps 0
+s2 brake 20 (inhibitory 0) · contained true · ever fired 0.072 · steps to 90% 16 · arrival at other red units -,14,-,-,-,- · cells firing in last 50 steps 0

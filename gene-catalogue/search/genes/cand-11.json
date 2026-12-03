@@ -1,0 +1,114 @@
+{
+ "name": "cand-11",
+ "from": "search: hard-edged oriented family",
+ "kinds": 3,
+ "count": 200,
+ "steps": 2000,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.556,
+     "lo": 0.035,
+     "hi": 0.126,
+     "align": 0,
+     "alobes": 2
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.578,
+     "lo": 0.035,
+     "hi": 0.106,
+     "face": [
+      180,
+      180
+     ],
+     "lobes": 2
+    }
+   ]
+  },
+  {
+   "of": [
+    2,
+    2
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.505,
+     "lo": 0.035,
+     "hi": 0.093
+    }
+   ]
+  },
+  {
+   "of": [
+    0,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": -0.153,
+     "lo": 0.07,
+     "hi": 0.17
+    }
+   ]
+  },
+  {
+   "of": [
+    0,
+    2
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.126,
+     "lo": 0.07,
+     "hi": 0.141,
+     "face": [
+      135,
+      135
+     ],
+     "lobes": 1
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    2
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.245,
+     "lo": 0.07,
+     "hi": 0.154,
+     "face": [
+      45,
+      45
+     ],
+     "lobes": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+C288 · check (after the run): offsets across cells during rest, learned substrate, temperature 0.2, learning off
+0: mean 3.68 · spread (sd) 2.14 · lowest tenth 0.77 · highest tenth 6.45 · cells under 2: 817
+500: mean 3.09 · spread (sd) 2.21 · lowest tenth 0.07 · highest tenth 6.07 · cells under 2: 1326
+1000: mean 2.92 · spread (sd) 2.57 · lowest tenth -0.23 · highest tenth 5.92 · cells under 2: 1542
+1500: mean 3.04 · spread (sd) 3.11 · lowest tenth -0.43 · highest tenth 8.87 · cells under 2: 1653
+2000: mean 3.05 · spread (sd) 3.35 · lowest tenth -0.68 · highest tenth 8.87 · cells under 2: 1774
+2500: mean 3.88 · spread (sd) 3.77 · lowest tenth -0.43 · highest tenth 9.51 · cells under 2: 1667
+3000: mean 3.70 · spread (sd) 3.98 · lowest tenth -0.88 · highest tenth 9.37 · cells under 2: 1905

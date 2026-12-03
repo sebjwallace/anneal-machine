@@ -1,0 +1,6 @@
+C353 · control · arm control · w 0 · counts 300/100/0
+control        seed 1: settled  418 · cells 19 (filled 84 %) · in tissues of 3+ 0 % · tissues 0 · largest 1 · empty 0.08 · energy -6.7402 → -6.8241
+control        seed 2: settled  566 · cells 17 (filled 82 %) · in tissues of 3+ 0 % · tissues 0 · largest 1 · empty 0.04 · energy -7.2242 → -7.3425
+control        seed 3: settled  440 · cells 17 (filled 94 %) · in tissues of 3+ 0 % · tissues 0 · largest 1 · empty 0.00 · energy -7.1274 → -7.1851
+control        seed 4: settled  408 · cells 18 (filled 100 %) · in tissues of 3+ 0 % · tissues 0 · largest 1 · empty 0.04 · energy -7.3743 → -7.3776
+time 23 s

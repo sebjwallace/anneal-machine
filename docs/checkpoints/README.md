@@ -21,6 +21,7 @@ The Anneal engine was built in steps. Each step has a checkpoint note: what was 
 | 15 | (to write) | the continuous ledger: boundaries by comparison, assemblies that settle themselves, heat that loosens (C188–C215; sketches) |
 | 16 | [(name to agree)](16-assembly-dynamics.md) | assembly dynamics from first principles: a first table of elements, compounds and conditions (C216–C237; lab sketches, the engine unchanged) |
 | 17 | [(name to agree)](17-scale-balance-and-emergence.md) | scale, balance and emergence: the table re-checked at scale, the held cue's hidden work, interesting things living in narrow bands, structure from nothing, and self-balancing that finds and holds the band, and the opening of learning's own balance (C238–C280; lab sketches, the engine unchanged) |
+| 18 | [(name to agree)](18-structure-learning-and-regulation.md) | structure, learning and regulation: bundles that relay, co-occurrence learned and made local, replay and order, modulation, separating moments, overlapping worlds, and set points that adapt; the regulator as central to memory as the wiring (C281–C301; lab sketches, the engine unchanged) |
 
 Every note has the same sections:
 1. **In one paragraph**

@@ -1,0 +1,38 @@
+C322 · 4 phases · 120 particles, then 2 children each · settle below 2% of peak (avg 50), limit 4000 · ranges {"same":[0.1,0.1,0.1,0.1],"shrinking":[0.1,0.07,0.05,0.035]}
+same-s1  table 0.07 0.44 0.17 0.20 -0.51 0.55 -0.28 0.12 | 0.44 -0.50 -0.34 0.37 0.84 0.27 -0.50 -0.84 | 0.17 -0.34 -0.49 -0.07 -0.34 -0.98 -0.08 -0.40 | 0.20 0.37 -0.07 -0.87 -0.13 -0.84 -0.84 -0.99 | -0.51 0.84 -0.34 -0.13 -0.11 0.29 0.10 0.71 | 0.55 0.27 -0.98 -0.84 0.29 -0.87 0.87 -0.42 | -0.28 -0.50 -0.08 -0.84 0.10 0.87 0.67 -0.32 | 0.12 -0.84 -0.40 -0.99 0.71 -0.42 -0.32 0.06
+  phase 1:  120 particles, settled in  531 steps · clusters   2, median size 88, mean radius 0.0280, in clusters 0.93
+  phase 2:  240 particles, settled in  200 steps · clusters  11, median size 6, mean radius 0.0390, in clusters 0.68, on scaffold 0.69, from parent 0.131
+  phase 3:  480 particles, settled in  473 steps · clusters  12, median size 11, mean radius 0.0395, in clusters 0.70, on scaffold 0.85, from parent 0.075
+  phase 4:  960 particles, settled in  311 steps · clusters  37, median size 14, mean radius 0.0216, in clusters 0.97, on scaffold 1.00, from parent 0.103
+  outline: share of final occupied area outside phase 1's 0.93
+same-s2  table 0.06 0.80 -0.03 0.30 0.13 0.72 0.43 -0.24 | 0.80 0.86 0.44 -0.06 0.88 -0.21 -0.77 -0.95 | -0.03 0.44 -0.64 -0.01 0.29 0.96 -0.52 -0.69 | 0.30 -0.06 -0.01 -0.52 0.76 0.55 0.55 0.07 | 0.13 0.88 0.29 0.76 -0.72 0.37 0.29 0.57 | 0.72 -0.21 0.96 0.55 0.37 -0.40 0.90 -0.97 | 0.43 -0.77 -0.52 0.55 0.29 0.90 -0.12 -0.49 | -0.24 -0.95 -0.69 0.07 0.57 -0.97 -0.49 0.76
+  phase 1:  120 particles, settled in  227 steps · clusters   2, median size 82, mean radius 0.0216, in clusters 1.00
+  phase 2:  240 particles, settled in  200 steps · clusters   7, median size 6, mean radius 0.0355, in clusters 0.72, on scaffold 0.62, from parent 0.098
+  phase 3:  480 particles, settled in  279 steps · clusters   9, median size 7, mean radius 0.0289, in clusters 0.88, on scaffold 1.00, from parent 0.064
+  phase 4:  960 particles, settled in  200 steps · clusters  15, median size 41, mean radius 0.0216, in clusters 0.97, on scaffold 0.99, from parent 0.128
+  outline: share of final occupied area outside phase 1's 0.93
+same-s3  table -0.18 -0.66 -0.65 -0.97 -0.52 0.51 -0.23 -0.88 | -0.66 -0.24 -0.17 0.08 -0.20 0.25 -0.60 0.34 | -0.65 -0.17 0.64 -0.81 0.33 -0.89 -0.33 -0.92 | -0.97 0.08 -0.81 0.82 0.32 0.58 0.38 -0.12 | -0.52 -0.20 0.33 0.32 0.46 0.41 -0.47 -0.45 | 0.51 0.25 -0.89 0.58 0.41 -0.77 0.01 -0.03 | -0.23 -0.60 -0.33 0.38 -0.47 0.01 -0.33 -0.66 | -0.88 0.34 -0.92 -0.12 -0.45 -0.03 -0.66 0.33
+  phase 1:  120 particles, settled in 1754 steps · clusters   0, median size 0, mean radius 0.0000, in clusters 0.00
+  phase 2:  240 particles, settled in  754 steps · clusters  21, median size 9, mean radius 0.0189, in clusters 0.92, on scaffold 0.93, from parent 0.107
+  phase 3:  480 particles, settled in  272 steps · clusters  16, median size 20, mean radius 0.0264, in clusters 0.81, on scaffold 0.99, from parent 0.055
+  phase 4:  960 particles, settled in  200 steps · clusters  67, median size 9, mean radius 0.0192, in clusters 0.97, on scaffold 1.00, from parent 0.113
+  outline: share of final occupied area outside phase 1's 0.70
+shrinking-s1  table 0.07 0.44 0.17 0.20 -0.51 0.55 -0.28 0.12 | 0.44 -0.50 -0.34 0.37 0.84 0.27 -0.50 -0.84 | 0.17 -0.34 -0.49 -0.07 -0.34 -0.98 -0.08 -0.40 | 0.20 0.37 -0.07 -0.87 -0.13 -0.84 -0.84 -0.99 | -0.51 0.84 -0.34 -0.13 -0.11 0.29 0.10 0.71 | 0.55 0.27 -0.98 -0.84 0.29 -0.87 0.87 -0.42 | -0.28 -0.50 -0.08 -0.84 0.10 0.87 0.67 -0.32 | 0.12 -0.84 -0.40 -0.99 0.71 -0.42 -0.32 0.06
+  phase 1:  120 particles, settled in  531 steps · clusters   2, median size 88, mean radius 0.0280, in clusters 0.93
+  phase 2:  240 particles, settled in  231 steps · clusters  14, median size 7, mean radius 0.0214, in clusters 0.61, on scaffold 0.75, from parent 0.087
+  phase 3:  480 particles, settled in  484 steps · clusters  24, median size 10, mean radius 0.0142, in clusters 0.68, on scaffold 0.92, from parent 0.038
+  phase 4:  960 particles, settled in  318 steps · clusters  57, median size 10, mean radius 0.0067, in clusters 0.80, on scaffold 1.00, from parent 0.024
+  outline: share of final occupied area outside phase 1's 0.87
+shrinking-s2  table 0.06 0.80 -0.03 0.30 0.13 0.72 0.43 -0.24 | 0.80 0.86 0.44 -0.06 0.88 -0.21 -0.77 -0.95 | -0.03 0.44 -0.64 -0.01 0.29 0.96 -0.52 -0.69 | 0.30 -0.06 -0.01 -0.52 0.76 0.55 0.55 0.07 | 0.13 0.88 0.29 0.76 -0.72 0.37 0.29 0.57 | 0.72 -0.21 0.96 0.55 0.37 -0.40 0.90 -0.97 | 0.43 -0.77 -0.52 0.55 0.29 0.90 -0.12 -0.49 | -0.24 -0.95 -0.69 0.07 0.57 -0.97 -0.49 0.76
+  phase 1:  120 particles, settled in  227 steps · clusters   2, median size 82, mean radius 0.0216, in clusters 1.00
+  phase 2:  240 particles, settled in  200 steps · clusters   7, median size 6, mean radius 0.0253, in clusters 0.79, on scaffold 0.72, from parent 0.054
+  phase 3:  480 particles, settled in  200 steps · clusters  10, median size 8, mean radius 0.0137, in clusters 0.82, on scaffold 1.00, from parent 0.029
+  phase 4:  960 particles, settled in  200 steps · clusters  36, median size 10, mean radius 0.0069, in clusters 0.91, on scaffold 0.99, from parent 0.035
+  outline: share of final occupied area outside phase 1's 0.86
+shrinking-s3  table -0.18 -0.66 -0.65 -0.97 -0.52 0.51 -0.23 -0.88 | -0.66 -0.24 -0.17 0.08 -0.20 0.25 -0.60 0.34 | -0.65 -0.17 0.64 -0.81 0.33 -0.89 -0.33 -0.92 | -0.97 0.08 -0.81 0.82 0.32 0.58 0.38 -0.12 | -0.52 -0.20 0.33 0.32 0.46 0.41 -0.47 -0.45 | 0.51 0.25 -0.89 0.58 0.41 -0.77 0.01 -0.03 | -0.23 -0.60 -0.33 0.38 -0.47 0.01 -0.33 -0.66 | -0.88 0.34 -0.92 -0.12 -0.45 -0.03 -0.66 0.33
+  phase 1:  120 particles, settled in 1754 steps · clusters   0, median size 0, mean radius 0.0000, in clusters 0.00
+  phase 2:  240 particles, settled in  847 steps · clusters  21, median size 6, mean radius 0.0127, in clusters 0.65, on scaffold 0.97, from parent 0.064
+  phase 3:  480 particles, settled in  357 steps · clusters  28, median size 9, mean radius 0.0129, in clusters 0.64, on scaffold 1.00, from parent 0.024
+  phase 4:  960 particles, settled in  425 steps · clusters  43, median size 7, mean radius 0.0068, in clusters 0.36, on scaffold 0.90, from parent 0.037
+  outline: share of final occupied area outside phase 1's 0.68
+time 62 s

@@ -1,0 +1,36 @@
+{
+ "name": "woven",
+ "from": "C348 alignment, other kinds perpendicular",
+ "kinds": 4,
+ "count": 400,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "pairs": [
+  {
+   "of": "own",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 1,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  },
+  {
+   "of": "cross",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.05,
+     "lo": 0.1,
+     "hi": 0.2,
+     "align": 90,
+     "alobes": 2
+    }
+   ]
+  }
+ ]
+}

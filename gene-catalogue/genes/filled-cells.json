@@ -1,0 +1,67 @@
+{
+ "name": "filled-cells",
+ "from": "C352 inside: walls sense own kind at the side and the core inward",
+ "kinds": 2,
+ "counts": [
+  300,
+  100
+ ],
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 1,
+     "lo": 0.035,
+     "hi": 0.1,
+     "face": [
+      90,
+      90
+     ],
+     "lobes": 1
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 1,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  },
+  {
+   "of": [
+    0,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.5,
+     "lo": 0.035,
+     "hi": 0.1,
+     "face": [
+      90,
+      null
+     ],
+     "lobes": 1
+    }
+   ]
+  }
+ ]
+}

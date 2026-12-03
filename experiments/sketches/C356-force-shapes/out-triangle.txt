@@ -1,0 +1,6 @@
+C356 · triangle · reaches 0.3, 0.15, 0.075, 0.04 · 400 particles
+triangle    seed 1: CAP     3000 · bodies 17 · empty 0.00 · own share 0.65 · clumps by kind (reach 0.3 → 0.04) 12×8 · 7×14 · 12×7 · 10×9
+triangle    seed 2: settled  962 · bodies 8 · empty 0.04 · own share 0.46 · clumps by kind (reach 0.3 → 0.04) 8×12 · 8×13 · 10×9 · 12×6
+triangle    seed 3: settled 1732 · bodies 9 · empty 0.00 · own share 0.65 · clumps by kind (reach 0.3 → 0.04) 4×25 · 6×16 · 16×5 · 8×5
+triangle    seed 4: settled  562 · bodies 5 · empty 0.12 · own share 0.35 · clumps by kind (reach 0.3 → 0.04) 7×14 · 5×20 · 10×9 · 6×14
+time 47 s

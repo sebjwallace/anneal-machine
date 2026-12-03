@@ -1,0 +1,1 @@
+N 1600 w1 s2 · cells/module 61.5 · core/module 6.3 · territory 61.5 · sp 0.0082 · core cells 139 (inner half 0.403, all cells 0.429) · modules at commit 22 · at end 26 (core clusters 30) · size CV 0.461 · layered 1 · sorting 0.745 · roles 139/541/920

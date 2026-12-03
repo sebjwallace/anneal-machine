@@ -1,0 +1,6 @@
+C353 · coat-long · arm coat-long · w 0.05 · counts 240/80/80
+coat-long      seed 1: settled 1963 · cells 8 (filled 100 %) · in tissues of 3+ 0 % · tissues 0 · largest 1 · empty 0.28 · energy -5.587 → -11.4898
+coat-long      seed 2: settled 1889 · cells 7 (filled 100 %) · in tissues of 3+ 0 % · tissues 0 · largest 1 · empty 0.48 · energy -6.4439 → -14.3857
+coat-long      seed 3: settled 2103 · cells 7 (filled 100 %) · in tissues of 3+ 0 % · tissues 0 · largest 1 · empty 0.36 · energy -7.363 → -13.8615
+coat-long      seed 4: settled 1837 · cells 8 (filled 88 %) · in tissues of 3+ 0 % · tissues 0 · largest 1 · empty 0.40 · energy -6.9974 → -14.2904
+time 61 s

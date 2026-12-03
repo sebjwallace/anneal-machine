@@ -1,0 +1,6 @@
+C339 · two-term relationships · outer–outer short 0, long −0.5 · 900 particles (core 200, middle 300, outer 400)
+o 0    seed 1: settled 1880 · bodies 27 · mean size 30 (variation 0.48) · spacing 0.166 (variation 0.06) · layered 0.00
+o 0    seed 2: settled 1038 · bodies 30 · mean size 27 (variation 0.30) · spacing 0.157 (variation 0.09) · layered 0.07
+o 0    seed 3: settled 2324 · bodies 30 · mean size 29 (variation 0.36) · spacing 0.164 (variation 0.07) · layered 0.03
+o 0    seed 4: settled 1836 · bodies 30 · mean size 28 (variation 0.35) · spacing 0.164 (variation 0.06) · layered 0.13
+time 108 s

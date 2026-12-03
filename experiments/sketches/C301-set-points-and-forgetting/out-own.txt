@@ -1,0 +1,24 @@
+C301 · set points and forgetting · set points own (drifting at 0.0003 towards own average) · C296's tire arm (local learning, no wipe) · learning 1200 episodes, then neglect 1200 (16 pairs never shown)
+  learning 200: gates 3355 · partner gates kept 556 / neglected 459 · neglected things' cells on 7.72% · target kept / neglected 0.0385 / 0.0395 · offset 1.41 / 1.59
+  learning 400: gates 3971 · partner gates kept 736 / neglected 640 · neglected things' cells on 7.94% · target kept / neglected 0.0405 / 0.0393 · offset 1.74 / 1.56
+  learning 600: gates 4079 · partner gates kept 740 / neglected 719 · neglected things' cells on 8.13% · target kept / neglected 0.0394 / 0.0394 · offset 1.56 / 1.57
+  learning 800: gates 4133 · partner gates kept 780 / neglected 701 · neglected things' cells on 7.88% · target kept / neglected 0.0439 / 0.0353 · offset 2.31 / 0.89
+  learning 1000: gates 4338 · partner gates kept 794 / neglected 860 · neglected things' cells on 8.57% · target kept / neglected 0.0402 / 0.0427 · offset 1.70 / 2.12
+  learning 1200: gates 4157 · partner gates kept 720 / neglected 874 · neglected things' cells on 7.79% · target kept / neglected 0.0414 / 0.0397 · offset 1.90 / 1.61
+
+after learning: recall, partner's modules lit: kept 16.4% (some in 11 of 32) · neglected 39.1% (some in 17 of 32) · other things 0.1%
+  partner gates: kept pairs 720, neglected pairs 874 · same 1465 · other 1098
+  cells of kept / neglected things: mean target 0.0414 / 0.0397 · mean offset 1.90 / 1.61 · sealed (target below 0.001) 0 / 0 of 1,024
+
+  neglect 200: gates 4233 · partner gates kept 544 / neglected 822 · neglected things' cells on 6.02% · target kept / neglected 0.0475 / 0.0295 · offset 2.92 / -0.08
+  neglect 400: gates 4330 · partner gates kept 527 / neglected 644 · neglected things' cells on 6.89% · target kept / neglected 0.0486 / 0.0315 · offset 3.10 / 0.24
+  neglect 600: gates 4585 · partner gates kept 603 / neglected 570 · neglected things' cells on 7.27% · target kept / neglected 0.0501 / 0.0367 · offset 3.35 / 1.12
+  neglect 800: gates 4610 · partner gates kept 591 / neglected 533 · neglected things' cells on 6.67% · target kept / neglected 0.0506 / 0.0306 · offset 3.43 / 0.10
+  neglect 1000: gates 4465 · partner gates kept 534 / neglected 455 · neglected things' cells on 7.23% · target kept / neglected 0.0493 / 0.0349 · offset 3.21 / 0.82
+  neglect 1200: gates 4531 · partner gates kept 591 / neglected 420 · neglected things' cells on 6.95% · target kept / neglected 0.0486 / 0.0341 · offset 3.09 / 0.68
+
+after neglect: recall, partner's modules lit: kept 3.1% (some in 4 of 32) · neglected 35.2% (some in 17 of 32) · other things 1.8%
+  partner gates: kept pairs 591, neglected pairs 420 · same 1016 · other 2504
+  cells of kept / neglected things: mean target 0.0486 / 0.0341 · mean offset 3.09 / 0.68 · sealed (target below 0.001) 0 / 47 of 1,024
+
+(427 s)

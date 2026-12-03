@@ -1,0 +1,6 @@
+C329 · inherited tables · mutation 0.05 · 60 to start, 4 kinds, cool < 0.3 for 100 → spawn (wait 200); hot > H (3) for 150 → die; cap 1500; cut at Infinity
+mut0.05-s1         population  153 @1500  437 @3000 1500 end · lineages 10 · diversity 0.608→0.401 · self 0.16→0.03 cross 0.16→-0.17 · births 1620 deaths 180 (11%, young 34%) · edge births 71% · last-500 growth 5.7% · CAP
+mut0.05-s2         population  106 @1500  437 @3000 1500 end · lineages 6 · diversity 0.534→0.294 · self 0.13→0.10 cross 0.16→-0.22 · births 1714 deaths 274 (16%, young 24%) · edge births 65% · last-500 growth 0.0% · CAP
+mut0.05-s3         population  107 @1500  366 @3000 1500 end · lineages 5 · diversity 0.481→0.405 · self 0.16→-0.34 cross 0.14→-0.15 · births 1539 deaths 99 (6%, young 58%) · edge births 80% · last-500 growth 0.0% · CAP
+mut0.05-s4         population   25 @1500   24 @3000   24 end · lineages 1 · diversity 0.019→0.076 · self 0.19→0.76 cross 0.21→-0.00 · births 24 deaths 60 (250%, young 98%) · edge births 67% · last-500 growth 0.0%
+time 23 s

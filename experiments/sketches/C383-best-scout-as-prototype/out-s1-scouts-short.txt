@@ -1,0 +1,1 @@
+s1 scouts short · reached opposite 0.336 · steps per success 117 · connections on a layer unit 0.586 · angle error 28.12° · median path 18.5 sp · median steps 24 · edge 0 · on trace 0.97 · bundling 0.92 sp · total steps 5502 · scout success 0.667

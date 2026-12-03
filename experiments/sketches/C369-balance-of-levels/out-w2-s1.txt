@@ -1,0 +1,1 @@
+w2 s1 · N 800 · lam 0.360 · integrity 0.823 · layout 0.1114 0.1055 0.1741 0.1307 · sorting 0.256 0.668 0.227 0.24 · end/peak speed 0.012

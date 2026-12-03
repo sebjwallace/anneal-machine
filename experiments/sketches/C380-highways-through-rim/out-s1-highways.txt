@@ -1,0 +1,1 @@
+s1 highways · edge 0.351 · rim 0.612 · median path 9 sp · specificity 1 (chance 0.737) · top two 0.175 · units 19 · tips 57 · connected 1 · target rank 1/2/3/4+ 20/22/7/8 · median tortuosity 1.1 · pairs 28 (both ways 18) · units touched 19/19 · crossings 18 of 184 nearby thread pairs

@@ -1,0 +1,12 @@
+step 500 N 100 switched 0
+step 1000 N 200 switched 0
+step 1500 N 400 switched 0
+step 2000 N 800 switched 0
+step 2500 N 1600 switched 1585
+step 3000 N 1600 switched 1587
+step 3500 N 1600 switched 1587
+step 4000 N 1600 switched 1587
+step 4500 N 1600 switched 1587
+step 5000 N 1600 switched 1587
+step 5500 N 1600 switched 1587
+s2 · module roles 35/118/231 · N 1600 · lam 0.382 · integrity 0.959 · layout 0.1584 0.0921 0.2206 0.2002 · sorting 0.338 0.612  0.388 · end/peak speed 0.175 · switched 0.992 · border switched 0.971 · by region 0.99 1 1 0.977 · spread 17 0 0 40 · first 2000

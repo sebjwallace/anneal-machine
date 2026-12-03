@@ -1,0 +1,82 @@
+{
+ "world": "none",
+ "routes": {
+  "link": 36,
+  "sibling": 19,
+  "same": 1690,
+  "other": 1452,
+  "hubIn": 16,
+  "assocIn": 20
+ },
+ "gains": [
+  {
+   "gain": 0,
+   "hub": {
+    "cues": 105,
+    "B": 0,
+    "C": 1,
+    "either": 1,
+    "both": 0,
+    "atOnce": 0,
+    "apart": 0,
+    "switches": 0,
+    "hubBack": 0,
+    "others": 0.007806401249024204,
+    "independence": 0
+   },
+   "assoc": {
+    "cues": 126,
+    "hub": 0,
+    "sib": 1,
+    "sibAfterHub": 0,
+    "others": 0.006765547749154312
+   }
+  },
+  {
+   "gain": 0.1,
+   "hub": {
+    "cues": 105,
+    "B": 0,
+    "C": 8,
+    "either": 8,
+    "both": 0,
+    "atOnce": 0,
+    "apart": 0,
+    "switches": 0,
+    "hubBack": 0,
+    "others": 0.01748633879781422,
+    "independence": 0
+   },
+   "assoc": {
+    "cues": 126,
+    "hub": 0,
+    "sib": 2,
+    "sibAfterHub": 0,
+    "others": 0.018084829560239397
+   }
+  },
+  {
+   "gain": 0.2,
+   "hub": {
+    "cues": 105,
+    "B": 0,
+    "C": 10,
+    "either": 10,
+    "both": 0,
+    "atOnce": 0,
+    "apart": 0,
+    "switches": 0,
+    "hubBack": 0,
+    "others": 0.030913348946135833,
+    "independence": 0
+   },
+   "assoc": {
+    "cues": 126,
+    "hub": 0,
+    "sib": 5,
+    "sibAfterHub": 0,
+    "others": 0.030444964871194382
+   }
+  }
+ ]
+}

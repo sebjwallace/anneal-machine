@@ -1,0 +1,6 @@
+C347 · own-ends-cross-ends · own-kind angle 0 · cross-kind angle 0 · C346 world (w 0.05, R 0.2)
+own-ends-cross-ends seed 1: CAP     3000 · own contacts 11.20 · order -0.03 · cross |cos| 0.63 (1750 pairs) · bodies 4 · empty 0.28 · energy @300 -2.393 → end -5.7482
+own-ends-cross-ends seed 2: CAP     3000 · own contacts 12.95 · order -0.02 · cross |cos| 0.65 (1991 pairs) · bodies 3 · empty 0.48 · energy @300 -2.1537 → end -6.3653
+own-ends-cross-ends seed 3: CAP     3000 · own contacts 12.77 · order 0.00 · cross |cos| 0.65 (1915 pairs) · bodies 3 · empty 0.44 · energy @300 -2.0563 → end -6.4626
+own-ends-cross-ends seed 4: CAP     3000 · own contacts 8.35 · order -0.04 · cross |cos| 0.65 (1282 pairs) · bodies 4 · empty 0.28 · energy @300 -2.1695 → end -4.4764
+time 120 s

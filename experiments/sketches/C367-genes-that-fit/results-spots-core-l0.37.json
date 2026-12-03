@@ -1,0 +1,19 @@
+{
+ "lam": 0.37,
+ "coverage": 0.88,
+ "placement": 0.97,
+ "gene": "spots",
+ "env": "core",
+ "elongation": 1.1618265917825503,
+ "radii": [
+  0.009733169916156505
+ ],
+ "offsets": [
+  0.006329947696582817
+ ],
+ "cap": null,
+ "clusters": 1,
+ "clusterSize": 97,
+ "roundness": 0.11981137881071857,
+ "seconds": 99.336
+}

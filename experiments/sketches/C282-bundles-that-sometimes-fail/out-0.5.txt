@@ -1,0 +1,36 @@
+C282 · bundles that sometimes fail · temperature 0.5 · C281 Part 3's arm N (block gate 15, bundle gates of 6 needing 3, t 0.5, most open gate; rivalry within 4, β 1); each module has its bundle at each level with chance p (fixed in the wiring); a poke: the anchor's whole 4 × 4 module held 3 sweeps on a cleared sheet; run until 3 quiet sweeps or 200; size = cells on 3+ sweeps in a row, not the poked 16; 3 wirings × 32 pokes; reachable = modules reachable through present bundles from the poked one (wiring alone)
+
+p 1   : fizzled   0% · mean 1260 · largest 1417 · a quarter 100% · limit 100% · modules lit at end 54.1 · reachable 255.0 | control: size 0, 0, 0
+  sizes: 0  0  1+  0  2+  0  4+  0  8+  0  16+  0  32+  0  64+  0  128+  0  256+  0  512+  0  1024+ 96  2048+  0
+
+p 0.8 : fizzled   0% · mean 1165 · largest 1329 · a quarter  99% · limit 100% · modules lit at end 50.9 · reachable 255.0 | control: size 0, 0, 0
+  sizes: 0  0  1+  0  2+  0  4+  0  8+  0  16+  0  32+  0  64+  0  128+  0  256+  0  512+  1  1024+ 95  2048+  0
+
+p 0.6 : fizzled   7% · mean 899 · largest 1180 · a quarter  33% · limit 100% · modules lit at end 41.2 · reachable 224.8 | control: size 0, 0, 0
+  sizes: 0  7  1+  0  2+  0  4+  0  8+  0  16+  1  32+  0  64+  0  128+  0  256+  0  512+ 56  1024+ 32  2048+  0
+
+p 0.5 : fizzled   9% · mean 742 · largest 1055 · a quarter   3% · limit 100% · modules lit at end 35.1 · reachable 202.6 | control: size 0, 0, 0
+  sizes: 0  9  1+  0  2+  0  4+  0  8+  0  16+  1  32+  1  64+  1  128+  0  256+  4  512+ 77  1024+  3  2048+  0
+
+p 0.4 : fizzled  22% · mean 392 · largest 969 · a quarter   0% · limit 100% · modules lit at end 20.1 · reachable 140.1 | control: size 0, 0, 0
+  sizes: 0 19  1+  0  2+  0  4+  0  8+  2  16+  6  32+  2  64+  4  128+  4  256+ 21  512+ 38  1024+  0  2048+  0
+
+p 0.35: fizzled  26% · mean 234 · largest 799 · a quarter   0% · limit 100% · modules lit at end 12.7 · reachable 96.3 | control: size 0, 0, 0
+  sizes: 0 23  1+  0  2+  0  4+  0  8+  2  16+  9  32+  3  64+ 10  128+ 10  256+ 20  512+ 19  1024+  0  2048+  0
+
+p 0.3 : fizzled  31% · mean 144 · largest 733 · a quarter   0% · limit 100% · modules lit at end 8.5 · reachable 53.1 | control: size 0, 0, 0
+  sizes: 0 27  1+  0  2+  0  4+  1  8+  2  16+ 12  32+  6  64+ 14  128+ 10  256+ 19  512+  5  1024+  0  2048+  0
+
+p 0.25: fizzled  41% · mean 63 · largest 431 · a quarter   0% · limit 100% · modules lit at end 4.4 · reachable 11.2 | control: size 0, 0, 0
+  sizes: 0 34  1+  0  2+  0  4+  2  8+  3  16+ 11  32+ 10  64+ 18  128+ 15  256+  3  512+  0  1024+  0  2048+  0
+
+p 0.2 : fizzled  53% · mean 27 · largest 172 · a quarter   0% · limit 100% · modules lit at end 2.5 · reachable 2.8 | control: size 0, 0, 0
+  sizes: 0 44  1+  0  2+  0  4+  2  8+  5  16+ 13  32+ 14  64+ 14  128+  4  256+  0  512+  0  1024+  0  2048+  0
+
+p 0.1 : fizzled  81% · mean 5 · largest 56 · a quarter   0% · limit 100% · modules lit at end 1.3 · reachable 0.5 | control: size 0, 0, 0
+  sizes: 0 69  1+  0  2+  0  4+  4  8+  5  16+ 12  32+  6  64+  0  128+  0  256+  0  512+  0  1024+  0  2048+  0
+
+p 0   : fizzled 100% · mean 0 · largest 0 · a quarter   0% · limit   0% · modules lit at end 1.0 · reachable 0.0 | control: size 0, 0, 0
+  sizes: 0 96  1+  0  2+  0  4+  0  8+  0  16+  0  32+  0  64+  0  128+  0  256+  0  512+  0  1024+  0  2048+  0
+
+(665 s)
