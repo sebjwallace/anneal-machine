@@ -1,0 +1,7 @@
+loose-still 500 0.5728
+loose-still 1000 0.5765
+loose-still 1500 0.5788
+loose-still 2000 0.5792
+loose-still 2500 0.5791
+loose-still 3000 0.5785
+loose-still · distance to target 0.4876 → 0.5785 (0.186) · migrants within 3 spacings of the target 0 · group spread 6 spacings · others moved 0.58 spacings

@@ -1,0 +1,1 @@
+random s1 · period 30 · grouping 0.997 · pieces 34 (largest 1596) · share in state 1 0.496

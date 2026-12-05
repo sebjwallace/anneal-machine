@@ -1,0 +1,45 @@
+{
+ "name": "driven-soft",
+ "from": "C429 Part 2: C427 growing, crawling tissue (no setting) with the soft bond values of Part 1",
+ "kinds": 1,
+ "count": 3200,
+ "steps": 5000,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "pairs": [
+  {
+   "of": "own",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  }
+ ],
+ "signal": {
+  "touch": 0.049,
+  "rest": [
+   8
+  ],
+  "relay": "all",
+  "startEvery": 20,
+  "birthAfterWaves": 4,
+  "room": 5,
+  "deathAfterWaves": null,
+  "setAfter": 6,
+  "crawl": 0.1,
+  "crawlFor": 6
+ },
+ "bonds": {
+  "stiffness": 30,
+  "breakStrain": 0.08,
+  "formRate": 0.05,
+  "formWithin": 0.045,
+  "maxPerCell": 6
+ }
+}

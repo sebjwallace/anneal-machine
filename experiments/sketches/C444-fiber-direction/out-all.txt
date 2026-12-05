@@ -1,0 +1,9 @@
+disc-horizontal s1 · fibers 1120 · spread by class 0.338 / 0.337 · mixing 0.503 · pieces 1 · movement per 100 steps, last 500: 0.0002 0.0002 0.0002 0.0001 0.0001
+disc-nearest s1 · fibers 1170 · spread by class 0.339 / 0.34 · mixing 0.509 · pieces 1 · movement per 100 steps, last 500: 0 0 0 0 0
+disc-random s1 · fibers 1106 · spread by class 0.283 / 0.287 · mixing 0.504 · pieces 1 · movement per 100 steps, last 500: 0 0 0 0 0
+strip-s1-r12-across · total turn -124.7° · pieces 1 · turn every 250 steps: 0 -14.8 -30.8 -44.9 -55.3 -63.2 -70.3 -78.3 -86.2 -92.9 -100.3 -106.2 -110.8 -114.5 -117.8 -120.9
+strip-s1-r12-along · total turn -72° · pieces 1 · turn every 250 steps: 0 -17.6 -33.3 -43.3 -48.8 -53 -56.5 -59.2 -61.4 -63.2 -64.8 -66.3 -67.5 -68.7 -69.9 -71
+strip-s1-r12-random · total turn -81.8° · pieces 1 · turn every 250 steps: 0 -15.7 -29.9 -39.8 -47.3 -53.6 -59 -63.5 -66.9 -69.3 -71.4 -74.4 -76.6 -78.1 -79.3 -80.5
+strip-s3-r25-across · total turn -91.8° · pieces 2 · turn every 250 steps: 0 -13 -22.4 -28.7 -35.8 -40.3 -46.8 -52.9 -59.2 -65.9 -71 -75.5 -79.5 -83 -86 -89
+strip-s3-r25-along · total turn -16.6° · pieces 2 · turn every 250 steps: 0 0.2 -1.8 -3.9 -5.6 -7 -8.3 -9.4 -10.6 -11.6 -12.6 -13.4 -14.1 -14.8 -15.5 -16.1
+strip-s3-r25-random · total turn -52.7° · pieces 1 · turn every 250 steps: 0 -7.2 -14.1 -20 -24.5 -27.9 -30.7 -33.2 -35.8 -38.7 -41.3 -43.5 -45.5 -47.4 -49.2 -51

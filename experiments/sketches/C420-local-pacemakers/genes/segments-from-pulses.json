@@ -1,0 +1,54 @@
+{
+ "name": "segments-from-pulses",
+ "from": "C417: C416 one-kind type-blind cohesion plus a blend section (a push between cells of different state) whose state is set by the timing of pulses",
+ "kinds": 1,
+ "count": 3000,
+ "steps": 6000,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "pairs": [
+  {
+   "of": "own",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  }
+ ],
+ "signal": {
+  "touch": 0.049,
+  "rest": [
+   12
+  ],
+  "relay": "all",
+  "respond": [
+   [
+    0
+   ]
+  ],
+  "crawl": 0,
+  "crawlFor": 0,
+  "stateFromPhase": {
+   "rate": 0.05,
+   "pacePeriod": 30
+  }
+ },
+ "blend": {
+  "AA": [],
+  "BB": [],
+  "AB": [
+   {
+    "shape": "tri",
+    "a": -0.4,
+    "lo": 0.035,
+    "hi": 0.07
+   }
+  ]
+ }
+}

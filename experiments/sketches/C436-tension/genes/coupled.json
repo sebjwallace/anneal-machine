@@ -1,0 +1,68 @@
+{
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "steps": 3000,
+ "kinds": 2,
+ "count": 400,
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": -0.25,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  }
+ ],
+ "fibers": {
+  "stiffness": 30,
+  "stiffnessBy": [
+   [
+    30,
+    30
+   ],
+   [
+    30,
+    30
+   ]
+  ],
+  "breakStrain": 100,
+  "formRate": 1,
+  "formWithin": 0.05,
+  "maxPerCell": 6,
+  "density": [
+   [
+    0.5,
+    0.25
+   ],
+   [
+    0.25,
+    1
+   ]
+  ]
+ },
+ "name": "tension-coupled",
+ "from": "C436: particle world plus fibers formed at once in the packed start, density and stiffness by kind pair"
+}

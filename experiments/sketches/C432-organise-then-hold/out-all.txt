@@ -1,0 +1,9 @@
+after s1 · shell over core 1.105 (before squeeze) → 1.105 (end) · aspect 0.98 → squeezed 1.107 → released 0.986 · kept 0.049 · holding bonds 1143
+after s2 · shell over core 1.062 (before squeeze) → 1.062 (end) · aspect 1.003 → squeezed 1.127 → released 1.008 · kept 0.038 · holding bonds 1154
+after s3 · shell over core 1.075 (before squeeze) → 1.076 (end) · aspect 1.036 → squeezed 1.183 → released 1.04 · kept 0.028 · holding bonds 1159
+never s1 · shell over core 1.12 (before squeeze) → 1.133 (end) · aspect 0.969 → squeezed 1.228 → released 0.98 · kept 0.043 · holding bonds 0
+never s2 · shell over core 1.073 (before squeeze) → 1.071 (end) · aspect 1 → squeezed 1.239 → released 1.016 · kept 0.069 · holding bonds 0
+never s3 · shell over core 1.088 (before squeeze) → 1.096 (end) · aspect 1.044 → squeezed 1.336 → released 1.063 · kept 0.066 · holding bonds 0
+start s1 · shell over core 1.013 (before squeeze) → 1.013 (end) · aspect 1.028 → squeezed 1.304 → released 1.033 · kept 0.018 · holding bonds 1143
+start s2 · shell over core 1.016 (before squeeze) → 1.016 (end) · aspect 0.995 → squeezed 1.238 → released 1.002 · kept 0.029 · holding bonds 1154
+start s3 · shell over core 1.012 (before squeeze) → 1.012 (end) · aspect 1.054 → squeezed 1.331 → released 1.058 · kept 0.015 · holding bonds 1159

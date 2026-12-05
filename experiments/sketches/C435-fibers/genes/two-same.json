@@ -1,0 +1,52 @@
+{
+ "name": "fibers-two-same",
+ "from": "C435: two kinds with identical type-blind cohesion (particle world) plus fibers with density by kind pair",
+ "kinds": 2,
+ "count": 400,
+ "steps": 3400,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "pairs": [
+  {
+   "of": "own",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": "cross",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  }
+ ],
+ "fibers": {
+  "stiffness": 30,
+  "breakStrain": 100,
+  "formRate": 0.05,
+  "formWithin": 0.045,
+  "maxPerCell": 6,
+  "density": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ]
+  ]
+ }
+}

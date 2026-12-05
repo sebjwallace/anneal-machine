@@ -1,0 +1,1 @@
+pullfib-alone-reach s1 · fibers 1134 · spread by class 0.161 / 0.156 · mixing 0.06 · pieces 1 · movement per 100 steps, last 500: 0 0 0 0 0

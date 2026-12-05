@@ -1,0 +1,1 @@
+coupled s2 · fibers 646 · spread by class 0.318 / 0.312 · mixing 0.36 · pieces 1 · movement per 100 steps, last 500: 0.0005 0.0004 0.0004 0.0004 0.0004

@@ -1,0 +1,8 @@
+meander-weaken-100-s1 full 60% · between 14% · none 26%
+meander-weaken-120-s1 full 66% · between 15% · none 18%
+meander-weaken-30-s1 full 20% · between 14% · none 66%
+meander-weaken-60-s1 full 39% · between 20% · none 41%
+plain-weaken-100-s1 full 58% · between 6% · none 36%
+plain-weaken-120-s1 full 61% · between 18% · none 21%
+plain-weaken-30-s1 full 39% · between 7% · none 54%
+plain-weaken-60-s1 full 50% · between 6% · none 44%

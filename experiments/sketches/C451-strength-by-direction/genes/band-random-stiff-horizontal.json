@@ -1,0 +1,57 @@
+{
+ "name": "band-random-stiff-horizontal",
+ "from": "C451: C450 band with reaching fibers in random directions; fiber stiffness uniform or by direction",
+ "kinds": 2,
+ "count": 900,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "steps": 3000,
+ "pairs": [
+  {
+   "of": "own",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.5,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  },
+  {
+   "of": "cross",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.5,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  }
+ ],
+ "shape": "bar",
+ "regions": "halves",
+ "fibers": {
+  "stiffness": 30,
+  "breakStrain": 100,
+  "formRate": 0,
+  "formWithin": 0.05,
+  "maxPerCell": 6,
+  "restScale": 1.4,
+  "layout": {
+   "count": 6,
+   "spread": 0.5,
+   "reach": 0.25
+  },
+  "stiffnessByAxis": {
+   "axis": 0.0,
+   "window": 0.5235987755982988,
+   "along": 60,
+   "across": 10
+  }
+ },
+ "bandHalf": 0.35
+}

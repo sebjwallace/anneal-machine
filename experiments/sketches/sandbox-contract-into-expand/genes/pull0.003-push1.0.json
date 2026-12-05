@@ -1,0 +1,80 @@
+{
+ "name": "pull-0.003-push-1.0",
+ "from": "sandbox: C438 three clumps plus a long-reaching pull between orange (contracting) and blue (expanding)",
+ "kinds": 3,
+ "count": 399,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "steps": 3000,
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": -1.0,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  },
+  {
+   "of": [
+    0,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.003,
+     "lo": 0.035,
+     "hi": 0.4
+    }
+   ]
+  }
+ ],
+ "fibers": {
+  "stiffness": 30,
+  "breakStrain": 100,
+  "formRate": 1,
+  "formWithin": 0.05,
+  "maxPerCell": 6,
+  "density": [
+   [
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1
+   ]
+  ]
+ },
+ "layout": "three"
+}

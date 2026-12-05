@@ -1,0 +1,1 @@
+spiral-still s1 · active 6000 of 6000 steps · second stimulus at 0 · distance to gathering centre 0.8515 → 0.8135 · spiral fit {"arms":1,"rings":10,"slope":-0.22,"r2":0.422,"meanAmp":0.661}

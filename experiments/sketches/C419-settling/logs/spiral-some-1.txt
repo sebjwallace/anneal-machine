@@ -1,0 +1,1 @@
+spiral some-settle s1 · settled 0.994 · period 14 · grouping 0.945 · pieces 11 (largest 2806) · share in state 1 0.514

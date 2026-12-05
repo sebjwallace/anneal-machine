@@ -1,0 +1,5 @@
+bar-alternating s1 · fibers 1146 · spread by class 0.593 / 0.592 · mixing 0.066 · pieces 1 · movement per 100 steps, last 500: 0.0017 0.0016 0.0015 0.0014 0.0014
+bar-middle-along s1 · fibers 1142 · spread by class 0.841 / 0.208 · mixing 0.032 · pieces 1 · movement per 100 steps, last 500: 0.0023 0.0022 0.0021 0.002 0.0019
+bar-uniform-across s1 · fibers 1138 · spread by class 0.882 / 0.237 · mixing 0.017 · pieces 1 · movement per 100 steps, last 500: 0.006 0.0058 0.0055 0.0052 0.0049
+disc-all-horizontal s1 · fibers 1111 · spread by class 0.285 / 0.279 · mixing 0.048 · pieces 1 · movement per 100 steps, last 500: 0.0001 0.0001 0.0001 0.0001 0.0001
+disc-halves s1 · fibers 1120 · spread by class 0.267 / 0.243 · mixing 0.048 · pieces 1 · movement per 100 steps, last 500: 0.0001 0 0 0 0

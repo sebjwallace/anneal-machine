@@ -1,0 +1,6 @@
+uniform s2 · steps 4300 · activity after starts stop: 7 of 2000 steps · mean active (last 1000) 0 · density unevenness 0.317 → 0.356
+uniform s1 · steps 4300 · activity after starts stop: 11 of 2000 steps · mean active (last 1000) 0 · density unevenness 0.32 → 0.402
+mixed s2 · steps 4300 · activity after starts stop: 0 of 2000 steps · mean active (last 1000) 0 · density unevenness 0.317 → 0.356
+mixed s1 · steps 4300 · activity after starts stop: 39 of 2000 steps · mean active (last 1000) 0 · density unevenness 0.32 → 0.402
+mixed-move s2 · steps 4300 · activity after starts stop: 13 of 2000 steps · mean active (last 1000) 0 · density unevenness 0.317 → 0.4
+mixed-move s1 · steps 4300 · activity after starts stop: 0 of 2000 steps · mean active (last 1000) 0 · density unevenness 0.32 → 0.368

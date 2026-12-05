@@ -1,0 +1,42 @@
+// C457 · Fibers that weaken: C456's sim; fibers lose strength with their worst stretch (engine fibers.weaken); records strength by layer pair and per frame. node sim-strip.js <arm> <seed>
+// From C456 · Strips that tear: C445's strip sim with fibers that break, recording which fibers break (by layer and direction) and the strain of those left.
+// From C445 · Fold wavelength: C444's strip sim with a fold count (bends along the midline). node sim-strip.js <across-OB-COLS>
+// From C441 · Attracting spine: C440's sim; orange's own attraction varied by gene. node sim.js <base|strong|long|strong-long|very-long>
+// From C440 · Thickness ratio: built on C439's sim; strip.orangeRows sets how many top rows contract. node sim.js <oX-bY>
+// From C439 · Curling by layers: a strip of layers along its length (contracting top, expanding bottom, optional neutral middle), fibered together; watch it bend.
+// See hypothesis.md. node sim.js <arm> → out/<arm>.json, out/frames-<arm>.json
+'use strict';
+const fs = require('fs'), path = require('path');
+const { express } = require('../../../gene-catalogue/engine.js');
+const { makeRandom } = require('./lab/random.js');
+const ARM = process.argv[2], SEED = Number(process.argv[3] || 1), gene = JSON.parse(fs.readFileSync(path.join(__dirname, `genes/${ARM}.json`))), S = gene.strip, N = gene.count;
+let kind = null, col = null, t = 0; const frames = [], turnTrack = [];
+const init = (x, y, k) => { const s = 0.037; col = new Int16Array(N); let i = 0;
+  for (let r = 0; r < S.rows; r++) for (let c = 0; c < S.cols; c++) { x[i] = (c + (r % 2) * 0.5 - S.cols / 2) * s; y[i] = (r - (S.rows - 1) / 2) * s * 0.866; col[i] = c;
+    k[i] = S.layers === 3 ? (r < S.rows / 3 ? 0 : r < 2 * S.rows / 3 ? 2 : 1) : (r < (S.orangeRows ?? S.rows / 2) ? 0 : 1); i++; }
+  kind = Uint8Array.from(k); };
+const turn = (x, y) => { const SEG = 11, cx = new Float64Array(SEG), cy = new Float64Array(SEG), n = new Float64Array(SEG); for (let i = 0; i < N; i++) { const g = Math.min(SEG - 1, Math.floor(col[i] / S.cols * SEG)); cx[g] += x[i]; cy[g] += y[i]; n[g]++; }
+  for (let g = 0; g < SEG; g++) { cx[g] /= n[g]; cy[g] /= n[g]; } let tot = 0, prev = null; for (let g = 1; g < SEG; g++) { const a = Math.atan2(cy[g] - cy[g - 1], cx[g] - cx[g - 1]); if (prev !== null) { let d = a - prev; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; tot += d; } prev = a; } return tot * 180 / Math.PI; };
+let start = null; const brokenTrack = [];
+const weakTrack = [];
+const external = (x, y, fx, fy, u, fibers, strength) => { if (t === 0) start = { rest: new Map(fibers), x: Float64Array.from(x), y: Float64Array.from(y) };
+  if (t % 10 === 0) frames.push([t, Array.from(x, (v, i) => [Math.round(v * 1e4), Math.round(y[i] * 1e4)]), [...fibers.keys()], [...fibers.keys()].map((k) => Math.round(100 * (strength.has(k) ? strength.get(k) : 1)))]); if (t % 250 === 0) { turnTrack.push(+turn(x, y).toFixed(1)); brokenTrack.push(start.rest.size - fibers.size); let w = 0; for (const v of strength.values()) if (v < 0.1) w++; weakTrack.push(w); } t++; };
+const out = express(gene, { kind: 'disc', radius: 3.0 }, makeRandom(44500001 + (SEED - 1) * 1000), { external, noSettle: true, init });
+const X = out.x, Y = out.y, nb = Array.from({ length: N }, () => []); for (let i = 0; i < N; i++) for (let j = i + 1; j < N; j++) if (Math.hypot(X[j] - X[i], Y[j] - Y[i]) < 0.06) { nb[i].push(j); nb[j].push(i); }
+const seen = new Uint8Array(N); let pieces = 0; for (let i = 0; i < N; i++) { if (seen[i]) continue; let n = 0; const q = [i]; seen[i] = 1; while (q.length) { const a = q.pop(); n++; for (const b of nb[a]) if (!seen[b]) { seen[b] = 1; q.push(b); } } if (n >= 10) pieces++; }
+// folds: the midline through segments of 3 columns; turning angles smoothed over 3; a fold is a run of same-sign turning adding up to at least 25 degrees
+const folds = (() => { const SEG = Math.floor(S.cols / 3), cx = new Float64Array(SEG), cy = new Float64Array(SEG), n = new Float64Array(SEG); for (let i = 0; i < N; i++) { const g = Math.min(SEG - 1, Math.floor(col[i] / 3)); cx[g] += X[i]; cy[g] += Y[i]; n[g]++; }
+  for (let g = 0; g < SEG; g++) { cx[g] /= n[g]; cy[g] /= n[g]; } const ang = []; for (let g = 1; g < SEG; g++) ang.push(Math.atan2(cy[g] - cy[g - 1], cx[g] - cx[g - 1])); const tu = []; for (let g = 1; g < ang.length; g++) { let d = ang[g] - ang[g - 1]; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; tu.push(d); }
+  const sm = tu.map((_, k) => (tu[Math.max(0, k - 1)] + tu[k] + tu[Math.min(tu.length - 1, k + 1)]) / 3); let count = 0, run = 0, sign = 0; const list = [];
+  for (const v of sm) { const sg = Math.sign(v); if (sg !== sign) { if (Math.abs(run) * 180 / Math.PI >= 25) { count++; list.push(Math.round(run * 180 / Math.PI)); } run = 0; sign = sg; } run += v; } if (Math.abs(run) * 180 / Math.PI >= 25) { count++; list.push(Math.round(run * 180 / Math.PI)); } return { count, list }; })();
+// which fibers broke: by layer pair (orange-orange, blue-blue, across the layers) and by direction at the start (along the strip: within 45 degrees of horizontal; else across)
+const typ = (i, j) => kind[i] === kind[j] ? (kind[i] === 0 ? 'OO' : 'BB') : 'OB', dirOf = (i, j) => Math.abs(start.y[j] - start.y[i]) <= Math.abs(start.x[j] - start.x[i]) ? 'along' : 'across';
+const total = {}, broke = {}, strain = { OO: [], BB: [], OB: [] }; for (const key of start.rest.keys()) { const i = Math.floor(key / N), j = key - i * N, k = typ(i, j) + '-' + dirOf(i, j); total[k] = (total[k] || 0) + 1; if (!out.bonds.has(key)) broke[k] = (broke[k] || 0) + 1; else { const r = start.rest.get(key); strain[typ(i, j)].push((Math.hypot(X[j] - X[i], Y[j] - Y[i]) - r) / r); } }
+const q = (a, p) => { if (!a.length) return null; const b = [...a].sort((m, n) => m - n); return +b[Math.min(b.length - 1, Math.floor(p * b.length))].toFixed(2); };
+const strainSummary = Object.fromEntries(Object.entries(strain).map(([k, a]) => [k, { min: q(a, 0), median: q(a, 0.5), p95: q(a, 0.95), max: q(a, 0.9999) }]));
+const brokenBy = Object.fromEntries(Object.keys(total).sort().map((k) => [k, `${broke[k] || 0}/${total[k]}`]));
+const sg = { OO: [], BB: [], OB: [] }; for (const key of out.bonds.keys()) { const i = Math.floor(key / N), j = key - i * N; sg[typ(i, j)].push(out.strength.has(key) ? out.strength.get(key) : 1); }
+const strengthBy = Object.fromEntries(Object.entries(sg).map(([k, a]) => [k, { mean: +(a.reduce((m, v) => m + v, 0) / a.length).toFixed(2), under10: a.filter((v) => v < 0.1).length, under50: a.filter((v) => v < 0.5).length, of: a.length }]));
+const res = { arm: ARM, seed: SEED, strengthBy, weakTrack, fibersStart: start.rest.size, fibersEnd: out.bonds.size, brokenBy, brokenTrack, strainSummary, turnEnd: +turn(X, Y).toFixed(1), turnTrack, pieces, folds, kind: Array.from(kind) };
+fs.mkdirSync(path.join(__dirname, 'out'), { recursive: true }); fs.writeFileSync(path.join(__dirname, 'out', `${ARM}-s${SEED}.json`), JSON.stringify(res)); fs.writeFileSync(path.join(__dirname, 'out', `frames-${ARM}-s${SEED}.json`), JSON.stringify(frames));
+console.log(`${ARM} s${SEED} · strength ${JSON.stringify(strengthBy)} · under 10% every 250: ${weakTrack.join(' ')} · strain left ${JSON.stringify(strainSummary)} · folds ${folds.count} [${folds.list.join(' ')}] · total turn ${res.turnEnd}° · pieces ${pieces} · turn every 250 steps: ${turnTrack.join(' ')}`);

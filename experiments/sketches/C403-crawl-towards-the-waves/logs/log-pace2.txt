@@ -1,0 +1,7 @@
+pace2 step 500 mean distance 0.2672
+pace2 step 1000 mean distance 0.2651
+pace2 step 1500 mean distance 0.2577
+pace2 step 2000 mean distance 0.2472
+pace2 step 2500 mean distance 0.237
+pace2 step 3000 mean distance 0.2274
+pace2 · mean distance to pacemaker 0.2792 → 0.2274 (-0.186) · spread 0.182 → 0.1792 · integrity 0.959 → 0.962 · fires per cell 40.1

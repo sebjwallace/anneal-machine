@@ -1,0 +1,7 @@
+one step 500 mean distance 0.2635
+one step 1000 mean distance 0.262
+one step 1500 mean distance 0.2593
+one step 2000 mean distance 0.2593
+one step 2500 mean distance 0.2591
+one step 3000 mean distance 0.259
+one · tissue shift 0.0242 · region shifts relative to tissue 0.0016 0.0028 -0.0046 0.0012 · integrity by region 0.942 0.993 0.992 0.909 → 0.942 0.99 0.995 0.922 · mean distance to pacemaker 0.2792 → 0.259 (-0.072) · spread 0.182 → 0.18 · integrity 0.959 → 0.963 · fires per cell 12.7

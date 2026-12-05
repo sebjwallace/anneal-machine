@@ -1,0 +1,4 @@
+ring-pulsed · core spread over last 2,000 steps 0.175 to 0.184 · every 50 steps (last 400): 0.176 0.184 0.180 0.178 0.176 0.184 0.180 0.178
+strip-pulsed-fast · turn at end -47.6° (range over last 2,000 steps -47.6 to -32.3) · strip centre moved 0.0000 · turn every 250 steps: 0 -3.8 -9.6 -14.8 -19.2 -23.2 -26.6 -29.5 -32.3 -34.8 -37 -39.3 -41.2 -43 -44.8 -46.3
+strip-pulsed · turn at end -32.2° (range over last 2,000 steps -32.5 to -21.6) · strip centre moved 0.0000 · turn every 250 steps: 0 -2.3 -6.1 -9.6 -12.6 -15.4 -17.8 -19.9 -21.7 -23.3 -24.8 -26.2 -27.5 -28.7 -30.1 -31.4
+strip-steady · turn at end -72.8° (range over last 2,000 steps -72.8 to -53.4) · strip centre moved 0.0000 · turn every 250 steps: 0 -10.9 -20.9 -28.7 -35.1 -40.6 -45.4 -49.6 -53.4 -56.7 -59.8 -62.6 -65.2 -67.5 -69.6 -71.5

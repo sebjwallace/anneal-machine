@@ -1,0 +1,1 @@
+short-attend s1 · end: living 3200 · pieces≥20 1 (with own pacemaker 1) · pacemakers 100 · pieces with far-apart pacemakers 1 · track living/pieces/multi 351/1/1 545/1/1 777/1/1 1035/1/1 1355/1/1 1685/1/1 2054/1/1 2475/1/1 2921/1/1 3200/1/1 3200/1/1 3200/1/1

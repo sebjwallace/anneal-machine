@@ -1,0 +1,7 @@
+attrep step 500 mean distance 0.2771
+attrep step 1000 mean distance 0.2757
+attrep step 1500 mean distance 0.2736
+attrep step 2000 mean distance 0.2717
+attrep step 2500 mean distance 0.2698
+attrep step 3000 mean distance 0.2679
+attrep · tissue shift 0.0133 · region shifts relative to tissue -0.0002 0.0015 -0.0017 0.0024 · integrity by region 0.942 0.993 0.992 0.909 → 0.95 0.993 0.997 0.922 · mean distance to pacemaker 0.2792 → 0.2679 (-0.04) · spread 0.182 → 0.1807 · integrity 0.959 → 0.966 · fires per cell 47.2

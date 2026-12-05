@@ -1,0 +1,65 @@
+{
+ "name": "skeleton-from-a-pattern",
+ "from": "C428: C419 (state from wave timing, a push between states, settling) plus a narrow bond between cells in state 1 (C426 Part 2) through the blend AA relationship",
+ "kinds": 1,
+ "count": 3000,
+ "steps": 6000,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "pairs": [
+  {
+   "of": "own",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  }
+ ],
+ "signal": {
+  "touch": 0.049,
+  "rest": [
+   12
+  ],
+  "relay": "all",
+  "respond": [
+   [
+    0
+   ]
+  ],
+  "crawl": 0,
+  "crawlFor": 0,
+  "stateFromPhase": {
+   "rate": 0.05,
+   "pacePeriod": 30
+  },
+  "crawlAfterSettle": {
+   "crawl": 0.1,
+   "crawlFor": 6
+  }
+ },
+ "blend": {
+  "AA": [
+   {
+    "shape": "tri",
+    "a": 0.8,
+    "lo": 0.033,
+    "hi": 0.043
+   }
+  ],
+  "BB": [],
+  "AB": [
+   {
+    "shape": "tri",
+    "a": -0.4,
+    "lo": 0.035,
+    "hi": 0.07
+   }
+  ]
+ }
+}

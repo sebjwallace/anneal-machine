@@ -1,0 +1,7 @@
+held-seek 500 0.4898
+held-seek 1000 0.4907
+held-seek 1500 0.4916
+held-seek 2000 0.4932
+held-seek 2500 0.4936
+held-seek 3000 0.4944
+held-seek · distance to target 0.4876 → 0.4944 (0.014) · migrants within 3 spacings of the target 0 · group spread 2.24 spacings · others moved 1.27 spacings

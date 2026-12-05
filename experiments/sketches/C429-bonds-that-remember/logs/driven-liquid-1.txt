@@ -1,0 +1,1 @@
+driven-liquid s1 · end: living 3200 · set 0 · moved in last 500 steps: set null fluid 0.0326 · outline 0.636 · pieces 1 · neighbours kept per 500 steps  0.875 0.879 0.897 0.883 0.908 0.918 0.91 0.924 0.93 0.935 0.943 · moved  0.0429 0.042 0.0411 0.0378 0.0345 0.0366 0.0355 0.036 0.035 0.0331 0.0326

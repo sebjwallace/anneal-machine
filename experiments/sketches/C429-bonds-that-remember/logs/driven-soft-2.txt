@@ -1,0 +1,1 @@
+driven-soft s2 · end: living 3200 · set 0 · moved in last 500 steps: set null fluid 0.0249 · outline 0.513 · pieces 1 · neighbours kept per 500 steps  0.894 0.928 0.915 0.941 0.932 0.937 0.943 0.945 0.95 0.959 0.967 · moved  0.0368 0.0382 0.0318 0.0332 0.0351 0.0318 0.0298 0.0277 0.0274 0.0255 0.0249

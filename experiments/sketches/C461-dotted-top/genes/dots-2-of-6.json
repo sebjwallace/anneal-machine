@@ -1,0 +1,99 @@
+{
+ "name": "dots-2-of-6",
+ "from": "C461: C460 strip (dense contracting top, 2x sparse expanding bottom, orange fibers want 80%); cap dots: 2 cells every 6 columns; cap cells neutral (no field forces), fibered to their neighbours at their formed length",
+ "kinds": 3,
+ "count": 214,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "steps": 12000,
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": -2.0,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  }
+ ],
+ "fibers": {
+  "stiffness": 30,
+  "breakStrain": 100,
+  "formRate": 0,
+  "formWithin": 0.05,
+  "maxPerCell": 6,
+  "density": [
+   [
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1
+   ]
+  ],
+  "layout": {
+   "count": 6,
+   "spread": 0,
+   "reach": 0.12
+  },
+  "restScaleBy": [
+   [
+    0.8,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1
+   ]
+  ]
+ },
+ "strip": {
+  "rows": 6,
+  "cols": 44,
+  "bottomCols": 22,
+  "bottomSpacing": 2.0,
+  "orangeRows": 3,
+  "layers": 2,
+  "cap": {
+   "period": 6,
+   "width": 2
+  }
+ }
+}

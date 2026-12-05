@@ -1,0 +1,1 @@
+strip-pulsed-fast · turn at end -47.6° (range over last 2,000 steps -47.6 to -32.3) · strip centre moved 0.0000 · turn every 250 steps: 0 -3.8 -9.6 -14.8 -19.2 -23.2 -26.6 -29.5 -32.3 -34.8 -37 -39.3 -41.2 -43 -44.8 -46.3

@@ -1,0 +1,1 @@
+target all-settle s2 · settled 1 · period 30 · grouping 0.95 · pieces 1 (largest 3000) · share in state 1 0.572

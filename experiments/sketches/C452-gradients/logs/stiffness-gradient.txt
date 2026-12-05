@@ -1,0 +1,1 @@
+stiffness-gradient · turn by stretch along the strip (left to right, each 6 columns): -42 -6 3 1 3 5 0 -11 -36 · folds 2 [-83 -74] · total turn -82.8° · pieces 3 · turn every 250 steps: 0 -7.6 -16.3 -24 -30.5 -36.7 -42.3 -47.1 -51.7 -56.2 -60.8 -65.3 -69.2 -72.8 -76.3 -79.4

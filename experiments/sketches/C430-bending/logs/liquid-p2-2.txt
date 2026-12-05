@@ -1,0 +1,1 @@
+liquid-p2 s2 · ends apart (start 1): bent 0.243, released 0.242 · neighbours kept 0.888 · pieces 3 · bonds 0 (formed 0, broken 0)

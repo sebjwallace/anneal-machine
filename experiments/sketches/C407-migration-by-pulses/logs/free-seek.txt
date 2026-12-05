@@ -1,0 +1,7 @@
+free-seek 500 0.5555
+free-seek 1000 0.5491
+free-seek 1500 0.5486
+free-seek 2000 0.5484
+free-seek 2500 0.5483
+free-seek 3000 0.548
+free-seek · distance to target 0.4876 → 0.548 (0.124) · migrants within 3 spacings of the target 0 · group spread 5.69 spacings · others moved 0.73 spacings

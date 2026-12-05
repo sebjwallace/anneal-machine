@@ -1,0 +1,1 @@
+slow s1 · shell over core 1.08 (before squeeze) → 1.079 (end) · aspect 1.018 → squeezed 1.337 → released 1.043 · kept 0.078 · swaps 1774 · shell over core every 250 steps: 0.952 1.038 1.065 1.073 1.07 1.075 1.081 1.081 1.08 1.101 1.106 1.11 1.093 1.085 1.081 1.08 1.08 1.079

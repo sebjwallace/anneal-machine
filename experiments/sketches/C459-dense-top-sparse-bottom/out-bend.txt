@@ -1,0 +1,3 @@
+equal turn between stretches: [-82, -78, -44, 1, 14, -1, -36, -79, -88]
+sparse-bottom-15 turn between stretches: [-54, -71, -56, -16, 12, -35, -52, -61, -77]
+sparse-bottom-20 turn between stretches: [-19, -16, -14, -13, -12, -13, -14, -16, -18]

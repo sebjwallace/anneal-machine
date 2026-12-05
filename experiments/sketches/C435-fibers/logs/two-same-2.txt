@@ -1,0 +1,1 @@
+two-same s2 · fibers 676 · aspect 0.98 → pulled 2.016 → released 2.046 · kept 1.029 · pieces when pulled: 1 [197o/200b] · at end: 2 [113o/127b 86o/73b]

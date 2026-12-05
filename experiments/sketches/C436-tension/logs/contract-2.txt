@@ -1,0 +1,1 @@
+contract s2 · fibers 594 · spread by class 0.225 / 0.214 · mixing 0.488 · pieces 1 · movement per 100 steps, last 500: 0 0 0 0 0

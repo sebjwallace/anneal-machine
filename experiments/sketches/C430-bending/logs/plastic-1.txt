@@ -1,0 +1,1 @@
+plastic s1 · ends apart (start 1): bent 0.819, released 0.829 · neighbours kept 0.946 · pieces 1 · bonds 686 (formed 862, broken 176)

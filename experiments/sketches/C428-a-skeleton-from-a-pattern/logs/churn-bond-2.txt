@@ -1,0 +1,1 @@
+churn-bond s2 · all settled at step 1157 · grouping then 0.928, at end 0.93 · moved since: state 1 0.3645, state 0 0.8477 · period 14 · pieces 4 (largest 2870) · share in state 1 0.504

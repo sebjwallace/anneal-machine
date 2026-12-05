@@ -1,0 +1,1 @@
+coupled-soft s1 · fibers 634 · spread by class 0.32 / 0.338 · mixing 0.415 · pieces 2 · movement per 100 steps, last 500: 0.001 0.0009 0.0009 0.0008 0.0008

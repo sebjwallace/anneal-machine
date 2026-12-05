@@ -1,0 +1,8 @@
+s2 θ2 none · link length now/start: inside 1, boundary 1, elsewhere 1 · moved 0.005 · firing outside region 1 by third 0.18,0.094,0.083 (fires 10256,18960,57879) · links +3 −0
+s1 θ2 none · link length now/start: inside 1, boundary 1, elsewhere 1 · moved 0.005 · firing outside region 1 by third 0.137,0.233,0.199 (fires 13067,8912,13029) · links +12 −0
+s2 θ2 shuffled · link length now/start: inside 1.206, boundary 1.081, elsewhere 1.071 · moved 1.386 · firing outside region 1 by third 0.277,0.532,0.559 (fires 5294,2135,1843) · links +778 −0
+s1 θ2 shuffled · link length now/start: inside 1.209, boundary 1.072, elsewhere 1.077 · moved 1.469 · firing outside region 1 by third 0.315,0.466,0.573 (fires 5877,2412,1635) · links +759 −0
+s1 θ2 learn · link length now/start: inside 0.576, boundary 1.355, elsewhere 0.97 · moved 1.779 · firing outside region 1 by third 0.184,0.157,0.153 (fires 9751,14786,14086) · links +4334 −0
+s2 θ2 learn · link length now/start: inside 0.558, boundary 1.348, elsewhere 0.971 · moved 1.937 · firing outside region 1 by third 0.157,0.139,0.157 (fires 12310,17295,14333) · links +4876 −0
+s1 θ1 learn · link length now/start: inside 0.418, boundary 0.723, elsewhere 0.551 · moved 4.583 · firing outside region 1 by third 0.664,0.645,0.658 (fires 58214,65628,66992) · links +15579 −5
+s2 θ1 learn · link length now/start: inside 0.405, boundary 0.72, elsewhere 0.526 · moved 4.658 · firing outside region 1 by third 0.686,0.688,0.63 (fires 72869,79880,65293) · links +16786 −12

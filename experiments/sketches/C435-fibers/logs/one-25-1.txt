@@ -1,0 +1,1 @@
+one-25 s1 · fibers 354 · aspect 0.964 → pulled 2.166 → released 2.246 · kept 1.066 · pieces when pulled: 2 [143o/154b 53o/43b] · at end: 2 [144o/154b 53o/43b]

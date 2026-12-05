@@ -1,0 +1,1 @@
+after s1 · shell over core 1.105 (before squeeze) → 1.105 (end) · aspect 0.98 → squeezed 1.107 → released 0.986 · kept 0.049 · holding bonds 1143

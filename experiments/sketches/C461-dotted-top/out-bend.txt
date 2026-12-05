@@ -1,0 +1,5 @@
+none turn between stretches: [-52, -31, -36, -37, -34, -22, -39, -30, -41]
+solid turn between stretches: [-16, -16, -13, -12, -12, -12, -14, -15, -15]
+dots-2-of-4 turn between stretches: [-38, -38, -40, -29, -7, -12, -31, -43, -48]
+dots-2-of-6 turn between stretches: [-37, -67, -22, -19, -44, 5, -29, -74, -31]
+dots-2-of-10 turn between stretches: [-44, -31, -31, -35, -44, -38, 9, -58, -28]

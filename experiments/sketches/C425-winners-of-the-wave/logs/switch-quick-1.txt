@@ -1,0 +1,1 @@
+switch-quick s1 · switched 130 · wins 130 · spacing {"mean":0.1161,"cv":0.17} · row alignment 0.352 · clumping 0.157

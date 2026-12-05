@@ -1,0 +1,1 @@
+spiral-crawl s2 · active 6000 of 6000 steps · second stimulus at 0 · distance to gathering centre 0.7349 → 0.2559 · spiral fit null

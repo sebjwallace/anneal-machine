@@ -1,0 +1,1 @@
+soft-p2 s2 · ends apart (start 1): bent 0.249, released 0.249 · neighbours kept 0.907 · pieces 3 · bonds 652 (formed 2109, broken 1457)

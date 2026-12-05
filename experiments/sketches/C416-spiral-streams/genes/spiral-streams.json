@@ -1,0 +1,38 @@
+{
+ "name": "spiral-streams",
+ "from": "C416: C413 type-blind cohesion (one kind), 3,000 cells, with a signal section: one shared channel, crawl towards where each wave came from",
+ "kinds": 1,
+ "count": 3000,
+ "steps": 6000,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "pairs": [
+  {
+   "of": "own",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  }
+ ],
+ "signal": {
+  "touch": 0.049,
+  "rest": [
+   12
+  ],
+  "relay": "all",
+  "respond": [
+   [
+    1
+   ]
+  ],
+  "crawl": 0.1,
+  "crawlFor": 6
+ }
+}

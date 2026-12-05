@@ -1,0 +1,1 @@
+elastic s1 · pull 0.01 · aspect 0.993 → pulled 1.224 → released 1.184 · stretch 0.231 · kept 0.829 · neighbours kept 0.955 · bonds 2141 (formed 2141, broken 0) · pieces 1

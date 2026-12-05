@@ -1,0 +1,4 @@
+pullfib-pushforce-reach-horizontal s1 · fibers 1111 · spread by class 0.341 / 0.337 · mixing 0.066 · pieces 1 · movement per 100 steps, last 500: 0.0001 0.0001 0 0 0
+pullfib-pushforce-reach-random s1 · fibers 1134 · spread by class 0.223 / 0.215 · mixing 0.051 · pieces 1 · movement per 100 steps, last 500: 0 0 0 0 0
+pushfib-pullforce-reach-horizontal s1 · fibers 1111 · spread by class 0.113 / 0.097 · mixing 0.142 · pieces 3 · movement per 100 steps, last 500: 0.0001 0.0001 0.0001 0.0001 0.0001
+pushfib-pullforce-reach-random s1 · fibers 1134 · spread by class 0.171 / 0.18 · mixing 0.191 · pieces 6 · movement per 100 steps, last 500: 0 0 0 0 0

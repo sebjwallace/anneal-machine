@@ -1,0 +1,31 @@
+{
+ "name": "bonds-elastic",
+ "from": "C429: one-kind type-blind cohesion (C416/C418) plus bonds to specific partners (engine bonds section)",
+ "kinds": 1,
+ "count": 800,
+ "steps": 3400,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "pairs": [
+  {
+   "of": "own",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  }
+ ],
+ "bonds": {
+  "stiffness": 30,
+  "breakStrain": 100,
+  "formRate": 0.05,
+  "formWithin": 0.045,
+  "maxPerCell": 6
+ }
+}

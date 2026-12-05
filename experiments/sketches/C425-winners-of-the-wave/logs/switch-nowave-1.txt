@@ -1,0 +1,1 @@
+switch-nowave s1 · switched 106 · wins 106 · spacing {"mean":0.1205,"cv":0.209} · row alignment 0.276 · clumping 0.157

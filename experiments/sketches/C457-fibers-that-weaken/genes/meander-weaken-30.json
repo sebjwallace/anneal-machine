@@ -1,0 +1,75 @@
+{
+ "name": "meander-weaken-30",
+ "from": "C456: C445 meander strip (half the fibers reaching across), 6 x 88; fibers weaken with their worst stretch so far, half strength near 0.3 (logistic, width 0.06); never break; no new fibers",
+ "kinds": 2,
+ "count": 528,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "steps": 4000,
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": -2.0,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  }
+ ],
+ "fibers": {
+  "stiffness": 30,
+  "breakStrain": 100,
+  "formRate": 0,
+  "formWithin": 0.05,
+  "maxPerCell": 6,
+  "density": [
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "layout": {
+   "count": 6,
+   "spread": 0.5,
+   "reach": 0.25,
+   "axis": 1.5707963267948966,
+   "window": 0.3490658503988659
+  },
+  "weaken": {
+   "at": 0.3,
+   "width": 0.06
+  }
+ },
+ "strip": {
+  "rows": 6,
+  "cols": 88,
+  "layers": 2,
+  "orangeRows": 3
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "name": "spiral-medium",
+ "from": "C413: type-blind cohesion (C408's paradigm in the catalogue's units) with a signal section (proposed engine extension)",
+ "kinds": 2,
+ "count": 1500,
+ "steps": 4000,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "pairs": [
+  {
+   "of": "own",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": "cross",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  }
+ ],
+ "signal": {
+  "touch": 0.049,
+  "rest": [
+   8,
+   8
+  ],
+  "start": [
+   0.0001,
+   0.0001
+  ],
+  "startsUntil": 2000,
+  "relay": "all",
+  "respond": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "crawl": 0.25,
+  "crawlFor": 10
+ }
+}

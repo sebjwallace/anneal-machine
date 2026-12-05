@@ -1,0 +1,1 @@
+nogrip s3 · shell over core 1.143 (before squeeze) → 1.137 (end) · aspect 1.004 → squeezed 1.255 → released 1.021 · kept 0.069 · swaps 0 · shell over core every 250 steps: 1.044 1.121 1.143 1.144 1.144 1.143 1.143 1.143 1.143 1.142 1.141 1.142 1.142 1.141 1.138 1.138 1.138 1.137

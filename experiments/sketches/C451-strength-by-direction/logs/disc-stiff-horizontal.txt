@@ -1,0 +1,1 @@
+disc-stiff-horizontal s1 · knots 1 (sizes 400) · gaps between knots  · fibers 1163 · spread by class 0.31 / 0.302 · mixing 0.043 · pieces 1 · movement per 100 steps, last 500: 0.0009 0.0008 0.0008 0.0008 0.0008

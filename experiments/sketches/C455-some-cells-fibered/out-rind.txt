@@ -1,0 +1,21 @@
+A2-half-scattered 1 fibered/free radius in mixed pieces [1.49] free cells in mixed pieces 55 of 200
+A2-half-scattered 2 fibered/free radius in mixed pieces [1.25] free cells in mixed pieces 53 of 200
+A2-half-scattered 3 fibered/free radius in mixed pieces [1.27] free cells in mixed pieces 60 of 200
+A3-quarter-scattered 1 fibered/free radius in mixed pieces [1.18] free cells in mixed pieces 30 of 300
+A3-quarter-scattered 2 fibered/free radius in mixed pieces [1.02, 1.8, 0.83] free cells in mixed pieces 19 of 300
+A3-quarter-scattered 3 fibered/free radius in mixed pieces [1.13, 1.23] free cells in mixed pieces 61 of 300
+A5-half-scattered-grain 1 fibered/free radius in mixed pieces [1.34, 0.88] free cells in mixed pieces 58 of 200
+A5-half-scattered-grain 2 fibered/free radius in mixed pieces [1.24, 0.67, 0.81, 0.53, 0.79, 1.05] free cells in mixed pieces 32 of 200
+A5-half-scattered-grain 3 fibered/free radius in mixed pieces [0.91, 1.05, 0.9, 0.97, 0.91] free cells in mixed pieces 48 of 200
+B2-half-scattered 1 fibered/free radius in mixed pieces [1.89, 1.61, 1.69, 1.68, 1.83, 1.87, 1.92] free cells in mixed pieces 200 of 200
+B2-half-scattered 2 fibered/free radius in mixed pieces [1.76, 1.5, 1.78, 1.87, 1.82, 1.89, 1.97] free cells in mixed pieces 199 of 200
+B2-half-scattered 3 fibered/free radius in mixed pieces [1.9, 1.76, 1.81, 1.83, 1.87, 1.57, 1.43] free cells in mixed pieces 200 of 200
+B3-quarter-scattered 1 fibered/free radius in mixed pieces [1.71, 1.7, 1.62, 1.66, 1.68, 1.92] free cells in mixed pieces 300 of 300
+B3-quarter-scattered 2 fibered/free radius in mixed pieces [1.55, 1.8, 1.81, 1.86, 1.89, 1.82] free cells in mixed pieces 298 of 300
+B3-quarter-scattered 3 fibered/free radius in mixed pieces [1.73, 1.83, 1.64, 1.5, 1.84, 1.69] free cells in mixed pieces 300 of 300
+B4-half-bunched 1 fibered/free radius in mixed pieces [1.77, 1.94, 1.72] free cells in mixed pieces 112 of 200
+B4-half-bunched 2 fibered/free radius in mixed pieces [1.54, 1.88, 2.02] free cells in mixed pieces 200 of 200
+B4-half-bunched 3 fibered/free radius in mixed pieces [1.75, 1.5, 1.64] free cells in mixed pieces 110 of 200
+B5-half-scattered-grain 1 fibered/free radius in mixed pieces [1.69, 1.92, 2.01] free cells in mixed pieces 200 of 200
+B5-half-scattered-grain 2 fibered/free radius in mixed pieces [1.8, 1.7, 1.76, 1.7] free cells in mixed pieces 200 of 200
+B5-half-scattered-grain 3 fibered/free radius in mixed pieces [1.74, 1.93, 1.84] free cells in mixed pieces 200 of 200

@@ -1,0 +1,1 @@
+two-cross s1 · fibers 729 · aspect 0.965 → pulled 2.097 → released 2.004 · kept 0.918 · pieces when pulled: 2 [161o/161b 39o/38b] · at end: 1 [200o/200b]

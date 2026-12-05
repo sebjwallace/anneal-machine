@@ -1,0 +1,6 @@
+all s1 · first 500 steps: 234 pacemakers, 1 pieces ≥20 · end: 5 pieces ≥20 (16 ≥5), 4 with their own pacemaker, 50 pacemaker cells · track 1/1 4/4 3/3 3/3 3/3 4/4 5/5 6/6 5/5 6/6 4/4 5/4
+all s2 · first 500 steps: 247 pacemakers, 2 pieces ≥20 · end: 6 pieces ≥20 (13 ≥5), 6 with their own pacemaker, 78 pacemaker cells · track 2/2 5/5 4/4 5/5 5/5 6/6 6/6 5/5 6/6 6/6 6/6 6/6
+half s1 · first 500 steps: 238 pacemakers, 1 pieces ≥20 · end: 7 pieces ≥20 (38 ≥5), 7 with their own pacemaker, 58 pacemaker cells · track 1/1 2/2 3/3 2/2 2/2 3/3 3/3 3/3 4/4 5/5 7/7 7/7
+half s2 · first 500 steps: 249 pacemakers, 1 pieces ≥20 · end: 9 pieces ≥20 (14 ≥5), 9 with their own pacemaker, 83 pacemaker cells · track 1/1 4/4 7/7 4/4 4/4 4/4 6/6 7/7 7/7 7/7 9/9 9/9
+none s1 · first 500 steps: 238 pacemakers, 1 pieces ≥20 · end: 21 pieces ≥20 (37 ≥5), 21 with their own pacemaker, 98 pacemaker cells · track 1/1 6/6 8/8 11/10 14/14 15/15 17/17 16/16 19/19 19/19 19/19 21/21
+none s2 · first 500 steps: 256 pacemakers, 2 pieces ≥20 · end: 24 pieces ≥20 (29 ≥5), 24 with their own pacemaker, 104 pacemaker cells · track 2/2 5/5 8/8 11/11 13/12 14/14 18/17 17/16 20/20 19/18 21/21 24/24

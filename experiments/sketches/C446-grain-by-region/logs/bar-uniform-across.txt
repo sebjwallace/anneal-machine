@@ -1,0 +1,1 @@
+bar-uniform-across s1 · fibers 1138 · spread by class 0.882 / 0.237 · mixing 0.017 · pieces 1 · movement per 100 steps, last 500: 0.006 0.0058 0.0055 0.0052 0.0049

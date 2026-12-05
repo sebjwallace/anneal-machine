@@ -1,0 +1,1 @@
+chain s1 · fibers 0 · spread by class 0.24 / 0.251 / 0.24 · mixing 0.5 · pieces 1 · movement per 100 steps, last 500: 0.0011 0.0008 0.0008 0.0009 0.001

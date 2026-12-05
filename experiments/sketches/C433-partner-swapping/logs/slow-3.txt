@@ -1,0 +1,1 @@
+slow s3 · shell over core 1.083 (before squeeze) → 1.096 (end) · aspect 1.079 → squeezed 1.402 → released 1.124 · kept 0.138 · swaps 1883 · shell over core every 250 steps: 0.943 1.032 1.051 1.071 1.078 1.082 1.082 1.083 1.083 1.079 1.079 1.08 1.087 1.092 1.095 1.096 1.096 1.096

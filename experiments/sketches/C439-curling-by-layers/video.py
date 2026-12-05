@@ -1,0 +1,22 @@
+# C439 · Video (15 fps, one frame per 10 steps): the six 4,000-step arms (3 × 2); orange contracting, blue expanding, grey neutral; fibers as faint lines. python3 video.py
+# python3 video.py long → the 12,000-step thin strip alone (one frame per 40 steps)
+import json, sys, subprocess, os
+from PIL import Image, ImageDraw, ImageFont
+LONG = len(sys.argv) > 1
+A = [('two-x8-thin-12000', 'thin strip, push x8, 12,000 steps')] if LONG else [('two-x1', '2 layers, push x1'), ('two-x4', '2 layers, push x4'), ('two-x8', '2 layers, push x8'), ('three-x4', '3 layers (grey neutral middle), push x4'), ('two-x4-long', 'longer strip, push x4'), ('two-x4-thin', 'thinner, longer strip, push x4')]
+R = {a: json.load(open(f'out/{a}.json')) for a, _ in A}; FR = {a: json.load(open(f'out/frames-{a}.json')) for a, _ in A}
+COLS = 1 if LONG else 3; ROWS = 1 if LONG else 2; W, H = (720, 620) if LONG else (520, 440); sc = W / 2.8
+COL = [(255, 150, 60), (80, 150, 240), (185, 185, 195)]; LC = [(130, 80, 45), (50, 85, 140), (100, 100, 108)]
+F = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 15); Fb = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 18)
+name = 'video-curling-by-layers' + ('-long' if LONG else ''); p = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{COLS*W}x{ROWS*H+44}', '-r', '15', '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', name + '.part.mp4'], stdin=subprocess.PIPE)
+for f in range(0, len(FR[A[0][0]]), 8 if LONG else 2):
+  t = FR[A[0][0]][f][0]; im = Image.new('RGB', (COLS * W, ROWS * H + 44), (8, 8, 12)); d = ImageDraw.Draw(im); d.text((12, 12), f"C439 curling by layers · step {t} · orange contracts, blue expands", fill=(235, 235, 235), font=Fb)
+  for k, (a, lab) in enumerate(A):
+    ox, oy = (k % COLS) * W, 44 + (k // COLS) * H; tt, cells, fib = FR[a][f]; N = len(cells); kd = R[a]['kind']
+    d.rectangle([ox, oy, ox + W - 1, oy + H - 1], outline=(40, 40, 50)); d.text((ox + 8, oy + 6), lab, fill=(220, 220, 220), font=F)
+    P = [(ox + W / 2 + c[0] / 1e4 * sc, oy + H / 2 + c[1] / 1e4 * sc) for c in cells]
+    for key in fib: i, j = divmod(key, N); d.line([P[i], P[j]], fill=LC[kd[i]] if kd[i] == kd[j] else (90, 90, 98), width=1)
+    for (X, Y), kk in zip(P, kd): d.ellipse([X - 2.6, Y - 2.6, X + 2.6, Y + 2.6], fill=COL[kk])
+  p.stdin.write(im.tobytes())
+p.stdin.close(); p.wait()
+if p.returncode == 0: os.replace(name + '.part.mp4', name + '.mp4'); print('ok', name)

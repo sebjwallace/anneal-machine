@@ -1,0 +1,1 @@
+fast-slow s1 · own-firing by the fast kind (last 1,000 steps) 1 · centre distance (start 1) 0.351 · mixing 0.05 · track 1580:54@0.913 1480:0@0.821 1375:0@0.731 1331:0@0.648 1287:0@0.579 1282:0@0.519 1286:0@0.468 1317:0@0.423 1437:0@0.384 1426:0@0.351

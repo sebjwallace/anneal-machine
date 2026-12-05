@@ -1,0 +1,8 @@
+spiral all-settle s1 · settled 1 · period 32 · grouping 0.993 · pieces 2 (largest 2976) · share in state 1 0.515
+spiral all-settle s2 · settled 1 · period 14 · grouping 0.988 · pieces 5 (largest 2070) · share in state 1 0.529
+spiral some-settle s1 · settled 0.994 · period 14 · grouping 0.945 · pieces 11 (largest 2806) · share in state 1 0.514
+spiral some-settle s2 · settled 0.99 · period 16 · grouping 0.956 · pieces 15 (largest 2765) · share in state 1 0.508
+target all-settle s1 · settled 1 · period 30 · grouping 0.951 · pieces 1 (largest 3000) · share in state 1 0.462
+target all-settle s2 · settled 1 · period 30 · grouping 0.95 · pieces 1 (largest 3000) · share in state 1 0.572
+target some-settle s1 · settled 1 · period 30 · grouping 0.533 · pieces 1 (largest 3000) · share in state 1 0.502
+target some-settle s2 · settled 1 · period 30 · grouping 0.52 · pieces 1 (largest 3000) · share in state 1 0.492

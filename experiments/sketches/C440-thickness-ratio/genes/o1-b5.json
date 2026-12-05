@@ -1,0 +1,64 @@
+{
+ "name": "thickness-o1-b5",
+ "from": "C440: C439 two-layer strip, push x8, orange (contracting) and blue (expanding) rows varied",
+ "kinds": 2,
+ "count": 264,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "steps": 4000,
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": -2.0,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  }
+ ],
+ "fibers": {
+  "stiffness": 30,
+  "breakStrain": 100,
+  "formRate": 1,
+  "formWithin": 0.05,
+  "maxPerCell": 6,
+  "density": [
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ]
+ },
+ "strip": {
+  "rows": 6,
+  "cols": 44,
+  "layers": 2,
+  "orangeRows": 1
+ }
+}

@@ -1,0 +1,1 @@
+n900-reach40 s1 · knots 8 (sizes 132 145 156 13 155 16 164 113) · gaps between knots 0.277 0.26 0.15 0.158 0.194 0.17 0.325 · fibers 2556 · spread by class 0.235 / 0.235 · mixing 0.022 · pieces 8 · movement per 100 steps, last 500: 0.0021 0.0019 0.0018 0.0016 0.0014

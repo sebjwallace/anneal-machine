@@ -1,0 +1,74 @@
+{
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "steps": 3000,
+ "kinds": 2,
+ "count": 400,
+ "pairs": [
+  {
+   "of": "own",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": -0.25,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  },
+  {
+   "of": "cross",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": -0.25,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  }
+ ],
+ "fibers": {
+  "stiffness": 30,
+  "stiffnessBy": [
+   [
+    30,
+    30
+   ],
+   [
+    30,
+    30
+   ]
+  ],
+  "breakStrain": 100,
+  "formRate": 0,
+  "formWithin": 0.05,
+  "maxPerCell": 6,
+  "density": [
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "layout": {
+   "count": 6,
+   "spread": 0.5,
+   "reach": 0.25,
+   "window": 0.3490658503988659,
+   "axisBy": [
+    1.5707963267948966,
+    0.0
+   ]
+  }
+ },
+ "name": "bar-alternating",
+ "from": "C446: a swelling sheet (C436 expanding cells) with fiber grain differing by region (regions are kinds; engine layout axisBy)",
+ "shape": "bar",
+ "regions": "sixths"
+}

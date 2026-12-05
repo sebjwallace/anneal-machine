@@ -1,0 +1,1 @@
+plastic s1 · pull 0.01 · aspect 0.992 → pulled 1.224 → released 1.208 · stretch 0.233 · kept 0.931 · neighbours kept 0.945 · bonds 2126 (formed 2533, broken 407) · pieces 1

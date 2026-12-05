@@ -1,0 +1,8 @@
+field g 0.02 s2 · organs 400 in 2569 steps · median divergence (last 200) 166.58° · last 8: 75.8 169.3 106.3 179.9 76.2 167.0 75.3 179.0
+field g 0.02 s1 · organs 400 in 2569 steps · median divergence (last 200) 166.91° · last 8: 73.3 178.5 105.0 171.5 74.7 176.1 106.4 174.8
+field g 0.005 s2 · organs 400 in 10066 steps · median divergence (last 200) 167.48° · last 8: 74.8 172.0 103.1 173.9 76.3 170.4 102.9 175.6
+field g 0.005 s1 · organs 400 in 10065 steps · median divergence (last 200) 169.23° · last 8: 109.1 170.5 76.4 178.8 108.1 172.8 75.9 175.7
+field g 0.002 s1 · organs 400 in 25072 steps · median divergence (last 200) 167.8° · last 8: 103.0 175.4 75.9 169.8 105.0 177.2 74.7 170.8
+field g 0.002 s2 · organs 400 in 25071 steps · median divergence (last 200) 167.34° · last 8: 104.1 170.7 79.4 172.0 103.7 170.9 78.4 171.4
+pulses g 0.005 s1 · organs 400 in 1512 steps · median divergence (last 200) 2.37° · last 8: 3.4 3.7 0.6 7.0 3.0 0.7 3.3 1.2
+pulses g 0.005 s2 · organs 400 in 1511 steps · median divergence (last 200) 2.31° · last 8: 3.8 2.5 3.0 2.4 3.8 2.0 3.2 3.1

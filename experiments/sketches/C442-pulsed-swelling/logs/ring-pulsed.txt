@@ -1,0 +1,1 @@
+ring-pulsed · core spread over last 2,000 steps 0.175 to 0.184 · every 50 steps (last 400): 0.176 0.184 0.180 0.178 0.176 0.184 0.180 0.178

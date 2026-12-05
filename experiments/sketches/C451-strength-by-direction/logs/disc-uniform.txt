@@ -1,0 +1,1 @@
+disc-uniform s1 · knots 1 (sizes 400) · gaps between knots  · fibers 1163 · spread by class 0.268 / 0.26 · mixing 0.042 · pieces 1 · movement per 100 steps, last 500: 0 0 0 0 0

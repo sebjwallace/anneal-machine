@@ -1,0 +1,1 @@
+driven-plastic s1 · end: living 3200 · set 0 · moved in last 500 steps: set null fluid 0.038 · outline 0.46 · pieces 1 · neighbours kept per 500 steps  0.902 0.89 0.927 0.931 0.925 0.936 0.949 0.94 0.949 0.959 0.961 · moved  0.0595 0.0545 0.0498 0.0448 0.0436 0.0419 0.0407 0.0392 0.04 0.0389 0.038

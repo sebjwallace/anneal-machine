@@ -1,0 +1,1 @@
+soft s2 · ends apart (start 1): bent 0.818, released 0.821 · neighbours kept 0.934 · pieces 1 · bonds 689 (formed 1863, broken 1174)

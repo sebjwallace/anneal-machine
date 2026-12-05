@@ -1,0 +1,8 @@
+own s1 · sorting 0.034 → 0.303 (track 0.034 0.071 0.106 0.136 0.163 0.197 0.231 0.264) · clumps per type 23/23/20 → 13/16/12 · pieces 1
+own s2 · sorting -0.002 → 0.423 (track -0.002 0.064 0.091 0.112 0.176 0.235 0.313 0.359) · clumps per type 16/20/18 → 8/12/10 · pieces 1
+all s1 · sorting 0.034 → 0.831 (track 0.034 0.031 0.065 0.118 0.192 0.343 0.652 0.781) · clumps per type 23/23/20 → 1/1/1 · pieces 1
+all s2 · sorting -0.002 → 0.847 (track -0.002 0.024 0.049 0.096 0.235 0.505 0.702 0.812) · clumps per type 16/20/18 → 1/1/2 · pieces 1
+scrambled s1 · sorting 0.034 → 0.058 (track 0.034 -0.003 0.016 0.029 0.068 0.011 0.035 0.042) · clumps per type 23/23/20 → 17/18/16 · pieces 19
+scrambled s2 · sorting -0.002 → 0.104 (track -0.002 0.006 0.011 0.018 0.014 0.037 0.047 0.081) · clumps per type 16/20/18 → 12/17/22 · pieces 24
+none s1 · sorting 0.034 → 0.033 (track 0.034 0.034 0.034 0.035 0.032 0.033 0.033 0.033) · clumps per type 23/23/20 → 23/24/21 · pieces 1
+none s2 · sorting -0.002 → 0 (track -0.002 -0.002 -0.002 -0.002 -0.003 0 0 0) · clumps per type 16/20/18 → 16/20/17 · pieces 1

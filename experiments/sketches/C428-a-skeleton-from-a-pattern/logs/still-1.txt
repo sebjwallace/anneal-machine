@@ -1,0 +1,1 @@
+still s1 · all settled at step 958 · grouping then 0.976, at end 0.993 · moved since: state 1 0.0301, state 0 0.0297 · period 32 · pieces 2 (largest 2976) · share in state 1 0.515

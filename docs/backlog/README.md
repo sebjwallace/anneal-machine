@@ -46,6 +46,22 @@ and competition up and down the levels: [cooperation and nested basins](../theor
 | [B-108](B-108-activity-shapes-tissue.md) | Tissue: activity shapes development | open |
 | [B-109](B-109-borders-that-insulate.md) | Tissue: borders that keep modules apart | open |
 | [B-110](B-110-scaffold-first.md) | Tissue: scaffold first, cells second | open |
+| [B-111](B-111-waves-on-the-tissue.md) | Activity on tissue: waves on the settled tissue | open |
+| [B-112](B-112-cells-that-fire-together-stick.md) | Activity on tissue: cells that fire together stick together | open |
+| [B-113](B-113-activity-changes-cell-type.md) | Activity on tissue: activity changes cell type | open |
+| [B-114](B-114-busy-grow-quiet-die.md) | Activity on tissue: busy cells grow, quiet cells die | open |
+| [B-115](B-115-healing-by-activity.md) | Activity on tissue: healing | open |
+| [B-116](B-116-crawl-towards-the-waves.md) | Activity on tissue: cells crawl towards the source of the waves | open |
+| [B-117](B-117-waves-set-an-axis.md) | Activity on tissue: waves set an axis, the tissue stretches along it | open |
+| [B-118](B-118-territories-from-rhythms.md) | Activity on tissue: territories from competing rhythms | open |
+| [B-119](B-119-activity-changes-type-then-sorting.md) | Activity on tissue: activity changes type, type changes stickiness | open |
+| [B-120](B-120-pulses-instead-of-charges.md) | Pulses instead of charges: a new paradigm | open |
+| [B-121](B-121-patterns-from-nature.md) | Patterns seen in nature | open |
+| [B-122](B-122-ideas-from-the-pulse-run.md) | Ideas from the pulse and pattern run (C401 to C425) | open |
+| [B-123](B-123-primitives-for-natures-patterns.md) | Primitives for nature's patterns: a set spacing, growth at an edge, setting | open (setting: C426, C427) |
+| [B-124](B-124-bonds-that-learn.md) | Bonds that learn: bonds strengthened by firing together, mechanics shaped by activity | open (C429 added per-pair bonds to the engine) |
+| [B-125](B-125-the-bond-medium.md) | The bond medium, now fibers added to the particle world | open (C432 to C461) |
+| [B-126](B-126-ideas-after-the-fiber-run.md) | Ideas after the fiber run: grain from pulses, labyrinth folds, growing folds, plasticity, repair, one-way forces, grip | open |
 | [B-83](B-83-reciprocity-and-range.md) | Reciprocity with range: lopsided, ranged relationships | open |
 | [B-82](B-82-memory.md) | Memory: bonds that strengthen with time together | open |
 | [B-81](B-81-state.md) | State: relationships that depend on a particle's inner state | open (C364: lateral inhibition, salt-and-pepper spacing) |

@@ -1,0 +1,4 @@
+unsorted s1 · sorting after stage 1 -0.014 · stage 2 activity after starts stop 2000 of 2000 · mean active last 1000 89.6
+unsorted s2 · sorting after stage 1 0.02 · stage 2 activity after starts stop 44 of 2000 · mean active last 1000 0
+sorted s1 · sorting after stage 1 0.872 · stage 2 activity after starts stop 10 of 2000 · mean active last 1000 0
+sorted s2 · sorting after stage 1 0.887 · stage 2 activity after starts stop 0 of 2000 · mean active last 1000 0

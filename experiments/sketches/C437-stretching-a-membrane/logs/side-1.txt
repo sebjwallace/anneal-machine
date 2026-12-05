@@ -1,0 +1,1 @@
+side s1 · orange fibers stretched to 0.915 of their length · orange pieces 1 · fibers 1130 · spread by class 0.189 / 0.258 · mixing 0.04 · pieces 1 · movement per 100 steps, last 500: 0.0001 0.0001 0.0001 0.0001 0

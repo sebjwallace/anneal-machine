@@ -1,0 +1,1 @@
+long-attend s1 · end: living 597 · pieces≥20 1 (with own pacemaker 1) · pacemakers 6 · pieces with far-apart pacemakers 1 · track living/pieces/multi 233/1/1 234/1/0 269/1/0 301/1/1 337/1/1 375/1/1 415/1/1 419/1/1 463/1/1 505/1/1 548/1/1 597/1/1

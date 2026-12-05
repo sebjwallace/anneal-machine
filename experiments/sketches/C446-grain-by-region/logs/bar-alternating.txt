@@ -1,0 +1,1 @@
+bar-alternating s1 · fibers 1146 · spread by class 0.593 / 0.592 · mixing 0.066 · pieces 1 · movement per 100 steps, last 500: 0.0017 0.0016 0.0015 0.0014 0.0014

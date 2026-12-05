@@ -1,0 +1,1 @@
+spiral s1 · period 14 · grouping 0.922 · pieces 1 (largest 2999) · share in state 1 0.552

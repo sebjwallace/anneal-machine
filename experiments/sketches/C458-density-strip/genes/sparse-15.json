@@ -1,0 +1,71 @@
+{
+ "name": "sparse-15",
+ "from": "C458: C443/C456 plain strip (orange contracting, attraction reaching 0.1; blue expanding); top spaced 1.5x, fibers hold that spacing",
+ "kinds": 2,
+ "count": 219,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "steps": 12000,
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": -2.0,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  }
+ ],
+ "fibers": {
+  "stiffness": 30,
+  "breakStrain": 100,
+  "formRate": 0,
+  "formWithin": 0.05,
+  "maxPerCell": 6,
+  "density": [
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "layout": {
+   "count": 6,
+   "spread": 0,
+   "reach": 0.12
+  }
+ },
+ "strip": {
+  "rows": 6,
+  "cols": 44,
+  "topCols": 29,
+  "topSpacing": 1.5,
+  "orangeRows": 3,
+  "layers": 2
+ }
+}

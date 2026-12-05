@@ -1,0 +1,63 @@
+{
+ "name": "layers2-push1.0-6x66",
+ "from": "C439: a strip of layers along its length: contracting (orange) on one face, expanding (blue) on the other, optional neutral (grey) between",
+ "kinds": 2,
+ "count": 396,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "steps": 4000,
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": -1.0,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  }
+ ],
+ "fibers": {
+  "stiffness": 30,
+  "breakStrain": 100,
+  "formRate": 1,
+  "formWithin": 0.05,
+  "maxPerCell": 6,
+  "density": [
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ]
+ },
+ "strip": {
+  "rows": 6,
+  "cols": 66,
+  "layers": 2
+ }
+}

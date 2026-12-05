@@ -1,0 +1,8 @@
+elastic s1 · pull 0.01 · aspect 0.993 → pulled 1.224 → released 1.184 · stretch 0.231 · kept 0.829 · neighbours kept 0.955 · bonds 2141 (formed 2141, broken 0) · pieces 1
+elastic s2 · pull 0.01 · aspect 0.972 → pulled 1.191 → released 1.147 · stretch 0.219 · kept 0.799 · neighbours kept 0.958 · bonds 2140 (formed 2140, broken 0) · pieces 1
+liquid s1 · pull 0.01 · aspect 0.992 → pulled 1.243 → released 1.265 · stretch 0.251 · kept 1.088 · neighbours kept 0.832 · bonds 0 (formed 0, broken 0) · pieces 1
+liquid s2 · pull 0.01 · aspect 0.972 → pulled 1.209 → released 1.21 · stretch 0.237 · kept 1.005 · neighbours kept 0.863 · bonds 0 (formed 0, broken 0) · pieces 1
+plastic s1 · pull 0.01 · aspect 0.992 → pulled 1.224 → released 1.208 · stretch 0.233 · kept 0.931 · neighbours kept 0.945 · bonds 2126 (formed 2533, broken 407) · pieces 1
+plastic s2 · pull 0.01 · aspect 0.974 → pulled 1.199 → released 1.185 · stretch 0.225 · kept 0.937 · neighbours kept 0.947 · bonds 2139 (formed 2487, broken 348) · pieces 1
+soft s1 · pull 0.01 · aspect 0.991 → pulled 1.236 → released 1.253 · stretch 0.244 · kept 1.069 · neighbours kept 0.89 · bonds 2135 (formed 6087, broken 3952) · pieces 1
+soft s2 · pull 0.01 · aspect 0.973 → pulled 1.202 → released 1.199 · stretch 0.229 · kept 0.989 · neighbours kept 0.894 · bonds 2142 (formed 5868, broken 3726) · pieces 1

@@ -1,0 +1,1 @@
+soft s1 · pull 0.01 · aspect 0.991 → pulled 1.236 → released 1.253 · stretch 0.244 · kept 1.069 · neighbours kept 0.89 · bonds 2135 (formed 6087, broken 3952) · pieces 1

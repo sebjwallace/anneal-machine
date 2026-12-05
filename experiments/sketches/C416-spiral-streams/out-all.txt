@@ -1,0 +1,6 @@
+spiral-still s1 · active 6000 of 6000 steps · second stimulus at 0 · distance to gathering centre 0.8515 → 0.8135 · spiral fit {"arms":1,"rings":10,"slope":-0.22,"r2":0.422,"meanAmp":0.661}
+spiral-still s2 · active 6000 of 6000 steps · second stimulus at 0 · distance to gathering centre 0.9661 → 0.9316 · spiral fit {"arms":1,"rings":12,"slope":0.02,"r2":0.015,"meanAmp":0.703}
+spiral-crawl s1 · active 6000 of 6000 steps · second stimulus at 0 · distance to gathering centre 0.7254 → 0.2568 · spiral fit null
+spiral-crawl s2 · active 6000 of 6000 steps · second stimulus at 0 · distance to gathering centre 0.7349 → 0.2559 · spiral fit null
+target-crawl s1 · active 3660 of 6000 steps · second stimulus at -1 · distance to gathering centre 0.6937 → 0.2927 · spiral fit {"arms":2,"rings":3,"slope":-0.48,"r2":0.099,"meanAmp":0.089}
+target-crawl s2 · active 3631 of 6000 steps · second stimulus at -1 · distance to gathering centre 0.6938 → 0.2934 · spiral fit {"arms":1,"rings":4,"slope":1.84,"r2":0.894,"meanAmp":0.106}

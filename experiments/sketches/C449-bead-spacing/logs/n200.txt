@@ -1,0 +1,1 @@
+n200 s1 · knots 1 (sizes 200) · gaps between knots  · fibers 569 · spread by class 0.159 / 0.168 · mixing 0.044 · pieces 1 · movement per 100 steps, last 500: 0.0013 0.0009 0.0004 0.0003 0.0003

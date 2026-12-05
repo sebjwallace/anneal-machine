@@ -1,0 +1,1 @@
+set6 s1 · end: living 299 · set 299 · moved in last 500 steps: set 0 fluid null · outline 0 · pieces 5 · track 292/277 o0.41 mnull:null | 299/299 o0 m0.0079:null | 299/299 o0 m0.0006:null | 299/299 o0 m0:null | 299/299 o0 m0:null | 299/299 o0 m0:null | 299/299 o0 m0:null | 299/299 o0 m0:null | 299/299 o0 m0:null | 299/299 o0 m0:null | 299/299 o0 m0:null | 299/299 o0 m0:null

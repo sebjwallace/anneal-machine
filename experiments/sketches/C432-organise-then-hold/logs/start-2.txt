@@ -1,0 +1,1 @@
+start s2 · shell over core 1.016 (before squeeze) → 1.016 (end) · aspect 0.995 → squeezed 1.238 → released 1.002 · kept 0.029 · holding bonds 1154

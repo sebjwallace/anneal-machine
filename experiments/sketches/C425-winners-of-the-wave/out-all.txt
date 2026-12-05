@@ -1,0 +1,12 @@
+pull-nowave s1 · switched 0 · wins 5448 · spacing null · row alignment null · clumping 0.203
+pull-nowave s2 · switched 0 · wins 5288 · spacing null · row alignment null · clumping 0.197
+pull-quick s1 · switched 0 · wins 10049 · spacing null · row alignment null · clumping 0.214
+pull-quick s2 · switched 0 · wins 9740 · spacing null · row alignment null · clumping 0.218
+push-quick s1 · switched 0 · wins 9996 · spacing null · row alignment null · clumping 0.225
+push-quick s2 · switched 0 · wins 9674 · spacing null · row alignment null · clumping 0.218
+switch-nowave s1 · switched 106 · wins 106 · spacing {"mean":0.1205,"cv":0.209} · row alignment 0.276 · clumping 0.157
+switch-nowave s2 · switched 103 · wins 103 · spacing {"mean":0.1204,"cv":0.211} · row alignment 0.33 · clumping 0.143
+switch-quick s1 · switched 130 · wins 130 · spacing {"mean":0.1161,"cv":0.17} · row alignment 0.352 · clumping 0.157
+switch-quick s2 · switched 137 · wins 137 · spacing {"mean":0.1141,"cv":0.149} · row alignment 0.336 · clumping 0.143
+switch-slow s1 · switched 106 · wins 106 · spacing {"mean":0.1205,"cv":0.209} · row alignment 0.276 · clumping 0.157
+switch-slow s2 · switched 103 · wins 103 · spacing {"mean":0.1204,"cv":0.211} · row alignment 0.33 · clumping 0.143

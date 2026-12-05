@@ -1,0 +1,6 @@
+n0 1 s2 · cells 1500 in 660 steps · compactness 0.438 · reach 26.3 · spacing 0.856
+n0 1 s1 · cells 1500 in 645 steps · compactness 0.456 · reach 25.9 · spacing 0.86
+n0 0.2 s2 · cells 1500 in 2142 steps · compactness 0.094 · reach 58.3 · spacing 0.878
+n0 0.2 s1 · cells 1500 in 2037 steps · compactness 0.101 · reach 56.2 · spacing 0.877
+n0 0.05 s2 · cells 1500 in 14762 steps · compactness 0.126 · reach 49.1 · spacing 0.857
+n0 0.05 s1 · cells 1500 in 14742 steps · compactness 0.141 · reach 46.5 · spacing 0.859

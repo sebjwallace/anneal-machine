@@ -1,0 +1,40 @@
+{
+ "name": "winners-of-the-wave",
+ "from": "C425: C416 one-kind cohesion; signal: a pacemaker at the centre; inhibition between cells that fire in the same wave; winners act (switch, pull or push)",
+ "kinds": 1,
+ "count": 3000,
+ "steps": 2700,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "pairs": [
+  {
+   "of": "own",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  }
+ ],
+ "signal": {
+  "touch": 0.049,
+  "rest": [
+   8
+  ],
+  "pacemakerPeriod": 40,
+  "crawl": 0.1,
+  "crawlFor": 6,
+  "inhibit": {
+   "reach": 0.105,
+   "window": 1
+  },
+  "winners": {
+   "act": "switch"
+  }
+ }
+}

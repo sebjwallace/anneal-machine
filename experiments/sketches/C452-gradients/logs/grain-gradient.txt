@@ -1,0 +1,1 @@
+grain-gradient · turn by stretch along the strip (left to right, each 6 columns): -7 -12 -13 -11 38 7 -64 70 -43 · folds 5 [-57 57 -73 61 -113] · total turn -36.4° · pieces 1 · turn every 250 steps: 0 -4.7 -10.6 -16.8 -20.9 -23.9 -25.9 -26.7 -28 -29.5 -30.8 -31.9 -32.9 -33.8 -34.7 -35.6

@@ -1,0 +1,68 @@
+{
+ "name": "push-gradient",
+ "from": "C452: C443 strip (nearest fibers, fixed), 66 long, push x8, with a gradient along its length",
+ "kinds": 2,
+ "count": 396,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "steps": 4000,
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  }
+ ],
+ "fibers": {
+  "stiffness": 30,
+  "breakStrain": 100,
+  "formRate": 0,
+  "formWithin": 0.05,
+  "maxPerCell": 6,
+  "density": [
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "layout": {
+   "count": 6,
+   "spread": 0,
+   "reach": 0.12
+  }
+ },
+ "strip": {
+  "rows": 6,
+  "cols": 66,
+  "layers": 2,
+  "orangeRows": 3
+ },
+ "blend": {
+  "AA": [
+   {
+    "shape": "tri",
+    "a": -2.0,
+    "lo": 0.035,
+    "hi": 0.1
+   }
+  ],
+  "AB": [],
+  "BB": []
+ },
+ "pushGradient": true
+}

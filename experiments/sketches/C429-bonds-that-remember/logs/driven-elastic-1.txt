@@ -1,0 +1,1 @@
+driven-elastic s1 · end: living 2614 · set 0 · moved in last 500 steps: set null fluid 0.0444 · outline 0.489 · pieces 1 · neighbours kept per 500 steps  0.932 0.935 0.935 0.94 0.934 0.936 0.945 0.945 0.947 0.955 0.959 · moved  0.044 0.0418 0.0454 0.0441 0.043 0.0418 0.0438 0.0426 0.0421 0.0433 0.0444

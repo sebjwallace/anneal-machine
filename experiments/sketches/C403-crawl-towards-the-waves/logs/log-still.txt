@@ -1,0 +1,7 @@
+still step 500 mean distance 0.2789
+still step 1000 mean distance 0.2788
+still step 1500 mean distance 0.2787
+still step 2000 mean distance 0.2786
+still step 2500 mean distance 0.2785
+still step 3000 mean distance 0.2786
+still · mean distance to pacemaker 0.2792 → 0.2786 (-0.002) · spread 0.182 → 0.1806 · integrity 0.959 → 0.964 · fires per cell 49.3

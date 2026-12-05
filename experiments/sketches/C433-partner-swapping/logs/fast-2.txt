@@ -1,0 +1,1 @@
+fast s2 · shell over core 1.067 (before squeeze) → 1.072 (end) · aspect 1.072 → squeezed 1.382 → released 1.088 · kept 0.052 · swaps 2978 · shell over core every 250 steps: 0.964 1.05 1.057 1.062 1.066 1.063 1.066 1.067 1.067 1.078 1.082 1.078 1.077 1.075 1.073 1.073 1.072 1.072

@@ -1,0 +1,6 @@
+room-own s1 · births at outline 0.994 · outline ratio 0.83 · cells 600 (cap at step 11425, ran 13425) · shares A/B/C 0.26/0.347/0.393 · sorting 0.955 · pieces 1 (largest 600) · clumps 1/1/1
+room-own s2 · births at outline 0.945 · outline ratio 1.09 · cells 600 (cap at step 10221, ran 12221) · shares A/B/C 0.157/0.445/0.398 · sorting 1 · pieces 3 (largest 267) · clumps 1/1/1
+room-cycle s2 · births at outline 0.998 · outline ratio 0.79 · cells 600 (cap at step 12437, ran 14437) · shares A/B/C 0.342/0.348/0.31 · sorting 0.966 · pieces 1 (largest 600) · clumps 1/1/1
+room-cycle s1 · births at outline 0.993 · outline ratio 0.83 · cells 600 (cap at step 11521, ran 13521) · shares A/B/C 0.365/0.293/0.342 · sorting 0.959 · pieces 2 (largest 395) · clumps 1/1/1
+room-random s2 · births at outline 0.979 · outline ratio 1.04 · cells 480 (cap at step -1, ran 25000) · shares A/B/C 0.35/0.354/0.296 · sorting 0.996 · pieces 2 (largest 312) · clumps 1/1/1
+room-random s1 · births at outline 0.985 · outline ratio 1.01 · cells 457 (cap at step -1, ran 25000) · shares A/B/C 0.344/0.322/0.335 · sorting 0.991 · pieces 2 (largest 304) · clumps 1/1/1

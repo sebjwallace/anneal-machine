@@ -1,0 +1,6 @@
+pullfib-alone-reach s1 · fibers 1134 · spread by class 0.161 / 0.156 · mixing 0.06 · pieces 1 · movement per 100 steps, last 500: 0 0 0 0 0
+pullfib-pushforce-near s1 · fibers 1163 · spread by class 0.301 / 0.293 · mixing 0.039 · pieces 1 · movement per 100 steps, last 500: 0 0 0 0 0
+pullfib-pushforce-reach s1 · fibers 1134 · spread by class 0.223 / 0.215 · mixing 0.051 · pieces 1 · movement per 100 steps, last 500: 0 0 0 0 0
+pushfib-alone-reach s1 · fibers 1134 · spread by class 0.283 / 0.279 · mixing 0.043 · pieces 1 · movement per 100 steps, last 500: 0 0 0 0 0
+pushfib-pullforce-near s1 · fibers 1163 · spread by class 0.051 / 0.054 · mixing 0.499 · pieces 1 · movement per 100 steps, last 500: 0.0691 0.0677 0.0674 0.0723 0.0725
+pushfib-pullforce-reach s1 · fibers 1134 · spread by class 0.171 / 0.18 · mixing 0.191 · pieces 6 · movement per 100 steps, last 500: 0 0 0 0 0

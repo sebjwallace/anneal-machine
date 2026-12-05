@@ -1,0 +1,4 @@
+modules shared · sources 7 · periods 84,74,115,75,86,105,69 · territory 0,0,1,0,0,0,0 · fastest #6 (period 69) holds 0 · reach min 1 · located null
+modules channels · sources 7 · periods 84,74,115,75,86,105,69 · territory 0,0.274,0,0.291,0,0,0.435 · fastest #6 (period 69) holds 0.435 · reach min 1 · located 0.932
+rings shared · sources 24 · periods 88,92,95,76,93,92,69,109,74,97,101,109,75,111,109,81,79,118,102,115,70,61,71,86 · territory 0,0,0,0.162,0,0,0.098,0,0.426,0.002,0.085,0,0.003,0,0,0,0,0,0,0,0.068,0.02,0.136,0 · fastest #21 (period 61) holds 0.02 · reach min 0.571 · located null
+rings channels · sources 24 · periods 88,92,95,76,93,92,69,109,74,97,101,109,75,111,109,81,79,118,102,115,70,61,71,86 · territory 0,0,0,0,0,0,0.584,0,0,0,0,0,0,0,0,0,0,0,0,0,0.031,0.385,0,0 · fastest #21 (period 61) holds 0.385 · reach min 1 · located 0.856

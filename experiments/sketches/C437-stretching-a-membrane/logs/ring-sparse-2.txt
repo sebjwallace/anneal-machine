@@ -1,0 +1,1 @@
+ring-sparse s2 · orange fibers stretched to 0.961 of their length · orange pieces 1 · fibers 697 · spread by class 0.368 / 0.212 · mixing 0.09 · pieces 1 · movement per 100 steps, last 500: 0 0 0 0 0

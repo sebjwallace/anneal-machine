@@ -1,0 +1,1 @@
+pull-quick s1 · switched 0 · wins 10049 · spacing null · row alignment null · clumping 0.214

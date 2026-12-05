@@ -1,0 +1,57 @@
+{
+ "name": "B3-force-45",
+ "from": "C454: C448 pushing fibers vs attracting cells; force grain axis 45 deg (along 1.6, across 0.4); fibers horizontal within 20 deg",
+ "kinds": 2,
+ "count": 400,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "steps": 3000,
+ "pairs": [
+  {
+   "of": "own",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.5,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  },
+  {
+   "of": "cross",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.5,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  }
+ ],
+ "shape": "disc",
+ "regions": "halves",
+ "fibers": {
+  "stiffness": 30,
+  "breakStrain": 100,
+  "formRate": 0,
+  "formWithin": 0.05,
+  "maxPerCell": 6,
+  "restScale": 1.4,
+  "layout": {
+   "count": 6,
+   "spread": 0.5,
+   "reach": 0.25,
+   "axis": 0.0,
+   "window": 0.3490658503988659
+  }
+ },
+ "forceGrain": {
+  "axis": 0.7853981633974483,
+  "along": 1.6,
+  "across": 0.4
+ }
+}

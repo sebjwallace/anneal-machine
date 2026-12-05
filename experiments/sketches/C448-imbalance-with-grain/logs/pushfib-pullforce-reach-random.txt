@@ -1,0 +1,1 @@
+pushfib-pullforce-reach-random s1 · fibers 1134 · spread by class 0.171 / 0.18 · mixing 0.191 · pieces 6 · movement per 100 steps, last 500: 0 0 0 0 0

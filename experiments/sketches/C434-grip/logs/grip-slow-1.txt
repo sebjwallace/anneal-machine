@@ -1,0 +1,1 @@
+grip-slow s1 · shell over core 1.094 (before squeeze) → 1.095 (end) · aspect 1.104 → squeezed 1.409 → released 1.12 · kept 0.053 · swaps 1876 · shell over core every 250 steps: 1.004 1.062 1.084 1.094 1.096 1.097 1.095 1.096 1.094 1.097 1.098 1.094 1.093 1.094 1.094 1.095 1.093 1.095

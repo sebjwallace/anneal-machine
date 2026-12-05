@@ -1,0 +1,10 @@
+A0-fibers-h-no-force-grain s1 · fibers 1111 · whole: w/h 0.45, long axis 88 deg, elongation 2.24, size 0.41 · pieces 1: 386 cells 88 deg x2.34 · movement last 500: 0.0001 0.0001 0 0 0
+A1-force-h-fibers-random s1 · fibers 1134 · whole: w/h 1.24, long axis 1 deg, elongation 1.25, size 0.297 · pieces 1: 397 cells 2 deg x1.22 · movement last 500: 0 0 0 0 0
+A2-aligned s1 · fibers 1111 · whole: w/h 0.57, long axis 87 deg, elongation 1.77, size 0.371 · pieces 1: 383 cells 88 deg x1.86 · movement last 500: 0 0 0 0 0
+A3-force-45 s1 · fibers 1111 · whole: w/h 0.46, long axis 82 deg, elongation 2.29, size 0.407 · pieces 1: 390 cells 83 deg x2.28 · movement last 500: 0 0 0 0 0
+A4-crossed s1 · fibers 1111 · whole: w/h 0.37, long axis 89 deg, elongation 2.71, size 0.441 · pieces 5: 211 cells 83 deg x1.34; 105 cells 6 deg x1.64; 37 cells 6 deg x3.05; 16 cells 8 deg x7.09; 13 cells 7 deg x8.96 · movement last 500: 0.0001 0.0001 0.0001 0.0002 0.0004
+B0-fibers-h-no-force-grain s1 · fibers 1111 · whole: w/h 6.43, long axis 177 deg, elongation 6.74, size 0.191 · pieces 3: 156 cells 170 deg x1.14; 136 cells 11 deg x1.02; 107 cells 160 deg x1.06 · movement last 500: 0.0001 0.0001 0.0001 0.0001 0.0001
+B1-force-h-fibers-random s1 · fibers 1134 · whole: w/h 0.39, long axis 91 deg, elongation 2.58, size 0.272 · pieces 2: 272 cells 90 deg x10.18; 125 cells 90 deg x9.31 · movement last 500: 0.0011 0.0011 0.0013 0.0004 0.0002
+B2-aligned s1 · fibers 1111 · whole: w/h 1.12, long axis 144 deg, elongation 1.48, size 0.143 · pieces 2: 252 cells 90 deg x4.52; 147 cells 93 deg x2.91 · movement last 500: 0.0015 0.0018 0.0007 0.0007 0.0007
+B3-force-45 s1 · fibers 1111 · whole: w/h 1.02, long axis 136 deg, elongation 4.43, size 0.098 · pieces 1: 400 cells 136 deg x4.43 · movement last 500: 0.0043 0.0046 0.004 0.005 0.0049
+B4-crossed s1 · fibers 1111 · whole: w/h 10.13, long axis 178 deg, elongation 10.84, size 0.227 · pieces 1: 399 cells 178 deg x10.81 · movement last 500: 0.0007 0.0007 0.0008 0.0006 0.0008

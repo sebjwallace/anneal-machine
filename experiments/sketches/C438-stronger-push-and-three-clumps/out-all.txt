@@ -1,0 +1,6 @@
+ring-0.25 s1 · orange fibers stretched to 1.004 of their length · orange pieces 1 · fibers 1125 · spread by class 0.368 / 0.209 · mixing 0.086 · pieces 1 · movement per 100 steps, last 500: 0 0 0 0 0
+ring-0.5 s1 · orange fibers stretched to 1.034 of their length · orange pieces 1 · fibers 1125 · spread by class 0.388 / 0.225 · mixing 0.088 · pieces 1 · movement per 100 steps, last 500: 0 0 0 0 0
+ring-1 s1 · orange fibers stretched to 1.072 of their length · orange pieces 1 · fibers 1125 · spread by class 0.416 / 0.251 · mixing 0.117 · pieces 1 · movement per 100 steps, last 500: 0 0 0 0 0
+ring-2 s1 · orange fibers stretched to 1.186 of their length · orange pieces 1 · fibers 1125 · spread by class 0.477 / 0.316 · mixing 0.27 · pieces 1 · movement per 100 steps, last 500: 0.0005 0.0007 0.0009 0.0019 0.0023
+three-0.25 s1 · orange fibers stretched to 0.899 of their length · orange pieces 1 · fibers 1130 · spread by class 0.155 / 0.225 / 0.214 · mixing 0.071 · pieces 1 · movement per 100 steps, last 500: 0 0 0 0 0
+three-1 s1 · orange fibers stretched to 0.9 of their length · orange pieces 1 · fibers 1134 · spread by class 0.154 / 0.298 / 0.224 · mixing 0.111 · pieces 1 · movement per 100 steps, last 500: 0.0003 0.0003 0.0002 0.0002 0.0002

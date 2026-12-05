@@ -1,0 +1,8 @@
+elastic-p2 s1 · ends apart (start 1): bent 0.333, released 0.352 · neighbours kept 0.932 · pieces 1 · bonds 698 (formed 698, broken 0)
+elastic-p2 s2 · ends apart (start 1): bent 0.333, released 0.355 · neighbours kept 0.946 · pieces 1 · bonds 688 (formed 688, broken 0)
+liquid-p2 s1 · ends apart (start 1): bent 0.239, released 0.212 · neighbours kept 0.91 · pieces 2 · bonds 0 (formed 0, broken 0)
+liquid-p2 s2 · ends apart (start 1): bent 0.243, released 0.242 · neighbours kept 0.888 · pieces 3 · bonds 0 (formed 0, broken 0)
+plastic-p2 s1 · ends apart (start 1): bent 0.255, released 0.254 · neighbours kept 0.908 · pieces 3 · bonds 669 (formed 942, broken 273)
+plastic-p2 s2 · ends apart (start 1): bent 0.256, released 0.257 · neighbours kept 0.91 · pieces 3 · bonds 656 (formed 1010, broken 354)
+soft-p2 s1 · ends apart (start 1): bent 0.25, released 0.25 · neighbours kept 0.909 · pieces 3 · bonds 653 (formed 1921, broken 1268)
+soft-p2 s2 · ends apart (start 1): bent 0.249, released 0.249 · neighbours kept 0.907 · pieces 3 · bonds 652 (formed 2109, broken 1457)

@@ -1,0 +1,1 @@
+pushfib-pullforce-near s1 · fibers 1163 · spread by class 0.051 / 0.054 · mixing 0.499 · pieces 1 · movement per 100 steps, last 500: 0.0691 0.0677 0.0674 0.0723 0.0725

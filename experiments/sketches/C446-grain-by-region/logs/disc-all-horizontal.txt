@@ -1,0 +1,1 @@
+disc-all-horizontal s1 · fibers 1111 · spread by class 0.285 / 0.279 · mixing 0.048 · pieces 1 · movement per 100 steps, last 500: 0.0001 0.0001 0.0001 0.0001 0.0001

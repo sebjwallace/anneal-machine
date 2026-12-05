@@ -1,0 +1,1 @@
+two-dense-sparse s2 · fibers 420 · aspect 0.979 → pulled 2.046 → released 2.075 · kept 1.027 · pieces when pulled: 3 [121o/112b 51o/57b 24o/31b] · at end: 2 [176o/169b 24o/31b]

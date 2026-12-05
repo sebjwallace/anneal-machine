@@ -3168,6 +3168,606 @@ The story of how the system came to be: each entry is an arc that opens with a g
 - **Contract:** shaped CTR-1 DEF-2
 - **Lesson:** Maturing stills the modules; packing them needs pressure.
 
+### QST-204 · Question: What traffic does the settled tissue carry when pulses pass only between touching neighbours?
+
+- **Heat:** The owner: branch from the settled tissue (no connections); pulses through neighbours that will later change the tissue (B-111 to B-115).
+- **Experiments:** [C401](../../experiments/sketches/C401-waves-on-the-tissue/)
+- **Given by hand:** The two settled composite tissues; neighbours within 1.5 × spacing; excitable cells (8 resting steps); random patch starts, stopped halfway; fire on 1 or 2 firing neighbours; 2 seeds.
+- **Closed by OUT-266 · Outcome (threshold selects):** θ 1: every wave floods the connected tissue (0.98 to 1.0 of the main piece), all parts firing equally. θ 2: only the dense ring texture conducts (2.6 to 2.8 × the mean rate; reach 1% to 2%). No self-sustained activity. About 15% of cells lie outside the connected tissue.
+- **CLM-276 · Claim:** On touching neighbours alone, the firing threshold selects between a uniform medium and conduction confined to the densest genome-made texture; the tissue's parts matter only when firing needs more than one neighbour.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** The threshold decides whether the tissue is one medium or one conducting organ.
+
+### QST-205 · Question: If touching cells that fire in step pull closer and out-of-step ones drift apart, does the tissue reorganise round its own activity?
+
+- **Heat:** C401: θ 2 confines waves to the dense ring texture; θ 1 floods. The owner: on to cells that fire together stick together.
+- **Experiments:** [C402](../../experiments/sketches/C402-fire-together-stick-together/)
+- **Given by hand:** C401's tissues and waves; touching pairs as springs (rest = start); in step: rest towards 0.7, out of step: towards 1.3; arms θ 2 learn, shuffled (partner delayed 10–30), none, θ 1 learn; 6,000 steps; 2 tissues.
+- **Closed by OUT-267 · Outcome (reorganises):** θ 2 learn: the ring texture's links shorten 42–44%, its boundary stretches 35–36%, elsewhere −3%: the conducting region condenses and pulls away. Shuffled: the region swells (+21%). None: still. θ 1 learn: everything shortens unevenly and the tissue splits into clumps by region. The module pattern inside the region is squeezed out.
+- **CLM-277 · Claim:** Timing-based learning on touching neighbours writes activity into shape: what fires in step gathers, what does not separates. Without a counterweight it runs to one condensed blob and erases the modules.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** What fires together gathers; unchecked, it erases the modules.
+
+### QST-206 · Question: On the particle world's own physics, if cells crawl towards where waves come from, does a pacemaker reorganise the tissue?
+
+- **Heat:** C402 changed only distances between touching cells and stripped the physics. The owner: whole-tissue reorganisation, keeping the particle physics intact.
+- **Experiments:** [C403](../../experiments/sketches/C403-crawl-towards-the-waves/)
+- **Given by hand:** Tissue 2 resumed on its own physics; C401's waves (θ 1); crawl 0.02 for 10 steps towards earlier-firing neighbours; arms: one pacemaker, two opposing, random starts, scrambled directions, no crawl; 3,000 steps.
+- **Closed by OUT-268 · Outcome (travels, not reorganised):** A pacemaker draws the whole tissue towards it (−19.9%; two opposing: −18.6%) as one body: region centres shift together, spread and integrity unchanged. Random, scrambled and no crawl: under 1%.
+- **CLM-278 · Claim:** On the particle physics, directed crawling moves the body before it changes the layout: cohesion keeps the tissue whole. Reorganisation needs cells to respond differently to the waves or a crawl that beats cohesion.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Waves make the body travel; cohesion keeps its layout.
+
+### QST-207 · Question: If only some cell types respond to a pacemaker (attracted or repelled, by signal), do they sort through the body?
+
+- **Heat:** C403: when all cells crawl, the body travels as one. The owner: only particular types receptive, several pacemakers, attraction or repulsion.
+- **Experiments:** [C404](../../experiments/sketches/C404-receptive-cells/)
+- **Given by hand:** C403's physics, waves and crawl; signalled pacemakers A (right) and B (left); response table by region; arms one type, attract–repel, two signals, random responders; Part 2: alternating beats, a five-times-stronger crawl.
+- **Closed by OUT-269 · Outcome (no sorting):** In every arm the responsive type moves with the whole body (relative shifts within 0.003; tissue shifts 0.009 to 0.024). A stronger crawl pulled the pacemaker off the tissue. Two pacemakers on one beat blocked each other (fixed by alternating).
+- **CLM-279 · Claim:** On the particle physics the body gene's long-reaching forces between regions hold the layout: a responsive type drags the body rather than sorting through it. Sorting by activity needs activity to change how cells stick, not only push them.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Pushing a type moves the body; sorting needs a change in stickiness.
+
+### QST-208 · Question: Where can pulses naturally start, what do several sources look like spreading at once, and do waves have to cancel?
+
+- **Heat:** The owner, after C404: pacemakers were at arbitrary places; pulses as signals between parts, colours by source, a code for where to go.
+- **Experiments:** [C405](../../experiments/sketches/C405-natural-sources/)
+- **Given by hand:** Settled tissue 2 (fixed); sources from the genome's units (7 module centres or 24 ring compartments), random periods 60–120; waves shared (cancel) or per-source channels (pass through); 3,000 steps.
+- **Closed by OUT-270 · Outcome (patches or a map):** Shared: sources carve patches; with modules, collisions birthed a self-sustaining circulating wave that took over everything; with rings, a mosaic (fastest 2%). Channels: every source reaches every cell; arrival times locate 93% (modules) and 86% (rings) of cells to within 2 spacings.
+- **CLM-280 · Claim:** The genome's units serve as natural pulse sources. One kind of wave gives territories (and can breed a circulating wave that silences the sources); a channel per source gives a positional code in arrival times, a basis for pulse-guided wiring or migration.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Separate signals turn pulses into a map of the tissue.
+
+### QST-209 · Question: Can a growth tip find a named target by moving towards the arrival delays the target hears from several pulse sources?
+
+- **Heat:** C405: per-source waves give a positional code. The owner: pulses as a code that wiring can follow.
+- **Experiments:** [C406](../../experiments/sketches/C406-wiring-by-pulses/)
+- **Given by hand:** C405's channels on settled tissue 2; delays measured from waves; targets (6 modules, 24 ring compartments) named by their delays; greedy tips cell to cell, 200-step limit; 7 sources, 3 sources, random walk; 210 tries each.
+- **Closed by OUT-271 · Outcome (pulses guide wiring):** 7 sources: 97% reached (rings 99%, modules 86%) by shortest paths; 3 sources: 63% (77 dead ends); random walk: 22%. Delays equal graph distances to the sources.
+- **CLM-281 · Claim:** Pulses from the genome's modules act as landmarks: a tip seeking a target's delays reaches it by the shortest path, with nothing laid down. A target is a list of delays, nameable by a genome; enough sources are needed to avoid dead ends.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Pulses from the modules are landmarks a wire can steer by.
+
+### QST-210 · Question: On the particle physics, can a group of cells let go of the tissue and migrate to a place named by pulse delays?
+
+- **Heat:** C406: tips steer by pulse delays. The owner: migration (cells that receive a signal let go and move).
+- **Experiments:** [C407](../../experiments/sketches/C407-migration-by-pulses/)
+- **Given by hand:** Tissue 2 on its physics; module 27's cells as migrants; 6 module sources on channels on the live tissue; target named by delays across the tissue; arms held, free (only contact with others), loose (grip 0.3, Part 2), with and without seeking; 3,000 steps.
+- **Closed by OUT-272 · Outcome (held or ejected):** Held: stays put (+1%). Free or loose: pushed out of the tissue within about 100 steps, before seeking could act (+12% to +19%); seeking made no difference.
+- **CLM-282 · Claim:** In the packed, balanced tissue, holding on fixes a group and letting go (even partly) ejects it outwards. Migration through tissue needs grip that moves (hold at the front, release at the back) and contact with the pulse-carrying tissue.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Letting go ejects; migration needs grip that moves.
+
+### QST-211 · Question: With type-blind physics (all cells mildly attract, push for personal space), can pulses alone (each type moving towards its own type's waves) organise a randomly mixed tissue?
+
+- **Heat:** The owner: a new paradigm, organisation by pulses and movement instead of charges between types.
+- **Experiments:** [C408](../../experiments/sketches/C408-pulses-instead-of-charges/)
+- **Given by hand:** New minimal model: 600 cells, 3 types at random; one channel per type; random wave starts; crawl towards where own-type waves come from; relay all or own; scrambled and no-pulse controls; Part 2 fix: a crawl strong enough to pass neighbours.
+- **Closed by OUT-273 · Outcome (sorts):** All relay: complete sorting (0.83, 0.85), one domain per type, a three-lobed clover. Own relay: slower patchwork (0.30, 0.42, rising). Scrambled: no sorting, tissue torn into 19 to 24 pieces. No pulses: none. Part 1's weak crawl moved nothing.
+- **CLM-283 · Claim:** Pulses and movement alone, with no forces by type, sort a mixed tissue into one domain per type: crowds start more waves and draw more of their kind (slime-mould aggregation). Relay by every cell works best; the response table is the genome of this paradigm.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Pulses, not charges, can sort a tissue.
+
+### QST-212 · Question: In the pulse paradigm, what shapes do different response tables (towards, away from, or ignoring each type's pulses) make?
+
+- **Heat:** C408: each type towards its own pulses sorts into a clover. The owner: try other tables.
+- **Experiments:** [C409](../../experiments/sketches/C409-response-tables/)
+- **Given by hand:** C408's model, all relay; named tables self, flee, chase, cycle, cycle + self (2 seeds); 12 random tables (1 seed); 4,000 steps.
+- **Closed by OUT-274 · Outcome (tables shape):** Clover (self); cores with shells (chase s2, random 2, 6, 7, 9, 12); cores with islands (random 3, 4, 8, 10); shattered (random 1, 5, 11); still mixture (cycle, sorting 0.04). Many tables tear the tissue (4 to 38 pieces). No lasting motion.
+- **CLM-284 · Claim:** The response table is a readable genome: a type's response to its own pulses decides gathering or dispersal; its responses to others decide inside, round or outside. Repelling responses tear the tissue; cyclic pulls cancel; pure pulse-following settles.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** The response table decides gather, disperse, inside or outside.
+
+### QST-213 · Question: In the pulse paradigm, what happens if pulses also decide birth (a cell divides after enough waves of its trigger type)?
+
+- **Heat:** The owner: bring in cell birth with a condition.
+- **Experiments:** [C410](../../experiments/sketches/C410-birth-by-pulses/)
+- **Given by hand:** C409's model with self movement; growth from 60 to 600 cells; birth after 6 waves of own type (own) or the next type in a cycle (cycle); random birth at a matched rate; 2 seeds.
+- **Closed by OUT-275 · Outcome (grows in doublings):** All arms grow in one piece and sort (0.64 to 0.91); cycle s1 lines up as a chain. Pulse-triggered birth is synchronised (a whole type divides on one wave), so growth comes in doublings; final shares 13% to 53% (own, cycle) against 30% to 37% (random); no type took over.
+- **CLM-285 · Claim:** When every pulse reaches every cell, pulse-triggered birth synchronises a whole type: growth in doublings, balance set by their order and the cap. Local growth needs a local birth condition (crowding, local relay, fading waves).
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Pulses that reach everyone make a whole type divide at once.
+
+### QST-214 · Question: If pulse-triggered birth also needs room (fewer than 5 touching neighbours), does growth become local and shape the tissue?
+
+- **Heat:** C410: pulse-triggered birth is synchronised and global. The owner: go on with the local condition.
+- **Experiments:** [C411](../../experiments/sketches/C411-room-to-grow/)
+- **Given by hand:** C410's model; birth only with fewer than 5 touching neighbours; own, cycle and random triggers; 2 seeds; up to 25,000 steps.
+- **Closed by OUT-276 · Outcome (local but round):** 95% to 100% of births at the outline; each type grows into a smooth round body; bodies often separate (1 to 3 pieces); sorting 0.96 to 1.00; no lobes or arms. The outline-ratio reading was biased by tighter packing; judged by eye.
+- **CLM-286 · Claim:** Local growth at a smooth front gives round bodies: nothing amplifies bumps. Branching needs growth that tips get more of (a consumed nutrient, outside signals).
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Growing at the edge alone keeps bodies round.
+
+### QST-215 · Question: Do colonies branch when birth is fed by a nutrient that seeps in from far away and is eaten by the cells?
+
+- **Heat:** C411: growth at a smooth front stays round. The owner: steer towards patterns seen in nature, starting with branching.
+- **Experiments:** [C412](../../experiments/sketches/C412-branching/)
+- **Given by hand:** New minimal model: one type, type-blind physics, room for birth; nutrient diffusing from a rim at n₀ (1, 0.2, 0.05); birth after eating 1; daughter towards the nutrient (Part 2 fix: by gradient, any angle); 19 to 1,500 cells; 2 seeds.
+- **Closed by OUT-277 · Outcome (branches):** n₀ 1: round with a ruffled edge (compactness 0.56, 0.58); n₀ 0.2: fine branching fingers (0.15, 0.16); n₀ 0.05: a few thick arms (0.20, 0.29). Part 1's 8-neighbour placement grew grid-shaped Xs and squares.
+- **CLM-287 · Claim:** Consumed nutrient from outside makes colonies branch: tips reach it first and pull ahead; smoothing by attraction thickens fingers when growth is slow. Fine branching peaks at middling scarcity. Directions must come from gradients, not grid-neighbour picks.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Scarce food from outside makes colonies branch.
+
+### QST-216 · Question: On the main line (a catalogue gene expressed by the engine, with a signal section), do pulses on a tissue of two kinds with different recovery times break into self-sustaining spirals?
+
+- **Heat:** The owner: patterns from nature (spirals), pulses back in, and fit with genome → expression engine → phenotype.
+- **Experiments:** [C413](../../experiments/sketches/C413-spirals/)
+- **Given by hand:** Gene genes/spiral-medium.json (type-blind cohesion, two kinds, signal section) expressed by engine.express (opt-in noSettle) with the signal layer through its hook; 1,500 cells; one shared channel; rests 8/8 or 8/16; crawl arm; Part 2 fix: starts 5 × as often.
+- **Closed by OUT-278 · Outcome (no spirals):** Activity after starts stop: 0 to 39 steps in every arm (uniform 7, 11; mixed 39, 0; moving 0, 13). Fronts heal round small slow patches. The main-line route (gene → engine → signal layer) works.
+- **CLM-288 · Claim:** Salt-and-pepper differences in recovery do not break waves: fronts heal round small obstacles. Spirals need obstacles at the wave's scale (sorted domains, modules). Pulses can run on the main line through the engine's per-step hook, with a signal section in the gene.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Small obstacles don't break waves; spirals need large ones.
+
+### QST-217 · Question: On the main line, if pulses first sort two kinds into domains, do waves through fast and slow domains break at the boundary into self-sustaining spirals?
+
+- **Heat:** C413: salt-and-pepper differences do not break waves; spirals need obstacles as large as the wave.
+- **Experiments:** [C414](../../experiments/sketches/C414-anchored-spirals/)
+- **Given by hand:** Gene genes/sort-then-pulse.json (staged signal section) expressed by the engine; stage 1 sort by own-kind pulses (or no movement); stage 2 shared medium, rests 8 and 16, starts then none; 2 seeds.
+- **Closed by OUT-279 · Outcome (holes, not boundaries):** Sorting 0.87, 0.89 on the main line; sorted tissue's waves died (10, 0 steps). An unsorted tissue with holes kept a wave circling them for all 2,000 steps (seed 1; seed 2 died at 44).
+- **CLM-289 · Claim:** A boundary between fast and slow domains does not break waves; a non-conducting hole of the right size anchors a lasting circling wave (re-entry, as round a scar). The tissue's shape makes its rhythms: holes are pacemakers.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Holes, not boundaries, keep waves circling.
+
+### QST-218 · Question: Can growth from a tip with lateral inhibition between organs make spirals in form (as in sunflower heads), and do pulses help?
+
+- **Heat:** The owner: spirals in form, as in plants (with branching later), compatible with the engine; do pulses help or is it another mechanic?
+- **Experiments:** [C415](../../experiments/sketches/C415-spiral-form/)
+- **Given by hand:** Geometric model: organs made on a rim where inhibition e^(−d/λ) is lowest, drifting outward with growth; inhibition as a field or carried by pulses; Part 2: reach λ 0.5, 0.25, 0.12 (Part 1 varied growth rate, a design error; pulse timing bug fixed).
+- **Closed by OUT-280 · Outcome (golden spirals):** Field, reach 0.25: divergence 137.7°, 137.0° with interlocking spiral families; reach 0.5: a 167°–169° cycle; 0.12: irregular (103°, 118°). Pulses: organs in bunches (about 3°): averaged pulses arrive too late.
+- **CLM-290 · Claim:** Spirals in form come from growth at a tip plus promptly felt lateral inhibition, with its reach about a quarter of the tip's radius. Pulses carrying inhibition arrive too late and bunch organs. The engine has lateral inhibition but not growth at a tip.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A tip and prompt inhibition make the golden spiral.
+
+### QST-219 · Question: On the core mechanics (type-blind cohesion expressed by the engine) with pulses, can a rotating wave and crawling cells make spiral structure in the tissue's form?
+
+- **Heat:** The owner: stick to the core mechanics; can pulses make spiral form (not a separate geometric scheme as C415)?
+- **Experiments:** [C416](../../experiments/sketches/C416-spiral-streams/)
+- **Given by hand:** One-kind gene, 3,000 cells, engine-expressed; one shared pulse channel (rest 12); crawl towards wave sources; rotating wave started by a one-off half-line stimulus (Part 2 fix) or a central pacemaker; still control; 2 seeds.
+- **Closed by OUT-281 · Outcome (spiral wave, round form):** The spiral wave turned for all 6,000 steps (both seeds). With crawling, cells gathered 65% closer into a compact round mound with the spiral inside; no spiral streams. Target rings: a round mound too.
+- **CLM-291 · Claim:** A spiral wave can live in an engine-expressed tissue, but crawling towards it only contracts the tissue: spiral form needs density-dependent relay (crowds relay more), which turns even gathering into streams.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A spiral wave alone makes a mound, not spiral arms.
+
+### QST-220 · Question: Can pulses build cell groups (types and relationships) that the genome does not specify: state from wave timing, a push between different states?
+
+- **Heat:** The owner: segmentation by pulses; groups made by the dynamics, not fixed up front by the genome.
+- **Experiments:** [C417](../../experiments/sketches/C417-segments-from-pulses/)
+- **Given by hand:** One-kind gene with a blend push between states (engine feature), engine-expressed; state from wave timing (half cycle) through the signal layer (hook now passes the state); pacemaker or spiral wave; random fixed states as control; Part 2: larger world, tissue started in the original disc.
+- **Closed by OUT-282 · Outcome (groups, not segments):** Pulse-made states group (0.90): patches under a pacemaker, winding stripes about 5 cells wide under a spiral; one piece in every run. Random fixed states sort completely (1.00) and split (34 pieces).
+- **CLM-292 · Claim:** Pulses can make groups, but a state read from wave timing belongs to the place, not the cell, so moving cells change group and groups never separate. Segmentation by pulses needs commitment: read the timing, then keep the state.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Pulse-made groups need to commit before they can separate.
+
+### QST-221 · Question: On the core mechanics, can birth (with room, after enough waves) and death (a lifespan counted in waves) make patterns such as rings?
+
+- **Heat:** The owner: structure from the interplay of birth and death, orchestrated by pulses.
+- **Experiments:** [C418](../../experiments/sketches/C418-birth-and-death/)
+- **Given by hand:** One-kind gene, engine-expressed; birth and death emulated through the hook by parking cells; birth after 4 waves with room; death after 12 or 6 waves, none, or random (mean 12); 300 cells to start; 2 seeds.
+- **Closed by OUT-283 · Outcome (rings and runaways):** No death: a full colony. Lifespan 12: a ring round a hollow centre (s1, about 300 cells, steady) or runaway loose growth (s2, 1,386 and rising). Lifespan 6: dies down to 23 and 29 cells. Random death: ragged rings and arcs. Ring index reads low for small thick rings.
+- **CLM-293 · Claim:** Birth with room plus lifespan death hollows colonies (old cells in the middle die; room is at the edge) and can tip into runaway growth when the tissue thins. Pulse-counted lifespans did no better than random death at making rings; expanding rings need birth fed at the front.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Death hollows the middle; birth needs a reason to favour the front.
+
+### QST-222 · Question: If cells stop reacting to pulses after a while (their pulse-made state fixed), do the groups the waves drew separate into form?
+
+- **Heat:** C417: pulse-made groups never separate (state tied to place). The owner: some cells stop reacting, a balance of settled and unsettled.
+- **Experiments:** [C419](../../experiments/sketches/C419-settling/)
+- **Given by hand:** C417 Part 2 plus settling after 60 waves (all) or 30 to 300 each (some); settled cells still relay; pacemaker or spiral wave; 2 seeds.
+- **Closed by OUT-284 · Outcome (spiral strips):** Spiral, all settle: nested spiral strips separated along the wave's lines (grouping 0.99; 2 and 5 pieces, strips touching in places). Target, all settle: wide arcs, one piece. Some settle: strips break into blobs (11, 15 pieces) or salt and pepper (target, grouping 0.52).
+- **CLM-294 · Claim:** Settling turns pulse-drawn groups into cells' own groups, which then separate: under a rotating wave, a spiral form (nested strips) from pulses on the core mechanics. Settling together keeps the pattern clean; scattered settling breaks it.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Pulses draw the pattern; settling makes it form.
+
+### QST-223 · Question: Can pulsing go from global to local on its own (new pacemakers arising in each piece as the tissue comes apart), and what does attending or ignoring pulses do?
+
+- **Heat:** The owner: pulses ignored versus attended; global to local pulsing, new pulses forming organically in separated parts.
+- **Experiments:** [C420](../../experiments/sketches/C420-local-pacemakers/)
+- **Given by hand:** C417's random-state tissue (sorts and splits), engine-expressed; pulses only from escape (a cell fires if no wave reaches it within its own 80 to 120 steps); attending cells crawl towards wave sources; all, half or none attend; 2 seeds.
+- **Closed by OUT-285 · Outcome (local pacemakers):** At the end, pieces of 20 or more with their own pacemaker: 4/5, 6/6 (all attend), 7/7, 9/9 (half), 21/21, 24/24 (none), and nearly all at every check. Attending held the tissue in few bodies (5, 6) against many (21, 24) when ignored; half attending left ignorers outside.
+- **CLM-295 · Claim:** With escape timers, pulsing goes from global to local by itself: each cut-off piece's fastest cell becomes its pacemaker. Attending to pulses is glue (few bodies); ignoring lets other forces split the tissue; it is a per-cell choice a gene could make.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Cut-off pieces find their own beat.
+
+### QST-224 · Question: Does a growing body split in two by its own rhythm once it is wider than one beat can cover?
+
+- **Heat:** C420: attending holds a body round its own beat; chosen while the owner was away.
+- **Experiments:** [C421](../../experiments/sketches/C421-fission-by-rhythm/)
+- **Given by hand:** C418's one-kind engine tissue, growing by birth (after 3 waves, with room) to 3,200 cells; pulses only from escape timers (30 to 40 or 200 to 250 steps); attend or ignore; 2 seeds.
+- **Closed by OUT-286 · Outcome (no fission):** Every run stayed one piece at every check. Attending pulled cells into the leading region: a dense core sending rings out, lobes at the rim; it halved self-starting cells (100, 86 against 237, 209 ignoring). Ignoring gave a round disc. The long beat grew to only 600 cells (birth tied to waves; confounded).
+- **CLM-296 · Claim:** On the core mechanics, attending to one's own rhythm gathers a body round a centre rather than splitting it: the leader's region gets denser and keeps leading. Separation needs a push (types or states), not rhythm alone.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Rhythm gathers; it does not divide.
+
+### QST-225 · Question: When two bodies with different rhythms touch, does the faster one take over the slower, and does attending pull the slower body in?
+
+- **Heat:** C405 (highest frequency wins), C420, C421; chosen while the owner was away.
+- **Experiments:** [C422](../../experiments/sketches/C422-rhythm-competition/)
+- **Given by hand:** Two touching discs of 1,000 cells, identical type-blind cohesion, engine-expressed; kinds differ only in escape period (30 to 35 against 60 to 70, or equal); attend or ignore; 2 seeds.
+- **Closed by OUT-287 · Outcome (the fast beat leads; the slow body follows):** Fast vs slow: the slow kind stopped firing on its own within 1,000 steps (100% of own-firing by the fast kind at the end, both seeds, attend or ignore). Attending: centres closed to 0.35 and 0.39 of start; the slow body flattened against the fast one, joined along a straight line without mixing (0.05). Equal: 48% and 52%, centres 0.98 and 1.01. Ignore: centres 0.99.
+- **CLM-297 · Claim:** The shortest inner period rules every body it touches; with attending, the led body is pulled against the leader, making one two-part body with a straight interface: leadership and an axis set by one gene value.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** The fastest beat leads; the others follow.
+
+### QST-226 · Question: If one kind crawls away from waves and the other towards them (identical cohesion), does a mixed tissue sort and split by rhythm?
+
+- **Heat:** C421: towards gathers but does not split; C422: the fastest beat rules. Chosen by me.
+- **Experiments:** [C423](../../experiments/sketches/C423-rhythm-as-a-push/)
+- **Given by hand:** C422's two kinds (fast 30 to 35, slow 60 to 70), engine-expressed; response +1 (fast) and −1 (slow); a mixed disc, a mixed control (both +1), and two touching discs; 2 seeds.
+- **Closed by OUT-288 · Outcome (sorts, does not split):** Mixed, away: mixing 0.085 (seed 1: a dense fast core inside a lacy slow web) and 0.29 (seed 2: a fast ring round a hole); most slow cells stayed attached (685, 804 of 1,000), small pure-slow fragments only. Mixed, towards: 0.50, torn into mixed pieces. Pair, away: the slow body thinned into a net beside the fast one; centres 0.79 and 0.86 of start.
+- **CLM-298 · Claim:** The sign of a kind's response to pulses sorts kinds with identical cohesion (towards inside, away outside), but fleeing pulses loosens a kind (its own cells flee each other) rather than moving it off: a net round a core, not fission.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Fleeing the beat loosens; it does not leave.
+
+### QST-227 · Question: If each kind follows its own kind's waves and flees the other's, does a tissue split by rhythm?
+
+- **Heat:** C423: fleeing every wave loosens a kind instead of moving it. Chosen by me.
+- **Experiments:** [C424](../../experiments/sketches/C424-follow-your-own/)
+- **Given by hand:** C423's two kinds, engine-expressed, identical cohesion. Part 1: response by the kind of the relaying neighbour. Part 2 (one fix): waves carry their source's kind, relayed only by that kind; the other kind's waves are sensed and fled. Mixed disc and two touching discs; 2 seeds.
+- **Closed by OUT-289 · Outcome (separate beats, sorting, no fission):** Part 1: all predictions failed; one piece every run; the pair pulled together (0.39, 0.37); mixing 0.39 to 0.44 (the fast beat still crossed everything, through slow cells). Part 2: the slow kind kept its own beat; mixed discs coarsened to 0.175 and 0.174 without pure large pieces; the pair held its distance (0.99, 1.02), neither merging nor parting.
+- **CLM-299 · Claim:** Rhythm can only act between groups that have their own beats: under one beat a tissue is one signalling body. Waves coloured by their source's kind, passed on only by that kind (a relay table), keep separate beats; fleeing the other's wave then sorts steadily and stops merging, but at crawl 0.1 it does not beat cohesion.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Separate beats first; then rhythm can sort.
+
+### QST-228 · Question: When a wave passes and the excited cells compete (each holding back its neighbours), and only winners act, what does the combination make?
+
+- **Heat:** The owner: pulses plus local dynamics; winners switch type, pull or push.
+- **Experiments:** [C425](../../experiments/sketches/C425-winners-of-the-wave/)
+- **Given by hand:** C416's one-kind engine tissue, 3,000 cells; a central pacemaker every 40 steps; competition among cells firing within 1 step (quick), 10 steps, or all at once (no wave), reach 0.105; winners switch (label), pull or push neighbours; 2 seeds.
+- **Closed by OUT-290 · Outcome (no rows; the wave orders the competition):** Switch: 130, 137 winners with the wave against 106, 103 all at once, spacing spread 0.15 to 0.17 against 0.21; row alignment 0.35, 0.34 (random 0.33). The 10-step window matched no wave exactly (design flaw). Pull with the wave emptied the centre into a ring of lobes; without, blobs. Push: a smooth solid disc.
+- **CLM-300 · Claim:** A wave sequences local competition: the same inhibition rule run in wave order packs winners tighter and more evenly than run all at once, and winners acting wave by wave reshape tissue round the source. Rows need winners laid only at a moving edge.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** The wave sets the order; the order sets the pattern.
+
+### QST-229 · Question: Can cells set (bond and stop flowing) as a gene state while other parts keep moving, and what does a tissue that sets behind a growing rim become?
+
+- **Heat:** The owner: setting as a primitive for nature's patterns (B-123), not freezing particles from outside.
+- **Experiments:** [C426](../../experiments/sketches/C426-setting/)
+- **Given by hand:** C418's growing one-kind engine tissue; cells set (state u = 1) after 6 or 12 waves since birth; a blend bond between set cells; set cells stop dividing. Part 1: bond a = 2.0 to 0.06; Part 2 (one fix): a = 0.8 over 0.033 to 0.043; 2 seeds.
+- **Closed by OUT-291 · Outcome (works, little to stop):** Part 1: set cells crushed into jittering knots (moved 0.20, 0.16 per 500 steps against the control's 0.0007), 5 to 7 pieces; setting after 6 stopped growth at about 300 cells. Part 2: one piece; set cells moved about 40 to 50% of the control's while growing; outline 1.28 times the control's; a slightly lumpier disc. The fluid control was itself nearly still once growth stopped.
+- **CLM-301 · Claim:** Setting fits the engine as a state and a blend bond, if the bond is a narrow well at the touching distance. But on the core mechanics a tissue moves only while driven, so setting shows only next to a driver (pulses with crawl, sorting, growth).
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Nothing to stop: setting needs motion.
+
+### QST-230 · Question: In a tissue that keeps moving, does setting hold old parts while young parts flow, and what form does it leave?
+
+- **Heat:** C426: setting works but had little to stop in a still tissue.
+- **Experiments:** [C427](../../experiments/sketches/C427-setting-in-motion/)
+- **Given by hand:** C421's growing colony crawling towards wave sources, engine-expressed; cells set after 12 or 24 waves (C426's narrow blend bond, stop dividing, stop crawling); a fluid control; 2 seeds.
+- **Closed by OUT-292 · Outcome (a skeleton that records the motion):** Set after 24: set cells moved about 25 to 35% as far as fluid cells in the same window; set after 12: about 20 to 30% of the control's. No dense knots (the control crushes into one or two). Set early: even loose tissue with frozen flow lines; later: held lobes round denser centres. Outline 1.03 to 1.24 times the control's (not 1.3).
+- **CLM-302 · Claim:** In a driven tissue, setting holds old parts while young parts flow and keeps a record of the motion (grain, lobes); the setting time is one gene value spanning soupy knots, held lobes and a grained solid. Set parts are rigid but still drift as bodies.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Set parts remember the motion.
+
+### QST-231 · Question: Can a pattern drawn by pulses and recorded by settling become a lasting skeleton inside tissue that keeps moving?
+
+- **Heat:** The day's three findings joined: pulses draw (C417), settling records (C419), setting holds (C426, C427). Chosen by me.
+- **Experiments:** [C428](../../experiments/sketches/C428-a-skeleton-from-a-pattern/)
+- **Given by hand:** C419's spiral-wave groups, engine-expressed; after all cells settle, state-0 cells crawl towards each wave's source; a narrow blend bond between state-1 cells in one arm; 8,000 pulse steps; 2 seeds.
+- **Closed by OUT-293 · Outcome (the moving group walks out; the still group is the frame):** Churn: grouping rose (0.956 → 0.991, 0.945 → 0.982); state-1 cells moved 19% and 31% as far as state-0; state-0 cells gathered into one to three dense balls, the strips stayed as a frame. Churn + bond: worse (grouping 0.948, 0.930; state 1 moved 0.36): the bond, weighted by the gradual state, clumped strips while the pattern formed. Still: as C419.
+- **CLM-303 · Claim:** On the core mechanics a skeleton is what stops being driven: after pulses draw and settling records two groups, letting one group keep responding makes it leave the pattern and gather, while the other stays as a frame, with no bond needed. Separation comes from a difference in who is driven.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A skeleton is what stops moving.
+
+### QST-232 · Question: Do bonds to specific partners (formed on touch, held at formation distance, broken past a strain) make the tissue behave like a liquid, an elastic solid or a plastic material?
+
+- **Heat:** The owner: make the tissue more like a material than a fluid; an engine extension agreed as a new category (per-pair state).
+- **Experiments:** [C429](../../experiments/sketches/C429-bonds-that-remember/)
+- **Given by hand:** An engine bonds section; one-kind type-blind cohesion; liquid (no bonds), elastic (never break), plastic (0.25), soft (0.08). Part 1: 800 cells pulled apart and released. Part 2 (one fix): C427's driven growing colony. 2 seeds.
+- **Closed by OUT-294 · Outcome (never a liquid; bonds resist the driving):** Part 1: all stretched alike (0.22 to 0.25); the liquid kept its stretch (kept 1.09, 1.01) and tore holes; elastic sprang back about 20%; neighbours kept 0.96 (elastic), 0.95 (plastic), 0.89 (soft), 0.83 to 0.86 (none). Part 2: elastic stopped the crush into knots; plastic and soft still knotted; all bonded tissues had smoother outlines (0.46 to 0.51 against 0.64, 0.74).
+- **CLM-304 · Claim:** At rest the core-mechanics tissue is a soft jammed solid, not a liquid; its soupiness is driving. Bonds to specific partners keep neighbours and smooth outlines, and never-breaking bonds stop a driven tissue crushing itself; per-pair state is now in the engine.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** It was never a liquid; it was being stirred.
+
+### QST-233 · Question: How do the bond settings look when a small tissue is bent, as tissues are in development?
+
+- **Heat:** The owner: show it as a video, with few cells, under bending; do not tune it to work.
+- **Experiments:** [C430](../../experiments/sketches/C430-bending/)
+- **Given by hand:** C429's four bond genes, 260 cells as a strip; ends pushed up and inwards, then released. Part 1 push too weak (nothing folded); Part 2 (one fix): thinner, longer strip, firmer and longer push. 2 seeds.
+- **Closed by OUT-295 · Outcome (unbreakable bonds bend; the rest tear):** Part 2: never-breaking bonds folded into a clean U in one piece and stayed bent after release (ends 0.33 → 0.35); no bonds, and bonds breaking at 0.25 or 0.08, tore the ends off at the neck (2 or 3 pieces) and the strip stayed flat.
+- **CLM-305 · Claim:** Bending from outside concentrates strain at the neck of the bend, so breakable bonds fail there and a fold becomes a tear; only unbreakable bonds fold, and the fold holds through bonds formed while bent, not springiness.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Pulled into a bend, only what cannot break will fold.
+
+### QST-234 · Question: Can a strip with never-breaking bonds bend or curl from inside, by cells on one side changing their bonds' rest lengths (steadily or with pulses)?
+
+- **Heat:** The owner: take the never-breaking bonds forward; find a mechanic that bends and curls the tissue and see how it behaves.
+- **Experiments:** [C431](../../experiments/sketches/C431-curling-from-inside/)
+- **Given by hand:** C430's elastic strip, 260 cells; the hook rewrites rest lengths. Part 1: one side squeezes (up to 30%); Part 2 (one fix): one side swells (up to 40%); steady, pulsed one side, pulsed all; 2 seeds.
+- **Closed by OUT-296 · Outcome (no curl):** Turn between the ends at most 19° (steady squeeze, s1), otherwise 5° to 10°; strips stayed straight in one piece. Squeezing is blocked by personal space; swelling loosened the swollen side, helped by a flaw (new bonds formed during swelling are swollen again).
+- **CLM-306 · Claim:** Changing rest lengths on one side of a ragged strip does not curl this tissue: it takes the change up locally. Squeezing needs personal space to shrink too; swelling must act only on bonds that existed before the change; the layers must be real.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** The tissue took the change up locally instead of bending.
+
+### QST-235 · Question: In the bond medium, does organising first with pull bonds and then turning distant bonds into holding bonds give a body that is both organised and a material?
+
+- **Heat:** The owner's bond medium (sandbox): holding bonds from the start blocked sorting.
+- **Experiments:** [C432](../../experiments/sketches/C432-organise-then-hold/)
+- **Given by hand:** 300 cells, personal space plus pull-to-touch bonds (6 near, 4 distant within 0.3) with a core-and-shell table; distant bonds pull throughout, hold from the start, or hold after step 1,500; squeeze and release; 3 seeds.
+- **Closed by OUT-297 · Outcome (the order works; the medium is a liquid; fixed partners limit sorting):** Every arm sprang back after the squeeze (kept 0.015 to 0.069). Hold after squeezed half as far (0.12 to 0.15 against 0.24 to 0.29) and kept its organisation. Shell over core: 1.06 to 1.12 (never, after), 1.01 (start).
+- **CLM-307 · Claim:** In the bond medium, pull-to-touch bonds give surface tension (bodies round back) and holding bonds give stiffness; holding after organising keeps the organisation and doubles stiffness, holding from the start freezes the mess. Fixed partners stop sorting short.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Organise, then hold.
+
+### QST-236 · Question: In the bond medium, does handing near partners over to nearer cells let sorting go further?
+
+- **Heat:** C432: fixed partners stopped sorting short.
+- **Experiments:** [C433](../../experiments/sketches/C433-partner-swapping/)
+- **Given by hand:** C432's medium (pull-to-touch, core-and-shell table, no holding); near partners swapped at rate 0, 1/200 or 1/20 per cell per step; squeeze and release; 3 seeds.
+- **Closed by OUT-298 · Outcome (swapping barely helps):** Shell over core 1.04 to 1.05 (none), 1.06 to 1.08 (slow), 1.07 to 1.10 (fast); swaps ran out (about 3,000 of 80,000 attempts happened). All sprang back (kept 0.05 to 0.14).
+- **CLM-308 · Claim:** A pull-to-touch bond carries no force at contact, so in a packed body the type table's pull strengths cannot sort: there is no stickiness. Sorting by strength needs a bond that keeps a small grip at contact; swapping alone only keeps partners local.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** No grip at contact, no sorting.
+
+### QST-237 · Question: In the bond medium, does a grip at contact (pull bonds keeping 20% of their strength when cells touch) let the core-and-shell table sort, with or without partner swapping?
+
+- **Heat:** C433: pull-to-touch bonds carry no force at contact, so no stickiness to sort by.
+- **Experiments:** [C434](../../experiments/sketches/C434-grip/)
+- **Given by hand:** C433's medium; grip 0 or 0.2; swapping none, 1/200 or 1/20; squeeze and release; 3 seeds.
+- **Closed by OUT-299 · Outcome (grip makes no difference):** Shell over core: no grip 1.07 to 1.14; grip 1.06 to 1.14; grip with swapping 1.09 to 1.20. Bodies packed within a few hundred steps and then hardly rearranged. All sprang back (kept 0.03 to 0.10).
+- **CLM-309 · Claim:** With no random motion, a packed body in the bond medium is jammed: stickiness can only sort if cells can try out positions. Agitation is a missing ingredient; fixed distant bonds to random partners also hold the starting mix.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Sticky is not enough; cells must be able to move.
+
+### QST-238 · Question: Added to the particle world (not replacing it), how does fiber density (the share of touching pairs joined) shape a body, within one class and between two?
+
+- **Heat:** The owner: fibers as an extra mechanism, like pulses; explore the spectrum from sparse to dense.
+- **Experiments:** [C435](../../experiments/sketches/C435-fibers/)
+- **Given by hand:** Two kinds with identical type-blind cohesion (engine), fibers (never break) at density 0, 25, 50, 100% for one class, and four two-class patterns; pull apart and release; 400 cells; 2 seeds.
+- **Closed by OUT-300 · Outcome (density is a dial; kinds interpenetrate):** One class: 0% tore into 3 or 4 pieces (kept 1.05); 25% held in 1 or 2 (kept 1.07); 50% held (kept 0.92); 100% one piece, sprang back (kept 0.52, 0.64). Two classes: no piece separated by kind; across-only held like 50%.
+- **CLM-310 · Claim:** Fibers added to the particle world give a dial from crumbly (0%) through a holding net (25 to 50%) to an elastic body (100%), without changing self-organisation. With kinds mixed, each kind's fiber network runs through the whole body and they lock together: a seam needs sorting first.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Density decides: crumbly, netted, elastic.
+
+### QST-239 · Question: What happens when a class pushes itself apart but fibers hold it together, coupled to a gathering class; and with three interconnected classes?
+
+- **Heat:** The owner: repulsion within a class with fibers as the counterforce; tension between opposite dynamics.
+- **Experiments:** [C436](../../experiments/sketches/C436-tension/)
+- **Given by hand:** Particle world plus fibers formed at once in a packed mixed start (density and stiffness by pair); contract, expand, coupled (and soft), chain of three classes with and without fibers; 400 cells; 2 seeds; no load.
+- **Closed by OUT-301 · Outcome (tension makes lattices and webs):** Expand: an even taut lattice (spread 0.34 against 0.22), still. Coupled: orange islands in a stretched blue net (mixing 0.36). Chain without fibers: banded stripes (mixing 0.50); with fibers from the start: frozen mix (0.64).
+- **CLM-311 · Claim:** A self-repelling class held by fibers becomes a tensioned, even lattice; coupled to a gathering class it holds islands in a stretched web, a structure neither makes alone. Fibers made before rearranging freeze the start.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Tension makes webs; gathering fills them.
+
+### QST-240 · Question: If one fibered clump swells (cells pushing each other apart), does it stretch a separate clump joined to it, like a membrane?
+
+- **Heat:** The owner: clumps side by side, not interwoven; does one class's force stretch the other?
+- **Experiments:** [C437](../../experiments/sketches/C437-stretching-a-membrane/)
+- **Given by hand:** Blue (self-repelling, fully fibered) and orange (pulling together, fibered) as clumps joined by fibers: side by side; core in a ring; weak ring; non-swelling comparison. 400 cells; no load.
+- **Closed by OUT-302 · Outcome (yes, modestly):** Ring: orange fibers held at 1.00 of their length against 0.91 without swelling; the ring thinned, no tear. Weak ring: 0.96, ragged, no tear. Side by side: blue spread 0.26, orange squashed into a crescent cap (0.92).
+- **CLM-312 · Claim:** Fibers carry force between separate tissues: a swelling clump stretches a ring round it (about 10%) and curves a neighbour into a cap; core and ring settle in balance.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** One tissue's swelling is another's shape.
+
+### QST-241 · Question: What does a stronger push do to a swelling core in a ring; and what happens with expanding, neutral and contracting clumps in a row?
+
+- **Heat:** The owner's two questions after C437.
+- **Experiments:** [C438](../../experiments/sketches/C438-stronger-push-and-three-clumps/)
+- **Given by hand:** C437's ring with blue's push at 1x, 2x, 4x, 8x; three clumps (blue expanding, grey neutral, orange contracting) at 1x and 4x; 400 cells; one run each (deterministic).
+- **Closed by OUT-303 · Outcome (a dial for size and tension; passive tissue bent by neighbours):** Ring: core spread 0.21, 0.23, 0.25, 0.32; ring fibers 1.00, 1.03, 1.07, 1.19 of their length; no tear; at 8x the core lattice melted and kept moving. Three clumps: the neutral band squeezed into a curved band round blue, more curved at 4x (blue spread 0.23 to 0.30).
+- **CLM-313 · Claim:** Push strength sets how far a fibered core swells and how far its membrane stretches; past a point the core turns disordered, held only by the membrane. A neutral tissue between expanding and contracting ones is curved by them: shape assigned by neighbours.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Passive tissue takes the shape its neighbours give it.
+
+### QST-242 · Question: Can a strip with a contracting layer on one face and an expanding layer on the other, fibered together, curl (even spiral)?
+
+- **Heat:** The owner, after C438's bent neutral band.
+- **Experiments:** [C439](../../experiments/sketches/C439-curling-by-layers/)
+- **Given by hand:** Layered strips (contracting orange top, expanding blue bottom, optional neutral middle), engine fibers; push x1, x4, x8; longer, thinner; one 12,000-step run; one run each.
+- **Closed by OUT-304 · Outcome (bends from the ends; no full curl):** Total turn 53, 73, 116 degrees (x1, x4, x8), still slowly turning; longer or thinner at x4: 54 to 56; thin x8 for 12,000 steps: 131, both ends hooked, the middle buckled into a fold. Bending gathers at the free ends; the middle stays straight.
+- **CLM-314 · Claim:** Differential swelling between fibered layers bends tissue from inside, towards the contracting face, with push setting how tightly; the curl starts at free ends and the held middle buckles instead: where folds appear depends on where the tissue is free.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Curls start where the tissue is free.
+
+### QST-243 · Question: Does a thicker expanding layer overpower a thinner contracting one and make the strip curl more and faster?
+
+- **Heat:** The owner, after C439.
+- **Experiments:** [C440](../../experiments/sketches/C440-thickness-ratio/)
+- **Given by hand:** C439's two-layer strip at push x8; orange : blue rows 3:3, 2:4, 1:5, 1:3, 2:8, 4:2; one run each.
+- **Closed by OUT-305 · Outcome (the opposite: the contracting layer is the backbone):** Total turn 116 (3:3), 88 (2:4), 51 (1:5), 90 (1:3), 47 (2:8), 119 (4:2), all towards orange; more blue made a swollen slab, the thin orange row stretched along it; more orange curled tighter and faster.
+- **CLM-315 · Claim:** A curl needs a layer that holds its length: a thick contracting layer lets even a thin swelling layer bend the strip round it; a thick swelling layer adds bulk and stiffness, not curl.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Curl round a firm spine, not a fat cushion.
+
+### QST-244 · Question: If the contracting layer's cells attract each other more strongly or further, does the bend run away into a curl?
+
+- **Heat:** The owner: a convex swelling face brings the inner layer's cells closer, so a stronger pull there should amplify the curl.
+- **Experiments:** [C441](../../experiments/sketches/C441-attracting-spine/)
+- **Given by hand:** C440's 3:3 strip at push x8; orange own pull 0.25 or 1.0, reaching 0.07, 0.15 or 0.3; one run each.
+- **Closed by OUT-306 · Outcome (runs away into beads and rosettes):** Total turn 116 (as before), 350 (x4), 346 (reach 0.15), 342 (both), 277 (reach 0.3). The orange layer beaded into knots; blue rolled round each into a rosette; the longest reach rolled the whole strip into one.
+- **CLM-316 · Claim:** A strongly self-attracting layer beads along its length (like a thread breaking into drops); a fibered swelling layer rolls round each bead into a rosette. The run-away happened along the layer, not across it.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Pull too hard and the spine breaks into beads.
+
+### QST-245 · Question: Can pulses orchestrate swelling: do pulsed strips ripple, and does a pulsed core in a ring beat?
+
+- **Heat:** The owner: pulses orchestrating expansion and contraction.
+- **Experiments:** [C442](../../experiments/sketches/C442-pulsed-swelling/)
+- **Given by hand:** Blue's self-push in the blend section, switched per cell by pulse-set state (on, decaying over 40 steps); strip steady, pulsed every 120 or 60; core in a ring pulsed every 200; one run each.
+- **Closed by OUT-307 · Outcome (the ring beats; strips ratchet):** Steady 73 degrees; pulsed 32 (every 120) and 48 (every 60), rising steadily, no ripple; ring core spread 0.176 to 0.184 every beat (about 5%), steady; no body moved its centre.
+- **CLM-317 · Claim:** Pulses can switch swelling cell by cell through the engine's state and blend: a pulsed core makes a beating sac. On a strip, brief pulses ratchet a bend (fibers keep part of each swelling). With mutual forces and even drag, nothing can crawl.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A pulse makes a heartbeat.
+
+### QST-246 · Question: With the number of fibers per cell fixed, what does letting some reach beyond the nearest cells (reach and spread) do to the material?
+
+- **Heat:** The owner: scatter a cell's fibers over a range of distances without adding fibers.
+- **Experiments:** [C443](../../experiments/sketches/C443-fiber-reach/)
+- **Given by hand:** Engine fibers.layout (6 per cell, spread 0 to 5/6, reach 0.12 or 0.25); C440's curling strip at push x8 and C438's swelling core in a ring; one run each. Part 1 let cells exceed 6 fibers; Part 2 (one fix) capped them.
+- **Closed by OUT-308 · Outcome (reach sets stiffness and spreads the bend):** Part 2: strip turn 115 (nearest), 97 and 112 (1 of 6), 45 and 33 (3 of 6), 26 and 18 (5 of 6); ring core spread 0.249, 0.206, 0.196, ring stretch 1.071, 1.035, 1.019, boundary mixing 0.12 to 0.18; at low spread the strip bent in a wave along its length.
+- **CLM-318 · Claim:** With fiber count fixed, the share of fibers reaching beyond the nearest cells is a stiffness dial: more reach, less curl and swelling. A little reach spreads bending along the whole tissue; much reach disorders swelling layers and knits layers together.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Where the fibers go sets how stiff it is.
+
+### QST-247 · Question: If reaching fibers favour a direction (along or across a tissue, or one axis) rather than random, what does it do to the material?
+
+- **Heat:** The owner, after C443.
+- **Experiments:** [C444](../../experiments/sketches/C444-fiber-direction/)
+- **Given by hand:** Engine layout axis and window (20 degrees); C440's curling strip with far fibers random, along or across (3 of 6 to 7 cells; 1 of 6 to 3 cells); C436's swelling disc with far fibers nearest, random or horizontal; one run each.
+- **Closed by OUT-309 · Outcome (direction is a grain):** Strip turn: random 53 and 82; along 17 and 72; across 92 and 125, folding into waves along the strip. Disc width over height: nearest 1.00, random 1.00, horizontal 0.64 (an upright oval).
+- **CLM-319 · Claim:** Fiber direction gives a material a grain: stiff along the fibers, free across. Fibers along a layered strip lock it straight; across it they lock its thickness so a swelling face folds into waves; a swelling disc grows across its fibers into an oval.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Fibers give the grain; the grain gives the shape.
+
+### QST-248 · Question: Do the folds of an across-fibered layered strip have their own wavelength, set by thickness rather than length?
+
+- **Heat:** C444: across-fibers made a swelling strip fold into waves.
+- **Experiments:** [C445](../../experiments/sketches/C445-fold-wavelength/)
+- **Given by hand:** C444's across strip (push x8) at 44, 88, 132 columns (6 rows) and 44, 88 (10 rows); one run each.
+- **Closed by OUT-310 · Outcome (a wavelength, set by thickness):** 6 rows: 5, 9, 15 folds (5, 4.5, 5 per 44 columns); 10 rows: 3 and 8 (3, 4 per 44), wider and deeper (93 to 160 degrees). Regular meanders along the whole strip.
+- **CLM-320 · Claim:** A layered strip with a swelling face, a firm face and fibers across its thickness folds with a fixed wavelength: longer strips make more folds of the same size; thicker strips make fewer, wider, deeper folds.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** The tissue sets its own fold size.
+
+### QST-249 · Question: What does a swelling sheet do when its fiber grain differs from region to region?
+
+- **Heat:** C444: a swelling disc with horizontal grain grew into an oval.
+- **Experiments:** [C446](../../experiments/sketches/C446-grain-by-region/)
+- **Given by hand:** C436's swelling cells, far fibers along each region's grain (engine axisBy); a disc with halves of different grain; bars with a different middle third, and alternating sixths; one run each.
+- **Closed by OUT-311 · Outcome (grain writes the shape):** Disc halves: horizontal-grain half 0.40 to 0.54 tall, vertical-grain half 0.20 to 0.33 wide (lopsided). Bar with a horizontal middle: middle length unchanged, height 0.13 to 0.20 (a bulge). Alternating: thick segments 0.19, waists 0.14 (segmented).
+- **CLM-321 · Claim:** With uniform swelling, the grain pattern alone decides where a tissue bulges and where it lengthens: regions of different grain make lopsided growth, a bulge, or, alternating, a segmented body.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Alternate the grain, get segments.
+
+### QST-250 · Question: What happens when fibers pull while the forces between cells push, or fibers push while the forces pull?
+
+- **Heat:** The owner: an imbalance between fibers and forces.
+- **Experiments:** [C447](../../experiments/sketches/C447-fibers-against-forces/)
+- **Given by hand:** Engine fibers.restScale; one class, 400 cells, 6 fibers per cell (nearest or half reaching to 0.25); fibers at 0.7 against push 1.0, at 1.4 against pull 0.5, and each alone; one run each.
+- **Closed by OUT-312 · Outcome (the imbalance makes texture):** Pulling fibers vs push: nearest an even swollen lattice (0.26 to 0.38), reaching a foam (0.28). Pushing fibers vs pull: nearest a collapsed churning clump (0.05, likely numerical), reaching about 8 knots joined by fiber bundles. Alone: pulling shrank (0.21), pushing swelled (0.36).
+- **CLM-322 · Claim:** Fibers pulling or pushing against the cells' forces make texture: lattice, foam, or, with pushing reaching fibers against attraction, dense knots spaced apart and linked by fiber struts (near gathering, far spacing).
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Gather near, push far: nodes and struts.
+
+### QST-251 · Question: What do C447's imbalances between fibers and forces do when the reaching fibers have a grain?
+
+- **Heat:** The owner: combine the imbalance with fiber direction.
+- **Experiments:** [C448](../../experiments/sketches/C448-imbalance-with-grain/)
+- **Given by hand:** C447's two reaching arms, reaching fibers random or horizontal (within 20 degrees); one run each.
+- **Closed by OUT-313 · Outcome (grain arranges the pattern):** Pushing fibers vs attraction: random about 8 knots in a 2D network; horizontal three knots in a row joined by a fiber band (width over height 6.4). Pulling fibers vs push: random a round foam (1.05); horizontal a tall body (0.45).
+- **CLM-323 · Claim:** A near-gather, far-space imbalance between attracting cells and pushing reaching fibers makes knots; their arrangement follows the grain: a 2D network with random fibers, a row of beads on a string with one grain.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** One grain, a string of beads.
+
+### QST-252 · Question: Do C448's beads on a string have their own spacing, and does fiber reach set it?
+
+- **Heat:** C448: three knots in a row from a disc with horizontal pushing fibers against attraction.
+- **Experiments:** [C449](../../experiments/sketches/C449-bead-spacing/)
+- **Given by hand:** C448's settings on bars about 7 rows thick: 200, 400, 600 cells (reach 0.25), and 400 at reach 0.15; one run each.
+- **Closed by OUT-314 · Outcome (no clear spacing):** Knots 1, 3, 3 of very unequal size (42 to 315 cells), uneven gaps; bars stayed lumpy ropes; reach 0.15 collapsed into one ball.
+- **CLM-324 · Claim:** The knots of the pushing-fiber imbalance need a body wide across the grain to gather; a thin bar only bulges. Too little reach and attraction wins outright.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** No width, no beads.
+
+### QST-253 · Question: On a body wide across the grain, does the pushing-fiber imbalance make a row of beads with its own size and spacing?
+
+- **Heat:** C449: thin bars only bulged; C448's beads came from a wide disc.
+- **Experiments:** [C450](../../experiments/sketches/C450-wide-band/)
+- **Given by hand:** C449's settings on a 22-row band: 900 and 1,800 cells (reach 0.25), 900 at reach 0.4; one run each.
+- **Closed by OUT-315 · Outcome (a string of pearls):** 900 cells: 6 large knots (100 to 184 cells); 1,800 cells: 13 (108 to 173), gaps mostly 0.21 to 0.26; reach 0.4: 6 large knots staggered in a zig-zag, uneven gaps.
+- **CLM-325 · Claim:** A band wide across its grain, with attracting cells and long pushing fibers along the grain, breaks into a row of similar beads of a set size (about 140 cells here): a longer band makes more beads, not bigger ones.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Longer body, more beads.
+
+### QST-254 · Question: What does fiber strength that depends on direction (stiffer along one axis, fibers in every direction) do?
+
+- **Heat:** The owner: length and direction have been varied; strength by direction has not.
+- **Experiments:** [C451](../../experiments/sketches/C451-strength-by-direction/)
+- **Given by hand:** Engine stiffnessByAxis (60 within 30 degrees of an axis, 10 otherwise); a swelling disc, a curling strip (stiff along or across), a wide band of knots with random reaching fibers; one run each.
+- **Closed by OUT-316 · Outcome (a milder grain that orders into rows):** Disc width over height 0.99 uniform, 0.74 horizontal-stiff (cells in rows). Strip turn 115 uniform, 66 along-stiff, 173 across-stiff. Band: 15 knots in a network (uniform), 17 knots in about three rows (horizontal-stiff).
+- **CLM-326 · Claim:** Making fibers stiffer along one direction, with fibers in every direction, gives a grain like placing fibers one way but milder, and orders cells and knots into rows.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Stronger one way: grain and rows.
+
+### QST-255 · Question: What happens when a property changes gradually along a tissue (push, fiber stiffness, grain, fiber length)?
+
+- **Heat:** The owner: gradients had not been tried; everything was uniform or stepped.
+- **Experiments:** [C452](../../experiments/sketches/C452-gradients/)
+- **Given by hand:** C443's curling strip, 66 long; push gradient (state and blend), stiffness 10 to 60, grain along to across, fiber length 1.0 to 1.3; one run each.
+- **Closed by OUT-317 · Outcome (shapes that change along their length):** Uniform: hooks at both ends (-96). Push gradient: a tapering strip hooked only at its strong end (-36), no spiral. Grain gradient: a gentle arc (-7 to -13 per stretch) turning into folds (38, -64, 70, -43). Stiffness: soft end slightly more curled (-42 against -36). Length: as uniform.
+- **CLM-327 · Claim:** Gradients along a tissue make shapes that change along their length: a push gradient tapers a strip, a grain gradient turns a smooth arc into folds. A push gradient alone does not make a spiral: curl still gathers at free ends.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Change it gradually, and the shape changes along its length.
+
+### QST-256 · Question: What happens when the field forces have a direction (a force grain), and when it differs from the fiber grain?
+
+- **Heat:** The owner: only fibers had ever had a direction; forces were the same all round.
+- **Experiments:** [C454](../../experiments/sketches/C454-force-grain/)
+- **Given by hand:** C448's two imbalances (A: pulling fibers, pushing cells; B: pushing fibers, attracting cells), 400 cells, 3,000 steps, three seeds; force grain 1.6 along, 0.4 across; alone, aligned with horizontal fibers, at 45, crossed.
+- **Closed by OUT-318 · Outcome (a force grain is a stretch; grains add):** A: force horizontal widened the body (w/h 1.24) with vertical rows; crossed made it tallest (0.36); aligned 0.56; 45 leaned 6 to 8 degrees. B: strong sideways pull made vertical bars (0.39); crossed made one horizontal rod (elongation 11, one piece); at 45 one rod across the force axis (137 degrees).
+- **CLM-328 · Claim:** A force grain acts like a stretch along one axis: push that is strong along a direction spreads the tissue along it; pull that is strong along a direction squeezes it thin there, so the shape lies across it. Fiber grain and force grain add: reinforcing they make the longest shapes yet, opposed they partly cancel. Pulling fibers against pushing cells: fibers win; pushing fibers against attracting cells: forces win.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Pull along, thin along; grains add.
+
+### QST-257 · Question: What happens when only some cells carry fibers, the rest identical but fiber-free?
+
+- **Heat:** The owner: every cell had fibers in the recent runs; C435 thinned connections, not cells.
+- **Experiments:** [C455](../../experiments/sketches/C455-some-cells-fibered/)
+- **Given by hand:** C447/C448's two tissues (A: pulling fibers, pushing cells; B: pushing fibers, attracting cells), 400 cells, 3,000 steps, three seeds; 100, 50, 25% fibered, scattered or bunched, with or without grain; fibered cells keep their count of fibers.
+- **Closed by OUT-319 · Outcome (core and rind; kept and lost):** B: every knot a free core in a fibered rind (fibered cells 1.4 to 2 times further out); 7, 7, 6 knots at 100, 50, 25%; bunched: a bare free ball apart in two seeds. A: one fibered body with a quarter of the free cells trapped; the rest escape as a gas.
+- **CLM-329 · Claim:** When only some cells carry pushing fibers in an attracting tissue, the tissue sorts into knots with free cores and fibered rinds, a skin without a skin rule; the knot count is set by fiber reach, not by the share fibered. In a pushing tissue with pulling fibers, the fibered cells are what stays: most free cells escape.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Fibers outside, free inside.
+
+### QST-258 · Question: What happens to the layered strips (contracting over expanding) when fibers can break?
+
+- **Heat:** The owner: move on to fibers that break; fibers had never broken since C432.
+- **Experiments:** [C456](../../experiments/sketches/C456-strips-that-tear/)
+- **Given by hand:** C443's plain curling strip (6 x 44) and C445's meander (6 x 88); breaking past 120, 100, 60, 30% strain or never; no new fibers; 4,000 steps; two seeds (the plain strip deterministic).
+- **Closed by OUT-320 · Outcome (the swelling layer tears and the bend goes):** Blue fibers (stretched to about double) break first, in a burst in the first 250 steps, then breaking stops. Plain: turn -115 (never), -44 (120%, blue left as a torn lace), -53 (100%), -48 (60%), -15 (30%), blue cells loose. Meander: 9 folds kept down to 100%; shallower at 60%; none at 30% when across fibers break.
+- **CLM-330 · Claim:** In a strip held between push and pull, the swelling layer's fibers carry the strain; when they can break they tear in an early burst, the swelling cells come loose and the strip loses its bend. Breaking acts as a strain limit; folds held by fibers across the strip survive until those break.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** The push tears loose; the pull remains.
+
+### QST-259 · Question: What if fibers weaken with stretch (like a muscle whose small strands break one by one) instead of snapping?
+
+- **Heat:** The owner: a soft model of breaking, stretch only, strength falling past a soft threshold.
+- **Experiments:** [C457](../../experiments/sketches/C457-fibers-that-weaken/)
+- **Given by hand:** C456's strips; strength = share of strands intact given the worst stretch so far (logistic, half at 120, 100, 60, 30%, width 0.2 x that); squashing ignored; no recovery; 4,000 steps.
+- **Closed by OUT-321 · Outcome (soft failure runs away to a switch):** Blue-blue strength 0.00 to 0.22; final strengths mostly near full or none (6 to 20% in between). Plain turn -56, -44, -34, -22 (C456: -44, -53, -48, -15). Meander folds 9-10, 8, 4-5, 0-2 (C456: 9, 9, 7-9, 0-3). Blue cells still scatter.
+- **CLM-331 · Claim:** Fibers that weaken with stretch behave almost like fibers that break: weaker means more stretch means weaker, so loaded fibers run to near zero and strengths split into whole and gone. Softening the failure curve alone does not make a soft material; it also takes strength from moderately loaded fibers.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Soft failure, hard outcome.
+
+### QST-260 · Question: What if the contracting top layer is sparse (fewer cells, wider spacing) over a dense expanding bottom?
+
+- **Heat:** The owner: combine density with contraction and expansion in the strip.
+- **Experiments:** [C458](../../experiments/sketches/C458-density-strip/)
+- **Given by hand:** The plain layered strip, top spaced 1.5x or 2x (29 or 22 per row against 44); top fibers hold the spacing or are set to the normal spacing; orange attraction reaching 0.1 in all arms; 12,000 steps (Part 2).
+- **Closed by OUT-322 · Outcome (a sparse contracting layer is a weak one):** Turn: equal -392 (ends rolled into scrolls round orange knots); hold 1.5x -259, 2x -174 (orange layer stretched to 1.07 and 1.24x); pull 1.5x -395, 2x -320 with a middle buckle.
+- **CLM-332 · Claim:** Spacing out the contracting layer weakens it: fewer cells pull less, the expanding layer stretches it and the strip curls less. Pre-stretched fibers only restore equal-density curl. Strong curl comes from the contracting layer gathering into knots at the free ends, round which the ends roll like scrolls.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Room to contract is not pull to contract.
+
+### QST-261 · Question: What if the contracting top is dense and the expanding bottom sparse (the reverse of C458)?
+
+- **Heat:** The owner: try the reverse of C458.
+- **Experiments:** [C459](../../experiments/sketches/C459-dense-top-sparse-bottom/)
+- **Given by hand:** C458's strip (orange attraction reaching 0.1), bottom spaced 1.5x or 2x (29 or 22 per row against 44), fibers holding the spacing; 12,000 steps; deterministic.
+- **Closed by OUT-323 · Outcome (tighter scrolls, then an even arc):** Equal -391 (scrolls round orange knots). 1.5x: -409, tighter scrolls, orange shortened 1.48 to 0.67. 2x: -137, a smooth even arc (-12 to -19 degrees per eleventh), orange an intact band, no knots.
+- **CLM-333 · Claim:** The contracting layer knots only when the expanding layer stretches it thin; under a weak (2x sparse) expanding layer it stays an intact band and bends the strip into an even arc, the first even curvature in the strip work. A moderately sparse expanding layer (1.5x) gives the tightest scrolls. The two layers' densities do not play symmetric roles.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A weak push gives an even bend.
+
+### QST-262 · Question: Can C459's even arc bend further if the contracting top's fibers want to be shorter?
+
+- **Heat:** C459: an even arc to -137; the owner asked what stops it bending more.
+- **Experiments:** [C460](../../experiments/sketches/C460-tighter-arc/)
+- **Given by hand:** C459's 2x strip; orange fibers' set point 90, 80, 70, 60% of formation length (100% reference); 12,000 steps; deterministic.
+- **Closed by OUT-324 · Outcome (the arc tips into one knot):** Every shortened arm is an even arc for about 1,000 steps (-57 to -80 against -54), then a knot starts at a free end and reels in the orange band until it is one ball wrapped by blue (orange length 0.26 of 1.48). Sooner at shorter set points.
+- **CLM-334 · Claim:** An even arc made by an intact contracting band is near a tipping point: a little more pull (fibers wanting 90% of their length) makes the band knot instead of shortening evenly. The knot starts at a free end and travels, reeling in the band; while it travels the strip is a curl tightening towards one end.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Pull harder, and the band winds up from its end.
+
+### QST-263 · Question: Can a thin patterned top layer (dots) let the strip bend but stop it winding into a ball?
+
+- **Heat:** C460: a little more pull tips the even arc into a ball; the owner proposed a dotted cap (a solid one would be rigid).
+- **Experiments:** [C461](../../experiments/sketches/C461-dotted-top/)
+- **Given by hand:** C460's 80% strip; a one-row cap of neutral cells fibered to their neighbours: none, solid, dots of 2 every 4, 6, 10 columns; 12,000 steps; deterministic.
+- **Closed by OUT-325 · Outcome (solid holds; dots only slow):** Solid cap: an even arc (-123, -12 to -16 per eleventh), orange length 1.25. Dots: knots still start at the ends and carry the dots in; two balls (every 4, 6) or one (every 10); winding slowed (step 5,000: -143, -174, -186 against -265).
+- **CLM-335 · Claim:** A cap holds a contracting band from knotting only if it is continuous (fibers along its length). Separate stiff dots ride on the band and are carried into the knots; to act as stops, dots would need to push on each other when they meet or be linked.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Dots ride along; only a continuous cap holds.
+
 ## Index back: experiments
 
 | Experiment | Entries |
@@ -3565,7 +4165,68 @@ The story of how the system came to be: each entry is an arc that opens with a g
 | [C398](../../experiments/sketches/C398-segments-bud-off/) | QST-201 |
 | [C399](../../experiments/sketches/C399-whole-modules/) | QST-202 |
 | [C400](../../experiments/sketches/C400-settled-modules/) | QST-203 |
+| [C401](../../experiments/sketches/C401-waves-on-the-tissue/) | QST-204 |
+| [C402](../../experiments/sketches/C402-fire-together-stick-together/) | QST-205 |
+| [C403](../../experiments/sketches/C403-crawl-towards-the-waves/) | QST-206 |
+| [C404](../../experiments/sketches/C404-receptive-cells/) | QST-207 |
+| [C405](../../experiments/sketches/C405-natural-sources/) | QST-208 |
+| [C406](../../experiments/sketches/C406-wiring-by-pulses/) | QST-209 |
+| [C407](../../experiments/sketches/C407-migration-by-pulses/) | QST-210 |
+| [C408](../../experiments/sketches/C408-pulses-instead-of-charges/) | QST-211 |
+| [C409](../../experiments/sketches/C409-response-tables/) | QST-212 |
+| [C410](../../experiments/sketches/C410-birth-by-pulses/) | QST-213 |
+| [C411](../../experiments/sketches/C411-room-to-grow/) | QST-214 |
+| [C412](../../experiments/sketches/C412-branching/) | QST-215 |
+| [C413](../../experiments/sketches/C413-spirals/) | QST-216 |
+| [C414](../../experiments/sketches/C414-anchored-spirals/) | QST-217 |
+| [C415](../../experiments/sketches/C415-spiral-form/) | QST-218 |
+| [C416](../../experiments/sketches/C416-spiral-streams/) | QST-219 |
+| [C417](../../experiments/sketches/C417-segments-from-pulses/) | QST-220 |
+| [C418](../../experiments/sketches/C418-birth-and-death/) | QST-221 |
+| [C419](../../experiments/sketches/C419-settling/) | QST-222 |
+| [C420](../../experiments/sketches/C420-local-pacemakers/) | QST-223 |
+| [C421](../../experiments/sketches/C421-fission-by-rhythm/) | QST-224 |
+| [C422](../../experiments/sketches/C422-rhythm-competition/) | QST-225 |
+| [C423](../../experiments/sketches/C423-rhythm-as-a-push/) | QST-226 |
+| [C424](../../experiments/sketches/C424-follow-your-own/) | QST-227 |
+| [C425](../../experiments/sketches/C425-winners-of-the-wave/) | QST-228 |
+| [C426](../../experiments/sketches/C426-setting/) | QST-229 |
+| [C427](../../experiments/sketches/C427-setting-in-motion/) | QST-230 |
+| [C428](../../experiments/sketches/C428-a-skeleton-from-a-pattern/) | QST-231 |
+| [C429](../../experiments/sketches/C429-bonds-that-remember/) | QST-232 |
+| [C430](../../experiments/sketches/C430-bending/) | QST-233 |
+| [C431](../../experiments/sketches/C431-curling-from-inside/) | QST-234 |
+| [C432](../../experiments/sketches/C432-organise-then-hold/) | QST-235 |
+| [C433](../../experiments/sketches/C433-partner-swapping/) | QST-236 |
+| [C434](../../experiments/sketches/C434-grip/) | QST-237 |
+| [C435](../../experiments/sketches/C435-fibers/) | QST-238 |
+| [C436](../../experiments/sketches/C436-tension/) | QST-239 |
+| [C437](../../experiments/sketches/C437-stretching-a-membrane/) | QST-240 |
+| [C438](../../experiments/sketches/C438-stronger-push-and-three-clumps/) | QST-241 |
+| [C439](../../experiments/sketches/C439-curling-by-layers/) | QST-242 |
+| [C440](../../experiments/sketches/C440-thickness-ratio/) | QST-243 |
+| [C441](../../experiments/sketches/C441-attracting-spine/) | QST-244 |
+| [C442](../../experiments/sketches/C442-pulsed-swelling/) | QST-245 |
+| [C443](../../experiments/sketches/C443-fiber-reach/) | QST-246 |
+| [C444](../../experiments/sketches/C444-fiber-direction/) | QST-247 |
+| [C445](../../experiments/sketches/C445-fold-wavelength/) | QST-248 |
+| [C446](../../experiments/sketches/C446-grain-by-region/) | QST-249 |
+| [C447](../../experiments/sketches/C447-fibers-against-forces/) | QST-250 |
+| [C448](../../experiments/sketches/C448-imbalance-with-grain/) | QST-251 |
+| [C449](../../experiments/sketches/C449-bead-spacing/) | QST-252 |
+| [C450](../../experiments/sketches/C450-wide-band/) | QST-253 |
+| [C451](../../experiments/sketches/C451-strength-by-direction/) | QST-254 |
+| [C452](../../experiments/sketches/C452-gradients/) | QST-255 |
+| [C454](../../experiments/sketches/C454-force-grain/) | QST-256 |
+| [C455](../../experiments/sketches/C455-some-cells-fibered/) | QST-257 |
+| [C456](../../experiments/sketches/C456-strips-that-tear/) | QST-258 |
+| [C457](../../experiments/sketches/C457-fibers-that-weaken/) | QST-259 |
+| [C458](../../experiments/sketches/C458-density-strip/) | QST-260 |
+| [C459](../../experiments/sketches/C459-dense-top-sparse-bottom/) | QST-261 |
+| [C460](../../experiments/sketches/C460-tighter-arc/) | QST-262 |
+| [C461](../../experiments/sketches/C461-dotted-top/) | QST-263 |
 | [gallery](../../experiments/sketches/gallery/) | — |
+| [sandbox](../../experiments/sketches/sandbox-bond-medium/) [sandbox](../../experiments/sketches/sandbox-contract-into-expand/) | — |
 | [try](../../experiments/sketches/try-clock-in-2d/) [try](../../experiments/sketches/try-everything-together/) [try](../../experiments/sketches/try-texture-in-body/) | — |
 
 ## Index forward: contract clauses
@@ -3575,7 +4236,7 @@ What shaped each clause. A clause with no entries hasn't been tested or argued f
 | Clause | | Entries |
 |---|---|---|
 | CTR-1 DEF-1 | Energy: the cost of the whole description: what the machine keeps (DEF-4) plus what it costs to ex | PRB-1 (created), PRB-18 (confirmed), PRB-20 (confirmed) |
-| CTR-1 DEF-2 | Heat: energy that a better description could remove: anything not yet cheaply explained. | QST-1 (shaped), HYP-60 (confirmed), QST-60 (challenged), QST-61 (shaped), QST-62 (shaped), QST-63 (shaped), QST-64 (shaped), QST-65 (shaped), QST-66 (shaped), QST-67 (shaped), QST-68 (shaped), QST-69 (shaped), QST-70 (shaped), QST-71 (shaped), QST-72 (shaped), QST-73 (shaped), QST-74 (shaped), QST-75 (shaped), QST-76 (shaped), QST-77 (shaped), QST-78 (shaped), QST-79 (shaped), QST-80 (shaped), QST-81 (shaped), QST-82 (shaped), QST-83 (shaped), QST-84 (shaped), QST-85 (shaped), QST-86 (shaped), QST-87 (shaped), QST-88 (shaped), QST-89 (shaped), QST-90 (shaped), QST-91 (shaped), QST-92 (shaped), QST-93 (shaped), QST-94 (shaped), QST-95 (shaped), QST-96 (shaped), QST-97 (shaped), QST-98 (shaped), QST-99 (shaped), QST-100 (shaped), QST-101 (shaped), QST-102 (shaped), QST-103 (shaped), QST-104 (shaped), QST-105 (shaped), QST-106 (shaped), QST-107 (shaped), QST-108 (shaped), QST-109 (shaped), QST-110 (shaped), QST-111 (shaped), QST-112 (shaped), QST-113 (shaped), QST-114 (shaped), QST-115 (shaped), QST-116 (shaped), QST-117 (shaped), QST-118 (shaped), QST-119 (shaped), QST-120 (shaped), QST-121 (shaped), QST-122 (shaped), QST-123 (shaped), QST-124 (shaped), QST-125 (shaped), QST-126 (shaped), QST-127 (shaped), QST-128 (shaped), QST-129 (shaped), QST-130 (shaped), QST-131 (shaped), QST-132 (shaped), QST-133 (shaped), QST-134 (shaped), QST-135 (shaped), QST-136 (shaped), QST-137 (shaped), QST-138 (shaped), QST-139 (shaped), QST-140 (shaped), QST-141 (shaped), QST-142 (shaped), QST-143 (shaped), QST-144 (shaped), QST-145 (shaped), QST-146 (shaped), QST-147 (shaped), QST-148 (shaped), QST-149 (shaped), QST-150 (shaped), QST-151 (shaped), QST-152 (shaped), QST-153 (shaped), QST-154 (shaped), QST-155 (shaped), QST-156 (shaped), QST-157 (shaped), QST-158 (shaped), QST-159 (shaped), QST-160 (shaped), QST-161 (shaped), QST-162 (shaped), QST-163 (shaped), QST-164 (shaped), QST-165 (shaped), QST-166 (shaped), QST-167 (shaped), QST-168 (shaped), QST-169 (shaped), QST-170 (shaped), QST-171 (shaped), QST-172 (shaped), QST-173 (shaped), QST-174 (shaped), QST-175 (shaped), QST-176 (shaped), QST-177 (shaped), QST-178 (shaped), QST-179 (shaped), QST-180 (shaped), QST-181 (shaped), QST-182 (shaped), QST-183 (shaped), QST-184 (shaped), QST-185 (shaped), QST-186 (shaped), QST-187 (shaped), QST-188 (shaped), QST-189 (shaped), QST-190 (shaped), QST-191 (shaped), QST-192 (shaped), QST-193 (shaped), QST-194 (shaped), QST-195 (shaped), QST-196 (shaped), QST-197 (shaped), QST-198 (shaped), QST-199 (shaped), QST-200 (shaped), QST-201 (shaped), QST-202 (shaped), QST-203 (shaped) |
+| CTR-1 DEF-2 | Heat: energy that a better description could remove: anything not yet cheaply explained. | QST-1 (shaped), HYP-60 (confirmed), QST-60 (challenged), QST-61 (shaped), QST-62 (shaped), QST-63 (shaped), QST-64 (shaped), QST-65 (shaped), QST-66 (shaped), QST-67 (shaped), QST-68 (shaped), QST-69 (shaped), QST-70 (shaped), QST-71 (shaped), QST-72 (shaped), QST-73 (shaped), QST-74 (shaped), QST-75 (shaped), QST-76 (shaped), QST-77 (shaped), QST-78 (shaped), QST-79 (shaped), QST-80 (shaped), QST-81 (shaped), QST-82 (shaped), QST-83 (shaped), QST-84 (shaped), QST-85 (shaped), QST-86 (shaped), QST-87 (shaped), QST-88 (shaped), QST-89 (shaped), QST-90 (shaped), QST-91 (shaped), QST-92 (shaped), QST-93 (shaped), QST-94 (shaped), QST-95 (shaped), QST-96 (shaped), QST-97 (shaped), QST-98 (shaped), QST-99 (shaped), QST-100 (shaped), QST-101 (shaped), QST-102 (shaped), QST-103 (shaped), QST-104 (shaped), QST-105 (shaped), QST-106 (shaped), QST-107 (shaped), QST-108 (shaped), QST-109 (shaped), QST-110 (shaped), QST-111 (shaped), QST-112 (shaped), QST-113 (shaped), QST-114 (shaped), QST-115 (shaped), QST-116 (shaped), QST-117 (shaped), QST-118 (shaped), QST-119 (shaped), QST-120 (shaped), QST-121 (shaped), QST-122 (shaped), QST-123 (shaped), QST-124 (shaped), QST-125 (shaped), QST-126 (shaped), QST-127 (shaped), QST-128 (shaped), QST-129 (shaped), QST-130 (shaped), QST-131 (shaped), QST-132 (shaped), QST-133 (shaped), QST-134 (shaped), QST-135 (shaped), QST-136 (shaped), QST-137 (shaped), QST-138 (shaped), QST-139 (shaped), QST-140 (shaped), QST-141 (shaped), QST-142 (shaped), QST-143 (shaped), QST-144 (shaped), QST-145 (shaped), QST-146 (shaped), QST-147 (shaped), QST-148 (shaped), QST-149 (shaped), QST-150 (shaped), QST-151 (shaped), QST-152 (shaped), QST-153 (shaped), QST-154 (shaped), QST-155 (shaped), QST-156 (shaped), QST-157 (shaped), QST-158 (shaped), QST-159 (shaped), QST-160 (shaped), QST-161 (shaped), QST-162 (shaped), QST-163 (shaped), QST-164 (shaped), QST-165 (shaped), QST-166 (shaped), QST-167 (shaped), QST-168 (shaped), QST-169 (shaped), QST-170 (shaped), QST-171 (shaped), QST-172 (shaped), QST-173 (shaped), QST-174 (shaped), QST-175 (shaped), QST-176 (shaped), QST-177 (shaped), QST-178 (shaped), QST-179 (shaped), QST-180 (shaped), QST-181 (shaped), QST-182 (shaped), QST-183 (shaped), QST-184 (shaped), QST-185 (shaped), QST-186 (shaped), QST-187 (shaped), QST-188 (shaped), QST-189 (shaped), QST-190 (shaped), QST-191 (shaped), QST-192 (shaped), QST-193 (shaped), QST-194 (shaped), QST-195 (shaped), QST-196 (shaped), QST-197 (shaped), QST-198 (shaped), QST-199 (shaped), QST-200 (shaped), QST-201 (shaped), QST-202 (shaped), QST-203 (shaped), QST-204 (shaped), QST-205 (shaped), QST-206 (shaped), QST-207 (shaped), QST-208 (shaped), QST-209 (shaped), QST-210 (shaped), QST-211 (shaped), QST-212 (shaped), QST-213 (shaped), QST-214 (shaped), QST-215 (shaped), QST-216 (shaped), QST-217 (shaped), QST-218 (shaped), QST-219 (shaped), QST-220 (shaped), QST-221 (shaped), QST-222 (shaped), QST-223 (shaped), QST-224 (shaped), QST-225 (shaped), QST-226 (shaped), QST-227 (shaped), QST-228 (shaped), QST-229 (shaped), QST-230 (shaped), QST-231 (shaped), QST-232 (shaped), QST-233 (shaped), QST-234 (shaped), QST-235 (shaped), QST-236 (shaped), QST-237 (shaped), QST-238 (shaped), QST-239 (shaped), QST-240 (shaped), QST-241 (shaped), QST-242 (shaped), QST-243 (shaped), QST-244 (shaped), QST-245 (shaped), QST-246 (shaped), QST-247 (shaped), QST-248 (shaped), QST-249 (shaped), QST-250 (shaped), QST-251 (shaped), QST-252 (shaped), QST-253 (shaped), QST-254 (shaped), QST-255 (shaped), QST-256 (shaped), QST-257 (shaped), QST-258 (shaped), QST-259 (shaped), QST-260 (shaped), QST-261 (shaped), QST-262 (shaped), QST-263 (shaped) |
 | CTR-1 DEF-3 | Misfit: parts that don't fit cheaply together: a gap, a conflict, something unexplained. The sourc | QST-1 (shaped), HYP-60 (confirmed), QST-24 (confirmed), QST-28 (confirmed), HYP-61 (confirmed), QST-29 (confirmed), QST-30 (confirmed), QST-32 (confirmed), QST-38 (confirmed), QST-39 (confirmed), QST-40 (confirmed), QST-42 (confirmed), QST-56 (confirmed), QST-60 (confirmed) |
 | CTR-1 DEF-4 | Structure: what the machine keeps: parts, things built from parts, memories. | — |
 | CTR-1 DEF-5 | Flow: what it costs to explain what the machine receives with the structure it has. | PRB-1 (created) |

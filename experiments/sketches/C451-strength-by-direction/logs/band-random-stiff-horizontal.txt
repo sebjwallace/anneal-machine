@@ -1,0 +1,1 @@
+band-random-stiff-horizontal s1 · knots 17 (sizes 27 40 35 49 25 82 55 107 35 68 39 51 99 43 53 46 34) · gaps between knots 0.041 0.122 0.04 0.004 0.139 0.071 0.148 0.088 0.148 0.002 0.097 0.144 0.086 0.114 0.037 0.087 · fibers 2579 · spread by class 0.23 / 0.224 · mixing 0.034 · pieces 17 · movement per 100 steps, last 500: 0.0004 0.0005 0.0005 0.0004 0.0007

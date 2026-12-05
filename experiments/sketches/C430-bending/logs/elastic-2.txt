@@ -1,0 +1,1 @@
+elastic s2 · ends apart (start 1): bent 0.829, released 0.84 · neighbours kept 0.963 · pieces 1 · bonds 693 (formed 693, broken 0)

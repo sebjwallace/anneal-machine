@@ -1,0 +1,1 @@
+liquid s1 · pull 0.01 · aspect 0.992 → pulled 1.243 → released 1.265 · stretch 0.251 · kept 1.088 · neighbours kept 0.832 · bonds 0 (formed 0, broken 0) · pieces 1

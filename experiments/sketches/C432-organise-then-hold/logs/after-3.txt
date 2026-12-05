@@ -1,0 +1,1 @@
+after s3 · shell over core 1.075 (before squeeze) → 1.076 (end) · aspect 1.036 → squeezed 1.183 → released 1.04 · kept 0.028 · holding bonds 1159

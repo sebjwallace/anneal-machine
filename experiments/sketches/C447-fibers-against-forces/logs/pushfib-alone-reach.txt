@@ -1,0 +1,1 @@
+pushfib-alone-reach s1 · fibers 1134 · spread by class 0.283 / 0.279 · mixing 0.043 · pieces 1 · movement per 100 steps, last 500: 0 0 0 0 0

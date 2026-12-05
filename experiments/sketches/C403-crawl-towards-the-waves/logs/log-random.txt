@@ -1,0 +1,7 @@
+random step 500 mean distance 0.1647
+random step 1000 mean distance 0.1642
+random step 1500 mean distance 0.1651
+random step 2000 mean distance 0.1648
+random step 2500 mean distance 0.1647
+random step 3000 mean distance 0.1646
+random · mean distance to centre 0.1661 → 0.1646 (-0.009) · spread 0.182 → 0.18 · integrity 0.959 → 0.964 · fires per cell 27.7

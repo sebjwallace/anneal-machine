@@ -1,0 +1,6 @@
+churn s1 · all settled at step 993 · grouping then 0.956, at end 0.991 · moved since: state 1 0.1654, state 0 0.8551 · period 14 · pieces 8 (largest 2303) · share in state 1 0.514
+churn s2 · all settled at step 1242 · grouping then 0.945, at end 0.982 · moved since: state 1 0.3058, state 0 0.9982 · period 14 · pieces 7 (largest 1745) · share in state 1 0.528
+churn-bond s1 · all settled at step 994 · grouping then 0.9, at end 0.948 · moved since: state 1 0.3616, state 0 1.0607 · period 14 · pieces 5 (largest 2073) · share in state 1 0.523
+churn-bond s2 · all settled at step 1157 · grouping then 0.928, at end 0.93 · moved since: state 1 0.3645, state 0 0.8477 · period 14 · pieces 4 (largest 2870) · share in state 1 0.504
+still s1 · all settled at step 958 · grouping then 0.976, at end 0.993 · moved since: state 1 0.0301, state 0 0.0297 · period 32 · pieces 2 (largest 2976) · share in state 1 0.515
+still s2 · all settled at step 1069 · grouping then 0.977, at end 0.987 · moved since: state 1 0.026, state 0 0.0253 · period 14 · pieces 4 (largest 2145) · share in state 1 0.529

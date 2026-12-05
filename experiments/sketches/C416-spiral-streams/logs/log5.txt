@@ -1,0 +1,1 @@
+target-crawl s2 · active 3631 of 6000 steps · second stimulus at -1 · distance to gathering centre 0.6938 → 0.2934 · spiral fit {"arms":1,"rings":4,"slope":1.84,"r2":0.894,"meanAmp":0.106}

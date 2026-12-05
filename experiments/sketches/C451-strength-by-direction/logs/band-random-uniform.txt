@@ -1,0 +1,1 @@
+band-random-uniform s1 · knots 15 (sizes 107 49 26 90 81 112 22 92 39 28 75 52 46 53 26) · gaps between knots 0.123 0.034 0.16 0.148 0.078 0.159 0.084 0.03 0.169 0.02 0.032 0.186 0.013 0.042 · fibers 2579 · spread by class 0.236 / 0.224 · mixing 0.033 · pieces 15 · movement per 100 steps, last 500: 0.0006 0.0005 0.0004 0.0004 0.0004

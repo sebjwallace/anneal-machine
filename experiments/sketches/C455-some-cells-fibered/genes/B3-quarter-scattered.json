@@ -1,0 +1,63 @@
+{
+ "name": "B3-quarter-scattered",
+ "from": "C455: C447/C448 pushing fibers vs attracting cells; kind 0 fibered, kind 1 free (forces identical); 25% fibered, scattered",
+ "kinds": 2,
+ "count": 400,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "steps": 3000,
+ "pairs": [
+  {
+   "of": "own",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.5,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  },
+  {
+   "of": "cross",
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.5,
+     "lo": 0.035,
+     "hi": 0.1
+    }
+   ]
+  }
+ ],
+ "fibers": {
+  "stiffness": 30,
+  "breakStrain": 100,
+  "formRate": 0,
+  "formWithin": 0.05,
+  "maxPerCell": 6,
+  "restScale": 1.4,
+  "layout": {
+   "count": 6,
+   "spread": 0.5,
+   "reach": 0.25,
+   "eligibleOnly": true
+  },
+  "density": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ]
+ },
+ "fibered": {
+  "share": 0.25,
+  "placement": "scattered"
+ }
+}

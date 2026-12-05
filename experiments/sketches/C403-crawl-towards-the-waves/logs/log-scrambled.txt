@@ -1,0 +1,7 @@
+scrambled step 500 mean distance 0.2792
+scrambled step 1000 mean distance 0.2791
+scrambled step 1500 mean distance 0.2791
+scrambled step 2000 mean distance 0.2791
+scrambled step 2500 mean distance 0.2792
+scrambled step 3000 mean distance 0.2792
+scrambled · mean distance to pacemaker 0.2792 → 0.2792 (0) · spread 0.182 → 0.1806 · integrity 0.959 → 0.967 · fires per cell 51.1

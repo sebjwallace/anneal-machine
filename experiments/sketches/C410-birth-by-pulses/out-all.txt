@@ -1,0 +1,6 @@
+own s2 · cells 600 (cap at step 2453, ran 4453) · shares A/B/C 0.3/0.4/0.3 · sorting 0.64 · pieces 1 (largest 600) · clumps 1/1/2
+own s1 · cells 600 (cap at step 3043, ran 5043) · shares A/B/C 0.233/0.233/0.533 · sorting 0.78 · pieces 1 (largest 600) · clumps 3/2/1
+cycle s2 · cells 600 (cap at step 2877, ran 4877) · shares A/B/C 0.3/0.3/0.4 · sorting 0.791 · pieces 1 (largest 600) · clumps 1/2/2
+cycle s1 · cells 600 (cap at step 1618, ran 3618) · shares A/B/C 0.133/0.4/0.467 · sorting 0.913 · pieces 1 (largest 600) · clumps 1/1/1
+random s1 · cells 600 (cap at step 2946, ran 4946) · shares A/B/C 0.315/0.318/0.367 · sorting 0.834 · pieces 1 (largest 600) · clumps 1/1/1
+random s2 · cells 600 (cap at step 2829, ran 4829) · shares A/B/C 0.303/0.342/0.355 · sorting 0.831 · pieces 1 (largest 600) · clumps 1/1/1
