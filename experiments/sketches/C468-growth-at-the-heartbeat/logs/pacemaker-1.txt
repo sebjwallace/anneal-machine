@@ -1,0 +1,13 @@
+pacemaker s1 · births 360 · own firings 471 · wave-end fallbacks 0 · strayed 0
+   to step 5000: cells 73, size 0.162, reach/size 2.78, elongation 2.69, thin share 0.14, tips 1, degrees 0 1 6 3 20 10 33 0
+   to step 10000: cells 108, size 0.242, reach/size 1.94, elongation 2.85, thin share 0.09, tips 1, degrees 0 1 0 9 31 22 45 0
+   to step 15000: cells 143, size 0.325, reach/size 1.67, elongation 2.91, thin share 0.07, tips 1, degrees 0 1 1 8 48 23 58 4
+   to step 20000: cells 174, size 0.298, reach/size 1.52, elongation 2.88, thin share 0.1, tips 1, degrees 0 1 4 12 43 24 71 19
+   to step 25000: cells 227, size 0.302, reach/size 2.17, elongation 2.25, thin share 0.07, tips 1, degrees 0 1 3 13 40 29 101 40
+   to step 30000: cells 259, size 0.312, reach/size 1.73, elongation 1.48, thin share 0.1, tips 1, degrees 0 1 10 14 61 22 103 48
+   to step 35000: cells 296, size 0.373, reach/size 2.63, elongation 1.77, thin share 0.1, tips 1, degrees 0 1 9 19 76 23 118 50
+   to step 40000: cells 350, size 0.487, reach/size 2.44, elongation 2.68, thin share 0.07, tips 1, degrees 0 1 1 22 90 42 157 37
+   to step 45000: cells 393, size 0.611, reach/size 2.84, elongation 2.93, thin share 0.06, tips 1, degrees 0 1 7 17 105 54 155 54
+   to step 50000: cells 400, size 0.637, reach/size 2.78, elongation 3.16, thin share 0.04, tips 0, degrees 0 0 5 13 109 61 166 46
+   to step 55000: cells 400, size 0.626, reach/size 2.75, elongation 3.21, thin share 0.04, tips 0, degrees 0 0 5 12 103 69 160 51
+   to step 60000: cells 400, size 0.615, reach/size 2.76, elongation 3.24, thin share 0.04, tips 0, degrees 0 0 4 11 101 73 157 54

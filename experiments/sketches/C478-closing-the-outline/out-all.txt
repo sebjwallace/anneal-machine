@@ -1,0 +1,48 @@
+let-go-spread0.01-s1
+   to step 4000: domains 28, border cells 210 (recruited 116; near a seam 1), seam cells 407, unit pieces 3: 377 8 5
+   to step 8000: domains 28, border cells 359 (recruited 249; near a seam 1), seam cells 403, unit pieces 6: 180 29 12 8 7 5
+   to step 12000: domains 29, border cells 387 (recruited 271; near a seam 0.98), seam cells 387, unit pieces 5: 165 27 7 6 5
+   to step 16000: domains 28, border cells 415 (recruited 288; near a seam 0.96), seam cells 386, unit pieces 3: 151 20 7
+   to step 20000: domains 27, border cells 511 (recruited 377; near a seam 0.94), seam cells 400, unit pieces 3: 39 36 8
+let-go-spread0.01-s2
+   to step 4000: domains 26, border cells 276 (recruited 174; near a seam 1), seam cells 405, unit pieces 6: 176 70 29 23 19 7
+   to step 8000: domains 27, border cells 417 (recruited 299; near a seam 1), seam cells 405, unit pieces 3: 105 63 13
+   to step 12000: domains 26, border cells 440 (recruited 313; near a seam 0.96), seam cells 387, unit pieces 3: 94 54 12
+   to step 16000: domains 26, border cells 494 (recruited 355; near a seam 0.95), seam cells 382, unit pieces 5: 55 17 12 11 11
+   to step 20000: domains 24, border cells 522 (recruited 383; near a seam 0.92), seam cells 369, unit pieces 5: 32 12 12 10 10
+let-go-spread0.02-s1
+   to step 4000: domains 2, border cells 22 (recruited 2; near a seam 0.18), seam cells 26, unit pieces 1: 578
+   to step 8000: domains 1, border cells 65 (recruited 20; near a seam 0), seam cells 0, unit pieces 1: 535
+   to step 12000: domains 1, border cells 77 (recruited 27; near a seam 0), seam cells 0, unit pieces 1: 523
+   to step 16000: domains 1, border cells 84 (recruited 32; near a seam 0), seam cells 0, unit pieces 1: 516
+   to step 20000: domains 1, border cells 82 (recruited 35; near a seam 0), seam cells 0, unit pieces 1: 518
+let-go-spread0.02-s2
+   to step 4000: domains 24, border cells 247 (recruited 150; near a seam 1), seam cells 378, unit pieces 4: 291 28 20 14
+   to step 8000: domains 24, border cells 480 (recruited 369; near a seam 0.97), seam cells 380, unit pieces 4: 42 36 28 12
+   to step 12000: domains 24, border cells 508 (recruited 390; near a seam 0.91), seam cells 348, unit pieces 3: 36 32 22
+   to step 16000: domains 24, border cells 525 (recruited 399; near a seam 0.89), seam cells 340, unit pieces 3: 33 25 17
+   to step 20000: domains 24, border cells 527 (recruited 409; near a seam 0.89), seam cells 342, unit pieces 3: 31 25 17
+mark-spread0.01-s1
+   to step 4000: domains 28, border cells 210 (recruited 116; near a seam 1), seam cells 407, unit pieces 3: 377 8 5
+   to step 8000: domains 28, border cells 359 (recruited 249; near a seam 1), seam cells 403, unit pieces 6: 180 29 12 8 7 5
+   to step 12000: domains 28, border cells 359 (recruited 249; near a seam 1), seam cells 403, unit pieces 6: 180 29 12 8 7 5
+   to step 16000: domains 28, border cells 359 (recruited 249; near a seam 1), seam cells 403, unit pieces 6: 180 29 12 8 7 5
+   to step 20000: domains 28, border cells 359 (recruited 249; near a seam 1), seam cells 403, unit pieces 6: 180 29 12 8 7 5
+mark-spread0.01-s2
+   to step 4000: domains 26, border cells 276 (recruited 174; near a seam 1), seam cells 405, unit pieces 6: 176 70 29 23 19 7
+   to step 8000: domains 27, border cells 417 (recruited 299; near a seam 1), seam cells 405, unit pieces 3: 105 63 13
+   to step 12000: domains 27, border cells 417 (recruited 299; near a seam 1), seam cells 405, unit pieces 3: 105 63 13
+   to step 16000: domains 27, border cells 417 (recruited 300; near a seam 1), seam cells 405, unit pieces 3: 105 63 13
+   to step 20000: domains 27, border cells 417 (recruited 300; near a seam 1), seam cells 405, unit pieces 3: 105 63 13
+mark-spread0.02-s1
+   to step 4000: domains 2, border cells 22 (recruited 2; near a seam 0.18), seam cells 26, unit pieces 1: 578
+   to step 8000: domains 1, border cells 65 (recruited 20; near a seam 0), seam cells 0, unit pieces 1: 535
+   to step 12000: domains 1, border cells 65 (recruited 20; near a seam 0), seam cells 0, unit pieces 1: 535
+   to step 16000: domains 1, border cells 65 (recruited 20; near a seam 0), seam cells 0, unit pieces 1: 535
+   to step 20000: domains 1, border cells 65 (recruited 20; near a seam 0), seam cells 0, unit pieces 1: 535
+mark-spread0.02-s2
+   to step 4000: domains 24, border cells 247 (recruited 150; near a seam 1), seam cells 378, unit pieces 4: 291 28 20 14
+   to step 8000: domains 24, border cells 480 (recruited 369; near a seam 0.97), seam cells 380, unit pieces 4: 42 36 28 12
+   to step 12000: domains 24, border cells 480 (recruited 370; near a seam 0.97), seam cells 380, unit pieces 4: 42 36 28 12
+   to step 16000: domains 24, border cells 480 (recruited 370; near a seam 0.97), seam cells 380, unit pieces 4: 42 36 28 12
+   to step 20000: domains 24, border cells 480 (recruited 370; near a seam 0.97), seam cells 380, unit pieces 4: 42 36 28 12

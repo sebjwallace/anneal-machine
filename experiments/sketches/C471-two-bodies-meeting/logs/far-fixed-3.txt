@@ -1,0 +1,11 @@
+far-fixed s3 · gap closed at the start 0.102 → 0.04
+   to step 2000: firings per cell per 1,000 steps A 6 B 8, heartbeats A 6 B 12, contacts 29, border grip 0, elongation 1.57, separation 0.305, mixed 15
+   to step 4000: firings per cell per 1,000 steps A 4 B 8, heartbeats A 4 B 12, contacts 29, border grip 0.32, elongation 1.57, separation 0.304, mixed 15
+   to step 6000: firings per cell per 1,000 steps A 6 B 8, heartbeats A 6 B 12, contacts 29, border grip 0.25, elongation 1.57, separation 0.304, mixed 15
+   to step 8000: firings per cell per 1,000 steps A 4.01 B 8, heartbeats A 4 B 12, contacts 29, border grip 0.26, elongation 1.57, separation 0.304, mixed 15
+   to step 10000: firings per cell per 1,000 steps A 4.47 B 8, heartbeats A 6 B 10, contacts 29, border grip 0.28, elongation 1.57, separation 0.304, mixed 15
+   to step 12000: firings per cell per 1,000 steps A 6 B 8, heartbeats A 6 B 12, contacts 29, border grip 0.19, elongation 1.57, separation 0.304, mixed 15
+   to step 14000: firings per cell per 1,000 steps A 4 B 8, heartbeats A 4 B 10, contacts 29, border grip 0.23, elongation 1.57, separation 0.304, mixed 15
+   to step 16000: firings per cell per 1,000 steps A 6 B 8, heartbeats A 6 B 14, contacts 29, border grip 0.08, elongation 1.57, separation 0.304, mixed 15
+   to step 18000: firings per cell per 1,000 steps A 6 B 8, heartbeats A 6 B 10, contacts 29, border grip 0.18, elongation 1.57, separation 0.304, mixed 15
+   to step 20000: firings per cell per 1,000 steps A 4 B 8, heartbeats A 4 B 12, contacts 29, border grip 0.07, elongation 1.57, separation 0.304, mixed 15

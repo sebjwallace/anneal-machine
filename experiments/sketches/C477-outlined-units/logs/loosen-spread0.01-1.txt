@@ -1,0 +1,6 @@
+loosen-spread0.01-s1
+   to step 4000: domains 22, type 1 82 (near a seam 0.93), seam cells 348, pieces 1: 600
+   to step 8000: domains 22, type 1 117 (near a seam 0.93), seam cells 342, pieces 1: 600
+   to step 12000: domains 22, type 1 114 (near a seam 0.93), seam cells 343, pieces 1: 600
+   to step 16000: domains 22, type 1 111 (near a seam 0.93), seam cells 343, pieces 1: 600
+   to step 20000: domains 22, type 1 110 (near a seam 0.93), seam cells 343, pieces 1: 600

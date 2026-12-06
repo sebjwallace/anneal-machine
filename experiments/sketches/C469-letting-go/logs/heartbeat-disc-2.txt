@@ -1,0 +1,6 @@
+heartbeat-disc s2 · let go 89 · collision events 66 · pieces (10+ cells) 1: 211
+   to step 4000: let go 12, collision events 30, pieces 1: 288
+   to step 8000: let go 44, collision events 32, pieces 1: 256
+   to step 12000: let go 59, collision events 38, pieces 1: 241
+   to step 16000: let go 74, collision events 58, pieces 1: 226
+   to step 20000: let go 89, collision events 66, pieces 1: 211

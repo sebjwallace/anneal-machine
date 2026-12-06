@@ -1,0 +1,6 @@
+disc 4800 tally by radius (centre→rim): [24.0, 24.5, 25.2, 25.7, 25.4, 25.6, 25.8, 21.0]
+disc 8000 tally by radius (centre→rim): [29.0, 29.3, 29.7, 30.2, 29.9, 29.5, 29.5, 23.3]
+disc 11980 tally by radius (centre→rim): [31.0, 31.3, 31.7, 32.2, 31.9, 31.3, 31.3, 25.0]
+strip 4800 tally by distance from midline (mid→edge): [26.3, 26.2, 26.2, 25.9, 22.7, 17.2]
+strip 8000 tally by distance from midline (mid→edge): [29.1, 29.2, 29.2, 28.9, 25.5, 19.4]
+strip 11980 tally by distance from midline (mid→edge): [31.0, 31.1, 31.3, 31.0, 27.4, 21.3]

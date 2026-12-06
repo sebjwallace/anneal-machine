@@ -1,0 +1,5 @@
+faster-a s1
+   to step 500: sorted 0.57 · A out/B 1.02 · size 0.236 · pieces 1 · mean charge A,B 0.11,0.04 · firings A,B 750,750 · on their own A,B 28,0
+   to step 2000: sorted 0.62 · A out/B 1.02 · size 0.234 · pieces 1 · mean charge A,B 0.59,0.37 · firings A,B 782,778 · on their own A,B 5,0
+   to step 4000: sorted 0.64 · A out/B 1.02 · size 0.234 · pieces 1 · mean charge A,B 0.62,0.37 · firings A,B 744,742 · on their own A,B 16,0
+   to step 8000: sorted 0.68 · A out/B 1.01 · size 0.235 · pieces 1 · mean charge A,B 0.02,0 · firings A,B 750,750 · on their own A,B 22,0

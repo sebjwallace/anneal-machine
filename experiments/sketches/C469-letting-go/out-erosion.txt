@@ -1,0 +1,7 @@
+heartbeat arm: where cells let go, as an angle around the body's start centre (disc) or position along the strip; spread = how concentrated (1 = one direction)
+disc s1: 67 let go; concentration 0.72; half of them by step 6460
+disc s2: 89 let go; concentration 0.68; half of them by step 8140
+disc s3: 80 let go; concentration 0.49; half of them by step 2440
+strip s1: 102 let go; along the strip (10 bins): [25, 30, 1, 3, 10, 1, 0, 1, 4, 27]
+strip s2: 78 let go; along the strip (10 bins): [2, 1, 1, 5, 28, 19, 9, 2, 0, 11]
+strip s3: 99 let go; along the strip (10 bins): [20, 1, 5, 6, 0, 3, 2, 5, 30, 27]

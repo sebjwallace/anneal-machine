@@ -1,0 +1,70 @@
+{
+ "name": "pilot-kick30",
+ "from": "C466 pilot: one class, C463 charge, exposure only",
+ "kinds": 2,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    0,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  }
+ ],
+ "charge": {
+  "gain": 0.01,
+  "lossPerNeighbour": 0.002,
+  "threshold": 1.0,
+  "rest": 40,
+  "touch": 0.05
+ },
+ "types": {
+  "kick": [
+   0.3,
+   0.3
+  ],
+  "memory": 3000,
+  "up": 999,
+  "down": -1
+ },
+ "run": 6000
+}

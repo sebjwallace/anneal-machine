@@ -1,0 +1,182 @@
+kick 0.12 s1 · births 340 · cuts 0 · own firings 5243 · collision events 765 · strayed 0
+   to step 5000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 10000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 15000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 20000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 25000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 30000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 35000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 40000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 45000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 50000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 55000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 60000: cells 400, births 340, cuts 0, pieces 1: 400
+kick 0.12 s2 · births 340 · cuts 0 · own firings 4185 · collision events 913 · strayed 0
+   to step 5000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 10000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 15000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 20000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 25000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 30000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 35000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 40000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 45000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 50000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 55000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 60000: cells 400, births 340, cuts 0, pieces 1: 400
+kick 0.15 s1 · births 340 · cuts 0 · own firings 2461 · collision events 412 · strayed 0
+   to step 5000: cells 339, births 279, cuts 0, pieces 1: 339
+   to step 10000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 15000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 20000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 25000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 30000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 35000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 40000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 45000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 50000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 55000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 60000: cells 400, births 340, cuts 0, pieces 1: 400
+kick 0.15 s2 · births 340 · cuts 0 · own firings 2861 · collision events 1267 · strayed 0
+   to step 5000: cells 282, births 222, cuts 0, pieces 1: 282
+   to step 10000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 15000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 20000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 25000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 30000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 35000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 40000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 45000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 50000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 55000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 60000: cells 400, births 340, cuts 0, pieces 1: 400
+kick 0.18 s1 · births 340 · cuts 0 · own firings 1582 · collision events 289 · strayed 0
+   to step 5000: cells 204, births 144, cuts 0, pieces 1: 204
+   to step 10000: cells 317, births 257, cuts 0, pieces 1: 317
+   to step 15000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 20000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 25000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 30000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 35000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 40000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 45000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 50000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 55000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 60000: cells 400, births 340, cuts 0, pieces 1: 400
+kick 0.18 s2 · births 340 · cuts 0 · own firings 1562 · collision events 374 · strayed 0
+   to step 5000: cells 172, births 112, cuts 0, pieces 1: 172
+   to step 10000: cells 235, births 175, cuts 0, pieces 1: 235
+   to step 15000: cells 280, births 220, cuts 0, pieces 1: 280
+   to step 20000: cells 392, births 332, cuts 0, pieces 1: 392
+   to step 25000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 30000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 35000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 40000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 45000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 50000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 55000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 60000: cells 400, births 340, cuts 0, pieces 1: 400
+kick 0.2 s1 · births 340 · cuts 0 · own firings 2844 · collision events 991 · strayed 0
+   to step 5000: cells 163, births 103, cuts 0, pieces 1: 163
+   to step 10000: cells 288, births 228, cuts 0, pieces 1: 288
+   to step 15000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 20000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 25000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 30000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 35000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 40000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 45000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 50000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 55000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 60000: cells 400, births 340, cuts 0, pieces 1: 400
+kick 0.2 s2 · births 340 · cuts 0 · own firings 1087 · collision events 552 · strayed 0
+   to step 5000: cells 162, births 102, cuts 0, pieces 1: 162
+   to step 10000: cells 250, births 190, cuts 0, pieces 1: 250
+   to step 15000: cells 317, births 257, cuts 0, pieces 1: 317
+   to step 20000: cells 355, births 295, cuts 0, pieces 1: 355
+   to step 25000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 30000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 35000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 40000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 45000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 50000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 55000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 60000: cells 400, births 340, cuts 0, pieces 1: 400
+kick 0.22 s1 · births 340 · cuts 0 · own firings 603 · collision events 341 · strayed 0
+   to step 5000: cells 106, births 46, cuts 0, pieces 1: 106
+   to step 10000: cells 157, births 97, cuts 0, pieces 1: 157
+   to step 15000: cells 227, births 167, cuts 0, pieces 1: 227
+   to step 20000: cells 323, births 263, cuts 0, pieces 1: 323
+   to step 25000: cells 388, births 328, cuts 0, pieces 1: 388
+   to step 30000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 35000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 40000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 45000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 50000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 55000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 60000: cells 400, births 340, cuts 0, pieces 1: 400
+kick 0.22 s2 · births 340 · cuts 0 · own firings 446 · collision events 193 · strayed 0
+   to step 5000: cells 106, births 46, cuts 0, pieces 1: 106
+   to step 10000: cells 162, births 102, cuts 0, pieces 1: 162
+   to step 15000: cells 198, births 138, cuts 0, pieces 1: 198
+   to step 20000: cells 242, births 182, cuts 0, pieces 1: 242
+   to step 25000: cells 280, births 220, cuts 0, pieces 1: 280
+   to step 30000: cells 319, births 259, cuts 0, pieces 1: 319
+   to step 35000: cells 356, births 296, cuts 0, pieces 1: 356
+   to step 40000: cells 396, births 336, cuts 0, pieces 1: 396
+   to step 45000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 50000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 55000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 60000: cells 400, births 340, cuts 0, pieces 1: 400
+kick 0.25 s1 · births 340 · cuts 0 · own firings 1362 · collision events 522 · strayed 0
+   to step 5000: cells 105, births 45, cuts 0, pieces 1: 105
+   to step 10000: cells 180, births 120, cuts 0, pieces 2: 132 48
+   to step 15000: cells 276, births 216, cuts 0, pieces 2: 183 93
+   to step 20000: cells 365, births 305, cuts 0, pieces 2: 228 137
+   to step 25000: cells 400, births 340, cuts 0, pieces 2: 244 156
+   to step 30000: cells 400, births 340, cuts 0, pieces 2: 244 156
+   to step 35000: cells 400, births 340, cuts 0, pieces 2: 244 156
+   to step 40000: cells 400, births 340, cuts 0, pieces 2: 244 156
+   to step 45000: cells 400, births 340, cuts 0, pieces 2: 244 156
+   to step 50000: cells 400, births 340, cuts 0, pieces 2: 244 156
+   to step 55000: cells 400, births 340, cuts 0, pieces 3: 244 79 77
+   to step 60000: cells 400, births 340, cuts 0, pieces 3: 244 79 77
+kick 0.25 s2 · births 340 · cuts 0 · own firings 1071 · collision events 393 · strayed 0
+   to step 5000: cells 100, births 40, cuts 0, pieces 1: 100
+   to step 10000: cells 155, births 95, cuts 0, pieces 2: 146 9
+   to step 15000: cells 212, births 152, cuts 0, pieces 1: 212
+   to step 20000: cells 281, births 221, cuts 0, pieces 1: 281
+   to step 25000: cells 373, births 313, cuts 0, pieces 1: 373
+   to step 30000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 35000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 40000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 45000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 50000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 55000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 60000: cells 400, births 340, cuts 0, pieces 1: 400
+kick 0.3 s1 · births 340 · cuts 0 · own firings 778 · collision events 232 · strayed 0
+   to step 5000: cells 97, births 37, cuts 0, pieces 1: 97
+   to step 10000: cells 130, births 70, cuts 0, pieces 1: 130
+   to step 15000: cells 162, births 102, cuts 0, pieces 1: 162
+   to step 20000: cells 219, births 159, cuts 0, pieces 1: 219
+   to step 25000: cells 257, births 197, cuts 0, pieces 1: 257
+   to step 30000: cells 291, births 231, cuts 0, pieces 1: 291
+   to step 35000: cells 325, births 265, cuts 0, pieces 1: 325
+   to step 40000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 45000: cells 400, births 340, cuts 0, pieces 2: 251 149
+   to step 50000: cells 400, births 340, cuts 0, pieces 3: 251 88 60
+   to step 55000: cells 400, births 340, cuts 0, pieces 2: 251 149
+   to step 60000: cells 400, births 340, cuts 0, pieces 2: 251 149
+kick 0.3 s2 · births 340 · cuts 0 · own firings 513 · collision events 50 · strayed 0
+   to step 5000: cells 106, births 46, cuts 0, pieces 1: 106
+   to step 10000: cells 151, births 91, cuts 0, pieces 1: 151
+   to step 15000: cells 183, births 123, cuts 0, pieces 1: 183
+   to step 20000: cells 216, births 156, cuts 0, pieces 1: 216
+   to step 25000: cells 251, births 191, cuts 0, pieces 1: 251
+   to step 30000: cells 286, births 226, cuts 0, pieces 1: 286
+   to step 35000: cells 333, births 273, cuts 0, pieces 1: 333
+   to step 40000: cells 371, births 311, cuts 0, pieces 2: 357 13
+   to step 45000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 50000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 55000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 60000: cells 400, births 340, cuts 0, pieces 1: 400

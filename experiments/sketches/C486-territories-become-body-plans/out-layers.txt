@@ -1,0 +1,7 @@
+arm seed: territories | cells per territory | layered share | core compactness | mean contacts | core/middle/rim | elongation
+labels s1: 7 | 86 | 7/7 | 0.37 | 5.7 | 49/199/352 | 1.09
+labels s2: 7 | 86 | 7/7 | 0.45 | 5.8 | 47/223/330 | 1.2
+layers s1: 6 | 100 | 6/6 | 0.71 | 6.1 | 58/185/357 | 1.15
+layers s2: 8 | 75 | 6/8 | 0.81 | 6.6 | 86/212/302 | 1.28
+strong s1: 6 | 100 | 6/6 | 0.94 | 6.8 | 68/214/318 | 2.04
+strong s2: 7 | 86 | 6/7 | 0.97 | 7.7 | 91/198/311 | 1.32

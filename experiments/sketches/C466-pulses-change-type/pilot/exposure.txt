@@ -1,0 +1,12 @@
+pilot-kick30-disc s1 (no type changes) · cells that ever changed type 0 · changes in all 0
+   to step 6000: firings 900, pacemakers 2, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.194, w/h 0.99, pieces 1, tally p10/median/p90 13.62/18.04/18.15
+pilot-kick30-strip s1 (no type changes) · cells that ever changed type 0 · changes in all 0
+   to step 6000: firings 792, pacemakers 4, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.447, w/h 10.42, pieces 1, tally p10/median/p90 12.68/13.68/18.12
+pilot-kick15-disc s1 (no type changes) · cells that ever changed type 0 · changes in all 0
+   to step 6000: firings 605, pacemakers 10, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.194, w/h 0.99, pieces 1, tally p10/median/p90 11.09/14.6/14.88
+pilot-kick15-strip s1 (no type changes) · cells that ever changed type 0 · changes in all 0
+   to step 6000: firings 792, pacemakers 4, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.447, w/h 10.42, pieces 1, tally p10/median/p90 13.66/18.18/22.67
+pilot-kick30-disc tally by radius (centre to rim): [14.8, 16.2, 16.5, 16.4, 15.0]
+pilot-kick15-disc tally by radius (centre to rim): [14.0, 13.0, 13.2, 13.1, 12.7]
+pilot-kick30-strip tally along strip: [14.8, 15.0, 15.6, 13.9, 13.9, 13.1, 14.6, 15.4, 15.9, 15.7, 14.9]
+pilot-kick15-strip tally along strip: [17.1, 18.6, 17.1, 18.3, 17.8, 16.7, 19.2, 19.1, 17.1, 18.6, 17.1]

@@ -1,0 +1,12 @@
+{
+ "name": "territory-plan",
+ "from": "C486: C483's pacemaker reach (R 0.3, H 8, even paces) with kinds from the beat's delay (core, middle, rim) and stickiness by kind",
+ "kinds": 3,
+ "personal": { "strength": 5, "radius": 0.035 },
+ "pairs": "set by the arm in sim.js",
+ "charge": { "leak": 0.012, "threshold": 1.0, "rest": 40, "kick": 0.12, "contact": 0.05, "gainBase": 0.011, "gainDrive": 0.005,
+   "driveRise": 0.0005, "driveFall": 0.002, "holdDecay": 0.002 },
+ "reach": { "R": 0.3, "H": 8 },
+ "kinds_from_delay": { "rate": 0.3, "core": 1.5, "middle": 4.5 },
+ "growth": { "start": 40, "cap": 600, "room": 5, "birthDistance": 0.03, "jitter": 0.5 }
+}

@@ -1,0 +1,6 @@
+none-disc s2 · let go 0 · collision events 27191 · pieces (10+ cells) 1: 300
+   to step 4000: let go 0, collision events 5279, pieces 1: 300
+   to step 8000: let go 0, collision events 10823, pieces 1: 300
+   to step 12000: let go 0, collision events 16367, pieces 1: 300
+   to step 16000: let go 0, collision events 21911, pieces 1: 300
+   to step 20000: let go 0, collision events 27191, pieces 1: 300

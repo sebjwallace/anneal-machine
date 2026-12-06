@@ -1,0 +1,14 @@
+shape at the end (Part 2) and in Part 1: elongation (long axis over short), reach (farthest cell over rms size), cells with 3 or fewer touching (thin share)
+Part 1 bud s1: elongation 1.93, reach 2.19, size 0.513
+Part 1 bud s2: elongation 3.49, reach 1.81, size 1.239
+Part 1 bud s3: elongation 3.03, reach 2.03, size 1.509
+Part 1 grow-only s1: (see below: the first number here was read from a pilot file by mistake)
+Part 1 grow-only s2: elongation 3.66, reach 1.7, size 1.487
+Part 1 grow-only s3: elongation 2.56, reach 1.92, size 0.968
+Part 2 bud s1: elongation 1.18, reach 1.83, size 0.28
+Part 2 bud s2: elongation 1.08, reach 1.98, size 0.264
+Part 2 bud s3: elongation 1.23, reach 1.83, size 0.268
+Part 2 grow-only s1: elongation 1.48, reach 1.7, size 0.281
+Part 2 grow-only s2: elongation 1.15, reach 1.83, size 0.264
+Part 2 grow-only s3: elongation 1.31, reach 2.04, size 0.282
+Part 1 grow-only s1 (rerun with kick 0.3, after the pilot overwrote it): elongation 9.18, reach 1.68, size 1.493

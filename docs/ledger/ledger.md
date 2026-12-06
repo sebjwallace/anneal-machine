@@ -3768,6 +3768,306 @@ The story of how the system came to be: each entry is an arc that opens with a g
 - **Contract:** shaped CTR-1 DEF-2
 - **Lesson:** Dots ride along; only a continuous cap holds.
 
+### QST-264 · Question: Can motifs of strong local and weaker, longer-range forces (no fibers) give a material structure, flexible but structured?
+
+- **Heat:** The owner: fibers are too rigid; the particle world was flexible; patterns of local and global forces had never been tried.
+- **Experiments:** [C462](../../experiments/sketches/C462-force-motifs/)
+- **Given by hand:** 16 motifs (two-reach pair terms carried by node cells), 300 cells, strengths scaled 0.25; Part 1 from a packed lattice with nodes on a sub-lattice; Part 2 from a random half-density start; stretch test; two seeds.
+- **Closed by OUT-326 · Outcome (textures, not elasticity):** Near pull, far push: lace (0.15), threads (0.25), a coiled band from a lattice. Near and far pull: one body. Node pulls (a quarter of cells): chains and rings. Sorted kinds: cores. Many long pulls: a collapse. No motif sprang back (kept 0.61 to 1.1); none flowed once settled; from a lattice most motifs stayed a crystal.
+- **CLM-336 · Claim:** Force motifs give textures (lace, threads, coiled bands, chains, cores) but not elasticity: every motif ends a jammed, plastic solid, because forces don't remember partners. Springback needs a memory of partners, which is what fibers add; flexible and elastic may need both together.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Forces give texture; memory gives spring.
+
+### QST-265 · Question: If each cell holds a charge that drains through its neighbours and fires at a threshold, does the shape make its own pacemakers, and does firing that acts on the body close a loop?
+
+- **Heat:** The owner: structure gave rise to pulses and pulses to structure was never closed; cells holding a value like a voltage.
+- **Experiments:** [C463](../../experiments/sketches/C463-charge-that-fires/)
+- **Given by hand:** Charge gains 0.01 per step, drains 0.002 x charge per touching cell, fires at 1 (rest 40, kick 0.3); firing adds an equal-and-opposite pull or push (0.05, then 0.2) for 15 steps; disc of 300, strip of 6 x 44; 8,000 steps; two seeds.
+- **Closed by OUT-327 · Outcome (self-made pacemakers; pull kneads, push explodes):** No effect: 3 or 4 rim cells with 3 neighbours become pacemakers, waves every 200 steps. Pull 0.2: pacemaking moves (87 to 110 cells over the run), contacts 78 to 93% replaced; the strip splits into 4 balls. Push 0.2: break-up into single cells, nearly all their own pacemakers. At 0.05 little change.
+- **CLM-337 · Claim:** A charge that drains through each touching cell turns the cells with fewest neighbours into pacemakers: the shape sets the rhythm's sources, and the fastest silence the rest. Firing that pulls is a negative loop (pacemaking moves, the body churns, a strip splits into balls); firing that pushes is a positive loop (the body disperses). Neither holds a shape.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** The shape picks the pacemakers.
+
+### QST-266 · Question: What if the genome's pair forces between classes are multiplied by the cells' charge (voltage)?
+
+- **Heat:** The owner, building on C463: high voltage, full strength; no voltage, no force.
+- **Experiments:** [C464](../../experiments/sketches/C464-charged-forces/)
+- **Given by hand:** Two classes, own 0.25, cross 0.05 (differential adhesion), disc of 300 mixed; forces x the pair's mean charge (engine stateScaled); C463's charge; constant, charged, A charging twice as fast, steady (no firing); 8,000 steps; two seeds.
+- **Closed by OUT-328 · Outcome (a weaker gene on average):** Sorted 0.79 (constant), 0.72 (charged), 0.68 (A faster), 0.78 (steady); body 7% looser when charged; size swing per wave 0.5%; A leads every wave but both classes fire together; no core or shell.
+- **CLM-338 · Claim:** Multiplying the genome's forces by a firing charge acts mostly like turning the genes down by the charge's average: slower sorting, a looser body, little breathing. Waves synchronise all classes, so a faster-charging class only decides who leads. Charge needs to differ across the body for long enough to shape it.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A pulsing grip is a weaker grip.
+
+### QST-267 · Question: If a firing cell kicks only its own class, do the classes keep their own rhythms, and does that shape the body?
+
+- **Heat:** C464: shared waves synchronised the classes, so charged forces were just a weaker gene.
+- **Experiments:** [C465](../../experiments/sketches/C465-own-rhythms/)
+- **Given by hand:** C464's two classes with forces x mean charge; kicks to every class, only own class, or own class with A charging twice as fast; disc of 300; 8,000 steps; two seeds.
+- **Closed by OUT-329 · Outcome (own rhythms, same body):** Charge correlation between classes 1.0 (shared), 0.12 and 0.34 (own), 0.15 and 0.06 (own, A faster); local pacemakers about 20 to 25 per class per 500 steps; A fires 2.4 to 2.8 times as often when faster. Sorted 0.71 to 0.75 in all; A over B distance 1.00 to 1.03.
+- **CLM-339 · Claim:** Kicks within a class give each class its own rhythm (out of step, patchy waves), but a grip that pulses every hundred or so steps averages out in a packed body: sorting and arrangement don't change. Shaping by charge needs slower beats, a looser body, or larger forces.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Own clocks, same body.
+
+### QST-268 · Question: Can pulses change cells' types, the new types change the pulses and the form, and the loop unfold from one class?
+
+- **Heat:** The owner: global structure from pulses, cells receptive to pulses change type, dynamics change because form changes.
+- **Experiments:** [C466](../../experiments/sketches/C466-pulses-change-type/)
+- **Given by hand:** One class; C463's charge; a slow tally of firing neighbours (about 3,000 steps) turns cells type 1 above 26 per 1,000 steps, back below 22; type 1 relays weakly (kick 0.1), sticks more (0.4), or both; disc 300, strip 6 x 44; 12,000 steps; two seeds.
+- **Closed by OUT-330 · Outcome (a ring nobody laid down):** Inside turns type 1 between steps 4,000 and 5,000 in every arm. Relay only (disc): the centre is cut off and turns back, leaving a ring of 73 then 96 type-1 cells inside the rim. Forces only: runaway to 273 of 300, disc halves (over-packed). Both: ring of 94 to 117, small changes continue. Strips: no ring.
+- **CLM-340 · Claim:** A type that blocks waves, chosen by a slow memory of the waves, makes a ring: it cuts off what lies behind it, which reverts. Feedback through the waves is negative and patterns; feedback through stickiness is positive and runs away. A body too thin to cut off makes no ring.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Insulation draws a ring.
+
+### QST-269 · Question: In bigger bodies, do pulses that change type make several rings, or one?
+
+- **Heat:** C466's ring in a disc of 300 and no ring in a strip 6 wide; its prediction was concentric rings in a bigger disc.
+- **Experiments:** [C467](../../experiments/sketches/C467-bigger-bodies/)
+- **Given by hand:** C466's rule and genes, unchanged; a disc of 700 and a strip 12 x 50; relay only and both; 12,000 steps; six seeds.
+- **Closed by OUT-331 · Outcome (one layer; stickiness seals it):** Strip: a frame of type 1 one row in from the outline, 12 of 12. Disc with both: a single ring, 6 of 6. Disc with relay only: ring in 2 seeds, whole disc green in 2 (centre refilled), mixed in 2. No concentric rings; cells firing on their own stay on the rim.
+- **CLM-341 · Claim:** With waves coming only from the outline, a blocking type makes one layer that follows the outline (a ring, a frame). The layer holds only if it is whole: alone it sometimes leaks and the centre refills; with stickiness it holds every time. Two feedbacks together are more robust than either.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** One source, one layer.
+
+### QST-270 · Question: If cells divide where the activity is, do form and rhythm reshape each other as the body grows?
+
+- **Heat:** The owner, stepping back from target-chasing: growth (B-128). C411: growth with room is round; branching needs tips that get more of what drives growth.
+- **Experiments:** [C468](../../experiments/sketches/C468-growth-at-the-heartbeat/)
+- **Given by hand:** One class; C463's charge; every firing on its own makes one division, at the pacemaker, where the last wave ended, or at random; room rule; 40 to 400 cells; three seeds.
+- **Closed by OUT-332 · Outcome (the heartbeat grows a finger):** Pacemaker: a long meandering finger in every seed, its tip renewing itself (86 to 89% of divisions from the 5 newest cells); new fingers start when the heartbeat jumps to another thin spot. Wave-end and random: compact round bodies.
+- **CLM-342 · Claim:** Growth where a shape-made heartbeat starts amplifies bumps: a tip has the fewest neighbours, so it beats first, grows, and makes a new tip. Branches come from the heartbeat changing place. Growth away from the heartbeat has no fixed place and stays round.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Where it beats, it grows.
+
+### QST-271 · Question: Can activity carve a body: cells letting go where waves meet, or where the heartbeat is?
+
+- **Heat:** The owner's second backlog direction (B-129): letting go, forms made by taking away.
+- **Experiments:** [C469](../../experiments/sketches/C469-letting-go/)
+- **Given by hand:** One sticky class with C463's charge; a cell that lets go attracts nothing and leaves the charge network; at collisions (driven from opposite sides 3 times), at the heartbeat (3 firings on its own), random (matched count), none; strip 6 x 60 and disc 300; three seeds. Part 1's collision test caught every wavefront; Part 2 tests at firing.
+- **Closed by OUT-333 · Outcome (a seam behind the heartbeat):** Disc: collisions lie on a straight seam from the centre to the rim opposite the heartbeat (49 to 82% of events on one line); letting go there opens a short slit, then stops. Strip: cut in two in 1 of 3 seeds. Heartbeat: a quarter of the disc eaten away from one side. Random: scattered gaps.
+- **CLM-343 · Claim:** A body's rhythm marks where it would split (a seam where its wave meets itself). Cutting there removes the meeting, so carving stops by itself. Removing the heartbeat erodes the body from the side it beats on, the reverse of growth at the heartbeat.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** The cut removes its own cause.
+
+### QST-272 · Question: If a body grows at its heartbeat and loses cells where its wave ends, does it travel?
+
+- **Heat:** C468 built at the heartbeat, C469 found the wave's far side; chosen by me when the owner asked what I'd most like to do next.
+- **Experiments:** [C470](../../experiments/sketches/C470-a-body-that-travels/)
+- **Given by hand:** One class, C463's charge, disc of 150; each firing on its own: one birth (at the heartbeat or random) and one removal (where the wave ends or random); 60,000 steps; three seeds.
+- **Closed by OUT-334 · Outcome (not as a whole: it scatters):** Growth at the heartbeat outruns removal: the body stretches into a finger, breaks, and every thin piece gets its own heartbeat; it ends as 40 to 58 pieces of 5 to 9 cells, each adding at its head and losing at its tail, scattering from 0.14 to 1 to 1.9. Random growth: round and still whatever the removal.
+- **CLM-344 · Claim:** Where growth happens decides the form; where removal happens is secondary. A self-renewing heartbeat at a thin tip outruns removal elsewhere, and breaking multiplies heartbeats, so the body turns into a swarm of small travellers rather than travelling as one.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** It travels only when it's small.
+
+### QST-273 · Question: When two bodies with their own rhythms meet, do they take over, fall into step, hold on, or stay apart?
+
+- **Heat:** The owner's fourth backlog direction (B-131): two bodies meeting, and recognition by rhythm.
+- **Experiments:** [C471](../../experiments/sketches/C471-two-bodies-meeting/)
+- **Given by hand:** Two bodies of 150, own pace each (B the same, 5% or 30% faster); waves across the face weak (0.1) or strong (0.3); holding on in proportion to being in step; Part 2 blocks face to face (Part 1 discs touched at a point); three seeds.
+- **Closed by OUT-335 · Outcome (the beat is the label):** Same beat: in step, held, face zipped. 5% or 30% faster with weak waves across: not in step, not held. Strong waves across: the faster body silences the slower one's heartbeats for the whole run; one rhythm, held. No merging beyond the face (jammed blocks).
+- **CLM-345 · Claim:** If holding on depends on being in step, a body's beat works as its identity: same beat joins, a different beat stays apart. How strongly waves cross decides between keeping both rhythms (apart) and the faster taking over (joined).
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** The beat is the label.
+
+### QST-274 · Question: Does growth at the heartbeat plus a cut where waves meet make a body bud?
+
+- **Heat:** C468's fingers and C469's seam pointed at each other; the owner agreed to try budding after stepping back for novelty.
+- **Experiments:** [C472](../../experiments/sketches/C472-budding/)
+- **Given by hand:** C468's growth plus C469 Part 2's cut (a cell driven from opposite sides 3 times is removed); 60 to 500 cells; 60,000 steps; three seeds. Part 1 kick 0.3; Part 2 kick 0.15 (from a pilot).
+- **Closed by OUT-336 · Outcome (no budding; a finger-to-lobes dial):** Strong waves: one heartbeat at the tip, nothing meets, one long finger. Weaker waves: several heartbeats grow a three- or four-lobed body, meetings are scattered, cuts make holes. One piece in every arm and seed; random cuts also leave it whole.
+- **CLM-346 · Claim:** Budding needs a meeting line across a thin part: strong waves give one heartbeat and no meeting; weak waves give many heartbeats and scattered meetings. How strongly waves carry sets how many heartbeats a growing body keeps, and so whether it grows a finger or lobes.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** No line, no bud.
+
+### QST-275 · Question: How does the form of a body grown at its heartbeat change with how strongly cells pass the beat on?
+
+- **Heat:** C472 found by accident a finger at kick 0.3 and lobes at 0.15; a cheap map before letting the body set the kick itself (C474).
+- **Experiments:** [C473](../../experiments/sketches/C473-finger-to-lobes/)
+- **Given by hand:** C472's sim, grow-only; kicks 0.12 to 0.3 (seven values); 60 to 400 cells; two seeds.
+- **Closed by OUT-337 · Outcome (one number, a body plan):** Weak to strong: a star with 4 or 5 broad lobes, a cross, thick branching arms, two opposite arms (0.2, both seeds), one arm, one long thin finger. Arms fewer and thinner, growth slower (4,500 to 42,000 steps to 400 cells), spread 0.24 to 1.35. Gradual, overlapping between seeds.
+- **CLM-347 · Claim:** How far a heartbeat's beat reaches before another takes hold sets the number of arms, their thickness and the growth rate together: a body grown at its heartbeats is a set of growing points sharing the beat.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** The reach of the beat is the body plan.
+
+### QST-276 · Question: If each cell sets how strongly it passes the beat on from its own state, does the body make forms no fixed setting makes?
+
+- **Heat:** C473 mapped a fixed kick against form; the owner agreed to let the body set the dial itself (a new loop: beat shapes body, body shapes how the beat travels).
+- **Experiments:** [C474](../../experiments/sketches/C474-the-body-sets-its-beat/)
+- **Given by hand:** C473's growth at the heartbeat, 60 to 500 cells; each firing cell's kick 0.15 to 0.3 from its age (weakening or strengthening over 10,000 steps) or its tally of firing neighbours (strengthening or tiring); fixed 0.2 as reference; two seeds.
+- **Closed by OUT-338 · Outcome (conduction as a body plan):** Old cells pass weakly, or busy cells tire: a dense hub with thin tendrils (weak cells inside). Old cells pass strongly: a rosette (strong core, weak lobed rim), reaching 500 cells in 10,000 steps. Busy cells pass strongly: thick limbs with knobbed ends. Fixed 0.2: two or three arms.
+- **CLM-348 · Claim:** The arrangement of strong and weak conduction across a body grown at its heartbeats sets its plan: weak inside and strong outside gives a hub with tendrils; strong core and weak front gives a rosette; paths that wear in give limbs. Different cell rules reaching the same arrangement give the same form.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Where the beat carries, it grows thin.
+
+### QST-277 · Question: Can a stem grown at its heartbeat, with cells that pass the beat on more weakly as they age, make nodes at regular intervals?
+
+- **Heat:** The owner's global aim: organic, modular structure. The beat's reach (C473) as an intrinsic spacing; cell ageing as the clock; growth at the heartbeat as the front.
+- **Experiments:** [C475](../../experiments/sketches/C475-stem-and-nodes/)
+- **Given by hand:** C474's growth at the heartbeat; kick 0.3 falling to 0.15 over 5,000, 10,000 or 20,000 steps; 60 to 700 cells; two seeds. Part 2 adds setting (a fully aged cell can't divide).
+- **Closed by OUT-339 · Outcome (a hub, not a stem with nodes):** Both parts: a weak hub with 3 to 5 tendrils at every ageing time; no regularly spaced nodes along tendrils (spacing variation 0.6 to 0.8); setting doesn't change it, because the hub forms while young. Never-weakening cells: long fingers.
+- **CLM-349 · Claim:** A new heartbeat needs a broad, weakly carrying region; a thin stem carries its tip's beat whatever its age. The beat's reach spaces growing points round a hub, not along a stem: nodes along a stem would need a stem broad enough for a second heartbeat to take hold.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A thin stem has no room for a second beat.
+
+### QST-278 · Question: Can rhythm divide a broad tissue into stable units, each a heartbeat and its patch?
+
+- **Heat:** The owner's global aim (modular structure) and a shift: rhythm as what carves a tissue into parts, not what drives growth.
+- **Experiments:** [C476](../../experiments/sketches/C476-domains-of-rhythm/)
+- **Given by hand:** A disc of 600, one class, no growth; C463's charge with a 2% per-cell gain spread; each firing traced to its heartbeat; Part 1 drain through touching cells; Part 2 a flat leak (every cell can beat), kicks 0.06 to 0.2, spreads 0.5% to 8%; two seeds.
+- **Closed by OUT-340 · Outcome (a stable tiling, if no place has an edge):** Part 1: rim heartbeats only; wedges that merge (strong kicks) or churn (weak). Part 2: 12 to 23 fairly even domains (size variation 0.35 to 0.5) with heartbeats throughout, unchanged after step 2,000; the kick has no effect; more alike cells give more, smaller domains (1%: 21 to 23; 4%: 6 to 9; 8%: 1 or 2).
+- **CLM-350 · Claim:** A tissue can tile itself into stable units by rhythm (a heartbeat and the patch its waves reach first, borders where waves meet), but only if no place has a built-in advantage; then how alike the cells are sets the unit size.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Fair chances make many units.
+
+### QST-279 · Question: Can the units of a rhythm-tiled tissue get physically different borders, so the units show in the body?
+
+- **Heat:** C476's stable tiling existed only in timing; agreed test with the owner: a visible honeycomb, quickly, or call it diminishing returns.
+- **Experiments:** [C477](../../experiments/sketches/C477-outlined-units/)
+- **Given by hand:** C476 Part 2's tissue (600 cells, every cell can beat); a cell regularly among the last its wave reaches (85% of touching cells already fired) becomes a border type; border cells mark only, stick weakly, let go, or pull together; spreads 1% and 2%; two seeds. Part 1's opposite-sides signal found only points.
+- **Closed by OUT-341 · Outcome (a broken honeycomb):** 105 to 195 border cells, 85% to 95% on unit seams, outlining the units in a visible honeycomb, but covering about a third of each seam. Unit cells stay one piece in every run; loosening, letting go or tightening border cells doesn't separate units or visibly change the form.
+- **CLM-351 · Claim:** Where a wave ends is a local marker of a unit's border, and laying a second type there outlines rhythm units in a honeycomb. Marked only where waves meet in step, the outline is broken, and broken outlines don't turn units into separate pieces; closing them needs a second process along the line.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** An outline with gaps holds nothing apart.
+
+### QST-280 · Question: Can C477's broken outlines close themselves, so letting them go parts the tissue into unit-sized pieces?
+
+- **Heat:** The cheap next step agreed with the owner after C477; diminishing returns if it fails.
+- **Experiments:** [C478](../../experiments/sketches/C478-closing-the-outline/)
+- **Given by hand:** C477 Part 2 plus recruitment (a unit cell between two border cells over 120 degrees apart becomes one, for good, every 50 steps); mark, and let go from step 8,000; spreads 1% and 2%; two seeds.
+- **Closed by OUT-342 · Outcome (floods, does not close):** Border cells spread from the outlines across the inside (359 to 527 of 600); only small units near the rim keep their cells. Letting go leaves 3 to 5 remnant groups (10 to 39 cells) among loose cells, not a tissue parted into units.
+- **CLM-352 · Claim:** In a packed sheet a local fill-the-gap rule spreads as a front: it can't tell a gap in a line from a patch's edge. Rhythm tiles and outlines a tissue, but local rules didn't turn the outlines into separate modules: diminishing returns for this route.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Filling gaps floods.
+
+### QST-281 · Question: On the body plan's module tissue, does each module keep its own beat if the tissue between modules carries the beat poorly?
+
+- **Heat:** The owner: put the body plan (regular, resilient) in charge of the layout and run the heartbeat (lively, novel) inside it.
+- **Experiments:** [C479](../../experiments/sketches/C479-modules-keep-their-beat/)
+- **Given by hand:** C375's settled 800-cell tissue held still (13 and 9 modules); C476's flat-leak charge; rim conduction 1 to 0. Part 1: the rim's charge scaled too; Part 2: the rim keeps its charge.
+- **Closed by OUT-343 · Outcome (only when the rim is silent):** Full conduction: one beat, all periods equal. Silent rim: each module keeps its own beat and phase (own-beat share 0.8 to 0.95), but the modules are cut apart. A rim that beats locks everything at conduction down to 0.25, and drives the modules.
+- **CLM-353 · Claim:** Same-pace oscillators lock even with weak coupling. A layout alone doesn't give units their own beat; it needs pace differences (units that set their own pace) and in-between tissue that passes beats on without making its own.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A layout can't keep beats apart if everything beats alike.
+
+### QST-282 · Question: If cores pace their modules and the rim only passes beats on, do the body plan's modules keep their own rhythm while still feeling each other?
+
+- **Heat:** C479: modules kept their own beat only when the rim was silent; a beating rim locked everything.
+- **Experiments:** [C480](../../experiments/sketches/C480-cores-set-the-pace/)
+- **Given by hand:** C375's 800-cell tissue held still; core gain 0.0145 ± 5%, middle 0.013 ± 2%, rim 0.011 ± 2% (below its leak: fires only when kicked); rim conduction 1, 0.6, 0.4, 0.25; two seeds.
+- **Closed by OUT-344 · Outcome (yes, over a range):** At full conduction the fastest core runs the body (25 of 27 and 14 of 17 neighbour pairs locked). Lowering conduction raises own-beat share step by step (to 0.76 and 0.87 at 0.25) and unlocks neighbours (4 of 27, 1 of 17), while the rim still fires and waves still cross. Modules without rim between them are driven by a neighbour.
+- **CLM-354 · Claim:** Units keep their own rhythm and still feel each other when each has its own pacemaker and the tissue between them relays rather than beats. The body plan then decides both where the units are and which are independent.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Pacemakers in the units, relays between them.
+
+### QST-283 · Question: If each module's own beat drives growth (one cell where its wave ends), does the body grow one outgrowth per module instead of one finger?
+
+- **Heat:** C480 gave the body plan's modules their own rhythm; the owner's aim is regular, modular structure with some irregularity.
+- **Experiments:** [C481](../../experiments/sketches/C481-growth-per-module/)
+- **Given by hand:** C375's 400-cell tissue in the expression engine, free to move, growing to 800 by parking; C480's charge per role; rim conduction 1, 0.4, 0.25 and random place; two seeds. Part 2 pulls loose cells in while settling (Part 1 came apart).
+- **Closed by OUT-345 · Outcome (one outgrowth per pacemaker):** c = 1: one module paces the body and grows one long finger (elongation 2.5, 2.8). c = 0.4 and 0.25: two modules keep their own pace in each seed, and the body grows two outgrowths (a finger and a lobe, two arms). Random place stays round (1.1). Only 2 of 7 or 8 modules stayed independent.
+- **CLM-355 · Claim:** The number of growing points follows the number of independent pacemakers, and the body plan only offers candidates: which modules win their own beat decides. A row of outgrowths needs more units that stay independent.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** One outgrowth per pacemaker.
+
+### QST-284 · Question: On a bigger module tissue, and with forces holding modules together, does growth per module give a row of outgrowths?
+
+- **Heat:** C481: one outgrowth per independent pacemaker, but only 2 of 7 or 8 modules stayed independent.
+- **Experiments:** [C482](../../experiments/sketches/C482-a-row-of-outgrowths/)
+- **Given by hand:** C481's growth on C375's 800-cell tissue to 1,400 cells; rim 0.25 with and without C374's role forces (scale 0.05); one beat and random place with the forces (seed 1).
+- **Closed by OUT-346 · Outcome (partly):** Without forces: 3 to 4 modules pace; seed 2 grows three lobes spaced around the body, fed by four modules about equally. With forces: the body is squeezed as it grows (contact neighbours 20 to 37 against 6) and grows knobs of core cells, but so does the random control.
+- **CLM-356 · Claim:** More independent pacemakers give more growing points, as lobes where a wave ends along a stretch of surface. Forces that hold units together must be shared out as a body grows, or they squeeze it and make their own structure.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** More pacemakers, more lobes; fixed forces squeeze a growing body.
+
+### QST-285 · Question: If the heartbeat has its own reach (firing pacemakers hold off would-be pacemakers within a distance), do units, rhythms and form come from one dynamic in one growing body?
+
+- **Heat:** C479 to C482 grafted the beat onto a loaded body plan and most trouble came from the joins; the owner agreed to step sideways.
+- **Experiments:** [C483](../../experiments/sketches/C483-pacemakers-keep-their-distance/)
+- **Given by hand:** One growing body, 40 to 600 cells, one kind; gain = base + drive; drive held off within R = 0.3 by own firings; waves fade after H = 8 relays; growth at each region's last wave end. Arms full, no fade, no hold-off, random place; two seeds; 150,000 steps.
+- **Closed by OUT-347 · Outcome (yes):** Pacemakers rise from 1 to 6 or 7 as the body grows, spaced about R apart (0.30, 0.24; 0.31 without fading), cells per pacemaker within roughly 50 to 130 throughout; territories tile the body. Fading waves: several arms; no fading: a long strand divided into territories in a row (elongation 3.8, 3.1). No hold-off: 20 to 30 crowded pacemakers. Random place: round.
+- **CLM-357 · Claim:** Give the beat a reach and it makes its own units: pacemakers that hold each other off space themselves, and a growing body adds units of the same size. The units come from the hold-off; the form comes from where growth goes and how far waves travel.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** A heartbeat with a reach makes its own units.
+
+### QST-286 · Question: If pacemakers differ in pace (inherited by lineage), do fast units swallow slow ones, and do fading waves protect them?
+
+- **Heat:** C483's units coexisted partly because all paces were equal; backlog B-132.
+- **Experiments:** [C484](../../experiments/sketches/C484-uneven-paces/)
+- **Given by hand:** C483's growing body; pace factor per cell, founders 1 ± 0.2, inherited ±1%; arms even, uneven with no fade, H 8, H 4; two seeds.
+- **Closed by OUT-348 · Outcome (units yes, slow units no):** No fade: one territory owns the body in both seeds. H 8: 7 and 8 territories, all fast (mean pace 1.09 to 1.20), 94 to 95% of the body from the fastest third of founders. H 4: growth stops at 81 to 97 cells. Even: C483's 7 territories again.
+- **CLM-358 · Claim:** Fading waves keep a body divided into units when paces differ, but fast units grow faster and pass on their pace, so the body becomes the fast lineages: rhythm competition becomes lineage selection through growth.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Fading keeps the units; growth selects the fast.
+
+### QST-287 · Question: If cells inherit an axis and waves fade only across it, does one body grow a strand of segments with a limb per segment?
+
+- **Heat:** C483: fading waves gave arms, unfading waves a segmented strand; backlog B-133.
+- **Experiments:** [C485](../../experiments/sketches/C485-segments-with-limbs/)
+- **Given by hand:** C483's growing body, paces even; an axis per cell (founders along x, inherited ±0.05 rad); a wave budget costing cos²φ/H_along + sin²φ/H_across per kick; arms polar (∞, 8), polar16 (16, 8), even8, nofade; two seeds.
+- **Closed by OUT-349 · Outcome (segments, no limbs):** Part 1: polar gives a strand along the axis (1.84 × 0.82, 1.63 × 0.92) with three territories in a row in both seeds; nofade's strand points in a chance direction; no limbs, growth goes to the tips. Part 2 (growth at a random local wave end): every arm grows a broad lobed body, the strand and segments gone, still no limbs; one run stalled.
+- **CLM-359 · Claim:** Fading across an inherited axis sets the direction of a segmented strand, but only while growth goes to the tips. Spreading growth over every local wave end gives lobes everywhere. Form follows where growth concentrates; limbs need a few persistent growing places.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Form follows where growth concentrates.
+
+### QST-288 · Question: If each heartbeat territory reads its beat's delay as position (core near the pacemaker, middle, rim) and kinds set stickiness, does a growing body add layered modules?
+
+- **Heat:** The owner asked to combine checkpoint 19 (body plans, modules) with checkpoint 20 (a heartbeat with a reach makes units).
+- **Experiments:** [C486](../../experiments/sketches/C486-territories-become-body-plans/)
+- **Given by hand:** C483's growing body (R 0.3, H 8, even paces); kind from the average relay number (core < 1.5 < middle < 4.5 < rim); short-range stickiness by kind; arms labels, layers, strong; two seeds.
+- **Closed by OUT-350 · Outcome (yes):** Every territory becomes a layered unit; 6 to 8 units of 75 to 100 cells by 600 cells, joined by a branching rim network. Stickiness tightens cores (compactness 0.37 to 0.45 labels, 0.71 to 0.81 layers, 0.94 to 0.97 strong) without merging units (contacts 5.7 to 7.7). Layering is largely drawn by the delay.
+- **CLM-360 · Claim:** A beat's delay is a positional signal centred on each pacemaker: reading it gives every unit its own body plan, so a growing body adds layered modules from one mechanism. Short-range stickiness sharpens the layers without squeezing.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** The beat's delay is each unit's map.
+
+### QST-289 · Question: If the kinds a territory reads from its beat also set the beat (cores faster, rim relaying), do plan and rhythm shape each other?
+
+- **Heat:** C486: territories read the beat as a plan, but the plan never acted back.
+- **Experiments:** [C487](../../experiments/sketches/C487-plan-and-beat-shape-each-other/)
+- **Given by hand:** C486's strong arm; pace by kind (core 1.1; rim 0 in Part 1, 1 in Part 2), rim conduction 1 or 0.5; arms plan only, pace, pace + weak rim; two seeds.
+- **Closed by OUT-351 · Outcome (froze, then mild):** Part 1: rim that can't pace freezes the plan (one unit; growth stalls at 162 to 374 cells). Part 2: faster cores change little (6 or 7 units); a weak rim gives bigger, rounder, fuller units (cores 96 and 121 cells against 67 and 86) around a rim-filled centre, contacts 9 to 12.
+- **CLM-361 · Claim:** In a growing body, the kind new tissue is born as must be able to start beats, or no new units form. Once that holds, kinds acting on the beat reshape units mildly: weak relaying between units makes them fuller and rounder.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** New tissue must be able to beat.
+
+### QST-290 · Question: If the same rule runs twice at two scales (a fast beat for units, a slow beat with three times the reach for groups), does a growing body get units of units?
+
+- **Heat:** The owner chose levels as the first way toward more complex emergent structure.
+- **Experiments:** [C488](../../experiments/sketches/C488-units-of-units/)
+- **Given by hand:** C486's strong arm at a smaller scale (R 0.18, H 6), 1,000 cells; a slow channel with times ×3 and reaches ×3 (R 0.54, H 18); kind + role from the two delays; arms one level, two levels, two with outer rim weak; two seeds.
+- **Closed by OUT-352 · Outcome (yes, two levels):** About 20 units of about 50 cells in every arm; the slow beat groups them into 2 or 3 groups of 6 to 14 units; 75% to 85% of units nested in one group; each group has 5 to 7 inner and 13 to 16 outer units. Weak outer rim loosened most of the body rather than creasing group edges. Bodies stay round.
+- **CLM-362 · Claim:** The hold-off rule is scale-free: repeated with a longer reach it groups the units it made, mostly nesting them. A level acts on form only through a marker of its boundaries, not through a role inside it.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** One rule twice: units of units.
+
+### QST-291 · Question: If cells commit to the kind their beat gives them, and checkpoint 19's force table (smooth, ladder of reach) acts on the kinds, does the body settle and take form from the forces?
+
+- **Heat:** The owner: kinds keep bubbling, no payoff yet, perhaps too purist; lean back on the particle physics.
+- **Experiments:** [C489](../../experiments/sketches/C489-commit-and-the-force-table/)
+- **Given by hand:** C486's growing body; commitment after 8 identical readings; an exponential table (core–core 1, core–middle 0.5, core–rim −0.3, middle–middle 0.6, middle–rim 0.3, rim–rim 0.5; reaches 0.06, 0.1, 0.16) at 0.05 from a 40-cell pilot; arms commit, commit + table, table; two seeds.
+- **Closed by OUT-353 · Outcome (commit yes, table no):** Commitment: switches 0.04 against 2.4 per cell per 10,000 steps, units and form as C486. The table sorted the whole body into one crushed disc (46 to 49 contacts), rim inside a middle ring, cores pushed out as separate clumps; units fell to 2 to 5.
+- **CLM-363 · Claim:** Commitment settles kinds. A body-wide sorting table erases units set by the beat and runs away as density rises; forces need a per-unit job, and a pilot must check density at the final size.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Commit, yes; a body-wide table, no.
+
+### QST-292 · Question: If forces act only within each unit (cells of the same wave), and optionally push neighbouring units' rims apart, does the body take lobed form from forces?
+
+- **Heat:** C489: a body-wide force table erased the units; the physics needs a per-unit job.
+- **Experiments:** [C490](../../experiments/sketches/C490-forces-within-each-unit/)
+- **Given by hand:** C489's commit arm; smooth positive pulls by kind between same-wave cells beyond contact (0.05 strength); arm apart adds a rim push between units (−0.1, 0.035 to 0.1); two seeds.
+- **Closed by OUT-354 · Outcome (round, or split into units):** Pulls within units: one round compact body (solidity 0.96 against 0.80). Plus the rim push: the body splits into 7 and 8 pieces, each piece of 10+ cells a single unit (11 of 12), most with their own core, from steps 20,200 and 41,450.
+- **CLM-364 · Claim:** Forces that respect the units the beat makes reshape the body: pulls within units round it, and a push between units divides it into separate one-unit bodies. Lobes need a push weaker than the hold across seams.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Hold within, push between: the body divides into its units.
+
+### QST-293 · Question: With pulls within each unit, does a weaker push between units crease the body into lobes without splitting it?
+
+- **Heat:** C490: no push gave one round body; a push of −0.1 split it into one-unit pieces.
+- **Experiments:** [C491](../../experiments/sketches/C491-creases-between-units/)
+- **Given by hand:** C490's apart arm with the rim push at −0.03, −0.05, −0.07; two seeds.
+- **Closed by OUT-355 · Outcome (yes, a dial):** −0.03: shallow lobes, one piece. −0.05: deep lobes, one piece (seed 1: five round lobes, each a unit). −0.07: splits late (2, 3 pieces from steps 83,000, 81,000). With C490: round, lobed, split late, split early. Seed 2's fewer, larger units lobe less and squeeze (contacts 14 to 16).
+- **CLM-365 · Claim:** The balance of hold within units against push between them dials a body from round to lobed to separate bodies; the lobes are the units the beat makes, so their number comes from growth, not the genome.
+- **Contract:** shaped CTR-1 DEF-2
+- **Lesson:** Hold within, push gently between: lobes.
+
 ## Index back: experiments
 
 | Experiment | Entries |
@@ -4225,6 +4525,36 @@ The story of how the system came to be: each entry is an arc that opens with a g
 | [C459](../../experiments/sketches/C459-dense-top-sparse-bottom/) | QST-261 |
 | [C460](../../experiments/sketches/C460-tighter-arc/) | QST-262 |
 | [C461](../../experiments/sketches/C461-dotted-top/) | QST-263 |
+| [C462](../../experiments/sketches/C462-force-motifs/) | QST-264 |
+| [C463](../../experiments/sketches/C463-charge-that-fires/) | QST-265 |
+| [C464](../../experiments/sketches/C464-charged-forces/) | QST-266 |
+| [C465](../../experiments/sketches/C465-own-rhythms/) | QST-267 |
+| [C466](../../experiments/sketches/C466-pulses-change-type/) | QST-268 |
+| [C467](../../experiments/sketches/C467-bigger-bodies/) | QST-269 |
+| [C468](../../experiments/sketches/C468-growth-at-the-heartbeat/) | QST-270 |
+| [C469](../../experiments/sketches/C469-letting-go/) | QST-271 |
+| [C470](../../experiments/sketches/C470-a-body-that-travels/) | QST-272 |
+| [C471](../../experiments/sketches/C471-two-bodies-meeting/) | QST-273 |
+| [C472](../../experiments/sketches/C472-budding/) | QST-274 |
+| [C473](../../experiments/sketches/C473-finger-to-lobes/) | QST-275 |
+| [C474](../../experiments/sketches/C474-the-body-sets-its-beat/) | QST-276 |
+| [C475](../../experiments/sketches/C475-stem-and-nodes/) | QST-277 |
+| [C476](../../experiments/sketches/C476-domains-of-rhythm/) | QST-278 |
+| [C477](../../experiments/sketches/C477-outlined-units/) | QST-279 |
+| [C478](../../experiments/sketches/C478-closing-the-outline/) | QST-280 |
+| [C479](../../experiments/sketches/C479-modules-keep-their-beat/) | QST-281 |
+| [C480](../../experiments/sketches/C480-cores-set-the-pace/) | QST-282 |
+| [C481](../../experiments/sketches/C481-growth-per-module/) | QST-283 |
+| [C482](../../experiments/sketches/C482-a-row-of-outgrowths/) | QST-284 |
+| [C483](../../experiments/sketches/C483-pacemakers-keep-their-distance/) | QST-285 |
+| [C484](../../experiments/sketches/C484-uneven-paces/) | QST-286 |
+| [C485](../../experiments/sketches/C485-segments-with-limbs/) | QST-287 |
+| [C486](../../experiments/sketches/C486-territories-become-body-plans/) | QST-288 |
+| [C487](../../experiments/sketches/C487-plan-and-beat-shape-each-other/) | QST-289 |
+| [C488](../../experiments/sketches/C488-units-of-units/) | QST-290 |
+| [C489](../../experiments/sketches/C489-commit-and-the-force-table/) | QST-291 |
+| [C490](../../experiments/sketches/C490-forces-within-each-unit/) | QST-292 |
+| [C491](../../experiments/sketches/C491-creases-between-units/) | QST-293 |
 | [gallery](../../experiments/sketches/gallery/) | — |
 | [sandbox](../../experiments/sketches/sandbox-bond-medium/) [sandbox](../../experiments/sketches/sandbox-contract-into-expand/) | — |
 | [try](../../experiments/sketches/try-clock-in-2d/) [try](../../experiments/sketches/try-everything-together/) [try](../../experiments/sketches/try-texture-in-body/) | — |
@@ -4236,7 +4566,7 @@ What shaped each clause. A clause with no entries hasn't been tested or argued f
 | Clause | | Entries |
 |---|---|---|
 | CTR-1 DEF-1 | Energy: the cost of the whole description: what the machine keeps (DEF-4) plus what it costs to ex | PRB-1 (created), PRB-18 (confirmed), PRB-20 (confirmed) |
-| CTR-1 DEF-2 | Heat: energy that a better description could remove: anything not yet cheaply explained. | QST-1 (shaped), HYP-60 (confirmed), QST-60 (challenged), QST-61 (shaped), QST-62 (shaped), QST-63 (shaped), QST-64 (shaped), QST-65 (shaped), QST-66 (shaped), QST-67 (shaped), QST-68 (shaped), QST-69 (shaped), QST-70 (shaped), QST-71 (shaped), QST-72 (shaped), QST-73 (shaped), QST-74 (shaped), QST-75 (shaped), QST-76 (shaped), QST-77 (shaped), QST-78 (shaped), QST-79 (shaped), QST-80 (shaped), QST-81 (shaped), QST-82 (shaped), QST-83 (shaped), QST-84 (shaped), QST-85 (shaped), QST-86 (shaped), QST-87 (shaped), QST-88 (shaped), QST-89 (shaped), QST-90 (shaped), QST-91 (shaped), QST-92 (shaped), QST-93 (shaped), QST-94 (shaped), QST-95 (shaped), QST-96 (shaped), QST-97 (shaped), QST-98 (shaped), QST-99 (shaped), QST-100 (shaped), QST-101 (shaped), QST-102 (shaped), QST-103 (shaped), QST-104 (shaped), QST-105 (shaped), QST-106 (shaped), QST-107 (shaped), QST-108 (shaped), QST-109 (shaped), QST-110 (shaped), QST-111 (shaped), QST-112 (shaped), QST-113 (shaped), QST-114 (shaped), QST-115 (shaped), QST-116 (shaped), QST-117 (shaped), QST-118 (shaped), QST-119 (shaped), QST-120 (shaped), QST-121 (shaped), QST-122 (shaped), QST-123 (shaped), QST-124 (shaped), QST-125 (shaped), QST-126 (shaped), QST-127 (shaped), QST-128 (shaped), QST-129 (shaped), QST-130 (shaped), QST-131 (shaped), QST-132 (shaped), QST-133 (shaped), QST-134 (shaped), QST-135 (shaped), QST-136 (shaped), QST-137 (shaped), QST-138 (shaped), QST-139 (shaped), QST-140 (shaped), QST-141 (shaped), QST-142 (shaped), QST-143 (shaped), QST-144 (shaped), QST-145 (shaped), QST-146 (shaped), QST-147 (shaped), QST-148 (shaped), QST-149 (shaped), QST-150 (shaped), QST-151 (shaped), QST-152 (shaped), QST-153 (shaped), QST-154 (shaped), QST-155 (shaped), QST-156 (shaped), QST-157 (shaped), QST-158 (shaped), QST-159 (shaped), QST-160 (shaped), QST-161 (shaped), QST-162 (shaped), QST-163 (shaped), QST-164 (shaped), QST-165 (shaped), QST-166 (shaped), QST-167 (shaped), QST-168 (shaped), QST-169 (shaped), QST-170 (shaped), QST-171 (shaped), QST-172 (shaped), QST-173 (shaped), QST-174 (shaped), QST-175 (shaped), QST-176 (shaped), QST-177 (shaped), QST-178 (shaped), QST-179 (shaped), QST-180 (shaped), QST-181 (shaped), QST-182 (shaped), QST-183 (shaped), QST-184 (shaped), QST-185 (shaped), QST-186 (shaped), QST-187 (shaped), QST-188 (shaped), QST-189 (shaped), QST-190 (shaped), QST-191 (shaped), QST-192 (shaped), QST-193 (shaped), QST-194 (shaped), QST-195 (shaped), QST-196 (shaped), QST-197 (shaped), QST-198 (shaped), QST-199 (shaped), QST-200 (shaped), QST-201 (shaped), QST-202 (shaped), QST-203 (shaped), QST-204 (shaped), QST-205 (shaped), QST-206 (shaped), QST-207 (shaped), QST-208 (shaped), QST-209 (shaped), QST-210 (shaped), QST-211 (shaped), QST-212 (shaped), QST-213 (shaped), QST-214 (shaped), QST-215 (shaped), QST-216 (shaped), QST-217 (shaped), QST-218 (shaped), QST-219 (shaped), QST-220 (shaped), QST-221 (shaped), QST-222 (shaped), QST-223 (shaped), QST-224 (shaped), QST-225 (shaped), QST-226 (shaped), QST-227 (shaped), QST-228 (shaped), QST-229 (shaped), QST-230 (shaped), QST-231 (shaped), QST-232 (shaped), QST-233 (shaped), QST-234 (shaped), QST-235 (shaped), QST-236 (shaped), QST-237 (shaped), QST-238 (shaped), QST-239 (shaped), QST-240 (shaped), QST-241 (shaped), QST-242 (shaped), QST-243 (shaped), QST-244 (shaped), QST-245 (shaped), QST-246 (shaped), QST-247 (shaped), QST-248 (shaped), QST-249 (shaped), QST-250 (shaped), QST-251 (shaped), QST-252 (shaped), QST-253 (shaped), QST-254 (shaped), QST-255 (shaped), QST-256 (shaped), QST-257 (shaped), QST-258 (shaped), QST-259 (shaped), QST-260 (shaped), QST-261 (shaped), QST-262 (shaped), QST-263 (shaped) |
+| CTR-1 DEF-2 | Heat: energy that a better description could remove: anything not yet cheaply explained. | QST-1 (shaped), HYP-60 (confirmed), QST-60 (challenged), QST-61 (shaped), QST-62 (shaped), QST-63 (shaped), QST-64 (shaped), QST-65 (shaped), QST-66 (shaped), QST-67 (shaped), QST-68 (shaped), QST-69 (shaped), QST-70 (shaped), QST-71 (shaped), QST-72 (shaped), QST-73 (shaped), QST-74 (shaped), QST-75 (shaped), QST-76 (shaped), QST-77 (shaped), QST-78 (shaped), QST-79 (shaped), QST-80 (shaped), QST-81 (shaped), QST-82 (shaped), QST-83 (shaped), QST-84 (shaped), QST-85 (shaped), QST-86 (shaped), QST-87 (shaped), QST-88 (shaped), QST-89 (shaped), QST-90 (shaped), QST-91 (shaped), QST-92 (shaped), QST-93 (shaped), QST-94 (shaped), QST-95 (shaped), QST-96 (shaped), QST-97 (shaped), QST-98 (shaped), QST-99 (shaped), QST-100 (shaped), QST-101 (shaped), QST-102 (shaped), QST-103 (shaped), QST-104 (shaped), QST-105 (shaped), QST-106 (shaped), QST-107 (shaped), QST-108 (shaped), QST-109 (shaped), QST-110 (shaped), QST-111 (shaped), QST-112 (shaped), QST-113 (shaped), QST-114 (shaped), QST-115 (shaped), QST-116 (shaped), QST-117 (shaped), QST-118 (shaped), QST-119 (shaped), QST-120 (shaped), QST-121 (shaped), QST-122 (shaped), QST-123 (shaped), QST-124 (shaped), QST-125 (shaped), QST-126 (shaped), QST-127 (shaped), QST-128 (shaped), QST-129 (shaped), QST-130 (shaped), QST-131 (shaped), QST-132 (shaped), QST-133 (shaped), QST-134 (shaped), QST-135 (shaped), QST-136 (shaped), QST-137 (shaped), QST-138 (shaped), QST-139 (shaped), QST-140 (shaped), QST-141 (shaped), QST-142 (shaped), QST-143 (shaped), QST-144 (shaped), QST-145 (shaped), QST-146 (shaped), QST-147 (shaped), QST-148 (shaped), QST-149 (shaped), QST-150 (shaped), QST-151 (shaped), QST-152 (shaped), QST-153 (shaped), QST-154 (shaped), QST-155 (shaped), QST-156 (shaped), QST-157 (shaped), QST-158 (shaped), QST-159 (shaped), QST-160 (shaped), QST-161 (shaped), QST-162 (shaped), QST-163 (shaped), QST-164 (shaped), QST-165 (shaped), QST-166 (shaped), QST-167 (shaped), QST-168 (shaped), QST-169 (shaped), QST-170 (shaped), QST-171 (shaped), QST-172 (shaped), QST-173 (shaped), QST-174 (shaped), QST-175 (shaped), QST-176 (shaped), QST-177 (shaped), QST-178 (shaped), QST-179 (shaped), QST-180 (shaped), QST-181 (shaped), QST-182 (shaped), QST-183 (shaped), QST-184 (shaped), QST-185 (shaped), QST-186 (shaped), QST-187 (shaped), QST-188 (shaped), QST-189 (shaped), QST-190 (shaped), QST-191 (shaped), QST-192 (shaped), QST-193 (shaped), QST-194 (shaped), QST-195 (shaped), QST-196 (shaped), QST-197 (shaped), QST-198 (shaped), QST-199 (shaped), QST-200 (shaped), QST-201 (shaped), QST-202 (shaped), QST-203 (shaped), QST-204 (shaped), QST-205 (shaped), QST-206 (shaped), QST-207 (shaped), QST-208 (shaped), QST-209 (shaped), QST-210 (shaped), QST-211 (shaped), QST-212 (shaped), QST-213 (shaped), QST-214 (shaped), QST-215 (shaped), QST-216 (shaped), QST-217 (shaped), QST-218 (shaped), QST-219 (shaped), QST-220 (shaped), QST-221 (shaped), QST-222 (shaped), QST-223 (shaped), QST-224 (shaped), QST-225 (shaped), QST-226 (shaped), QST-227 (shaped), QST-228 (shaped), QST-229 (shaped), QST-230 (shaped), QST-231 (shaped), QST-232 (shaped), QST-233 (shaped), QST-234 (shaped), QST-235 (shaped), QST-236 (shaped), QST-237 (shaped), QST-238 (shaped), QST-239 (shaped), QST-240 (shaped), QST-241 (shaped), QST-242 (shaped), QST-243 (shaped), QST-244 (shaped), QST-245 (shaped), QST-246 (shaped), QST-247 (shaped), QST-248 (shaped), QST-249 (shaped), QST-250 (shaped), QST-251 (shaped), QST-252 (shaped), QST-253 (shaped), QST-254 (shaped), QST-255 (shaped), QST-256 (shaped), QST-257 (shaped), QST-258 (shaped), QST-259 (shaped), QST-260 (shaped), QST-261 (shaped), QST-262 (shaped), QST-263 (shaped), QST-264 (shaped), QST-265 (shaped), QST-266 (shaped), QST-267 (shaped), QST-268 (shaped), QST-269 (shaped), QST-270 (shaped), QST-271 (shaped), QST-272 (shaped), QST-273 (shaped), QST-274 (shaped), QST-275 (shaped), QST-276 (shaped), QST-277 (shaped), QST-278 (shaped), QST-279 (shaped), QST-280 (shaped), QST-281 (shaped), QST-282 (shaped), QST-283 (shaped), QST-284 (shaped), QST-285 (shaped), QST-286 (shaped), QST-287 (shaped), QST-288 (shaped), QST-289 (shaped), QST-290 (shaped), QST-291 (shaped), QST-292 (shaped), QST-293 (shaped) |
 | CTR-1 DEF-3 | Misfit: parts that don't fit cheaply together: a gap, a conflict, something unexplained. The sourc | QST-1 (shaped), HYP-60 (confirmed), QST-24 (confirmed), QST-28 (confirmed), HYP-61 (confirmed), QST-29 (confirmed), QST-30 (confirmed), QST-32 (confirmed), QST-38 (confirmed), QST-39 (confirmed), QST-40 (confirmed), QST-42 (confirmed), QST-56 (confirmed), QST-60 (confirmed) |
 | CTR-1 DEF-4 | Structure: what the machine keeps: parts, things built from parts, memories. | — |
 | CTR-1 DEF-5 | Flow: what it costs to explain what the machine receives with the structure it has. | PRB-1 (created) |

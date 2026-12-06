@@ -1,0 +1,6 @@
+{
+ "name": "module-beat",
+ "from": "C479: C476 Part 2's charge (flat leak) on C375's module tissue; conduction per role (core 0, middle 1, rim 2)",
+ "charge": { "gain": 0.013, "gainSpread": 0.02, "leak": 0.012, "threshold": 1.0, "rest": 40, "kick": 0.12, "touchInSpacings": 2.0 },
+ "conduction": { "core": 1, "middle": 1, "rim": "per arm" }
+}

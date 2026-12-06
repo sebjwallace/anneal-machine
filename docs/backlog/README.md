@@ -58,10 +58,18 @@ and competition up and down the levels: [cooperation and nested basins](../theor
 | [B-120](B-120-pulses-instead-of-charges.md) | Pulses instead of charges: a new paradigm | open |
 | [B-121](B-121-patterns-from-nature.md) | Patterns seen in nature | open |
 | [B-122](B-122-ideas-from-the-pulse-run.md) | Ideas from the pulse and pattern run (C401 to C425) | open |
-| [B-123](B-123-primitives-for-natures-patterns.md) | Primitives for nature's patterns: a set spacing, growth at an edge, setting | open (setting: C426, C427) |
+| [B-123](B-123-primitives-for-natures-patterns.md) | Primitives for nature's patterns: a set spacing, growth at an edge, setting | open (setting: C426, C427; two-reach forces: C462) |
 | [B-124](B-124-bonds-that-learn.md) | Bonds that learn: bonds strengthened by firing together, mechanics shaped by activity | open (C429 added per-pair bonds to the engine) |
 | [B-125](B-125-the-bond-medium.md) | The bond medium, now fibers added to the particle world | open (C432 to C461) |
 | [B-126](B-126-ideas-after-the-fiber-run.md) | Ideas after the fiber run: grain from pulses, labyrinth folds, growing folds, plasticity, repair, one-way forces, grip | open |
+| [B-127](B-127-cells-that-hold-a-charge.md) | Cells that hold a charge: pacemakers made by the shape, voltage domains, charge as a soft memory of shape | open (1: C463) |
+| [B-128](B-128-growth-where-activity-is.md) | Growth where the activity is: the body grows where its rhythm puts it | open (C468, C470, C472 to C474) |
+| [B-129](B-129-letting-go.md) | Letting go: activity that carves (holes, notches, splitting) | open (C469) |
+| [B-130](B-130-bodies-that-move.md) | Bodies that move: waves that make the body crawl or wriggle | open (C470: by turnover, scatters into small travellers) |
+| [B-131](B-131-two-bodies-meeting.md) | Two bodies meeting: rhythms that take over, synchronise, fuse or repel | open (C471: the beat as identity; takeover by strong coupling) |
+| [B-132](B-132-uneven-paces.md) | Uneven paces: do fast pacemakers swallow slow units, and do fading waves protect them? | open (C484: fading keeps the units; growth selects the fast lineages) |
+| [B-133](B-133-segments-with-limbs.md) | Segments with limbs: waves that fade along one axis only | open (C485: segments along the axis, no limbs) |
+| [B-134](B-134-wiring-between-territories.md) | Wiring between territories: wires coordinating independent units at a distance | open |
 | [B-83](B-83-reciprocity-and-range.md) | Reciprocity with range: lopsided, ranged relationships | open |
 | [B-82](B-82-memory.md) | Memory: bonds that strengthen with time together | open |
 | [B-81](B-81-state.md) | State: relationships that depend on a particle's inner state | open (C364: lateral inhibition, salt-and-pepper spacing) |

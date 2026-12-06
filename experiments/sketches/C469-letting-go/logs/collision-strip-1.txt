@@ -1,0 +1,6 @@
+collision-strip s1 · let go 23 · collision events 113 · pieces (10+ cells) 1: 337
+   to step 4000: let go 2, collision events 29, pieces 1: 358
+   to step 8000: let go 13, collision events 73, pieces 1: 347
+   to step 12000: let go 23, collision events 108, pieces 1: 337
+   to step 16000: let go 23, collision events 109, pieces 1: 337
+   to step 20000: let go 23, collision events 113, pieces 1: 337

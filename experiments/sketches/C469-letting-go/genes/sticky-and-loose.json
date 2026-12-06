@@ -1,0 +1,52 @@
+{
+ "kinds": 2,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "charge": {
+  "gain": 0.01,
+  "lossPerNeighbour": 0.002,
+  "threshold": 1.0,
+  "rest": 40,
+  "touch": 0.05
+ },
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": []
+  },
+  {
+   "of": [
+    0,
+    1
+   ],
+   "terms": []
+  }
+ ],
+ "name": "sticky-and-loose",
+ "from": "C469: type 0 sticks (C462 cohesion 0.25); type 1 (cells that let go) attracts nothing, keeps personal space",
+ "letGo": {
+  "window": 8,
+  "cancel": 0.3,
+  "collisions": 3,
+  "ownFirings": 3
+ }
+}

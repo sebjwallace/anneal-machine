@@ -1,0 +1,6 @@
+disc-none s2 · cells that ever fired on their own 4 · neighbour turnover 0
+   to step 500: firings 600, on their own 4 cells (neighbours 3), pieces 1, shape {"wOverH":0.98,"size":0.2,"neighbours":5.77}
+   to step 2000: firings 900, on their own 3 cells (neighbours 3), pieces 1, shape {"wOverH":0.99,"size":0.194,"neighbours":5.68}
+   to step 4000: firings 600, on their own 3 cells (neighbours 3), pieces 1, shape {"wOverH":0.99,"size":0.194,"neighbours":5.68}
+   to step 6000: firings 900, on their own 3 cells (neighbours 3), pieces 1, shape {"wOverH":0.99,"size":0.194,"neighbours":5.68}
+   to step 8000: firings 663, on their own 3 cells (neighbours 3), pieces 1, shape {"wOverH":0.99,"size":0.194,"neighbours":5.68}

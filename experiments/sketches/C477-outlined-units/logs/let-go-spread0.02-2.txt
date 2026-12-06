@@ -1,0 +1,6 @@
+let-go-spread0.02-s2
+   to step 4000: domains 16, type 1 91 (near a seam 0.91), seam cells 285, pieces 1: 600
+   to step 8000: domains 16, type 1 112 (near a seam 0.83), seam cells 280, pieces 1: 600
+   to step 12000: domains 16, type 1 117 (near a seam 0.85), seam cells 287, pieces 1: 600
+   to step 16000: domains 16, type 1 124 (near a seam 0.82), seam cells 282, pieces 1: 600
+   to step 20000: domains 7, type 1 133 (near a seam 0.53), seam cells 177, pieces 1: 600

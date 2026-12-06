@@ -1,0 +1,96 @@
+{
+ "kinds": 2,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "charge": {
+  "gain": 0.01,
+  "lossPerNeighbour": 0.002,
+  "threshold": 1.0,
+  "rest": 40,
+  "touch": 0.05
+ },
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    0,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  }
+ ],
+ "name": "two-types-tissue",
+ "from": "C477: C476 Part 2 tissue; border cells (driven from opposite sides) become type 1, whose forces are set by the arm",
+ "domains": {
+  "window": 2000,
+  "gainSpread": 0.02,
+  "minDomain": 10
+ },
+ "border": {
+  "window": 8,
+  "cancel": 0.3,
+  "memory": 1500,
+  "up": 0.3,
+  "down": 0.15,
+  "restingShare": 0.85
+ },
+ "arms": {
+  "mark": [
+   0.25,
+   0.25,
+   0.25
+  ],
+  "loosen": [
+   0.25,
+   0.1,
+   0.1
+  ],
+  "let-go": [
+   0.25,
+   0,
+   0
+  ],
+  "tighten": [
+   0.25,
+   0.25,
+   0.5
+  ]
+ },
+ "armsNote": "pair strengths [type0-type0, type0-type1, type1-type1]"
+}

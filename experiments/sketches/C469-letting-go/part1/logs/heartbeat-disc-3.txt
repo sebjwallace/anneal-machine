@@ -1,0 +1,6 @@
+heartbeat-disc s3 · let go 80 · collision events 20300 · pieces (10+ cells) 1: 220
+   to step 4000: let go 46, collision events 4848, pieces 1: 254
+   to step 8000: let go 54, collision events 8911, pieces 1: 246
+   to step 12000: let go 63, collision events 12926, pieces 1: 237
+   to step 16000: let go 74, collision events 16783, pieces 1: 226
+   to step 20000: let go 80, collision events 20300, pieces 1: 220

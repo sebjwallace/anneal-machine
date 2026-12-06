@@ -1,0 +1,7 @@
+pieces (touching cells, contact 0.05) at the end, sizes; and for each piece of 10+ cells, its share of cells from its main unit, and whether it has core cells
+commit s1: 1 pieces; 10+: 600(0.37,core)
+commit s2: 1 pieces; 10+: 600(0.34,core)
+within s1: 1 pieces; 10+: 600(0.40,core)
+within s2: 1 pieces; 10+: 600(0.39,core)
+apart s1: 7 pieces; 10+: 154(1.00,core) 107(1.00,core) 100(1.00,core) 79(1.00,core) 78(1.00,core) 74(1.00); first split of 10+ at step 41450
+apart s2: 8 pieces; 10+: 142(1.00,core) 139(1.00,core) 96(1.00,core) 84(0.74,core) 70(1.00,core) 56(1.00,core); first split of 10+ at step 20200

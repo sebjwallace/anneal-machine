@@ -1,0 +1,6 @@
+tighten-spread0.01-s2
+   to step 4000: domains 26, type 1 107 (near a seam 0.93), seam cells 363, pieces 1: 600
+   to step 8000: domains 26, type 1 137 (near a seam 0.93), seam cells 369, pieces 1: 600
+   to step 12000: domains 26, type 1 140 (near a seam 0.93), seam cells 367, pieces 1: 600
+   to step 16000: domains 26, type 1 151 (near a seam 0.94), seam cells 369, pieces 1: 600
+   to step 20000: domains 26, type 1 150 (near a seam 0.93), seam cells 367, pieces 1: 600

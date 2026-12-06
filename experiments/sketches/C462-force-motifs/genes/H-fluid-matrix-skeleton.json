@@ -1,0 +1,64 @@
+{
+ "name": "H-fluid-matrix-skeleton",
+ "from": "C462: force motifs (no fibers). matrix weakly cohesive (0.3); nodes (every 3rd) hold matrix strongly (1.0) and attract each other weakly out to 0.25",
+ "kinds": 2,
+ "count": 300,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "steps": 5000,
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.075,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    },
+    {
+     "shape": "tri",
+     "a": 0.0375,
+     "lo": 0.035,
+     "hi": 0.25
+    }
+   ]
+  },
+  {
+   "of": [
+    0,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  }
+ ],
+ "nodes": {
+  "every": 3
+ }
+}

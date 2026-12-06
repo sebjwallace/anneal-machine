@@ -1,0 +1,6 @@
+random-strip s2 · let go 29 · collision events 405 · pieces (10+ cells) 1: 331
+   to step 4000: let go 5, collision events 149, pieces 1: 355
+   to step 8000: let go 11, collision events 211, pieces 1: 349
+   to step 12000: let go 17, collision events 289, pieces 1: 343
+   to step 16000: let go 23, collision events 358, pieces 1: 337
+   to step 20000: let go 29, collision events 405, pieces 1: 331

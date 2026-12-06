@@ -1,0 +1,10 @@
+share of births whose parent is one of the 5 newest cells (tip renewal); and the starting 40 cells' share of parents
+pacemaker s1: tip renewal 0.86, parent from the start blob 0.01, own firings 471
+pacemaker s2: tip renewal 0.89, parent from the start blob 0.01, own firings 422
+pacemaker s3: tip renewal 0.86, parent from the start blob 0.01, own firings 507
+wave-end s1: tip renewal 0.33, parent from the start blob 0.03, own firings 687
+wave-end s2: tip renewal 0.31, parent from the start blob 0.04, own firings 521
+wave-end s3: tip renewal 0.22, parent from the start blob 0.03, own firings 1091
+random s1: tip renewal 0.19, parent from the start blob 0.03, own firings 523
+random s2: tip renewal 0.18, parent from the start blob 0.03, own firings 530
+random s3: tip renewal 0.24, parent from the start blob 0.03, own firings 536

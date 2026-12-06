@@ -1,0 +1,99 @@
+{
+ "kinds": 3,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "charge": {
+  "gain": 0.01,
+  "lossPerNeighbour": 0.002,
+  "threshold": 1.0,
+  "rest": 40,
+  "touch": 0.05
+ },
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    0,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    0,
+    2
+   ],
+   "terms": []
+  },
+  {
+   "of": [
+    1,
+    2
+   ],
+   "terms": []
+  },
+  {
+   "of": [
+    2,
+    2
+   ],
+   "terms": []
+  }
+ ],
+ "name": "three-kinds-tissue",
+ "from": "C478: C477 Part 2; 0 unit, 1 border (sticks as unit), 2 border let go (no pulls); recruitment along a line",
+ "domains": {
+  "window": 2000,
+  "gainSpread": 0.02,
+  "minDomain": 10
+ },
+ "border": {
+  "window": 8,
+  "cancel": 0.3,
+  "memory": 1500,
+  "up": 0.3,
+  "down": 0.15,
+  "restingShare": 0.85
+ },
+ "recruit": {
+  "every": 50,
+  "angle": 120,
+  "letGoAt": 8000
+ }
+}

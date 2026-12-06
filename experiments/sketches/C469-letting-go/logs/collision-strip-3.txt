@@ -1,0 +1,6 @@
+collision-strip s3 · let go 40 · collision events 167 · pieces (10+ cells) 1: 320
+   to step 4000: let go 20, collision events 101, pieces 1: 340
+   to step 8000: let go 27, collision events 121, pieces 1: 333
+   to step 12000: let go 37, collision events 157, pieces 1: 323
+   to step 16000: let go 40, collision events 167, pieces 1: 320
+   to step 20000: let go 40, collision events 167, pieces 1: 320

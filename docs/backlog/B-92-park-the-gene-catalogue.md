@@ -23,3 +23,4 @@ What is worth keeping either way: the deterministic engine, the property/quality
 - **C455 (5 December 2026)**: optional `layout.eligibleOnly` (partners only among cells density allows); the local-fiber loop stops at the end of the partner list; earlier genes unchanged (checked).
 - **C457 (5 December 2026)**: optional `fibers.weaken = { at, width }` (strength falls with worst stretch so far; stretch only; no recovery); strength passed to opts.external and returned; earlier genes unchanged (checked).
 - **C458 (5 December 2026)**: optional `fibers.restScaleBy[a][b]` (set point share by kind pair); earlier genes unchanged (checked).
+- **C464 (5 December 2026)**: optional `stateScaled: true` (field force scaled by the pair's mean state u); earlier genes unchanged (checked).

@@ -1,0 +1,6 @@
+mark-spread0.01-s1
+   to step 4000: domains 28, border cells 210 (recruited 116; near a seam 1), seam cells 407, unit pieces 3: 377 8 5
+   to step 8000: domains 28, border cells 359 (recruited 249; near a seam 1), seam cells 403, unit pieces 6: 180 29 12 8 7 5
+   to step 12000: domains 28, border cells 359 (recruited 249; near a seam 1), seam cells 403, unit pieces 6: 180 29 12 8 7 5
+   to step 16000: domains 28, border cells 359 (recruited 249; near a seam 1), seam cells 403, unit pieces 6: 180 29 12 8 7 5
+   to step 20000: domains 28, border cells 359 (recruited 249; near a seam 1), seam cells 403, unit pieces 6: 180 29 12 8 7 5

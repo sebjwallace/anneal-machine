@@ -1,0 +1,11 @@
+gain 0.013 kick 0.12 s1
+   to step 2000: domains 11 (sizes 107 82 73 69 65 51 38 30 29 28 13), sources inside 9, unfired 0, seam cells 252, same as before null
+   to step 4000: domains 9 (sizes 122 106 77 71 69 55 42 31 27), sources inside 7, unfired 0, seam cells 218, same as before 0.89
+   to step 6000: domains 9 (sizes 122 107 77 71 65 55 41 31 31), sources inside 7, unfired 0, seam cells 215, same as before 0.99
+   to step 8000: domains 9 (sizes 120 109 79 73 67 55 39 32 26), sources inside 7, unfired 0, seam cells 221, same as before 0.98
+   to step 10000: domains 9 (sizes 120 109 79 73 67 55 38 37 22), sources inside 7, unfired 0, seam cells 224, same as before 0.99
+   to step 12000: domains 9 (sizes 120 109 79 73 67 55 38 37 22), sources inside 7, unfired 0, seam cells 224, same as before 1
+   to step 14000: domains 9 (sizes 120 109 79 73 67 55 38 37 22), sources inside 7, unfired 0, seam cells 224, same as before 1
+   to step 16000: domains 9 (sizes 120 109 79 73 67 55 38 37 22), sources inside 7, unfired 0, seam cells 224, same as before 1
+   to step 18000: domains 9 (sizes 120 109 79 73 67 55 38 37 22), sources inside 7, unfired 0, seam cells 224, same as before 1
+   to step 20000: domains 9 (sizes 120 109 79 73 67 55 38 37 22), sources inside 7, unfired 0, seam cells 224, same as before 1

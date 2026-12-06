@@ -1,0 +1,4 @@
+   to step 6000: firings 900, pacemakers 2, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.194, w/h 0.99, pieces 1, tally p10/median/p90 18.21/27.3/27.39
+   to step 6000: firings 792, pacemakers 4, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.447, w/h 10.42, pieces 1, tally p10/median/p90 18.17/27.25/27.35
+pilot-kick30-disc kick tally by radius (centre to rim): [27.4, 27.4, 27.3, 27.3, 22.7]
+pilot-kick30-strip kick tally across strip rows (edge to edge): [18.9, 25.9, 27.2, 27.2, 24.2, 18.3]

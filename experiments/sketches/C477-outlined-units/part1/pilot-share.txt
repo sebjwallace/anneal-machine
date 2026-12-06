@@ -1,0 +1,2 @@
+pilot (mark, spread 2%, seed 1, end): share of firings driven from opposite sides, per cell, in bins of 0.05: [584, 1, 0, 0, 0, 0, 0, 0, 0, 15]
+cells above 0.05: 16 above 0.1: 15 above 0.2: 15 above 0.3: 15

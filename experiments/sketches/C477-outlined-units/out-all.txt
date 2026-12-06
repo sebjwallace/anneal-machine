@@ -1,0 +1,96 @@
+let-go-spread0.01-s1
+   to step 4000: domains 22, type 1 78 (near a seam 0.94), seam cells 347, pieces 1: 600
+   to step 8000: domains 22, type 1 119 (near a seam 0.92), seam cells 338, pieces 1: 600
+   to step 12000: domains 22, type 1 130 (near a seam 0.93), seam cells 340, pieces 1: 600
+   to step 16000: domains 21, type 1 146 (near a seam 0.92), seam cells 338, pieces 1: 599
+   to step 20000: domains 21, type 1 162 (near a seam 0.9), seam cells 338, pieces 1: 598
+let-go-spread0.01-s2
+   to step 4000: domains 26, type 1 104 (near a seam 0.92), seam cells 356, pieces 1: 600
+   to step 8000: domains 26, type 1 126 (near a seam 0.91), seam cells 358, pieces 1: 600
+   to step 12000: domains 25, type 1 133 (near a seam 0.89), seam cells 353, pieces 1: 600
+   to step 16000: domains 25, type 1 143 (near a seam 0.88), seam cells 354, pieces 1: 600
+   to step 20000: domains 25, type 1 149 (near a seam 0.89), seam cells 355, pieces 1: 599
+let-go-spread0.02-s1
+   to step 4000: domains 19, type 1 72 (near a seam 0.93), seam cells 338, pieces 1: 600
+   to step 8000: domains 19, type 1 110 (near a seam 0.93), seam cells 331, pieces 1: 600
+   to step 12000: domains 19, type 1 124 (near a seam 0.89), seam cells 317, pieces 1: 600
+   to step 16000: domains 19, type 1 129 (near a seam 0.88), seam cells 328, pieces 1: 599
+   to step 20000: domains 19, type 1 130 (near a seam 0.85), seam cells 325, pieces 1: 599
+let-go-spread0.02-s2
+   to step 4000: domains 16, type 1 91 (near a seam 0.91), seam cells 285, pieces 1: 600
+   to step 8000: domains 16, type 1 112 (near a seam 0.83), seam cells 280, pieces 1: 600
+   to step 12000: domains 16, type 1 117 (near a seam 0.85), seam cells 287, pieces 1: 600
+   to step 16000: domains 16, type 1 124 (near a seam 0.82), seam cells 282, pieces 1: 600
+   to step 20000: domains 7, type 1 133 (near a seam 0.53), seam cells 177, pieces 1: 600
+loosen-spread0.01-s1
+   to step 4000: domains 22, type 1 82 (near a seam 0.93), seam cells 348, pieces 1: 600
+   to step 8000: domains 22, type 1 117 (near a seam 0.93), seam cells 342, pieces 1: 600
+   to step 12000: domains 22, type 1 114 (near a seam 0.93), seam cells 343, pieces 1: 600
+   to step 16000: domains 22, type 1 111 (near a seam 0.93), seam cells 343, pieces 1: 600
+   to step 20000: domains 22, type 1 110 (near a seam 0.93), seam cells 343, pieces 1: 600
+loosen-spread0.01-s2
+   to step 4000: domains 26, type 1 107 (near a seam 0.93), seam cells 359, pieces 1: 600
+   to step 8000: domains 26, type 1 130 (near a seam 0.93), seam cells 353, pieces 1: 600
+   to step 12000: domains 26, type 1 128 (near a seam 0.92), seam cells 353, pieces 1: 600
+   to step 16000: domains 26, type 1 123 (near a seam 0.92), seam cells 355, pieces 1: 600
+   to step 20000: domains 26, type 1 124 (near a seam 0.92), seam cells 352, pieces 1: 600
+loosen-spread0.02-s1
+   to step 4000: domains 19, type 1 74 (near a seam 0.92), seam cells 336, pieces 1: 600
+   to step 8000: domains 19, type 1 103 (near a seam 0.92), seam cells 329, pieces 1: 600
+   to step 12000: domains 19, type 1 103 (near a seam 0.92), seam cells 328, pieces 1: 600
+   to step 16000: domains 19, type 1 102 (near a seam 0.92), seam cells 328, pieces 1: 600
+   to step 20000: domains 19, type 1 105 (near a seam 0.91), seam cells 328, pieces 1: 600
+loosen-spread0.02-s2
+   to step 4000: domains 16, type 1 95 (near a seam 0.89), seam cells 287, pieces 1: 600
+   to step 8000: domains 16, type 1 111 (near a seam 0.88), seam cells 287, pieces 1: 600
+   to step 12000: domains 16, type 1 109 (near a seam 0.88), seam cells 286, pieces 1: 600
+   to step 16000: domains 16, type 1 109 (near a seam 0.88), seam cells 287, pieces 1: 600
+   to step 20000: domains 16, type 1 114 (near a seam 0.89), seam cells 284, pieces 1: 600
+mark-spread0.01-s1
+   to step 4000: domains 22, type 1 84 (near a seam 0.94), seam cells 353, pieces 1: 600
+   to step 8000: domains 22, type 1 125 (near a seam 0.94), seam cells 350, pieces 1: 600
+   to step 12000: domains 22, type 1 125 (near a seam 0.94), seam cells 350, pieces 1: 600
+   to step 16000: domains 22, type 1 125 (near a seam 0.94), seam cells 350, pieces 1: 600
+   to step 20000: domains 22, type 1 125 (near a seam 0.94), seam cells 350, pieces 1: 600
+mark-spread0.01-s2
+   to step 4000: domains 26, type 1 107 (near a seam 0.93), seam cells 359, pieces 1: 600
+   to step 8000: domains 26, type 1 127 (near a seam 0.94), seam cells 358, pieces 1: 600
+   to step 12000: domains 26, type 1 127 (near a seam 0.94), seam cells 358, pieces 1: 600
+   to step 16000: domains 26, type 1 127 (near a seam 0.94), seam cells 358, pieces 1: 600
+   to step 20000: domains 26, type 1 127 (near a seam 0.94), seam cells 358, pieces 1: 600
+mark-spread0.02-s1
+   to step 4000: domains 19, type 1 77 (near a seam 0.94), seam cells 340, pieces 1: 600
+   to step 8000: domains 19, type 1 110 (near a seam 0.94), seam cells 339, pieces 1: 600
+   to step 12000: domains 19, type 1 110 (near a seam 0.94), seam cells 339, pieces 1: 600
+   to step 16000: domains 19, type 1 110 (near a seam 0.94), seam cells 339, pieces 1: 600
+   to step 20000: domains 19, type 1 110 (near a seam 0.94), seam cells 339, pieces 1: 600
+mark-spread0.02-s2
+   to step 4000: domains 16, type 1 96 (near a seam 0.89), seam cells 288, pieces 1: 600
+   to step 8000: domains 16, type 1 109 (near a seam 0.9), seam cells 288, pieces 1: 600
+   to step 12000: domains 16, type 1 109 (near a seam 0.9), seam cells 288, pieces 1: 600
+   to step 16000: domains 16, type 1 109 (near a seam 0.9), seam cells 288, pieces 1: 600
+   to step 20000: domains 16, type 1 109 (near a seam 0.9), seam cells 288, pieces 1: 600
+tighten-spread0.01-s1
+   to step 4000: domains 22, type 1 84 (near a seam 0.94), seam cells 359, pieces 1: 600
+   to step 8000: domains 22, type 1 131 (near a seam 0.95), seam cells 368, pieces 1: 600
+   to step 12000: domains 22, type 1 167 (near a seam 0.95), seam cells 393, pieces 1: 600
+   to step 16000: domains 22, type 1 187 (near a seam 0.94), seam cells 400, pieces 1: 600
+   to step 20000: domains 22, type 1 193 (near a seam 0.95), seam cells 409, pieces 1: 600
+tighten-spread0.01-s2
+   to step 4000: domains 26, type 1 107 (near a seam 0.93), seam cells 363, pieces 1: 600
+   to step 8000: domains 26, type 1 137 (near a seam 0.93), seam cells 369, pieces 1: 600
+   to step 12000: domains 26, type 1 140 (near a seam 0.93), seam cells 367, pieces 1: 600
+   to step 16000: domains 26, type 1 151 (near a seam 0.94), seam cells 369, pieces 1: 600
+   to step 20000: domains 26, type 1 150 (near a seam 0.93), seam cells 367, pieces 1: 600
+tighten-spread0.02-s1
+   to step 4000: domains 19, type 1 77 (near a seam 0.94), seam cells 345, pieces 1: 600
+   to step 8000: domains 19, type 1 119 (near a seam 0.94), seam cells 357, pieces 1: 600
+   to step 12000: domains 19, type 1 133 (near a seam 0.93), seam cells 361, pieces 1: 600
+   to step 16000: domains 19, type 1 138 (near a seam 0.94), seam cells 368, pieces 1: 600
+   to step 20000: domains 19, type 1 143 (near a seam 0.94), seam cells 362, pieces 1: 600
+tighten-spread0.02-s2
+   to step 4000: domains 16, type 1 97 (near a seam 0.89), seam cells 289, pieces 1: 600
+   to step 8000: domains 16, type 1 114 (near a seam 0.89), seam cells 284, pieces 1: 600
+   to step 12000: domains 16, type 1 113 (near a seam 0.88), seam cells 284, pieces 1: 600
+   to step 16000: domains 16, type 1 113 (near a seam 0.89), seam cells 286, pieces 1: 600
+   to step 20000: domains 16, type 1 114 (near a seam 0.88), seam cells 287, pieces 1: 600

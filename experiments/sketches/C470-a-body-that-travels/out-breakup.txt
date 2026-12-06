@@ -1,0 +1,28 @@
+breaking up: number of pieces and the biggest at steps; firings on its own per 1,000 steps (first 20,000 steps)
+front-back s1:
+   2000: 1 pieces, biggest [150]; 5000: 2 pieces, biggest [144, 6]; 8000: 3 pieces, biggest [126, 13, 11]; 11000: 5 pieces, biggest [111, 17, 11]; 14000: 10 pieces, biggest [62, 22, 20]; 20000: 43 pieces, biggest [9, 8, 7]; 40000: 52 pieces, biggest [8, 7, 7]
+   own firings per 1000 steps: [11, 8, 25, 15, 14, 12, 19, 18, 20, 20, 29, 61, 82, 83, 96, 84, 131, 173, 263, 310]
+front-back s2:
+   2000: 1 pieces, biggest [150]; 5000: 1 pieces, biggest [150]; 8000: 1 pieces, biggest [150]; 11000: 2 pieces, biggest [138, 12]; 14000: 3 pieces, biggest [127, 13, 10]; 20000: 2 pieces, biggest [137, 13]; 40000: 58 pieces, biggest [7, 6, 5]
+   own firings per 1000 steps: [10, 14, 8, 5, 9, 8, 13, 16, 15, 23, 20, 14, 17, 27, 14, 15, 12, 13, 12, 15]
+front-back s3:
+   2000: 1 pieces, biggest [150]; 5000: 1 pieces, biggest [150]; 8000: 1 pieces, biggest [150]; 11000: 1 pieces, biggest [150]; 14000: 1 pieces, biggest [150]; 20000: 4 pieces, biggest [99, 42, 6]; 40000: 53 pieces, biggest [7, 7, 7]
+   own firings per 1000 steps: [10, 6, 9, 7, 6, 7, 6, 7, 6, 7, 7, 6, 7, 6, 11, 12, 11, 21, 28, 33]
+front-random s1:
+   2000: 1 pieces, biggest [150]; 5000: 1 pieces, biggest [150]; 8000: 1 pieces, biggest [150]; 11000: 2 pieces, biggest [135, 15]; 14000: 3 pieces, biggest [132, 13, 5]; 20000: 1 pieces, biggest [150]; 40000: 13 pieces, biggest [41, 20, 18]
+   own firings per 1000 steps: [11, 6, 8, 5, 6, 7, 6, 6, 7, 7, 7, 16, 19, 19, 20, 15, 10, 9, 13, 29]
+front-random s2:
+   2000: 1 pieces, biggest [150]; 5000: 1 pieces, biggest [150]; 8000: 2 pieces, biggest [135, 15]; 11000: 2 pieces, biggest [124, 26]; 14000: 4 pieces, biggest [88, 25, 20]; 20000: 12 pieces, biggest [35, 29, 18]; 40000: 41 pieces, biggest [10, 9, 8]
+   own firings per 1000 steps: [7, 6, 10, 6, 6, 6, 7, 13, 14, 14, 13, 13, 20, 19, 30, 26, 46, 103, 105, 104]
+front-random s3:
+   2000: 1 pieces, biggest [150]; 5000: 1 pieces, biggest [150]; 8000: 1 pieces, biggest [150]; 11000: 1 pieces, biggest [150]; 14000: 2 pieces, biggest [129, 21]; 20000: 3 pieces, biggest [80, 40, 30]; 40000: 51 pieces, biggest [6, 6, 6]
+   own firings per 1000 steps: [10, 6, 6, 6, 6, 8, 11, 7, 6, 15, 15, 8, 14, 19, 26, 37, 54, 29, 33, 32]
+random-back s1:
+   2000: 1 pieces, biggest [150]; 5000: 1 pieces, biggest [150]; 8000: 1 pieces, biggest [150]; 11000: 1 pieces, biggest [150]; 14000: 1 pieces, biggest [150]; 20000: 1 pieces, biggest [150]; 40000: 1 pieces, biggest [150]
+   own firings per 1000 steps: [10, 20, 9, 13, 12, 13, 7, 19, 13, 12, 11, 9, 11, 11, 10, 10, 13, 10, 10, 10]
+random-back s2:
+   2000: 1 pieces, biggest [150]; 5000: 1 pieces, biggest [150]; 8000: 1 pieces, biggest [150]; 11000: 1 pieces, biggest [150]; 14000: 1 pieces, biggest [150]; 20000: 1 pieces, biggest [150]; 40000: 1 pieces, biggest [150]
+   own firings per 1000 steps: [11, 10, 11, 7, 11, 10, 13, 8, 8, 7, 17, 10, 13, 14, 14, 10, 8, 7, 11, 14]
+random-back s3:
+   2000: 1 pieces, biggest [150]; 5000: 1 pieces, biggest [150]; 8000: 1 pieces, biggest [150]; 11000: 1 pieces, biggest [150]; 14000: 1 pieces, biggest [150]; 20000: 1 pieces, biggest [150]; 40000: 1 pieces, biggest [150]
+   own firings per 1000 steps: [13, 17, 12, 10, 7, 9, 13, 16, 9, 15, 17, 9, 13, 7, 10, 8, 11, 19, 12, 6]

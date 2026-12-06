@@ -1,0 +1,7 @@
+arm seed: pieces (10+ cells) | first split of 10+ | seam cells | contacts across seams per seam cell
+p03 s1: 1 (600) | None | 133 | 2.33
+p03 s2: 1 (600) | None | 147 | 2.56
+p05 s1: 1 (600) | None | 101 | 2.06
+p05 s2: 1 (600) | None | 85 | 3.20
+p07 s1: 2 (345 255) | 83000 | 22 | 1.64
+p07 s2: 3 (473 101 26) | 81000 | 20 | 1.90

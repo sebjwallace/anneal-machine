@@ -1,0 +1,8 @@
+c1 s1: own beats per module [0, 2, 176, 0, 8, 0, 0, 0], births per module [1, 0, 0, 2, 169, 0, 8, 2], born cells by kind core/middle/rim [1, 5, 175], born cells' last wave by module {2: 181}
+c1 s2: own beats per module [2, 0, 0, 0, 177, 0, 5], births per module [175, 0, 3, 1, 0, 0, 2], born cells by kind core/middle/rim [2, 2, 176], born cells' last wave by module {4: 180}
+c0.4 s1: own beats per module [175, 2, 2, 176, 15, 2, 12, 0], births per module [4, 4, 0, 15, 42, 234, 28, 41], born cells by kind core/middle/rim [5, 51, 311], born cells' last wave by module {0: 195, 3: 172}
+c0.4 s2: own beats per module [27, 0, 176, 38, 13, 1, 213], births per module [82, 8, 45, 36, 0, 13, 121], born cells by kind core/middle/rim [71, 27, 207], born cells' last wave by module {2: 13, 6: 292}
+c0.25 s1: own beats per module [6, 3, 176, 178, 8, 8, 17, 0], births per module [2, 2, 0, 6, 169, 148, 42, 11], born cells by kind core/middle/rim [9, 235, 134], born cells' last wave by module {2: 198, 3: 180}
+c0.25 s2: own beats per module [23, 2, 173, 8, 4, 15, 178], births per module [78, 46, 161, 11, 0, 28, 18], born cells by kind core/middle/rim [131, 90, 120], born cells' last wave by module {2: 255, 6: 86}
+random s1: own beats per module [0, 164, 52, 353, 5, 21, 97, 7], births per module [17, 27, 0, 89, 33, 67, 95, 72], born cells by kind core/middle/rim [102, 130, 168], born cells' last wave by module {1: 64, 3: 336}
+random s2: own beats per module [245, 2, 28, 67, 13, 203, 31], births per module [88, 5, 46, 96, 1, 104, 60], born cells by kind core/middle/rim [146, 135, 119], born cells' last wave by module {0: 158, 3: 60, 5: 182}

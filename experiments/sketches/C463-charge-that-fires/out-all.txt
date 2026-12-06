@@ -1,0 +1,72 @@
+disc-none s1 · cells that ever fired on their own 7 · neighbour turnover 0
+   to step 500: firings 600, on their own 7 cells (neighbours 3.09), pieces 1, shape {"wOverH":0.98,"size":0.199,"neighbours":5.69}
+   to step 2000: firings 900, on their own 4 cells (neighbours 3), pieces 1, shape {"wOverH":0.99,"size":0.194,"neighbours":5.66}
+   to step 4000: firings 600, on their own 4 cells (neighbours 3), pieces 1, shape {"wOverH":0.99,"size":0.194,"neighbours":5.66}
+   to step 6000: firings 900, on their own 4 cells (neighbours 3), pieces 1, shape {"wOverH":0.99,"size":0.194,"neighbours":5.66}
+   to step 8000: firings 609, on their own 4 cells (neighbours 3), pieces 1, shape {"wOverH":0.99,"size":0.194,"neighbours":5.66}
+disc-none s2 · cells that ever fired on their own 4 · neighbour turnover 0
+   to step 500: firings 600, on their own 4 cells (neighbours 3), pieces 1, shape {"wOverH":0.98,"size":0.2,"neighbours":5.77}
+   to step 2000: firings 900, on their own 3 cells (neighbours 3), pieces 1, shape {"wOverH":0.99,"size":0.194,"neighbours":5.68}
+   to step 4000: firings 600, on their own 3 cells (neighbours 3), pieces 1, shape {"wOverH":0.99,"size":0.194,"neighbours":5.68}
+   to step 6000: firings 900, on their own 3 cells (neighbours 3), pieces 1, shape {"wOverH":0.99,"size":0.194,"neighbours":5.68}
+   to step 8000: firings 663, on their own 3 cells (neighbours 3), pieces 1, shape {"wOverH":0.99,"size":0.194,"neighbours":5.68}
+disc-pull s1 · cells that ever fired on their own 110 · neighbour turnover 0.926
+   to step 500: firings 600, on their own 11 cells (neighbours 3), pieces 1, shape {"wOverH":0.99,"size":0.175,"neighbours":9.26}
+   to step 2000: firings 900, on their own 10 cells (neighbours 3.1), pieces 1, shape {"wOverH":1.06,"size":0.128,"neighbours":20.2}
+   to step 4000: firings 600, on their own 6 cells (neighbours 3), pieces 1, shape {"wOverH":0.89,"size":0.161,"neighbours":10.97}
+   to step 6000: firings 600, on their own 6 cells (neighbours 3), pieces 1, shape {"wOverH":0.99,"size":0.156,"neighbours":12.21}
+   to step 8000: firings 600, on their own 3 cells (neighbours 2.67), pieces 1, shape {"wOverH":0.92,"size":0.154,"neighbours":12.71}
+disc-pull s2 · cells that ever fired on their own 87 · neighbour turnover 0.933
+   to step 500: firings 600, on their own 5 cells (neighbours 2.8), pieces 1, shape {"wOverH":0.99,"size":0.173,"neighbours":9.34}
+   to step 2000: firings 900, on their own 9 cells (neighbours 3), pieces 1, shape {"wOverH":0.96,"size":0.129,"neighbours":20.39}
+   to step 4000: firings 900, on their own 8 cells (neighbours 3), pieces 1, shape {"wOverH":1.13,"size":0.103,"neighbours":29.15}
+   to step 6000: firings 600, on their own 5 cells (neighbours 3), pieces 1, shape {"wOverH":0.93,"size":0.155,"neighbours":12.07}
+   to step 8000: firings 600, on their own 3 cells (neighbours 3), pieces 1, shape {"wOverH":1.09,"size":0.152,"neighbours":12.55}
+disc-push s1 · cells that ever fired on their own 300 · neighbour turnover 0.977
+   to step 500: firings 900, on their own 23 cells (neighbours 1.59), pieces 1, shape {"wOverH":0.99,"size":0.307,"neighbours":2.74}
+   to step 2000: firings 1142, on their own 106 cells (neighbours 0.98), pieces 3, shape {"wOverH":1,"size":0.396,"neighbours":2.14}
+   to step 4000: firings 979, on their own 208 cells (neighbours 0.95), pieces 3, shape {"wOverH":1,"size":0.458,"neighbours":1.49}
+   to step 6000: firings 1051, on their own 263 cells (neighbours 0.78), pieces 0, shape {"wOverH":0.99,"size":0.493,"neighbours":1.02}
+   to step 8000: firings 1116, on their own 281 cells (neighbours 0.68), pieces 1, shape {"wOverH":0.99,"size":0.517,"neighbours":0.52}
+disc-push s2 · cells that ever fired on their own 300 · neighbour turnover 0.975
+   to step 500: firings 900, on their own 23 cells (neighbours 1.48), pieces 1, shape {"wOverH":1,"size":0.301,"neighbours":2.99}
+   to step 2000: firings 1014, on their own 101 cells (neighbours 1.05), pieces 3, shape {"wOverH":1,"size":0.396,"neighbours":2.4}
+   to step 4000: firings 1024, on their own 237 cells (neighbours 1.07), pieces 3, shape {"wOverH":1,"size":0.457,"neighbours":1.48}
+   to step 6000: firings 1080, on their own 265 cells (neighbours 0.85), pieces 0, shape {"wOverH":1,"size":0.492,"neighbours":0.84}
+   to step 8000: firings 1089, on their own 285 cells (neighbours 0.64), pieces 0, shape {"wOverH":1,"size":0.515,"neighbours":0.71}
+strip-none s1 · cells that ever fired on their own 10 · neighbour turnover 0
+   to step 500: firings 528, on their own 8 cells (neighbours 3), pieces 1, shape {"wOverH":10.95,"size":0.463,"neighbours":5.27}
+   to step 2000: firings 792, on their own 7 cells (neighbours 3), pieces 1, shape {"wOverH":10.58,"size":0.454,"neighbours":5.31}
+   to step 4000: firings 528, on their own 4 cells (neighbours 3), pieces 1, shape {"wOverH":10.3,"size":0.446,"neighbours":5.33}
+   to step 6000: firings 792, on their own 4 cells (neighbours 3), pieces 1, shape {"wOverH":10.13,"size":0.442,"neighbours":5.33}
+   to step 8000: firings 643, on their own 4 cells (neighbours 3), pieces 1, shape {"wOverH":10.06,"size":0.438,"neighbours":5.36}
+strip-none s2 · cells that ever fired on their own 5 · neighbour turnover 0
+   to step 500: firings 528, on their own 5 cells (neighbours 3), pieces 1, shape {"wOverH":11.01,"size":0.464,"neighbours":5.27}
+   to step 2000: firings 792, on their own 4 cells (neighbours 3), pieces 1, shape {"wOverH":10.66,"size":0.455,"neighbours":5.29}
+   to step 4000: firings 528, on their own 3 cells (neighbours 3), pieces 1, shape {"wOverH":10.37,"size":0.448,"neighbours":5.3}
+   to step 6000: firings 792, on their own 3 cells (neighbours 3), pieces 1, shape {"wOverH":10.2,"size":0.444,"neighbours":5.32}
+   to step 8000: firings 642, on their own 3 cells (neighbours 3), pieces 1, shape {"wOverH":10.1,"size":0.441,"neighbours":5.32}
+strip-pull s1 · cells that ever fired on their own 200 · neighbour turnover 0.779
+   to step 500: firings 528, on their own 8 cells (neighbours 2.8), pieces 1, shape {"wOverH":8.7,"size":0.45,"neighbours":5.54}
+   to step 2000: firings 590, on their own 11 cells (neighbours 2.36), pieces 4, shape {"wOverH":6.68,"size":0.442,"neighbours":6.42}
+   to step 4000: firings 745, on their own 28 cells (neighbours 2.82), pieces 4, shape {"wOverH":6.99,"size":0.441,"neighbours":7.57}
+   to step 6000: firings 617, on their own 23 cells (neighbours 3.04), pieces 4, shape {"wOverH":7.23,"size":0.44,"neighbours":10.52}
+   to step 8000: firings 757, on their own 37 cells (neighbours 2.97), pieces 4, shape {"wOverH":6.88,"size":0.44,"neighbours":8.26}
+strip-pull s2 · cells that ever fired on their own 201 · neighbour turnover 0.78
+   to step 500: firings 528, on their own 13 cells (neighbours 3), pieces 1, shape {"wOverH":8.29,"size":0.451,"neighbours":5.64}
+   to step 2000: firings 747, on their own 18 cells (neighbours 2.89), pieces 4, shape {"wOverH":6.88,"size":0.444,"neighbours":6.48}
+   to step 4000: firings 708, on their own 24 cells (neighbours 2.79), pieces 4, shape {"wOverH":6.79,"size":0.443,"neighbours":7.83}
+   to step 6000: firings 675, on their own 20 cells (neighbours 2.92), pieces 4, shape {"wOverH":6.79,"size":0.443,"neighbours":6.7}
+   to step 8000: firings 708, on their own 35 cells (neighbours 3), pieces 4, shape {"wOverH":7.16,"size":0.442,"neighbours":10.04}
+strip-push s1 · cells that ever fired on their own 264 · neighbour turnover 0.956
+   to step 500: firings 792, on their own 40 cells (neighbours 1.44), pieces 5, shape {"wOverH":3.46,"size":0.499,"neighbours":1.67}
+   to step 2000: firings 1015, on their own 190 cells (neighbours 0.85), pieces 0, shape {"wOverH":2.56,"size":0.535,"neighbours":0.84}
+   to step 4000: firings 941, on their own 246 cells (neighbours 0.65), pieces 0, shape {"wOverH":2.26,"size":0.561,"neighbours":0.7}
+   to step 6000: firings 926, on their own 253 cells (neighbours 0.45), pieces 0, shape {"wOverH":2.14,"size":0.575,"neighbours":0.48}
+   to step 8000: firings 948, on their own 254 cells (neighbours 0.33), pieces 0, shape {"wOverH":2.06,"size":0.586,"neighbours":0.29}
+strip-push s2 · cells that ever fired on their own 264 · neighbour turnover 0.967
+   to step 500: firings 792, on their own 41 cells (neighbours 1.25), pieces 6, shape {"wOverH":3.49,"size":0.499,"neighbours":1.51}
+   to step 2000: firings 993, on their own 182 cells (neighbours 0.98), pieces 1, shape {"wOverH":2.59,"size":0.535,"neighbours":1.08}
+   to step 4000: firings 948, on their own 239 cells (neighbours 0.63), pieces 0, shape {"wOverH":2.27,"size":0.561,"neighbours":0.7}
+   to step 6000: firings 942, on their own 253 cells (neighbours 0.43), pieces 0, shape {"wOverH":2.14,"size":0.576,"neighbours":0.5}
+   to step 8000: firings 915, on their own 260 cells (neighbours 0.34), pieces 0, shape {"wOverH":2.06,"size":0.586,"neighbours":0.43}

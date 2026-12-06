@@ -35,6 +35,9 @@ Date: 2026-12-05. Ideas worth keeping from the fiber experiments, some mine, som
 
 - **Dots as stops** (C461): cap dots that push each other at short range (like vertebrae), dots joined by fibers, or deeper dots anchored into the band.
 
+- **Forces plus soft fibers** (C462): force-motif textures (lace from near pull, far push) with weak fibers laid on them: flexible, porous, and partly springing back? Also gentle stirring so textures re-form after a load.
+
+
 ## Engine
 - **One-way forces** (a pulls b without b pulling a), so that classes can chase each other (C436 could not).
 - **Ground grip set by a cell's state**, so that pulsed swelling can crawl (C442: nothing can move its centre with mutual forces and even drag).

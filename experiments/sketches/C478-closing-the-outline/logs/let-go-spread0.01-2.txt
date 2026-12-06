@@ -1,0 +1,6 @@
+let-go-spread0.01-s2
+   to step 4000: domains 26, border cells 276 (recruited 174; near a seam 1), seam cells 405, unit pieces 6: 176 70 29 23 19 7
+   to step 8000: domains 27, border cells 417 (recruited 299; near a seam 1), seam cells 405, unit pieces 3: 105 63 13
+   to step 12000: domains 26, border cells 440 (recruited 313; near a seam 0.96), seam cells 387, unit pieces 3: 94 54 12
+   to step 16000: domains 26, border cells 494 (recruited 355; near a seam 0.95), seam cells 382, unit pieces 5: 55 17 12 11 11
+   to step 20000: domains 24, border cells 522 (recruited 383; near a seam 0.92), seam cells 369, unit pieces 5: 32 12 12 10 10

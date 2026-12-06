@@ -8,6 +8,7 @@
 // C457: optional `fibers.weaken = { at, width }`: a fiber's strength falls with the worst stretch it has ever had (squashing ignored), as the share of many small strands still intact if their
 // breaking stretches spread around `at` (logistic, spread `width`): strength = g(worst) / g(0), g(e) = 1 / (1 + exp((e − at) / width)). Never recovers; the fiber is never removed. Strength passed to opts.external and returned.
 // C458: optional `fibers.restScaleBy[a][b]`: the set point's share of the formation distance by kind pair (else restScale).
+// C464: optional `stateScaled: true`: the field force between a pair (pair and blend terms; not personal space) is multiplied by the mean of the two cells' states (u), e.g. a voltage set each step through opts.external.
 // C454: optional `forceGrain = { axis, along, across }`: the field force (pair and blend terms; not personal space) is scaled by along·cos² + across·sin² of the pair's angle to the axis. Still mutual and along the line between the pair; no longer from one energy.
 'use strict';
 const DT = 0.02, FRICTION = Math.pow(0.5, DT / 0.04), FORCE = 10, SCALE = 0.1, ROT = 25;
@@ -89,6 +90,7 @@ function express(g0, world, rng, opts = {}) {
         fr += F0 * fac;
       }
       if (g.forceGrain) { const c = Math.cos(Math.atan2(dy, dx) - g.forceGrain.axis), c2 = c * c; fr = fr0 + (fr - fr0) * (g.forceGrain.along * c2 + g.forceGrain.across * (1 - c2)); } // C454: field force (not personal space) scaled by direction
+      if (g.stateScaled) fr = fr0 + (fr - fr0) * 0.5 * (u[i] + u[j]); // C464: field force (not personal space) scaled by the pair's mean state
       const F = fr * SCALE, ux = dx / d * F, uy = dy / d * F; fx[i] += ux; fy[i] += uy; fx[j] -= ux; fy[j] -= uy;
     }
     if (B) for (const [key, rest] of bonds) { const i = Math.floor(key / N), j = key - i * N, dx = wrap(x[j] - x[i]), dy = wrap(y[j] - y[i]), d = Math.hypot(dx, dy);

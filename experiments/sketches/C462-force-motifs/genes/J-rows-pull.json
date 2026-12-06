@@ -1,0 +1,64 @@
+{
+ "name": "J-rows-pull",
+ "from": "C462: force motifs (no fibers). uniform short cohesion; nodes in every 3rd row attract each other weakly out to 0.25",
+ "kinds": 2,
+ "count": 300,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "steps": 5000,
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    },
+    {
+     "shape": "tri",
+     "a": 0.0375,
+     "lo": 0.035,
+     "hi": 0.25
+    }
+   ]
+  },
+  {
+   "of": [
+    0,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  }
+ ],
+ "nodes": {
+  "rows": 3
+ }
+}

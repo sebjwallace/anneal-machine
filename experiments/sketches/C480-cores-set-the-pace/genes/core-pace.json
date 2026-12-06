@@ -1,0 +1,7 @@
+{
+ "name": "core-pace",
+ "from": "C480: C479 Part 2 with charge per role: core fast (paces its module), middle as before, rim below threshold (fires only when kicked)",
+ "charge": { "leak": 0.012, "threshold": 1.0, "rest": 40, "kick": 0.12, "touchInSpacings": 2.0,
+   "gain": { "core": 0.0145, "middle": 0.013, "rim": 0.011 }, "gainSpread": { "core": 0.05, "middle": 0.02, "rim": 0.02 } },
+ "conduction": { "core": 1, "middle": 1, "rim": "per arm" }
+}

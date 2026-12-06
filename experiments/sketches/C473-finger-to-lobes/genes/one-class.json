@@ -1,0 +1,67 @@
+{
+ "kinds": 2,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "charge": {
+  "gain": 0.01,
+  "lossPerNeighbour": 0.002,
+  "threshold": 1.0,
+  "rest": 40,
+  "touch": 0.05
+ },
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    0,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  }
+ ],
+ "name": "one-class-growth",
+ "from": "C473: C468 growth at the heartbeat; the kick (how strongly a firing cell passes the beat on) set per run",
+ "growth": {
+  "start": 60,
+  "capacity": 400,
+  "room": 5,
+  "birthDistance": 0.03,
+  "jitter": 0.5
+ }
+}

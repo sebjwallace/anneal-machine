@@ -1,0 +1,6 @@
+heartbeat-strip s3 · let go 99 · collision events 497 · pieces (10+ cells) 1: 261
+   to step 4000: let go 40, collision events 136, pieces 1: 320
+   to step 8000: let go 52, collision events 227, pieces 1: 308
+   to step 12000: let go 67, collision events 313, pieces 1: 293
+   to step 16000: let go 86, collision events 429, pieces 1: 274
+   to step 20000: let go 99, collision events 497, pieces 1: 261

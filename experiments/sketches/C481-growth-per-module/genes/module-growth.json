@@ -1,0 +1,10 @@
+{
+ "name": "module-growth",
+ "from": "C481: C480's charge per role on C375's module tissue in the expression engine; C468's cohesion and growth by parking",
+ "kinds": 3,
+ "personal": { "strength": 5, "radius": 0.035 },
+ "pairs": [ { "of": "own", "terms": [ { "shape": "tri", "a": 0.25, "lo": 0.035, "hi": 0.07 } ] }, { "of": "cross", "terms": [ { "shape": "tri", "a": 0.25, "lo": 0.035, "hi": 0.07 } ] } ],
+ "charge": { "leak": 0.012, "threshold": 1.0, "rest": 40, "kick": 0.12, "reach": 0.085, "contact": 0.05,
+   "gain": [0.0145, 0.013, 0.011], "gainSpread": [0.05, 0.02, 0.02] },
+ "growth": { "cap": 800, "room": 5, "birthDistance": 0.03, "jitter": 0.5 }
+}

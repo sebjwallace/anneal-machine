@@ -1,0 +1,1 @@
+c0.4 s1: modules 8, mean neighbours 13.1, own beats 650, births 400 (skips 11), births per module 39 24 0 73 38 71 106 49, modules with 10%+ 4; at 600 cells (step 3132): peaks 2, elongation 1.13; end (step 20000, 800 cells): peaks 0, elongation 1.06, reach/size 1.97

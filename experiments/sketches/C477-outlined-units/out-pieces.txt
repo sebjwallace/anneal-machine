@@ -1,0 +1,17 @@
+at the end: unit cells (type 0) grouped by touching (within 0.05); pieces of 5 or more; and border cells (type 1)
+mark spread 0.01 s1: 125 border cells; unit cells in 1 pieces: [475]; domains 22
+mark spread 0.01 s2: 127 border cells; unit cells in 1 pieces: [473]; domains 26
+mark spread 0.02 s1: 110 border cells; unit cells in 1 pieces: [490]; domains 19
+mark spread 0.02 s2: 109 border cells; unit cells in 1 pieces: [491]; domains 16
+loosen spread 0.01 s1: 110 border cells; unit cells in 1 pieces: [490]; domains 22
+loosen spread 0.01 s2: 124 border cells; unit cells in 1 pieces: [476]; domains 26
+loosen spread 0.02 s1: 105 border cells; unit cells in 1 pieces: [495]; domains 19
+loosen spread 0.02 s2: 114 border cells; unit cells in 1 pieces: [486]; domains 16
+let-go spread 0.01 s1: 163 border cells; unit cells in 1 pieces: [436]; domains 21
+let-go spread 0.01 s2: 149 border cells; unit cells in 1 pieces: [451]; domains 25
+let-go spread 0.02 s1: 130 border cells; unit cells in 1 pieces: [470]; domains 19
+let-go spread 0.02 s2: 133 border cells; unit cells in 1 pieces: [467]; domains 7
+tighten spread 0.01 s1: 195 border cells; unit cells in 1 pieces: [405]; domains 22
+tighten spread 0.01 s2: 150 border cells; unit cells in 1 pieces: [450]; domains 26
+tighten spread 0.02 s1: 143 border cells; unit cells in 1 pieces: [457]; domains 19
+tighten spread 0.02 s2: 114 border cells; unit cells in 1 pieces: [486]; domains 16

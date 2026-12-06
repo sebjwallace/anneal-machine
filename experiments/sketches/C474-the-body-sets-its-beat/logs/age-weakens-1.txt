@@ -1,0 +1,13 @@
+age-weakens s1 · births 440 · cuts 0 · own firings 3768 · collision events 0 · strayed 0
+   to step 5000: cells 101, births 41, cuts 0, pieces 1: 101
+   to step 10000: cells 200, births 140, cuts 0, pieces 1: 200
+   to step 15000: cells 362, births 302, cuts 0, pieces 1: 362
+   to step 20000: cells 500, births 440, cuts 0, pieces 2: 461 35
+   to step 25000: cells 500, births 440, cuts 0, pieces 1: 500
+   to step 30000: cells 500, births 440, cuts 0, pieces 1: 500
+   to step 35000: cells 500, births 440, cuts 0, pieces 2: 465 35
+   to step 40000: cells 500, births 440, cuts 0, pieces 2: 465 35
+   to step 45000: cells 500, births 440, cuts 0, pieces 2: 465 35
+   to step 50000: cells 500, births 440, cuts 0, pieces 2: 465 35
+   to step 55000: cells 500, births 440, cuts 0, pieces 2: 465 35
+   to step 60000: cells 500, births 440, cuts 0, pieces 2: 465 35

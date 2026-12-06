@@ -1,0 +1,9 @@
+arm seed: territories (min-max over last 10 frames) | territory centres: spread along x / across (sd ratio) | body extent along x, across y | axis angle spread (sd, rad)
+polar s1: territories 3-3 | sd ratio 2.12 | extent x 1.84, y 0.82 | axis sd 0.15
+polar s2: territories 3-3 | sd ratio 1.71 | extent x 1.63, y 0.92 | axis sd 0.20
+polar16 s1: territories 4-4 | sd ratio 2.68 | extent x 1.27, y 0.63 | axis sd 0.17
+polar16 s2: territories 5-5 | sd ratio 2.69 | extent x 1.22, y 0.67 | axis sd 0.14
+even8 s1: territories 6-6 | sd ratio 0.95 | extent x 0.95, y 0.90 | axis sd 0.19
+even8 s2: territories 7-7 | sd ratio 1.21 | extent x 0.93, y 0.85 | axis sd 0.10
+nofade s1: territories 1-7 | sd ratio 0.18 | extent x 0.61, y 2.35 | axis sd 0.13
+nofade s2: territories 3-3 | sd ratio 0.89 | extent x 1.68, y 1.61 | axis sd 0.10

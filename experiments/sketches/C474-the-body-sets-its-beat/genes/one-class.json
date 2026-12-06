@@ -1,0 +1,81 @@
+{
+ "kinds": 2,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "charge": {
+  "gain": 0.01,
+  "lossPerNeighbour": 0.002,
+  "threshold": 1.0,
+  "rest": 40,
+  "touch": 0.05
+ },
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    0,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  }
+ ],
+ "name": "one-class-own-kick",
+ "from": "C474: C473 growth at the heartbeat; each cell sets its own kick (0.15 to 0.3) by age or by how often it is hit",
+ "growth": {
+  "start": 60,
+  "capacity": 500,
+  "room": 5,
+  "birthDistance": 0.03,
+  "jitter": 0.5
+ },
+ "ownKick": {
+  "low": 0.15,
+  "high": 0.3,
+  "ageSpan": 10000,
+  "tallyMemory": 3000,
+  "tallyFull": 30
+ },
+ "arms": {
+  "fixed": "0.2 for every cell",
+  "age-weakens": "0.3 at birth to 0.15 at age ageSpan",
+  "age-strengthens": "0.15 to 0.3",
+  "use-strengthens": "low + (high-low) min(1, tally/tallyFull)",
+  "use-tires": "high - (high-low) min(1, tally/tallyFull)"
+ }
+}

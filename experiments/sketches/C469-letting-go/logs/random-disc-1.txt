@@ -1,0 +1,6 @@
+random-disc s1 · let go 9 · collision events 991 · pieces (10+ cells) 1: 291
+   to step 4000: let go 1, collision events 218, pieces 1: 299
+   to step 8000: let go 3, collision events 449, pieces 1: 297
+   to step 12000: let go 5, collision events 675, pieces 1: 295
+   to step 16000: let go 7, collision events 853, pieces 1: 293
+   to step 20000: let go 9, collision events 991, pieces 1: 291

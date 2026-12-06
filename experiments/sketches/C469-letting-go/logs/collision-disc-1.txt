@@ -1,0 +1,6 @@
+collision-disc s1 · let go 9 · collision events 41 · pieces (10+ cells) 1: 291
+   to step 4000: let go 9, collision events 41, pieces 1: 291
+   to step 8000: let go 9, collision events 41, pieces 1: 291
+   to step 12000: let go 9, collision events 41, pieces 1: 291
+   to step 16000: let go 9, collision events 41, pieces 1: 291
+   to step 20000: let go 9, collision events 41, pieces 1: 291

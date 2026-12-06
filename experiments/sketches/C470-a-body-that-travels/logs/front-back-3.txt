@@ -1,0 +1,13 @@
+front-back s3 · travel 1.526 · path 5.137 · straightness 0.30 · births 14848 (no room 30) · removals 14878 (back fallbacks 9373) · strayed 0
+   to step 5000: cells 150, centre -0.0814 0.0121, size 0.161, reach/size 2.5, elongation 1.31, thin share 0.07, tips 1, degrees 0 1 2 7 20 20 100 0
+   to step 10000: cells 150, centre -0.2389 0.103, size 0.315, reach/size 2.66, elongation 2.82, thin share 0.12, tips 1, degrees 0 1 7 10 29 31 72 0
+   to step 15000: cells 150, centre -0.4648 0.3267, size 0.55, reach/size 2.07, elongation 6.28, thin share 0.18, tips 1, degrees 0 1 10 16 35 39 45 4
+   to step 20000: cells 150, centre -0.6249 0.412, size 0.59, reach/size 2.09, elongation 4.18, thin share 0.25, tips 1, degrees 0 1 16 20 42 33 31 7
+   to step 25000: cells 150, centre -0.625 0.4649, size 0.947, reach/size 2.15, elongation 5.06, thin share 0.4, tips 8, degrees 0 8 19 33 42 17 24 7
+   to step 30000: cells 150, centre -0.8951 0.8332, size 1.223, reach/size 1.87, elongation 4.35, thin share 0.98, tips 61, degrees 5 61 54 27 3 0 0 0
+   to step 35000: cells 147, centre -0.9478 0.9888, size 1.293, reach/size 1.73, elongation 3.87, thin share 0.99, tips 82, degrees 14 82 39 10 2 0 0 0
+   to step 40000: cells 140, centre -0.9049 0.996, size 1.337, reach/size 1.72, elongation 4.05, thin share 0.99, tips 69, degrees 16 69 44 9 2 0 0 0
+   to step 45000: cells 133, centre -1.0293 1.3371, size 1.287, reach/size 2.19, elongation 3.57, thin share 1, tips 80, degrees 10 80 39 4 0 0 0 0
+   to step 50000: cells 127, centre -1.2108 1.6165, size 1.32, reach/size 1.64, elongation 3.83, thin share 1, tips 71, degrees 9 71 44 3 0 0 0 0
+   to step 55000: cells 123, centre -1.0689 1.47, size 1.154, reach/size 1.9, elongation 3.64, thin share 0.98, tips 75, degrees 8 75 32 5 3 0 0 0
+   to step 60000: cells 120, centre -0.9553 1.1906, size 1.121, reach/size 1.72, elongation 2.65, thin share 1, tips 73, degrees 10 73 30 7 0 0 0 0

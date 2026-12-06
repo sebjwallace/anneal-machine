@@ -1,0 +1,78 @@
+{
+ "kinds": 2,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "charge": {
+  "gain": 0.01,
+  "lossPerNeighbour": 0.002,
+  "threshold": 1.0,
+  "rest": 40,
+  "touch": 0.05
+ },
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    0,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  }
+ ],
+ "name": "one-class-ageing-kick",
+ "from": "C475: C474 growth at the heartbeat; kick falls with age (0.3 to 0.15 over ageSpan, set per run)",
+ "growth": {
+  "start": 60,
+  "capacity": 700,
+  "room": 5,
+  "birthDistance": 0.03,
+  "jitter": 0.5
+ },
+ "ownKick": {
+  "low": 0.15,
+  "high": 0.3,
+  "ageSpan": 10000,
+  "tallyMemory": 3000,
+  "tallyFull": 30
+ },
+ "nodes": {
+  "tipWindow": 2000,
+  "tipHops": 3
+ }
+}

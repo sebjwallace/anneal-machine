@@ -1,0 +1,1 @@
+Part 2 check (mark, spread 2%, seed 1, end): share of border firings per cell, bins of 0.1: [490, 0, 0, 0, 0, 0, 0, 0, 110, 0]

@@ -1,0 +1,144 @@
+collision-disc s1 · let go 9 · collision events 41 · pieces (10+ cells) 1: 291
+   to step 4000: let go 9, collision events 41, pieces 1: 291
+   to step 8000: let go 9, collision events 41, pieces 1: 291
+   to step 12000: let go 9, collision events 41, pieces 1: 291
+   to step 16000: let go 9, collision events 41, pieces 1: 291
+   to step 20000: let go 9, collision events 41, pieces 1: 291
+collision-disc s2 · let go 6 · collision events 35 · pieces (10+ cells) 1: 294
+   to step 4000: let go 6, collision events 35, pieces 1: 294
+   to step 8000: let go 6, collision events 35, pieces 1: 294
+   to step 12000: let go 6, collision events 35, pieces 1: 294
+   to step 16000: let go 6, collision events 35, pieces 1: 294
+   to step 20000: let go 6, collision events 35, pieces 1: 294
+collision-disc s3 · let go 5 · collision events 25 · pieces (10+ cells) 1: 295
+   to step 4000: let go 5, collision events 25, pieces 1: 295
+   to step 8000: let go 5, collision events 25, pieces 1: 295
+   to step 12000: let go 5, collision events 25, pieces 1: 295
+   to step 16000: let go 5, collision events 25, pieces 1: 295
+   to step 20000: let go 5, collision events 25, pieces 1: 295
+collision-strip s1 · let go 23 · collision events 113 · pieces (10+ cells) 1: 337
+   to step 4000: let go 2, collision events 29, pieces 1: 358
+   to step 8000: let go 13, collision events 73, pieces 1: 347
+   to step 12000: let go 23, collision events 108, pieces 1: 337
+   to step 16000: let go 23, collision events 109, pieces 1: 337
+   to step 20000: let go 23, collision events 113, pieces 1: 337
+collision-strip s2 · let go 29 · collision events 146 · pieces (10+ cells) 2: 172 159
+   to step 4000: let go 12, collision events 83, pieces 2: 175 173
+   to step 8000: let go 17, collision events 101, pieces 2: 172 171
+   to step 12000: let go 21, collision events 118, pieces 2: 172 167
+   to step 16000: let go 29, collision events 146, pieces 2: 172 159
+   to step 20000: let go 29, collision events 146, pieces 2: 172 159
+collision-strip s3 · let go 40 · collision events 167 · pieces (10+ cells) 1: 320
+   to step 4000: let go 20, collision events 101, pieces 1: 340
+   to step 8000: let go 27, collision events 121, pieces 1: 333
+   to step 12000: let go 37, collision events 157, pieces 1: 323
+   to step 16000: let go 40, collision events 167, pieces 1: 320
+   to step 20000: let go 40, collision events 167, pieces 1: 320
+heartbeat-disc s1 · let go 67 · collision events 51 · pieces (10+ cells) 1: 233
+   to step 4000: let go 14, collision events 36, pieces 1: 286
+   to step 8000: let go 38, collision events 36, pieces 1: 262
+   to step 12000: let go 47, collision events 43, pieces 1: 253
+   to step 16000: let go 58, collision events 46, pieces 1: 242
+   to step 20000: let go 67, collision events 51, pieces 1: 233
+heartbeat-disc s2 · let go 89 · collision events 66 · pieces (10+ cells) 1: 211
+   to step 4000: let go 12, collision events 30, pieces 1: 288
+   to step 8000: let go 44, collision events 32, pieces 1: 256
+   to step 12000: let go 59, collision events 38, pieces 1: 241
+   to step 16000: let go 74, collision events 58, pieces 1: 226
+   to step 20000: let go 89, collision events 66, pieces 1: 211
+heartbeat-disc s3 · let go 80 · collision events 162 · pieces (10+ cells) 1: 220
+   to step 4000: let go 46, collision events 146, pieces 1: 254
+   to step 8000: let go 54, collision events 151, pieces 1: 246
+   to step 12000: let go 63, collision events 156, pieces 1: 237
+   to step 16000: let go 74, collision events 162, pieces 1: 226
+   to step 20000: let go 80, collision events 162, pieces 1: 220
+heartbeat-strip s1 · let go 102 · collision events 443 · pieces (10+ cells) 1: 258
+   to step 4000: let go 38, collision events 154, pieces 1: 322
+   to step 8000: let go 65, collision events 236, pieces 1: 295
+   to step 12000: let go 80, collision events 315, pieces 1: 280
+   to step 16000: let go 91, collision events 370, pieces 1: 269
+   to step 20000: let go 102, collision events 443, pieces 1: 258
+heartbeat-strip s2 · let go 78 · collision events 207 · pieces (10+ cells) 1: 282
+   to step 4000: let go 32, collision events 144, pieces 1: 328
+   to step 8000: let go 42, collision events 150, pieces 1: 318
+   to step 12000: let go 52, collision events 173, pieces 1: 308
+   to step 16000: let go 62, collision events 190, pieces 1: 298
+   to step 20000: let go 78, collision events 207, pieces 1: 282
+heartbeat-strip s3 · let go 99 · collision events 497 · pieces (10+ cells) 1: 261
+   to step 4000: let go 40, collision events 136, pieces 1: 320
+   to step 8000: let go 52, collision events 227, pieces 1: 308
+   to step 12000: let go 67, collision events 313, pieces 1: 293
+   to step 16000: let go 86, collision events 429, pieces 1: 274
+   to step 20000: let go 99, collision events 497, pieces 1: 261
+none-disc s1 · let go 0 · collision events 1131 · pieces (10+ cells) 1: 300
+   to step 4000: let go 0, collision events 218, pieces 1: 300
+   to step 8000: let go 0, collision events 449, pieces 1: 300
+   to step 12000: let go 0, collision events 680, pieces 1: 300
+   to step 16000: let go 0, collision events 911, pieces 1: 300
+   to step 20000: let go 0, collision events 1131, pieces 1: 300
+none-disc s2 · let go 0 · collision events 625 · pieces (10+ cells) 1: 300
+   to step 4000: let go 0, collision events 127, pieces 1: 300
+   to step 8000: let go 0, collision events 253, pieces 1: 300
+   to step 12000: let go 0, collision events 379, pieces 1: 300
+   to step 16000: let go 0, collision events 505, pieces 1: 300
+   to step 20000: let go 0, collision events 625, pieces 1: 300
+none-disc s3 · let go 0 · collision events 721 · pieces (10+ cells) 1: 300
+   to step 4000: let go 0, collision events 140, pieces 1: 300
+   to step 8000: let go 0, collision events 287, pieces 1: 300
+   to step 12000: let go 0, collision events 434, pieces 1: 300
+   to step 16000: let go 0, collision events 581, pieces 1: 300
+   to step 20000: let go 0, collision events 721, pieces 1: 300
+none-strip s1 · let go 0 · collision events 565 · pieces (10+ cells) 1: 360
+   to step 4000: let go 0, collision events 206, pieces 1: 360
+   to step 8000: let go 0, collision events 317, pieces 1: 360
+   to step 12000: let go 0, collision events 401, pieces 1: 360
+   to step 16000: let go 0, collision events 482, pieces 1: 360
+   to step 20000: let go 0, collision events 565, pieces 1: 360
+none-strip s2 · let go 0 · collision events 363 · pieces (10+ cells) 1: 360
+   to step 4000: let go 0, collision events 190, pieces 1: 360
+   to step 8000: let go 0, collision events 239, pieces 1: 360
+   to step 12000: let go 0, collision events 281, pieces 1: 360
+   to step 16000: let go 0, collision events 322, pieces 1: 360
+   to step 20000: let go 0, collision events 363, pieces 1: 360
+none-strip s3 · let go 0 · collision events 564 · pieces (10+ cells) 1: 360
+   to step 4000: let go 0, collision events 195, pieces 1: 360
+   to step 8000: let go 0, collision events 331, pieces 1: 360
+   to step 12000: let go 0, collision events 400, pieces 1: 360
+   to step 16000: let go 0, collision events 483, pieces 1: 360
+   to step 20000: let go 0, collision events 564, pieces 1: 360
+random-disc s1 · let go 9 · collision events 991 · pieces (10+ cells) 1: 291
+   to step 4000: let go 1, collision events 218, pieces 1: 299
+   to step 8000: let go 3, collision events 449, pieces 1: 297
+   to step 12000: let go 5, collision events 675, pieces 1: 295
+   to step 16000: let go 7, collision events 853, pieces 1: 293
+   to step 20000: let go 9, collision events 991, pieces 1: 291
+random-disc s2 · let go 6 · collision events 694 · pieces (10+ cells) 1: 294
+   to step 4000: let go 1, collision events 127, pieces 1: 299
+   to step 8000: let go 2, collision events 260, pieces 1: 298
+   to step 12000: let go 3, collision events 407, pieces 1: 297
+   to step 16000: let go 4, collision events 554, pieces 1: 296
+   to step 20000: let go 6, collision events 694, pieces 1: 294
+random-disc s3 · let go 5 · collision events 694 · pieces (10+ cells) 1: 295
+   to step 4000: let go 1, collision events 140, pieces 1: 299
+   to step 8000: let go 2, collision events 287, pieces 1: 298
+   to step 12000: let go 3, collision events 434, pieces 1: 297
+   to step 16000: let go 4, collision events 574, pieces 1: 296
+   to step 20000: let go 5, collision events 694, pieces 1: 295
+random-strip s1 · let go 23 · collision events 275 · pieces (10+ cells) 1: 337
+   to step 4000: let go 4, collision events 80, pieces 1: 356
+   to step 8000: let go 9, collision events 125, pieces 1: 351
+   to step 12000: let go 13, collision events 198, pieces 1: 347
+   to step 16000: let go 18, collision events 248, pieces 1: 342
+   to step 20000: let go 23, collision events 275, pieces 1: 337
+random-strip s2 · let go 29 · collision events 405 · pieces (10+ cells) 1: 331
+   to step 4000: let go 5, collision events 149, pieces 1: 355
+   to step 8000: let go 11, collision events 211, pieces 1: 349
+   to step 12000: let go 17, collision events 289, pieces 1: 343
+   to step 16000: let go 23, collision events 358, pieces 1: 337
+   to step 20000: let go 29, collision events 405, pieces 1: 331
+random-strip s3 · let go 40 · collision events 560 · pieces (10+ cells) 1: 320
+   to step 4000: let go 8, collision events 232, pieces 1: 352
+   to step 8000: let go 16, collision events 344, pieces 1: 344
+   to step 12000: let go 24, collision events 444, pieces 1: 336
+   to step 16000: let go 32, collision events 538, pieces 1: 328
+   to step 20000: let go 40, collision events 560, pieces 1: 320

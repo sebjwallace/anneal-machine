@@ -1,0 +1,13 @@
+bud s2 · births 446 · cuts 6 · own firings 496 · collision events 68 · strayed 0
+   to step 5000: cells 96, births 36, cuts 0, pieces 1: 96
+   to step 10000: cells 139, births 79, cuts 0, pieces 1: 139
+   to step 15000: cells 183, births 124, cuts 1, pieces 1: 183
+   to step 20000: cells 223, births 164, cuts 1, pieces 1: 223
+   to step 25000: cells 258, births 200, cuts 2, pieces 1: 258
+   to step 30000: cells 311, births 256, cuts 5, pieces 1: 311
+   to step 35000: cells 351, births 296, cuts 5, pieces 1: 351
+   to step 40000: cells 383, births 328, cuts 5, pieces 1: 383
+   to step 45000: cells 418, births 363, cuts 5, pieces 1: 418
+   to step 50000: cells 451, births 396, cuts 5, pieces 1: 451
+   to step 55000: cells 500, births 445, cuts 5, pieces 1: 500
+   to step 60000: cells 500, births 446, cuts 6, pieces 2: 452 48

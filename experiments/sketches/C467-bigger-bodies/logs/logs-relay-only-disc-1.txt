@@ -1,0 +1,8 @@
+relay-only-disc s1 · cells that ever changed type 627 · changes in all 1031
+   to step 500: firings 1400, pacemakers 24, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.33, w/h 0.99, pieces 1, tally p10/median/p90 3.07/3.69/4.32
+   to step 2000: firings 2100, pacemakers 4, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.301, w/h 0.98, pieces 1, tally p10/median/p90 12.25/14.77/16.23
+   to step 4000: firings 1400, pacemakers 2, flips up 42 down 0, type 1 62 (patches 24 16 13 4 3), type 1 out/type 0 0.85, size 0.299, w/h 0.98, pieces 1, tally p10/median/p90 18.26/22.07/24.46
+   to step 6000: firings 1348, pacemakers 2, flips up 4 down 184, type 1 414 (patches 413), type 1 out/type 0 0.94, size 0.298, w/h 0.97, pieces 1, tally p10/median/p90 22.13/24.16/26.76
+   to step 8000: firings 1523, pacemakers 4, flips up 0 down 3, type 1 244 (patches 225 19), type 1 out/type 0 1.26, size 0.297, w/h 0.97, pieces 1, tally p10/median/p90 21.15/21.51/26.34
+   to step 10000: firings 884, pacemakers 5, flips up 0 down 6, type 1 207 (patches 195 12), type 1 out/type 0 1.33, size 0.297, w/h 0.97, pieces 1, tally p10/median/p90 20.85/21.03/26.36
+   to step 12000: firings 1476, pacemakers 11, flips up 3 down 0, type 1 227 (patches 213 14), type 1 out/type 0 1.38, size 0.297, w/h 0.97, pieces 1, tally p10/median/p90 22.45/22.55/27.33

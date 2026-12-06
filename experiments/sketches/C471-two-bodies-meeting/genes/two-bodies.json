@@ -1,0 +1,90 @@
+{
+ "kinds": 2,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "charge": {
+  "gain": 0.01,
+  "lossPerNeighbour": 0.002,
+  "threshold": 1.0,
+  "rest": 40,
+  "touch": 0.05
+ },
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    0,
+    1
+   ],
+   "terms": []
+  }
+ ],
+ "name": "two-bodies",
+ "from": "C471: two bodies (kinds 0 and 1), each sticks to itself (C462 cohesion 0.25); no pull between them by the gene (grip across in the sim)",
+ "meeting": {
+  "kickWithin": 0.3,
+  "gripPull": {
+   "a": 0.25,
+   "lo": 0.035,
+   "hi": 0.07
+  },
+  "inStepWithin": 6,
+  "gripMemory": 5
+ },
+ "arms": {
+  "same": {
+   "gainB": 0.01,
+   "kickAcross": 0.1,
+   "grip": "rhythm"
+  },
+  "close": {
+   "gainB": 0.0105,
+   "kickAcross": 0.1,
+   "grip": "rhythm"
+  },
+  "far": {
+   "gainB": 0.013,
+   "kickAcross": 0.1,
+   "grip": "rhythm"
+  },
+  "far-fixed": {
+   "gainB": 0.013,
+   "kickAcross": 0.1,
+   "grip": "fixed"
+  },
+  "far-strong": {
+   "gainB": 0.013,
+   "kickAcross": 0.3,
+   "grip": "rhythm"
+  }
+ }
+}

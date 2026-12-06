@@ -1,0 +1,13 @@
+grow-random-cut s3 · births 498 · cuts 59 · own firings 3658 · collision events 1019 · strayed 0
+   to step 5000: cells 337, births 281, cuts 4, pieces 1: 337
+   to step 10000: cells 500, births 449, cuts 9, pieces 1: 500
+   to step 15000: cells 500, births 454, cuts 14, pieces 1: 500
+   to step 20000: cells 500, births 459, cuts 19, pieces 1: 500
+   to step 25000: cells 500, births 464, cuts 24, pieces 1: 500
+   to step 30000: cells 500, births 469, cuts 29, pieces 1: 500
+   to step 35000: cells 500, births 474, cuts 34, pieces 1: 500
+   to step 40000: cells 500, births 479, cuts 39, pieces 1: 500
+   to step 45000: cells 500, births 484, cuts 44, pieces 1: 500
+   to step 50000: cells 500, births 489, cuts 49, pieces 1: 500
+   to step 55000: cells 500, births 494, cuts 54, pieces 1: 500
+   to step 60000: cells 499, births 498, cuts 59, pieces 1: 499

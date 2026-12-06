@@ -1,0 +1,13 @@
+while still one body (first 8,000 steps after charge starts): travel of the centre, its path length (sampled every 500 steps), straightness
+front-back s1: travel 0.057, path 0.156, straightness 0.36
+front-back s2: travel 0.136, path 0.156, straightness 0.87
+front-back s3: travel 0.180, path 0.186, straightness 0.97
+front-random s1: travel 0.077, path 0.090, straightness 0.86
+front-random s2: travel 0.128, path 0.134, straightness 0.96
+front-random s3: travel 0.072, path 0.094, straightness 0.77
+random-back s1: travel 0.025, path 0.085, straightness 0.30
+random-back s2: travel 0.008, path 0.055, straightness 0.15
+random-back s3: travel 0.036, path 0.078, straightness 0.46
+random-random s1: travel 0.032, path 0.058, straightness 0.55
+random-random s2: travel 0.029, path 0.052, straightness 0.55
+random-random s3: travel 0.021, path 0.064, straightness 0.33

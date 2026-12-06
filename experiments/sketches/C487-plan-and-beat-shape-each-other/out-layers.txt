@@ -1,0 +1,7 @@
+arm seed: territories | cells per territory | layered share | core compactness | mean contacts | core/middle/rim | elongation | firmness | territories with 5%+ of the last 300 births
+plan s1: 7 | 86 | 7/7 | 0.93 | 6.9 | 67/219/314 | 1.33 | 1.00 | 7
+plan s2: 7 | 86 | 6/7 | 0.92 | 7.4 | 86/217/297 | 1.28 | 1.00 | 7
+pace s1: 6 | 100 | 6/6 | 0.97 | 7.1 | 76/249/275 | 1.06 | 1.00 | 6
+pace s2: 7 | 86 | 5/7 | 0.95 | 7.6 | 80/200/320 | 1.23 | 1.00 | 7
+weakrim s1: 8 | 75 | 7/8 | 0.98 | 9.1 | 96/259/245 | 1.08 | 0.75 | 5
+weakrim s2: 8 | 75 | 8/8 | 0.96 | 11.6 | 121/264/215 | 1.26 | 1.00 | 6

@@ -1,0 +1,30 @@
+charged s1 · classes' charge in step (correlation from step 2,000) 1 · packing swing A, B 0.28,0.23
+   to step 500: sorted 0.58 · A out/B 1.02 · size 0.234 · pieces 1 · mean charge A,B 0,0 · firings A,B 450,450 · on their own A,B 3,7
+   to step 2000: sorted 0.64 · A out/B 1.02 · size 0.233 · pieces 1 · mean charge A,B 0.1,0.08 · firings A,B 433,437 · on their own A,B 3,3
+   to step 4000: sorted 0.68 · A out/B 1.02 · size 0.233 · pieces 1 · mean charge A,B 0.61,0.61 · firings A,B 450,450 · on their own A,B 3,0
+   to step 8000: sorted 0.72 · A out/B 1 · size 0.233 · pieces 1 · mean charge A,B 0.49,0.49 · firings A,B 450,450 · on their own A,B 3,6
+charged s2 · classes' charge in step (correlation from step 2,000) 1 · packing swing A, B 0.2,0.25
+   to step 500: sorted 0.62 · A out/B 1.02 · size 0.233 · pieces 1 · mean charge A,B 0,0 · firings A,B 450,450 · on their own A,B 3,3
+   to step 2000: sorted 0.66 · A out/B 1.01 · size 0.233 · pieces 1 · mean charge A,B 0.23,0.2 · firings A,B 406,410 · on their own A,B 3,2
+   to step 4000: sorted 0.69 · A out/B 1.02 · size 0.232 · pieces 1 · mean charge A,B 0.65,0.63 · firings A,B 435,432 · on their own A,B 3,0
+   to step 8000: sorted 0.71 · A out/B 1 · size 0.231 · pieces 1 · mean charge A,B 0.55,0.54 · firings A,B 450,450 · on their own A,B 3,0
+own-faster-a s1 · classes' charge in step (correlation from step 2,000) 0.15 · packing swing A, B 0.19,0.26
+   to step 500: sorted 0.59 · A out/B 1.02 · size 0.233 · pieces 1 · mean charge A,B 0.06,0.51 · firings A,B 749,260 · on their own A,B 56,24
+   to step 2000: sorted 0.64 · A out/B 1.02 · size 0.233 · pieces 1 · mean charge A,B 0.34,0.53 · firings A,B 793,353 · on their own A,B 40,31
+   to step 4000: sorted 0.69 · A out/B 1.03 · size 0.231 · pieces 1 · mean charge A,B 0.43,0.59 · firings A,B 734,259 · on their own A,B 51,25
+   to step 8000: sorted 0.72 · A out/B 1.02 · size 0.23 · pieces 1 · mean charge A,B 0.06,0.53 · firings A,B 817,292 · on their own A,B 41,24
+own-faster-a s2 · classes' charge in step (correlation from step 2,000) 0.06 · packing swing A, B 0.17,0.3
+   to step 500: sorted 0.62 · A out/B 1.02 · size 0.234 · pieces 1 · mean charge A,B 0.04,0.51 · firings A,B 741,299 · on their own A,B 67,19
+   to step 2000: sorted 0.67 · A out/B 1.02 · size 0.233 · pieces 1 · mean charge A,B 0.31,0.56 · firings A,B 737,365 · on their own A,B 41,19
+   to step 4000: sorted 0.69 · A out/B 1.03 · size 0.233 · pieces 1 · mean charge A,B 0.52,0.59 · firings A,B 751,304 · on their own A,B 42,18
+   to step 8000: sorted 0.72 · A out/B 1.03 · size 0.232 · pieces 1 · mean charge A,B 0.06,0.41 · firings A,B 747,307 · on their own A,B 44,13
+own s1 · classes' charge in step (correlation from step 2,000) 0.12 · packing swing A, B 0.37,0.22
+   to step 500: sorted 0.59 · A out/B 1.02 · size 0.233 · pieces 1 · mean charge A,B 0.55,0.31 · firings A,B 256,308 · on their own A,B 18,25
+   to step 2000: sorted 0.66 · A out/B 1.02 · size 0.232 · pieces 1 · mean charge A,B 0.37,0.46 · firings A,B 307,345 · on their own A,B 18,28
+   to step 4000: sorted 0.71 · A out/B 1.02 · size 0.232 · pieces 1 · mean charge A,B 0.62,0.38 · firings A,B 328,382 · on their own A,B 19,25
+   to step 8000: sorted 0.75 · A out/B 1.02 · size 0.231 · pieces 1 · mean charge A,B 0.26,0.31 · firings A,B 432,403 · on their own A,B 22,23
+own s2 · classes' charge in step (correlation from step 2,000) 0.34 · packing swing A, B 0.17,0.18
+   to step 500: sorted 0.63 · A out/B 1.02 · size 0.233 · pieces 1 · mean charge A,B 0.62,0.47 · firings A,B 276,304 · on their own A,B 20,20
+   to step 2000: sorted 0.67 · A out/B 1.02 · size 0.231 · pieces 1 · mean charge A,B 0.39,0.41 · firings A,B 386,405 · on their own A,B 24,23
+   to step 4000: sorted 0.69 · A out/B 1.02 · size 0.23 · pieces 1 · mean charge A,B 0.53,0.59 · firings A,B 307,313 · on their own A,B 25,22
+   to step 8000: sorted 0.71 · A out/B 1.02 · size 0.231 · pieces 1 · mean charge A,B 0.5,0.5 · firings A,B 345,363 · on their own A,B 25,17

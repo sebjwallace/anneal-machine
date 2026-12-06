@@ -1,0 +1,8 @@
+age10000-s1: at 700 cells (step 20000); hub density 37 cells within 0.1; arms crossing rings 0.3 / 0.45 / 0.6: 5 / 5 / 4
+age10000-s2: at 700 cells (step 26000); hub density 43 cells within 0.1; arms crossing rings 0.3 / 0.45 / 0.6: 4 / 4 / 3
+age20000-s1: at 700 cells (step 29500); hub density 39 cells within 0.1; arms crossing rings 0.3 / 0.45 / 0.6: 3 / 4 / 4
+age20000-s2: at 700 cells (step 30000); hub density 38 cells within 0.1; arms crossing rings 0.3 / 0.45 / 0.6: 3 / 4 / 4
+age5000-s1: at 700 cells (step 18000); hub density 39 cells within 0.1; arms crossing rings 0.3 / 0.45 / 0.6: 4 / 4 / 4
+age5000-s2: at 700 cells (step 22500); hub density 39 cells within 0.1; arms crossing rings 0.3 / 0.45 / 0.6: 4 / 4 / 6
+fixed-s1: at 700 cells (step 72500); hub density 37 cells within 0.1; arms crossing rings 0.3 / 0.45 / 0.6: 2 / 2 / 3
+fixed-s2: at 700 cells (step 80500); hub density 37 cells within 0.1; arms crossing rings 0.3 / 0.45 / 0.6: 1 / 1 / 1

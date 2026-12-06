@@ -1,0 +1,5 @@
+steady s1
+   to step 500: sorted 0.63 · A out/B 1.02 · size 0.229 · pieces 1 · mean charge A,B 0.85,0.84 · firings A,B 0,0 · on their own A,B 0,0
+   to step 2000: sorted 0.72 · A out/B 1.03 · size 0.224 · pieces 1 · mean charge A,B 0.85,0.85 · firings A,B 0,0 · on their own A,B 0,0
+   to step 4000: sorted 0.77 · A out/B 1.02 · size 0.224 · pieces 1 · mean charge A,B 0.85,0.85 · firings A,B 0,0 · on their own A,B 0,0
+   to step 8000: sorted 0.79 · A out/B 1.04 · size 0.221 · pieces 1 · mean charge A,B 0.86,0.86 · firings A,B 0,0 · on their own A,B 0,0

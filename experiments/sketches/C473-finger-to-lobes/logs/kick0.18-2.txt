@@ -1,0 +1,13 @@
+kick 0.18 s2 · births 340 · cuts 0 · own firings 1562 · collision events 374 · strayed 0
+   to step 5000: cells 172, births 112, cuts 0, pieces 1: 172
+   to step 10000: cells 235, births 175, cuts 0, pieces 1: 235
+   to step 15000: cells 280, births 220, cuts 0, pieces 1: 280
+   to step 20000: cells 392, births 332, cuts 0, pieces 1: 392
+   to step 25000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 30000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 35000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 40000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 45000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 50000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 55000: cells 400, births 340, cuts 0, pieces 1: 400
+   to step 60000: cells 400, births 340, cuts 0, pieces 1: 400

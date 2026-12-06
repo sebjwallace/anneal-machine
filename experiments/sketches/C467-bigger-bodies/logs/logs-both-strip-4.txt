@@ -1,0 +1,8 @@
+both-strip s4 · cells that ever changed type 508 · changes in all 902
+   to step 500: firings 1200, pacemakers 6, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.531, w/h 6.38, pieces 1, tally p10/median/p90 2.47/3.7/4.01
+   to step 2000: firings 1800, pacemakers 4, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.523, w/h 6.29, pieces 1, tally p10/median/p90 9.85/14.75/15.34
+   to step 4000: firings 1200, pacemakers 5, flips up 32 down 0, type 1 37 (patches 16 5 4 4 3), type 1 out/type 0 0.87, size 0.516, w/h 6.12, pieces 1, tally p10/median/p90 14.67/21.99/23.47
+   to step 6000: firings 964, pacemakers 9, flips up 2 down 165, type 1 297 (patches 297), type 1 out/type 0 0.97, size 0.505, w/h 5.99, pieces 1, tally p10/median/p90 19.07/22.79/25.79
+   to step 8000: firings 1200, pacemakers 6, flips up 2 down 12, type 1 237 (patches 237), type 1 out/type 0 1.01, size 0.499, w/h 5.75, pieces 1, tally p10/median/p90 19.46/22.59/27.28
+   to step 10000: firings 1345, pacemakers 6, flips up 2 down 4, type 1 327 (patches 327), type 1 out/type 0 1, size 0.489, w/h 5.69, pieces 1, tally p10/median/p90 22.49/25.4/30.21
+   to step 12000: firings 1308, pacemakers 8, flips up 3 down 1, type 1 306 (patches 306), type 1 out/type 0 1.03, size 0.482, w/h 5.49, pieces 1, tally p10/median/p90 20.99/24.2/29.59

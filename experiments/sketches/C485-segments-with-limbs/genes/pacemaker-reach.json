@@ -1,0 +1,11 @@
+{
+ "name": "pacemaker-reach",
+ "from": "C483: one kind; C462 cohesion; charge with a pacemaker drive p held off within reach R by firing pacemakers; waves fade after H relays",
+ "kinds": 2,
+ "personal": { "strength": 5, "radius": 0.035 },
+ "pairs": [ { "of": [0, 0], "terms": [ { "shape": "tri", "a": 0.25, "lo": 0.035, "hi": 0.07 } ] }, { "of": [1, 1], "terms": [] }, { "of": [0, 1], "terms": [] } ],
+ "charge": { "leak": 0.012, "threshold": 1.0, "rest": 40, "kick": 0.12, "contact": 0.05, "gainBase": 0.011, "gainDrive": 0.005,
+   "driveRise": 0.0005, "driveFall": 0.002, "holdDecay": 0.002 },
+ "reach": { "R": 0.3, "H": 8 },
+ "growth": { "start": 40, "cap": 600, "room": 5, "birthDistance": 0.03, "jitter": 0.5 }
+}

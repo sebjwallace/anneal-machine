@@ -1,0 +1,16 @@
+no-change-strip s1 (no type changes) · cells that ever changed type 0 · changes in all 0
+   to step 500: firings 1200, pacemakers 7, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.531, w/h 6.37, pieces 1, tally p10/median/p90 2.46/3.69/4.01
+   to step 2000: firings 1621, pacemakers 4, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.523, w/h 6.32, pieces 1, tally p10/median/p90 9.79/14.69/15.27
+   to step 4000: firings 1200, pacemakers 3, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.516, w/h 6.22, pieces 1, tally p10/median/p90 14.6/21.9/22.2
+   to step 6000: firings 1800, pacemakers 3, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.512, w/h 6.13, pieces 1, tally p10/median/p90 18.18/27.27/27.48
+   to step 8000: firings 1500, pacemakers 2, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.509, w/h 6.09, pieces 1, tally p10/median/p90 19.12/28.66/28.82
+   to step 10000: firings 1299, pacemakers 2, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.507, w/h 6.06, pieces 1, tally p10/median/p90 19.73/29.07/30.92
+   to step 12000: firings 1800, pacemakers 2, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.506, w/h 6.04, pieces 1, tally p10/median/p90 20.61/30.85/30.99
+no-change-disc s1 (no type changes) · cells that ever changed type 0 · changes in all 0
+   to step 500: firings 1400, pacemakers 24, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.33, w/h 0.99, pieces 1, tally p10/median/p90 3.07/3.69/4.32
+   to step 2000: firings 2100, pacemakers 4, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.301, w/h 0.98, pieces 1, tally p10/median/p90 12.25/14.77/16.23
+   to step 4000: firings 1400, pacemakers 2, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.299, w/h 0.98, pieces 1, tally p10/median/p90 18.26/22.07/24.46
+   to step 6000: firings 2100, pacemakers 2, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.298, w/h 0.97, pieces 1, tally p10/median/p90 22.75/27.45/31.1
+   to step 8000: firings 2040, pacemakers 2, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.297, w/h 0.97, pieces 1, tally p10/median/p90 23.93/28.85/31.23
+   to step 10000: firings 1400, pacemakers 3, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.297, w/h 0.97, pieces 1, tally p10/median/p90 24.27/29.23/30.45
+   to step 12000: firings 2100, pacemakers 3, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.297, w/h 0.97, pieces 1, tally p10/median/p90 25.79/31.05/31.65

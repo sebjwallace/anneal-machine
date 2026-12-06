@@ -1,0 +1,13 @@
+grow-only s1 · births 440 · cuts 0 · own firings 444 · collision events 53 · strayed 0
+   to step 5000: cells 100, births 40, cuts 0, pieces 1: 100
+   to step 10000: cells 133, births 73, cuts 0, pieces 1: 133
+   to step 15000: cells 179, births 119, cuts 0, pieces 1: 179
+   to step 20000: cells 213, births 153, cuts 0, pieces 1: 213
+   to step 25000: cells 260, births 200, cuts 0, pieces 1: 260
+   to step 30000: cells 293, births 233, cuts 0, pieces 1: 293
+   to step 35000: cells 330, births 270, cuts 0, pieces 1: 330
+   to step 40000: cells 363, births 303, cuts 0, pieces 1: 363
+   to step 45000: cells 396, births 336, cuts 0, pieces 1: 396
+   to step 50000: cells 432, births 372, cuts 0, pieces 1: 432
+   to step 55000: cells 468, births 408, cuts 0, pieces 1: 468
+   to step 60000: cells 500, births 440, cuts 0, pieces 1: 500

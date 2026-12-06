@@ -1,0 +1,8 @@
+relay-only-strip s1 · cells that ever changed type 502 · changes in all 784
+   to step 500: firings 1200, pacemakers 7, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.531, w/h 6.37, pieces 1, tally p10/median/p90 2.46/3.69/4.01
+   to step 2000: firings 1621, pacemakers 4, flips up 0 down 0, type 1 0 (patches ), type 1 out/type 0 null, size 0.523, w/h 6.32, pieces 1, tally p10/median/p90 9.79/14.69/15.27
+   to step 4000: firings 1200, pacemakers 3, flips up 24 down 0, type 1 29 (patches 13 6), type 1 out/type 0 0.67, size 0.516, w/h 6.22, pieces 1, tally p10/median/p90 14.6/21.9/22.2
+   to step 6000: firings 1466, pacemakers 4, flips up 1 down 0, type 1 479 (patches 479), type 1 out/type 0 0.88, size 0.512, w/h 6.13, pieces 1, tally p10/median/p90 18.18/24.34/26.66
+   to step 8000: firings 1155, pacemakers 5, flips up 1 down 0, type 1 204 (patches 204), type 1 out/type 0 1.03, size 0.509, w/h 6.09, pieces 1, tally p10/median/p90 19.12/21.66/25.91
+   to step 10000: firings 920, pacemakers 4, flips up 0 down 0, type 1 204 (patches 204), type 1 out/type 0 1.03, size 0.507, w/h 6.06, pieces 1, tally p10/median/p90 19.73/21.82/26.8
+   to step 12000: firings 1226, pacemakers 4, flips up 1 down 0, type 1 224 (patches 224), type 1 out/type 0 1.07, size 0.506, w/h 6.04, pieces 1, tally p10/median/p90 19.41/23.24/26.92

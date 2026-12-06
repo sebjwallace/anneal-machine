@@ -1,0 +1,6 @@
+c1-mod s1: cells 1204, pacing 2, contact neighbours 37.2, rms radius 0.20, born by kind core/middle/rim [118, 128, 158], born clusters (30+): [380], born cells' wave module {0: 139, 9: 133, 11: 132}
+random-mod s1: cells 1400, pacing 5, contact neighbours 20.2, rms radius 0.29, born by kind core/middle/rim [94, 178, 328], born clusters (30+): [592], born cells' wave module {11: 276, 9: 233, 5: 91}
+c0.25 s1: cells 1249, pacing 3, contact neighbours 6.2, rms radius 0.42, born by kind core/middle/rim [36, 231, 182], born clusters (30+): [256, 98, 30], born cells' wave module {12: 246, 1: 180, 0: 23}
+c0.25 s2: cells 1400, pacing 4, contact neighbours 6.0, rms radius 0.44, born by kind core/middle/rim [172, 101, 327], born clusters (30+): [367, 193], born cells' wave module {1: 165, 6: 163, 3: 145, 5: 124, 8: 2, 2: 1}
+c0.25-mod s1: cells 1400, pacing 5, contact neighbours 27.5, rms radius 0.25, born by kind core/middle/rim [118, 152, 330], born clusters (30+): [304, 295], born cells' wave module {9: 490, 11: 61, 6: 48, 4: 1}
+c0.25-mod s2: cells 1400, pacing 6, contact neighbours 19.9, rms radius 0.30, born by kind core/middle/rim [162, 147, 291], born clusters (30+): [177, 140, 108, 86, 42], born cells' wave module {2: 246, 8: 194, 1: 153, 3: 3, 5: 3, 6: 1}

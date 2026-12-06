@@ -1,0 +1,6 @@
+none-strip s3 · let go 0 · collision events 564 · pieces (10+ cells) 1: 360
+   to step 4000: let go 0, collision events 195, pieces 1: 360
+   to step 8000: let go 0, collision events 331, pieces 1: 360
+   to step 12000: let go 0, collision events 400, pieces 1: 360
+   to step 16000: let go 0, collision events 483, pieces 1: 360
+   to step 20000: let go 0, collision events 564, pieces 1: 360

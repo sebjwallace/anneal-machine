@@ -1,0 +1,73 @@
+{
+ "kinds": 2,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "charge": {
+  "gain": 0.01,
+  "lossPerNeighbour": 0.002,
+  "threshold": 1.0,
+  "rest": 40,
+  "touch": 0.05
+ },
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    0,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  }
+ ],
+ "name": "one-class-budding",
+ "from": "C472: one class, C463 charge, C462 cohesion 0.25; growth at the heartbeat (C468), removal where waves meet (C469 Part 2); Part 2: kick 0.15 (slower waves, more heartbeats)",
+ "growth": {
+  "start": 60,
+  "capacity": 500,
+  "room": 5,
+  "birthDistance": 0.03,
+  "jitter": 0.5
+ },
+ "cut": {
+  "window": 8,
+  "cancel": 0.3,
+  "collisions": 3
+ },
+ "kick": 0.15
+}

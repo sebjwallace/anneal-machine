@@ -1,0 +1,6 @@
+mark-spread0.01-s1
+   to step 4000: domains 22, type 1 84 (near a seam 0.94), seam cells 353, pieces 1: 600
+   to step 8000: domains 22, type 1 125 (near a seam 0.94), seam cells 350, pieces 1: 600
+   to step 12000: domains 22, type 1 125 (near a seam 0.94), seam cells 350, pieces 1: 600
+   to step 16000: domains 22, type 1 125 (near a seam 0.94), seam cells 350, pieces 1: 600
+   to step 20000: domains 22, type 1 125 (near a seam 0.94), seam cells 350, pieces 1: 600

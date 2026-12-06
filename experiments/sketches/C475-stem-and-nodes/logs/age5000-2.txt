@@ -1,0 +1,21 @@
+age5000 s2 · new growing points 9 · spacing (hops) mean 5.3 cv 0.31 n 8 · births 640 · cuts 0 · own firings 9410 · collision events 0 · strayed 0
+   to step 5000: cells 109, births 49, cuts 0, pieces 1: 109
+   to step 10000: cells 169, births 109, cuts 0, pieces 1: 169
+   to step 15000: cells 328, births 268, cuts 0, pieces 1: 328
+   to step 20000: cells 548, births 488, cuts 0, pieces 2: 537 11
+   to step 25000: cells 700, births 640, cuts 0, pieces 3: 595 90 15
+   to step 30000: cells 700, births 640, cuts 0, pieces 3: 595 90 15
+   to step 35000: cells 700, births 640, cuts 0, pieces 3: 595 90 15
+   to step 40000: cells 700, births 640, cuts 0, pieces 3: 595 90 15
+   to step 45000: cells 700, births 640, cuts 0, pieces 4: 576 90 19 15
+   to step 50000: cells 700, births 640, cuts 0, pieces 4: 576 90 19 15
+   to step 55000: cells 700, births 640, cuts 0, pieces 4: 576 90 19 15
+   to step 60000: cells 700, births 640, cuts 0, pieces 4: 576 90 19 15
+   to step 65000: cells 700, births 640, cuts 0, pieces 4: 576 90 19 15
+   to step 70000: cells 700, births 640, cuts 0, pieces 4: 576 90 19 15
+   to step 75000: cells 700, births 640, cuts 0, pieces 4: 576 90 19 15
+   to step 80000: cells 700, births 640, cuts 0, pieces 4: 576 90 19 15
+   to step 85000: cells 700, births 640, cuts 0, pieces 4: 576 90 19 15
+   to step 90000: cells 700, births 640, cuts 0, pieces 4: 576 90 19 15
+   to step 95000: cells 700, births 640, cuts 0, pieces 4: 576 90 19 15
+   to step 100000: cells 700, births 640, cuts 0, pieces 4: 576 90 19 15

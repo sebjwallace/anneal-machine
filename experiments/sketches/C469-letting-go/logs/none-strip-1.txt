@@ -1,0 +1,6 @@
+none-strip s1 · let go 0 · collision events 565 · pieces (10+ cells) 1: 360
+   to step 4000: let go 0, collision events 206, pieces 1: 360
+   to step 8000: let go 0, collision events 317, pieces 1: 360
+   to step 12000: let go 0, collision events 401, pieces 1: 360
+   to step 16000: let go 0, collision events 482, pieces 1: 360
+   to step 20000: let go 0, collision events 565, pieces 1: 360

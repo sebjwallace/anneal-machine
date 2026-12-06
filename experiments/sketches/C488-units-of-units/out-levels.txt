@@ -1,0 +1,7 @@
+arm seed: cells | units (last 10 frames) | cells per unit | groups | cells per group | units per group | nested units | inner/outer units | mean contacts | elongation
+one s1: 1000 | 19-20 | 53 | 0 |  | [] | 19/19 | 19/0 | 5.9 | 1.1
+one s2: 1000 | 20-21 | 50 | 0 |  | [] | 20/20 | 20/0 | 6.2 | 1.12
+two s1: 1000 | 20-23 | 50 | 3 | 445, 412, 84 | [9, 9, 1] | 15/20 | 6/14 | 6.0 | 1.05
+two s2: 1000 | 18-22 | 45 | 2 | 525, 466 | [12, 9] | 17/22 | 6/16 | 6.0 | 1.17
+clefts s1: 1000 | 19-21 | 50 | 2 | 663, 281 | [14, 6] | 16/20 | 7/13 | 6.1 | 1.18
+clefts s2: 1000 | 19-23 | 50 | 3 | 424, 337, 214 | [7, 7, 6] | 15/20 | 5/15 | 5.9 | 1.14

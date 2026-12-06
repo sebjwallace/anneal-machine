@@ -1,0 +1,9 @@
+cells per pacemaker as the body grows (every 10,000 steps until 600 cells), pacemakers in brackets
+full s1: 70:70(1)  104:52(2)  169:85(2)  248:83(3)  353:88(4)  481:96(5)  600:100(6)  | end spacing 0.304, elongation 1.01
+full s2: 68:68(1)  101:101(1)  133:133(1)  183:61(3)  303:61(5)  463:116(4)  600:100(6)  | end spacing 0.237, elongation 1.17
+nofade s1: 80:40(2)  114:114(1)  161:81(2)  223:112(2)  299:60(5)  396:99(4)  505:63(8)  600:86(7)  | end spacing 0.311, elongation 3.83
+nofade s2: 75:38(2)  107:54(2)  146:49(3)  190:48(4)  223:56(4)  278:56(5)  354:59(6)  464:66(7)  600:60(10)  | end spacing 0.313, elongation 3.08
+nohold s1: 216:9(24)  600:20(30)  | end spacing 0.046, elongation 1.16
+nohold s2: 312:15(21)  600:24(25)  | end spacing 0.078, elongation 1.1
+random s1: 99:99(1)  190:95(2)  338:113(3)  598:100(6)  600:100(6)  | end spacing 0.311, elongation 1.18
+random s2: 99:99(1)  164:164(1)  228:228(1)  369:92(4)  600:120(5)  | end spacing 0.31, elongation 1.23

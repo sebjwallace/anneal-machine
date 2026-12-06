@@ -1,0 +1,5 @@
+constant s2
+   to step 500: sorted 0.67 · A out/B 1.02 · size 0.224 · pieces 1 · mean charge A,B 0,0 · firings A,B 0,0 · on their own A,B 0,0
+   to step 2000: sorted 0.74 · A out/B 1.02 · size 0.221 · pieces 1 · mean charge A,B 0,0 · firings A,B 0,0 · on their own A,B 0,0
+   to step 4000: sorted 0.76 · A out/B 1.01 · size 0.221 · pieces 1 · mean charge A,B 0,0 · firings A,B 0,0 · on their own A,B 0,0
+   to step 8000: sorted 0.79 · A out/B 1 · size 0.22 · pieces 1 · mean charge A,B 0,0 · firings A,B 0,0 · on their own A,B 0,0

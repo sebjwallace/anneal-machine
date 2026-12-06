@@ -1,0 +1,11 @@
+arm seed | step reaching 500 | at 500 cells: spread (rms size), elongation | share of cells passing weakly (kick under 0.2) | weak cells' mean distance from the centre over strong cells'
+fixed s1 | 33500 | 0.648, 2.39 | 0.00 | None
+fixed s2 | 29000 | 0.385, 1.18 | 0.00 | None
+age-weakens s1 | 18500 | 0.732, 3.74 | 0.48 | 0.46
+age-weakens s2 | 20500 | 0.530, 2.41 | 0.52 | 0.54
+age-strengthens s1 | 10000 | 0.304, 1.42 | 0.33 | 1.6
+age-strengthens s2 | 10000 | 0.290, 1.34 | 0.42 | 1.78
+use-strengthens s1 | 24000 | 0.359, 1.48 | 0.03 | 2.1
+use-strengthens s2 | 32000 | 0.441, 1.89 | 0.00 | 1.18
+use-tires s1 | 15500 | 0.490, 2.58 | 0.63 | 0.37
+use-tires s2 | 14000 | 0.523, 2.06 | 0.69 | 0.48

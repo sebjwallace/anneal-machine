@@ -1,0 +1,7 @@
+# C462 · Force motifs
+
+An exploratory sweep of 16 force motifs in the particle world alone (no fibers): short strong cohesion mixed with weaker, longer-range pulls or pushes, carried by a share of node cells, as the owner proposed (patterns of local and more global forces as a material structure). From a packed lattice (Part 1) and from a random loose start (Part 2), with a stretch test.
+
+**Result**: the motifs give a palette of textures: near pull with far push makes lace, threads, or one coiled band; near and far pull gathers everything into one body; nodes pulling far make chains and rings; kinds that prefer their own sort into cores. But none gives elasticity: every motif ends as a jammed, plastic solid that keeps a stretch. Forces don't remember partners, so nothing pulls the old shape back; that memory is what fibers add. From a packed lattice most motifs can't act at all.
+
+Files: `hypothesis.md`, `findings.md`, `corollaries.md`, `disclosures.md`; `make-genes.py`, `genes/`, `sim.js` (node sim.js <arm> <seed>; START=random for Part 2), `table.py` (output `out-table.txt`), `sheet.py`, `video.py`; force-field views: `field.py` (videos `video-field-*.mp4`, end stills `video-field-*-end.png`: the pull or push a test matrix or node cell would feel everywhere, from the gene's pair terms) and `ranges.py` (`still-ranges.png`: force against distance for each pair of kinds); `logs/` (Part 2), `part1/`, `out-all.txt`, stills.

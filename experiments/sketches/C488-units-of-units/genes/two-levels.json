@@ -1,0 +1,12 @@
+{
+ "name": "two-levels",
+ "from": "C488: C486's strong arm at a smaller scale, plus a second, slow channel (the same rule, times x3, reaches x3) whose delay gives each unit a role (inner, outer)",
+ "kinds": 6,
+ "personal": { "strength": 5, "radius": 0.035 },
+ "pairs": "set by the arm in sim.js",
+ "fast": { "leak": 0.012, "gainBase": 0.011, "gainDrive": 0.005, "rest": 40, "driveRise": 0.0005, "driveFall": 0.002, "holdDecay": 0.002, "R": 0.18, "H": 6, "kick": 0.12 },
+ "slow": { "leak": 0.004, "gainBase": 0.003667, "gainDrive": 0.001667, "rest": 120, "driveRise": 0.0001667, "driveFall": 0.0006667, "holdDecay": 0.0006667, "R": 0.54, "H": 18, "kick": 0.12 },
+ "threshold": 1.0, "contact": 0.05,
+ "kinds_from_delay": { "rate": 0.3, "core": 1.1, "middle": 3.4, "inner": 9 },
+ "growth": { "start": 40, "cap": 1000, "room": 5, "birthDistance": 0.03, "jitter": 0.5 }
+}

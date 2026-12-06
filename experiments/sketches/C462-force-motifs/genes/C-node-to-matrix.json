@@ -1,0 +1,64 @@
+{
+ "name": "C-node-to-matrix",
+ "from": "C462: force motifs (no fibers). uniform short cohesion; nodes (every 3rd) attract matrix cells weakly out to 0.2",
+ "kinds": 2,
+ "count": 300,
+ "personal": {
+  "strength": 5,
+  "radius": 0.035
+ },
+ "steps": 5000,
+ "pairs": [
+  {
+   "of": [
+    0,
+    0
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    1,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    }
+   ]
+  },
+  {
+   "of": [
+    0,
+    1
+   ],
+   "terms": [
+    {
+     "shape": "tri",
+     "a": 0.25,
+     "lo": 0.035,
+     "hi": 0.07
+    },
+    {
+     "shape": "tri",
+     "a": 0.0125,
+     "lo": 0.035,
+     "hi": 0.2
+    }
+   ]
+  }
+ ],
+ "nodes": {
+  "every": 3
+ }
+}

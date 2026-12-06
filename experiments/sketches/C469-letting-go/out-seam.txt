@@ -1,0 +1,9 @@
+where cells are driven from opposite sides (nothing lets go): disc, share of events within 0.04 of one straight line through the body's centre (best of 72 directions)
+seed 1: 1131 events; 0.82 on the best line (angle 0.0 degrees); a uniform spread would put about 0.15 there (a band 0.08 wide across a disc of radius 0.33)
+seed 2: 625 events; 0.49 on the best line (angle 82.5 degrees); a uniform spread would put about 0.15 there (a band 0.08 wide across a disc of radius 0.33)
+seed 3: 721 events; 0.71 on the best line (angle 177.5 degrees); a uniform spread would put about 0.15 there (a band 0.08 wide across a disc of radius 0.33)
+
+collision arm, disc: cells that let go, distance from the seam line found above and from the centre
+seed 1: [(0.0, 0.0), (0.0, 0.03), (0.27, 0.27), (0.03, 0.26), (0.03, 0.26), (0.27, 0.27), (0.0, 0.03), (0.0, 0.06), (0.0, 0.06)]
+seed 2: [(0.07, 0.27), (0.04, 0.27), (0.25, 0.27), (0.04, 0.06), (0.01, 0.08), (0.08, 0.08)]
+seed 3: [(0.27, 0.27), (0.27, 0.27), (0.0, 0.0), (0.0, 0.03), (0.0, 0.06)]

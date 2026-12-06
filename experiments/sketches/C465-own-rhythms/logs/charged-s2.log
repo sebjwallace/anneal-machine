@@ -1,0 +1,5 @@
+charged s2 · classes' charge in step (correlation from step 2,000) 1 · packing swing A, B 0.2,0.25
+   to step 500: sorted 0.62 · A out/B 1.02 · size 0.233 · pieces 1 · mean charge A,B 0,0 · firings A,B 450,450 · on their own A,B 3,3
+   to step 2000: sorted 0.66 · A out/B 1.01 · size 0.233 · pieces 1 · mean charge A,B 0.23,0.2 · firings A,B 406,410 · on their own A,B 3,2
+   to step 4000: sorted 0.69 · A out/B 1.02 · size 0.232 · pieces 1 · mean charge A,B 0.65,0.63 · firings A,B 435,432 · on their own A,B 3,0
+   to step 8000: sorted 0.71 · A out/B 1 · size 0.231 · pieces 1 · mean charge A,B 0.55,0.54 · firings A,B 450,450 · on their own A,B 3,0
